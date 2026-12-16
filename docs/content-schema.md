@@ -21,6 +21,19 @@ Optional: `needsCheck` (list of things to verify), `reviewedBy`, `reviewedOn`.
 Write `[漢字|よみ]`, and `[漢字|よみ|h]` for hard words.
 Furigana setting: **all** shows every reading, **hard** shows only `|h`, **off** shows none.
 
+## Word set (`data/content/words/*.json`)
+
+```json
+{
+  "id": "…", "type": "wordset", "subject": "seikatsu", "level": "N3", "source": "…", "status": "draft",
+  "words": [ { "id": "w-ijo", "term": "ijo",
+    "example": { "ja": "ベッドから[車椅子|くるまいす]へ[移乗|いじょう|h]します。", "ne": "…", "en": "…" },
+    "audio": "optional/path.mp3" } ]
+}
+```
+
+`term` points to an entry in `data/glossary.json`, so the word and its Nepali meaning live in one place.
+
 ## Lesson
 
 ```json
@@ -33,7 +46,7 @@ Furigana setting: **all** shows every reading, **hard** shows only `|h`, **off**
 }
 ```
 
-## Question (planned, next features)
+## Question (`data/content/questions/*.json`)
 
 ```json
 {

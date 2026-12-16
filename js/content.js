@@ -1,8 +1,12 @@
-// Loads lessons and questions. Only items with status 'reviewed' are shown to
-// learners. Add ?preview=draft to the address to see drafts (for reviewers).
+// Loads words, lessons and questions. Only items with status 'reviewed' are
+// shown to learners. Reviewers open the site with ?preview=draft to see drafts
+// (it stays on until the tab is closed; ?preview=off turns it off).
 
 const REQUIRED = ['id', 'subject', 'level', 'source', 'status'];
-export const PREVIEW = new URLSearchParams(location.search).get('preview') === 'draft';
+const q = new URLSearchParams(location.search).get('preview');
+if (q === 'draft') sessionStorage.setItem('learnjap.preview', '1');
+if (q === 'off') sessionStorage.removeItem('learnjap.preview');
+export const PREVIEW = sessionStorage.getItem('learnjap.preview') === '1';
 
 export function isValid(item) {
   const missing = REQUIRED.filter((k) => !item[k]);
@@ -19,13 +23,11 @@ let cache = null;
 export async function loadContent() {
   if (cache) return cache;
   const index = await fetch('data/content/index.json').then((r) => r.json());
-  const load = (paths) => Promise.all(paths.map((p) =>
+  const load = (paths) => Promise.all((paths || []).map((p) =>
     fetch(`data/content/${p}`).then((r) => r.json()).catch(() => null)));
-  const [lessons, questions] = await Promise.all([load(index.lessons || []), load(index.questions || [])]);
-  cache = {
-    lessons: lessons.filter(Boolean).filter(isVisible),
-    questions: questions.filter(Boolean).filter(isVisible)
-  };
+  const [words, lessons, questions] = await Promise.all([load(index.words), load(index.lessons), load(index.questions)]);
+  const keep = (arr) => arr.filter(Boolean).filter(isVisible);
+  cache = { wordsets: keep(words), lessons: keep(lessons), questions: keep(questions) };
   return cache;
 }
 

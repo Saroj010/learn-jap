@@ -1,19 +1,30 @@
-import { renderJa, escapeHtml as esc } from './furigana.js';
+import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { loadLang, t, pick, currentLang } from './i18n.js';
 import * as store from './storage.js';
 import { loadContent, loadJSON, PREVIEW } from './content.js';
+import { speak, canSpeak } from './audio.js';
 
 const $app = document.getElementById('app');
 let exam = null;
 let glossary = null;
 
-const ja = (text) => renderJa(text, store.getState().settings.furigana);
+const S = () => store.getState().settings;
+const ja = (text) => renderJa(text, S().furigana);
 const term = (id) => glossary.terms.find((x) => x.id === id);
 
+// ---------- Helpers ----------
+
 function applySettings() {
-  const s = store.getState().settings;
-  document.documentElement.dataset.size = s.textSize;
+  const s = S();
+  const root = document.documentElement;
+  root.dataset.size = s.textSize;
+  const dark = s.theme === 'dark' || (s.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+  root.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#1c1d1f' : '#f7f1e8';
 }
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applySettings);
+
+const toNe = (n) => currentLang() === 'ne' ? String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[d]) : String(n);
 
 function greeting() {
   const h = new Date().getHours();
@@ -23,71 +34,229 @@ function greeting() {
   return t('greet.evening');
 }
 
+function parseDate(s) { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); }
+
 function daysUntil(dateStr) {
-  const [y, m, d] = dateStr.split('-').map(Number);
-  const target = new Date(y, m - 1, d);
   const now = new Date(); now.setHours(0, 0, 0, 0);
-  return Math.round((target - now) / 86400000);
+  return Math.round((parseDate(dateStr) - now) / 86400000);
 }
 
 function formatDate(dateStr) {
-  const [y, m, d] = dateStr.split('-').map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString(currentLang() === 'ne' ? 'ne-NP' : 'en-GB',
+  if (!dateStr) return t('progress.notAnnounced');
+  return parseDate(dateStr).toLocaleDateString(currentLang() === 'ne' ? 'ne-NP' : 'en-GB',
     { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short' });
 }
 
-const draftBanner = (item) => item.status === 'draft'
-  ? `<p class="banner draft">${t('draft.banner')}</p>` : '';
+function myExam() {
+  const n = S().examNumber ?? exam.defaultExam;
+  return exam.exams.find((e) => e.number === n) || exam.exams[0];
+}
+
+const draftBanner = (item) => item.status === 'draft' ? `<p class="banner draft">${t('draft.banner')}</p>` : '';
+const draftTag = (item) => item.status === 'draft' ? ' <span class="tag">DRAFT</span>' : '';
+const allSubjects = () => exam.parts.flatMap((p) => p.subjects.map((s) => ({ ...s, part: p.id })));
+
+function weekDays() {
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const start = new Date(now); start.setDate(now.getDate() - now.getDay()); // Sunday
+  return Array.from({ length: 7 }, (_, i) => { const d = new Date(start); d.setDate(start.getDate() + i); return d; });
+}
 
 // ---------- Screens ----------
 
-async function home() {
-  const { lessons } = await loadContent();
+function home() {
+  const e = myExam();
   const p = store.getState().progress;
-  const done = Object.values(p.items).filter((x) => x.status === 'done').length;
-  const days = p.studyDays.length;
-  const left = daysUntil(exam.examDate);
+  const todayKey = store.today();
+  const days = weekDays();
+  const studied = days.filter((d) => p.studyDays.includes(store.dayKey(d))).length;
+  const rests = days.filter((d) => p.restDays.includes(store.dayKey(d))).length;
+  const goal = Math.max(1, Math.min(S().weeklyGoal, 7 - rests));
+  let chip;
+  if (!e.examDate) chip = t('home.chipNoDate', { n: toNe(e.number) });
+  else {
+    const left = daysUntil(e.examDate);
+    chip = left > 0 ? t('home.chip', { n: toNe(left) }) : left === 0 ? t('home.chipToday') : t('home.chipNoDate', { n: toNe(e.number + 1) });
+  }
 
   return `
-    <section class="hello">
+    <section class="home">
       <h1>${greeting()}</h1>
-      <p>${t('home.sub')}</p>
+      <p class="muted">${t('home.sub')}</p>
+      <p class="chip">${chip}</p>
+      <section class="card">
+        <p>${studied >= goal ? `<b>${t('home.goalMet')}</b>` : `<b>${t('home.goal')}</b> ${t('home.goalText', { g: toNe(goal), d: toNe(studied) })}`}</p>
+        <div class="week" role="group" aria-label="${t('home.goal')}">
+          ${days.map((d) => {
+            const k = store.dayKey(d);
+            const cls = p.studyDays.includes(k) ? 'ok' : p.restDays.includes(k) ? 'rest' : '';
+            const mark = cls === 'ok' ? '✓' : cls === 'rest' ? '☾' : '';
+            const future = k > todayKey;
+            return `<button class="day ${cls}${k === todayKey ? ' today' : ''}" data-act="rest" data-day="${k}"
+              ${cls === 'ok' || future ? 'disabled' : ''} aria-label="${t('day.' + d.getDay())}">
+              <b>${mark}</b><span>${t('day.' + d.getDay())}</span></button>`;
+          }).join('')}
+        </div>
+        <p class="muted small">${t('home.restHint')}</p>
+      </section>
+      <div class="spacer"></div>
+      <a class="start" href="#/session">${t('home.start')}<small>${t('home.startSub', { n: toNe(10) })}</small></a>
+    </section>`;
+}
+
+function session() {
+  return `
+    <a class="back" href="#/home">‹ ${t('lesson.back')}</a>
+    <h1>${t('session.title')}</h1>
+    <p class="card muted">${t('session.soon')}</p>
+    <ol class="steps">
+      <li class="card">${t('session.s1')}</li>
+      <li class="card">${t('session.s2')}</li>
+      <li class="card">${t('session.s3')}</li>
+      <li class="card">${t('session.s4')}</li>
+    </ol>`;
+}
+
+async function learn() {
+  const { wordsets } = await loadContent();
+  const words = wordsets.flatMap((ws) => ws.words.map((w) => ({ ...w, set: ws })));
+  return `
+    <h1>${t('learn.title')}</h1>
+    <p class="muted">${t('learn.sub')}</p>
+    ${words.length ? words.map((w) => {
+      const g = term(w.term);
+      return `<article class="card word">
+        ${w.set.status === 'draft' ? '<span class="tag">DRAFT</span>' : ''}
+        <p class="ja big-ja">${ja(g.ja)}</p>
+        <details><summary class="btn secondary">${t('learn.show')}</summary>
+          <p><b>${esc(pick(g))}</b></p>
+          <p class="ja">${ja(w.example.ja)}</p>
+          <p class="muted">${esc(pick(w.example))}</p>
+        </details>
+        ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">🔊 ${t('learn.listen')}</button>` : ''}
+        <p class="muted small">${ja(term(w.set.subject)?.ja || '')} · ${esc(w.set.level)}</p>
+      </article>`;
+    }).join('') : `<p class="card muted">${t('learn.empty')}</p>`}
+    <a class="row" href="#/words"><span class="row-main">${t('learn.glossary')}</span><span class="row-side">›</span></a>`;
+}
+
+function words() {
+  const list = glossary.terms.filter((x) => x.kind !== 'subject' && (x.status === 'reviewed' || PREVIEW));
+  return `
+    <a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
+    <h1>${t('words.title')}</h1>
+    ${list.length ? `<ul class="list">${list.map((g) => `<li class="row">
+      <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}${draftTag(g)}</span></li>`).join('')}</ul>`
+      : `<p class="card muted">${t('words.empty')}</p>`}`;
+}
+
+async function practice() {
+  const { questions } = await loadContent();
+  const count = (id) => questions.filter((q) => q.subject === id).length;
+  return `
+    <h1>${t('practice.title')}</h1>
+    <p class="muted">${t('practice.sub')}</p>
+    ${exam.parts.map((p) => `
+      <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: toNe(p.questions) })}</h2>
+      <ul class="list">${p.subjects.map((s) => {
+        const n = count(s.id);
+        return `<li><a class="row" href="#/practice/${s.id}">
+          <span class="row-main">${ja(term(s.id).ja)}<br><span class="muted small">${esc(pick(term(s.id)))}</span></span>
+          <span class="row-side small">${n ? t('practice.count', { n: toNe(n) }) : '›'}</span></a></li>`;
+      }).join('')}</ul>`).join('')}
+    <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">›</span></a>`;
+}
+
+async function practiceSubject(id) {
+  const { questions } = await loadContent();
+  const qs = questions.filter((q) => q.subject === id);
+  const g = term(id);
+  return `
+    <a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
+    <h1>${ja(g.ja)}</h1>
+    <p class="muted">${esc(pick(g))}</p>
+    ${qs.length ? qs.map((q) => `
+      <article class="card question" data-qid="${esc(q.id)}">
+        ${draftBanner(q)}
+        ${q.origin === 'practice' ? `<p class="tag-line">${t('practice.label')}</p>` : ''}
+        <p class="ja stem">${ja(q.stem)}</p>
+        <ol class="options">${q.options.map((o, i) => `
+          <li><button class="option" data-act="answer" data-qid="${esc(q.id)}" data-i="${i}">
+            <span class="num">${i + 1}</span><span class="ja">${ja(o)}</span></button></li>`).join('')}</ol>
+        <div class="feedback" hidden></div>
+        <p class="muted small">${esc(q.source)}</p>
+      </article>`).join('') : `<p class="card muted">${t('practice.none')}</p>`}`;
+}
+
+function examInfo() {
+  const f = exam.format;
+  const e = myExam();
+  const subj = (s) => `<li class="row"><span class="row-main">${ja(term(s.id).ja)}<br><span class="muted small">${esc(pick(term(s.id)))}</span></span>
+      <span class="row-side">${toNe(s.questions)}</span></li>`;
+  return `
+    <a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
+    <h1>${t('exam.title')}</h1>
+    <section class="card">
+      <p class="big">${ja(exam.examNameJa)}（${toNe(e.number)}）</p>
+      <p>${t('exam.date')}: <strong>${formatDate(e.examDate)}</strong></p>
+      <p>${t('exam.results')}: ${formatDate(e.resultsDate)}</p>
+      <p>${t('exam.format', { q: toNe(f.totalQuestions), o: toNe(f.optionsPerQuestion), p: toNe(f.pointsPerQuestion) })}</p>
     </section>
-    <section class="card countdown">
-      <p class="big">${left >= 0 ? t('home.countdown', { n: left }) : t('home.countdownPast')}</p>
-      <p class="muted">${ja(exam.examNameJa)} · ${formatDate(exam.examDate)}</p>
+    ${exam.parts.map((p) => `
+      <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: toNe(p.questions) })}</h2>
+      <ul class="list">${p.subjects.map(subj).join('')}</ul>`).join('')}
+    <section class="card">
+      <h2>${t('exam.pass')}</h2>
+      <ul class="bullets">
+        <li>${t('exam.pass1', { pct: toNe(exam.passRules.approxPassPercent) })}</li>
+        <li>${t('exam.pass2', { n: toNe(exam.passRules.groups.length), m: toNe(exam.passRules.minPointsPerGroup) })}
+          <ol class="groups">${exam.passRules.groups.map((g) => `<li>${g.map((id) => ja(term(id).ja)).join(' ＋ ')}</li>`).join('')}</ol></li>
+        ${exam.passRules.partsCanPassSeparately ? `<li>${t('exam.pass3')}</li>` : ''}
+      </ul>
     </section>
     <section class="card">
-      <h2>${t('home.progress')}</h2>
-      <p>${done || days ? t('home.progressText', { done, days }) : t('home.progressNone')}</p>
+      <h2>${t('exam.time')}</h2>
+      <p>${t('exam.timeStd', { m: toNe(exam.timeMinutes.standard.morning), a: toNe(exam.timeMinutes.standard.afternoon) })}</p>
+      <p>${t('exam.timeForeign', { m: toNe(exam.timeMinutes.foreignOnRequest.morning), a: toNe(exam.timeMinutes.foreignOnRequest.afternoon) })}</p>
     </section>
-    <section>
-      <h2>${t('home.lessons')}</h2>
-      ${lessons.length ? `<ul class="list">${lessons.map((l) => {
-        const isDone = store.getItemProgress(l.id)?.status === 'done';
-        return `<li><a class="row" href="#/lesson/${encodeURIComponent(l.id)}">
-          <span class="row-main">${esc(pick(l.title))}${l.status === 'draft' ? ' <span class="tag">DRAFT</span>' : ''}</span>
-          <span class="row-side">${isDone ? '✓' : t('lesson.min', { n: l.minutes || 5 })}</span>
-        </a></li>`;
-      }).join('')}</ul>` : `<p class="card muted">${t('home.noLessons')}</p>`}
+    <section class="small muted">
+      <h2>${t('exam.sources')}</h2>
+      <ul class="bullets">${exam.sources.map((s) => `<li>${s.url
+        ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} (${esc(s.checked)})</li>`).join('')}</ul>
     </section>`;
+}
+
+async function work() {
+  const { lessons } = await loadContent();
+  const scenes = lessons.filter((l) => l.track === 'work');
+  const topics = ['handover', 'records', 'koekake', 'report', 'family'];
+  return `
+    <h1>${t('work.title')}</h1>
+    <p class="muted">${t('work.sub')}</p>
+    ${scenes.length ? `<ul class="list">${scenes.map((l) => `<li><a class="row" href="#/lesson/${encodeURIComponent(l.id)}">
+      <span class="row-main">${esc(pick(l.title))}${draftTag(l)}</span>
+      <span class="row-side">${store.getItemProgress(l.id)?.status === 'done' ? '✓' : t('lesson.min', { n: toNe(l.minutes || 5) })}</span></a></li>`).join('')}</ul>` : ''}
+    <ul class="list">${topics.map((k) => `<li class="row disabled"><span class="row-main">${esc(t('work.' + k))}</span>
+      <span class="row-side small muted">${t('work.soon')}</span></li>`).join('')}</ul>`;
 }
 
 async function lesson(id) {
   const { lessons } = await loadContent();
   const l = lessons.find((x) => x.id === id);
+  const back = l?.track === 'work' ? '#/work' : '#/home';
   if (!l) return `<p class="card">${t('lesson.notFound')}</p><a class="btn" href="#/home">${t('lesson.back')}</a>`;
   const isDone = store.getItemProgress(l.id)?.status === 'done';
   if (!store.getItemProgress(l.id)) store.setItemProgress(l.id, { status: 'seen' });
   return `
     ${draftBanner(l)}
-    <a class="back" href="#/home">‹ ${t('lesson.back')}</a>
+    <a class="back" href="${back}">‹ ${t('lesson.back')}</a>
     <h1>${esc(pick(l.title))}</h1>
     <p class="muted">${esc(l.level)} · ${ja(term(l.subject)?.ja || l.subject)}</p>
     <ol class="phrases">
       ${l.items.map((it) => `<li class="card">
         <p class="ja">${ja(it.ja)}</p>
         <p>${esc(pick(it))}</p>
+        ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(it.ja))}">🔊 ${t('learn.listen')}</button>` : ''}
       </li>`).join('')}
     </ol>
     ${l.ourNote ? `<aside class="card note"><h2>${t('lesson.ourNote')}</h2><p>${esc(pick(l.ourNote))}</p></aside>` : ''}
@@ -97,65 +266,54 @@ async function lesson(id) {
       : `<button class="btn" data-act="done" data-id="${esc(l.id)}">${t('lesson.markDone')}</button>`}`;
 }
 
-function examScreen() {
-  const f = exam.format;
-  const subj = (s) => {
-    const g = term(s.id);
-    return `<li class="row"><span class="row-main">${ja(g.ja)}<br><span class="muted small">${esc(pick(g))}</span></span>
-      <span class="row-side">${s.questions}</span></li>`;
+async function progress() {
+  const { questions } = await loadContent();
+  const p = store.getState().progress;
+  const done = Object.values(p.items).filter((x) => x.status === 'done').length;
+  const qSubject = Object.fromEntries(questions.map((q) => [q.id, q.subject]));
+  const groupState = (ids) => {
+    let c = 0, w = 0;
+    for (const [id, rec] of Object.entries(p.items)) {
+      if (ids.includes(qSubject[id])) { c += rec.correct || 0; w += rec.wrong || 0; }
+    }
+    const n = c + w;
+    if (!n) return 'ns';
+    return n >= 10 && c / n >= 0.8 ? 'strong' : 'learning';
   };
+  const label = { ns: t('progress.ns'), learning: t('progress.learning'), strong: t('progress.strong') };
   return `
-    <h1>${t('exam.title')}</h1>
+    <h1>${t('progress.title')}</h1>
     <section class="card">
-      <p class="big">${ja(exam.examNameJa)}（${exam.examNumber}）</p>
-      <p>${t('exam.date')}: <strong>${formatDate(exam.examDate)}</strong></p>
-      <p>${t('exam.results')}: ${formatDate(exam.resultsDate)}</p>
-      <p>${t('exam.format', { q: f.totalQuestions, o: f.optionsPerQuestion, p: f.pointsPerQuestion })}</p>
+      <p>${done || p.studyDays.length ? t('progress.stats', { done: toNe(done), days: toNe(p.studyDays.length) }) : t('progress.none')}</p>
     </section>
-    ${exam.parts.map((p) => `
-      <section>
-        <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: p.questions })}</h2>
-        <ul class="list">${p.subjects.map(subj).join('')}</ul>
-      </section>`).join('')}
-    <section class="card">
-      <h2>${t('exam.pass')}</h2>
-      <ul class="bullets">
-        <li>${t('exam.pass1', { pct: exam.passRules.approxPassPercent })}</li>
-        <li>${t('exam.pass2', { n: exam.passRules.groups.length, m: exam.passRules.minPointsPerGroup })}
-          <ol class="groups">${exam.passRules.groups.map((g) =>
-            `<li>${g.map((id) => ja(term(id).ja)).join(' ＋ ')}</li>`).join('')}</ol></li>
-        ${exam.passRules.partsCanPassSeparately ? `<li>${t('exam.pass3')}</li>` : ''}
-      </ul>
-    </section>
-    <section class="card">
-      <h2>${t('exam.time')}</h2>
-      <p>${t('exam.timeStd', { m: exam.timeMinutes.standard.morning, a: exam.timeMinutes.standard.afternoon })}</p>
-      <p>${t('exam.timeForeign', { m: exam.timeMinutes.foreignOnRequest.morning, a: exam.timeMinutes.foreignOnRequest.afternoon })}</p>
-    </section>
-    <section class="small muted">
-      <h2>${t('exam.sources')}</h2>
-      <ul class="bullets">${exam.sources.map((s) => `<li>${s.url
-        ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)} (${esc(s.checked)})</li>`).join('')}</ul>
-    </section>`;
-}
-
-function words() {
-  const list = glossary.terms.filter((x) => x.status === 'reviewed' || PREVIEW);
-  return `
-    <h1>${t('words.title')}</h1>
-    ${list.length ? `<ul class="list">${list.map((g) => `<li class="row">
-      <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}
-      ${g.status === 'draft' ? ' <span class="tag">DRAFT</span>' : ''}</span></li>`).join('')}</ul>`
-      : `<p class="card muted">${t('words.empty')}</p>`}`;
+    <h2>${t('progress.map')}</h2>
+    <p class="muted small">${t('progress.mapHint')}</p>
+    <ol class="map">${exam.passRules.groups.map((g, i) => {
+      const st = groupState(g);
+      return `<li class="group ${st}"><span class="gnum">${toNe(i + 1)}</span>
+        <span class="gname">${g.map((id) => ja(term(id).ja)).join(' ＋ ')}</span>
+        <span class="gstate">${label[st]}</span></li>`;
+    }).join('')}</ol>
+    <h2>${t('progress.dates')}</h2>
+    ${exam.exams.map((e) => `<section class="card small">
+      <p><b>${ja(exam.examNameJa)}（${toNe(e.number)}）</b></p>
+      ${e.applicationClosed ? `<p>${t('progress.appClosed')}: ${formatDate(e.applicationClosed)}</p>` : ''}
+      <p>${t('exam.date')}: ${formatDate(e.examDate)}</p>
+      <p>${t('exam.results')}: ${formatDate(e.resultsDate)}</p>
+      ${e.officialUrl ? `<p><a href="${esc(e.officialUrl)}" target="_blank" rel="noopener">${t('progress.official')} ↗</a></p>` : ''}
+    </section>`).join('')}`;
 }
 
 function settings() {
-  const s = store.getState().settings;
-  const choice = (key, value, label) => `
-    <button class="choice${s[key] === value ? ' on' : ''}" data-set="${key}" data-value="${value}"
-      aria-pressed="${s[key] === value}">${label}</button>`;
+  const s = S();
+  const choice = (key, value, label) => {
+    const on = String(s[key] ?? '') === String(value);
+    return `<button class="choice${on ? ' on' : ''}" data-set="${key}" data-value="${value}" aria-pressed="${on}">${label}</button>`;
+  };
+  const currentExam = s.examNumber ?? exam.defaultExam;
   return `
     <h1>${t('settings.title')}</h1>
+    ${PREVIEW ? `<p class="banner draft">${t('settings.preview')}</p>` : ''}
     <section class="card">
       <h2>${t('settings.lang')}</h2>
       <div class="choices">${choice('lang', 'ne', 'नेपाली')}${choice('lang', 'en', 'English')}</div>
@@ -171,6 +329,24 @@ function settings() {
       <div class="choices">${choice('textSize', 'normal', t('settings.size.normal'))}${choice('textSize', 'large', t('settings.size.large'))}${choice('textSize', 'xl', t('settings.size.xl'))}</div>
     </section>
     <section class="card">
+      <h2>${t('settings.theme')}</h2>
+      <div class="choices">${choice('theme', 'auto', t('settings.theme.auto'))}${choice('theme', 'light', t('settings.theme.light'))}${choice('theme', 'dark', t('settings.theme.dark'))}</div>
+    </section>
+    <section class="card">
+      <h2>${t('settings.exam')}</h2>
+      <div class="choices">${exam.exams.map((e) => {
+        const on = e.number === currentExam;
+        return `<button class="choice${on ? ' on' : ''}" data-set="examNumber" data-value="${e.number}" data-num="1" aria-pressed="${on}">${t('settings.examN', { n: toNe(e.number) })}<br><span class="small">${e.examDate ? e.examDate.slice(0, 4) : '?'}</span></button>`;
+      }).join('')}</div>
+    </section>
+    <section class="card">
+      <h2>${t('settings.goal')}</h2>
+      <div class="choices">${[3, 4, 5, 6].map((n) => {
+        const on = s.weeklyGoal === n;
+        return `<button class="choice${on ? ' on' : ''}" data-set="weeklyGoal" data-value="${n}" data-num="1" aria-pressed="${on}">${t('settings.goalN', { n: toNe(n) })}</button>`;
+      }).join('')}</div>
+    </section>
+    <section class="card">
       <p>${t('settings.saved')}</p>
       <p class="muted">${t('settings.account')}</p>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button>
@@ -180,46 +356,73 @@ function settings() {
 
 // ---------- Router ----------
 
+const ROUTES = {
+  home, session, learn, words, practice, exam: examInfo, work, progress, settings,
+  lesson: (a) => lesson(a),
+  practiceSubject: (a) => practiceSubject(a)
+};
+const TAB_OF = { home: 'home', session: 'home', learn: 'learn', words: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
+
 async function render() {
-  const [, screen = 'home', arg] = location.hash.replace(/^#\/?/, '#/').split('/');
-  let html;
-  if (screen === 'lesson') html = await lesson(decodeURIComponent(arg || ''));
-  else if (screen === 'exam') html = examScreen();
-  else if (screen === 'words') html = words();
-  else if (screen === 'settings') html = settings();
-  else html = await home();
-  $app.innerHTML = html;
-  document.querySelectorAll('.tabbar a').forEach((a) => {
-    const on = a.dataset.tab === (screen === 'lesson' ? 'home' : screen);
+  let [, screen = 'home', arg] = location.hash.replace(/^#\/?/, '#/').split('/');
+  if (!ROUTES[screen]) screen = 'home';
+  const fn = screen === 'practice' && arg ? ROUTES.practiceSubject : ROUTES[screen];
+  $app.innerHTML = await fn(decodeURIComponent(arg || ''));
+  $app.dataset.screen = screen;
+  document.querySelectorAll('[data-tab]').forEach((a) => {
+    const on = a.dataset.tab === TAB_OF[screen];
     a.classList.toggle('on', on);
-    a.querySelector('.lbl').textContent = t(`nav.${a.dataset.tab}`);
+    const lbl = a.querySelector('.lbl'); if (lbl) lbl.textContent = t(`nav.${a.dataset.tab}`);
     on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   });
+  document.querySelector('.gear')?.setAttribute('aria-label', t('nav.settings'));
   const ver = document.getElementById('ver');
   if (ver) ver.textContent = window.APP_VERSION || '';
 }
 
-$app.addEventListener('click', async (e) => {
+async function answer(btn) {
+  const { questions } = await loadContent();
+  const q = questions.find((x) => x.id === btn.dataset.qid);
+  const card = btn.closest('.question');
+  if (!q || card.dataset.answered) return;
+  card.dataset.answered = '1';
+  const i = Number(btn.dataset.i);
+  const right = i === q.answer;
+  card.querySelectorAll('.option').forEach((b, j) => {
+    b.disabled = true;
+    if (j === q.answer) b.classList.add('right');
+    else if (j === i) b.classList.add('wrong');
+  });
+  const prev = store.getItemProgress(q.id) || { correct: 0, wrong: 0 };
+  store.setItemProgress(q.id, right ? { correct: prev.correct + 1 } : { wrong: prev.wrong + 1 });
+  const fb = card.querySelector('.feedback');
+  fb.hidden = false;
+  fb.innerHTML = `<p class="${right ? 'ok' : 'soft'}"><b>${right ? t('practice.correct') : t('practice.wrong') + toNe(q.answer + 1)}</b></p>
+    <p class="note-label small">${t('lesson.ourNote')}</p><p>${esc(pick(q.explanation))}</p>`;
+}
+
+document.body.addEventListener('click', async (e) => {
   const b = e.target.closest('button');
-  if (!b) return;
+  if (!b || !$app.contains(b)) return;
+  const act = b.dataset.act;
   if (b.dataset.set) {
-    store.setSetting(b.dataset.set, b.dataset.value);
-    if (b.dataset.set === 'lang') await loadLang(b.dataset.value);
+    const v = b.dataset.num ? Number(b.dataset.value) : b.dataset.value;
+    store.setSetting(b.dataset.set, v);
+    if (b.dataset.set === 'lang') await loadLang(v);
     applySettings();
     render();
-  } else if (b.dataset.act === 'done') {
-    store.setItemProgress(b.dataset.id, { status: 'done' });
-    render();
-  } else if (b.dataset.act === 'undo') {
-    store.setItemProgress(b.dataset.id, { status: 'seen' });
-    render();
-  } else if (b.dataset.act === 'backup') {
+  } else if (act === 'rest') {
+    store.toggleRestDay(b.dataset.day); render();
+  } else if (act === 'done' || act === 'undo') {
+    store.setItemProgress(b.dataset.id, { status: act === 'done' ? 'done' : 'seen' }); render();
+  } else if (act === 'answer') {
+    answer(b);
+  } else if (act === 'speak') {
+    speak(b.dataset.text);
+  } else if (act === 'backup') {
     const blob = new Blob([store.exportBackup()], { type: 'application/json' });
-    const a = Object.assign(document.createElement('a'), {
-      href: URL.createObjectURL(blob), download: `learn-jap-backup-${store.today()}.json`
-    });
-    a.click();
-    URL.revokeObjectURL(a.href);
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `learn-jap-backup-${store.today()}.json` });
+    a.click(); URL.revokeObjectURL(a.href);
   }
 });
 
@@ -229,10 +432,8 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); }
 
 const $status = document.getElementById('status');
 function showStatus(text, onClick) {
-  $status.textContent = text;
-  $status.hidden = !text;
-  $status.onclick = onClick || null;
-  $status.classList.toggle('tappable', !!onClick);
+  $status.textContent = text; $status.hidden = !text;
+  $status.onclick = onClick || null; $status.classList.toggle('tappable', !!onClick);
 }
 function updateOnline() { showStatus(navigator.onLine ? '' : t('status.offline')); }
 window.addEventListener('online', updateOnline);
@@ -244,19 +445,13 @@ if ('serviceWorker' in navigator) {
       const w = reg.installing;
       w?.addEventListener('statechange', () => {
         if (w.state !== 'installed') return;
-        if (navigator.serviceWorker.controller) {
-          showStatus(t('status.update'), () => { w.postMessage('skipWaiting'); });
-        } else {
-          showStatus(t('status.ready'));
-          setTimeout(updateOnline, 4000);
-        }
+        if (navigator.serviceWorker.controller) showStatus(t('status.update'), () => w.postMessage('skipWaiting'));
+        else { showStatus(t('status.ready')); setTimeout(updateOnline, 4000); }
       });
     });
   });
   let reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!reloaded) { reloaded = true; location.reload(); }
-  });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
 }
 
 // ---------- Start ----------
@@ -264,7 +459,7 @@ if ('serviceWorker' in navigator) {
 (async function start() {
   applySettings();
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
-  await loadLang(store.getState().settings.lang);
+  await loadLang(S().lang);
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();
   updateOnline();

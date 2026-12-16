@@ -1,11 +1,11 @@
 // Offline support. Bump VERSION whenever any file changes so phones get the update.
-const VERSION = 'v0.1.0';
+const VERSION = 'v0.2.0';
 const CACHE = `learnjap-${VERSION}`;
 const SHELL = [
   './',
   'index.html',
   'css/app.css',
-  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js',
+  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js',
   'i18n/ne.json', 'i18n/en.json',
   'data/exam-settings.json', 'data/glossary.json', 'data/content/index.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'

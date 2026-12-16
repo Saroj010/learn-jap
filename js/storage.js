@@ -8,9 +8,9 @@ const SCHEMA = 1;
 const DEFAULT_STATE = () => ({
   schema: SCHEMA,
   deviceId: (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random(),
-  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', updatedAt: 0 },
+  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, updatedAt: 0 },
   // progress.items[itemId] = { status: 'done'|'seen', correct, wrong, updatedAt }
-  progress: { items: {}, studyDays: [] },
+  progress: { items: {}, studyDays: [], restDays: [] },
   updatedAt: 0
 });
 
@@ -60,10 +60,7 @@ export function setSetting(key, value) {
   persist();
 }
 
-export function today() {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
+export function today() { return dayKey(new Date()); }
 
 export function markStudiedToday() {
   const t = today();
@@ -85,6 +82,19 @@ export function setItemProgress(itemId, patch) {
   persist();
 }
 
+// Night shift / rest days never count as missed.
+export function toggleRestDay(day) {
+  const set = new Set(state.progress.restDays || []);
+  set.has(day) ? set.delete(day) : set.add(day);
+  state.progress.restDays = [...set].sort();
+  state.updatedAt = Date.now();
+  persist();
+}
+
+export function dayKey(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
 export function getItemProgress(itemId) {
   return state.progress.items[itemId] || null;
 }
@@ -96,9 +106,11 @@ export function mergeStates(a, b) {
   for (const [id, rec] of Object.entries(b.progress.items || {})) {
     if (!items[id] || (rec.updatedAt || 0) > (items[id].updatedAt || 0)) items[id] = rec;
   }
-  const studyDays = [...new Set([...(a.progress.studyDays || []), ...(b.progress.studyDays || [])])].sort();
+  const union = (k) => [...new Set([...(a.progress[k] || []), ...(b.progress[k] || [])])].sort();
+  const studyDays = union('studyDays');
+  const restDays = union('restDays'); // NOTE: an un-marked rest day can come back after merge; fix with per-day timestamps at the sync step
   const settings = (b.settings?.updatedAt || 0) > (a.settings?.updatedAt || 0) ? b.settings : a.settings;
-  return { ...a, settings, progress: { items, studyDays }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
+  return { ...a, settings, progress: { items, studyDays, restDays }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
 }
 
 // adapter: { push(state) => Promise, pull() => Promise<state|null> }

@@ -1,0 +1,16 @@
+{
+  "id": "sample-reading-goen",
+  "type": "question",
+  "origin": "practice",
+  "subject": "seikatsu",
+  "level": "N3",
+  "source": "Our own practice question (reading of a care word). Not from the exam centre.",
+  "status": "draft",
+  "stem": "「[誤嚥|ごえん|h]」の[読|よ]み[方|かた]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": ["ごえん", "ごいん", "ごせん", "ごうえん", "ごえい"],
+  "answer": 0,
+  "explanation": {
+    "ne": "誤嚥 लाई「ごえん」पढिन्छ। अर्थ: खाना वा पानी श्वासनलीमा जानु।",
+    "en": "誤嚥 is read 「ごえん」. It means food or drink going into the airway."
+  }
+}

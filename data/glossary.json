@@ -1,18 +1,165 @@
 {
   "_about": "One Nepali word per care term, used everywhere. Check this file before translating. 'ja' uses [kanji|reading] for furigana; add |h for hard words. Only status 'reviewed' terms appear in the Words screen. Subject names are also used as labels on the Exam screen.",
   "terms": [
-    { "id": "songen",       "ja": "[人間|にんげん]の[尊厳|そんげん|h]と[自立|じりつ]", "ne": "मानव मर्यादा र आत्मनिर्भरता", "en": "Human dignity and independence", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "kihon",        "ja": "[介護|かいご]の[基本|きほん]", "ne": "हेरचाहका आधारभूत कुरा", "en": "Basics of care work", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "shakai",       "ja": "[社会|しゃかい]の[理解|りかい]", "ne": "समाजको बुझाइ", "en": "Understanding society", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "ningenkankei", "ja": "[人間|にんげん][関係|かんけい]とコミュニケーション", "ne": "मानवीय सम्बन्ध र सञ्चार", "en": "Human relations and communication", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "commu",        "ja": "コミュニケーション[技術|ぎじゅつ]", "ne": "सञ्चार सीप", "en": "Communication skills", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "seikatsu",     "ja": "[生活|せいかつ][支援|しえん|h][技術|ぎじゅつ]", "ne": "दैनिक जीवन सहयोग सीप", "en": "Daily life support skills", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "kokoro",       "ja": "こころとからだのしくみ", "ne": "मन र शरीरको संरचना", "en": "How the mind and body work", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "hattatsu",     "ja": "[発達|はったつ|h]と[老化|ろうか|h]の[理解|りかい]", "ne": "विकास र बुढ्यौलीको बुझाइ", "en": "Understanding development and ageing", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "ninchisho",    "ja": "[認知症|にんちしょう|h]の[理解|りかい]", "ne": "डिमेन्सियाको बुझाइ", "en": "Understanding dementia", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "shogai",       "ja": "[障害|しょうがい|h]の[理解|りかい]", "ne": "अपाङ्गताको बुझाइ", "en": "Understanding disability", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "iryo",         "ja": "[医療的|いりょうてき|h]ケア", "ne": "चिकित्सकीय हेरचाह", "en": "Medical care", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "katei",        "ja": "[介護|かいご][過程|かてい|h]", "ne": "हेरचाह प्रक्रिया", "en": "The care process", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." },
-    { "id": "sogo",         "ja": "[総合|そうごう|h][問題|もんだい]", "ne": "समग्र प्रश्न", "en": "Combined questions", "kind": "subject", "status": "draft", "needsCheck": true, "source": "Subject name: owner's brief. Nepali/English: our draft translation." }
+    {
+      "id": "songen",
+      "ja": "[人間|にんげん]の[尊厳|そんげん|h]と[自立|じりつ]",
+      "ne": "मानव मर्यादा र आत्मनिर्भरता",
+      "en": "Human dignity and independence",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "kihon",
+      "ja": "[介護|かいご]の[基本|きほん]",
+      "ne": "हेरचाहका आधारभूत कुरा",
+      "en": "Basics of care work",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "shakai",
+      "ja": "[社会|しゃかい]の[理解|りかい]",
+      "ne": "समाजको बुझाइ",
+      "en": "Understanding society",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "ningenkankei",
+      "ja": "[人間|にんげん][関係|かんけい]とコミュニケーション",
+      "ne": "मानवीय सम्बन्ध र सञ्चार",
+      "en": "Human relations and communication",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "commu",
+      "ja": "コミュニケーション[技術|ぎじゅつ]",
+      "ne": "सञ्चार सीप",
+      "en": "Communication skills",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "seikatsu",
+      "ja": "[生活|せいかつ][支援|しえん|h][技術|ぎじゅつ]",
+      "ne": "दैनिक जीवन सहयोग सीप",
+      "en": "Daily life support skills",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "kokoro",
+      "ja": "こころとからだのしくみ",
+      "ne": "मन र शरीरको संरचना",
+      "en": "How the mind and body work",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "hattatsu",
+      "ja": "[発達|はったつ|h]と[老化|ろうか|h]の[理解|りかい]",
+      "ne": "विकास र बुढ्यौलीको बुझाइ",
+      "en": "Understanding development and ageing",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "ninchisho",
+      "ja": "[認知症|にんちしょう|h]の[理解|りかい]",
+      "ne": "डिमेन्सियाको बुझाइ",
+      "en": "Understanding dementia",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "shogai",
+      "ja": "[障害|しょうがい|h]の[理解|りかい]",
+      "ne": "अपाङ्गताको बुझाइ",
+      "en": "Understanding disability",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "iryo",
+      "ja": "[医療的|いりょうてき|h]ケア",
+      "ne": "चिकित्सकीय हेरचाह",
+      "en": "Medical care",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "katei",
+      "ja": "[介護|かいご][過程|かてい|h]",
+      "ne": "हेरचाह प्रक्रिया",
+      "en": "The care process",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "sogo",
+      "ja": "[総合|そうごう|h][問題|もんだい]",
+      "ne": "समग्र प्रश्न",
+      "en": "Combined questions",
+      "kind": "subject",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Subject name: owner's brief. Nepali/English: our draft translation."
+    },
+    {
+      "id": "ijo",
+      "ja": "[移乗|いじょう|h]",
+      "ne": "सार्ने काम (जस्तै ओछ्यानबाट ह्वीलचेयरमा)",
+      "en": "Transfer (e.g. bed to wheelchair)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "goen",
+      "ja": "[誤嚥|ごえん|h]",
+      "ne": "खाना वा पानी श्वासनलीमा जानु",
+      "en": "Aspiration (food or drink going into the airway)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "jokuso",
+      "ja": "[褥瘡|じょくそう|h]",
+      "ne": "थलो परेर हुने घाउ (बेडसोर)",
+      "en": "Pressure ulcer (bedsore)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    }
   ]
 }
