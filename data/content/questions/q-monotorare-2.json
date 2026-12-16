@@ -1,0 +1,48 @@
+{
+  "id": "q-monotorare-2",
+  "type": "question",
+  "origin": "practice",
+  "subject": "ninchisho",
+  "lesson": "scene-monotorare",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Classification: confirm with reviewer"
+  ],
+  "stem": "[物盗|ものと]られ[妄想|もうそう|h]は、[次|つぎ]のうちどれに[分類|ぶんるい|h]されるか。[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[中核|ちゅうかく|h][症状|しょうじょう]",
+    "せん[妄|もう|h]",
+    "[行動|こうどう]・[心理|しんり][症状|しょうじょう]（BPSD）",
+    "[失語|しつご|h]",
+    "[失行|しっこう|h]"
+  ],
+  "answer": 2,
+  "explanation": {
+    "ne": "物盗られ妄想 व्यवहार र मनसँग सम्बन्धित लक्षण (BPSD) मा पर्छ।",
+    "en": "A delusion of theft is one of the behavioural and psychological symptoms (BPSD)."
+  },
+  "optionNotes": [
+    {
+      "ne": "中核症状 मा स्मरणशक्ति कमजोर हुनु, 見当識障害 जस्ता पर्छन्।",
+      "en": "Core symptoms include memory impairment and disorientation."
+    },
+    {
+      "ne": "せん妄 अचानक हुने चेतनाको गडबडी हो; यो फरक कुरा हो।",
+      "en": "Delirium is a sudden disturbance of consciousness; a different thing."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "失語 भनेको बोल्न वा बुझ्न गाह्रो हुनु (中核症状)।",
+      "en": "Aphasia is difficulty with language (a core symptom)."
+    },
+    {
+      "ne": "失行 भनेको जानेको काम गर्न नसक्नु (中核症状)।",
+      "en": "Apraxia is being unable to do known actions (a core symptom)."
+    }
+  ]
+}

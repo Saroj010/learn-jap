@@ -1,0 +1,48 @@
+{
+  "id": "q-caremanager-2",
+  "type": "question",
+  "origin": "practice",
+  "subject": "shakai",
+  "lesson": "scene-caremanager",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "System fact: confirm with reviewer"
+  ],
+  "stem": "[要|よう][介護|かいご][認定|にんてい|h]の[申請先|しんせいさき|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[市町村|しちょうそん|h]",
+    "[都道府県|とどうふけん|h]",
+    "[国|くに]",
+    "[病院|びょういん]",
+    "[介護|かいご][保険|ほけん][施設|しせつ|h]"
+  ],
+  "answer": 0,
+  "explanation": {
+    "ne": "要介護認定 को आवेदन नगरपालिका (市町村) मा दिइन्छ।",
+    "en": "Care-need certification is applied for at the municipality (市町村)."
+  },
+  "optionNotes": [
+    {
+      "ne": "सही। (केयर म्यानेजर वा 地域包括支援センター ले आवेदनमा सहयोग गर्न सक्छन्।)",
+      "en": "Correct. (A care manager or support centre can help submit it.)"
+    },
+    {
+      "ne": "प्रिफेक्चर होइन।",
+      "en": "Not the prefecture."
+    },
+    {
+      "ne": "राष्ट्रिय सरकार होइन।",
+      "en": "Not the national government."
+    },
+    {
+      "ne": "अस्पतालले डाक्टरको राय दिन्छ, आवेदन लिँदैन।",
+      "en": "Hospitals give a doctor's opinion; they don't take the application."
+    },
+    {
+      "ne": "आवासले आवेदन लिँदैन।",
+      "en": "Facilities don't take the application."
+    }
+  ]
+}

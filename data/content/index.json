@@ -9,6 +9,17 @@
     "lessons/sample-morning-greeting.json"
   ],
   "questions": [
-    "questions/sample-reading.json"
+    "questions/sample-reading.json",
+    "questions/q-monotorare-1.json",
+    "questions/q-monotorare-2.json",
+    "questions/q-goen-1.json",
+    "questions/q-goen-2.json",
+    "questions/q-caremanager-1.json",
+    "questions/q-caremanager-2.json"
+  ],
+  "scenes": [
+    "scenes/scene-monotorare.json",
+    "scenes/scene-goen.json",
+    "scenes/scene-caremanager.json"
   ]
 }

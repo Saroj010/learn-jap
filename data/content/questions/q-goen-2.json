@@ -1,0 +1,48 @@
+{
+  "id": "q-goen-2",
+  "type": "question",
+  "origin": "practice",
+  "subject": "kokoro",
+  "lesson": "scene-goen",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Medical fact: confirm with reviewer"
+  ],
+  "stem": "[誤嚥|ごえん|h]の[説明|せつめい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[食|た]べ[物|もの]が[食道|しょくどう|h]に[入|はい]ること",
+    "[食|た]べ[物|もの]をよく[噛|か]むこと",
+    "[胃|い]の[中|なか]の[物|もの]が[口|くち]に[戻|もど]ること",
+    "[食|た]べ[物|もの]の[味|あじ]がわからないこと",
+    "[食|た]べ[物|もの]や[唾液|だえき|h]が[気管|きかん|h]に[入|はい]ること"
+  ],
+  "answer": 4,
+  "explanation": {
+    "ne": "誤嚥 भनेको खाना, पानी वा र्याल श्वासनली (気管) मा जानु हो।",
+    "en": "誤嚥 means food, drink or saliva entering the airway (気管)."
+  },
+  "optionNotes": [
+    {
+      "ne": "खाना 食道 (खाना नली) मा जानु सामान्य निल्ने प्रक्रिया हो।",
+      "en": "Food going into the oesophagus is normal swallowing."
+    },
+    {
+      "ne": "राम्ररी चपाउनु 誤嚥 होइन।",
+      "en": "Chewing well is not aspiration."
+    },
+    {
+      "ne": "यो 嘔吐 वा 逆流 (फर्किनु) हो।",
+      "en": "That is vomiting or reflux."
+    },
+    {
+      "ne": "यो स्वादको समस्या हो।",
+      "en": "That is a taste problem."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    }
+  ]
+}

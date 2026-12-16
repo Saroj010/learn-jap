@@ -8,9 +8,12 @@ const SCHEMA = 1;
 const DEFAULT_STATE = () => ({
   schema: SCHEMA,
   deviceId: (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random(),
-  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, updatedAt: 0 },
+  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, sessionMinutes: 10, level: null, updatedAt: 0 },
   // progress.items[itemId] = { status: 'done'|'seen', correct, wrong, updatedAt }
   progress: { items: {}, studyDays: [], restDays: [] },
+  setup: null,   // first-visit answers + placement check
+  plan: null,    // study plan made from the check
+  session: null, // today's session in progress (saved after every answer)
   updatedAt: 0
 });
 
@@ -119,6 +122,12 @@ export async function setSyncAdapter(adapter) {
   if (!adapter) return;
   const remote = await adapter.pull().catch(() => null);
   if (remote) { state = mergeStates(state, migrate(remote)); persist(); }
+}
+
+export function setPart(key, value) {
+  state[key] = value;
+  state.updatedAt = Date.now();
+  persist();
 }
 
 export function exportBackup() {

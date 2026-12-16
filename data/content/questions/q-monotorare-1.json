@@ -1,0 +1,48 @@
+{
+  "id": "q-monotorare-1",
+  "type": "question",
+  "origin": "practice",
+  "subject": "ninchisho",
+  "lesson": "scene-monotorare",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Care response: confirm with reviewer"
+  ],
+  "stem": "[認知症|にんちしょう|h]のAさんが「[財布|さいふ]を[盗|と]られた」と[訴|うった|h]えている。[介護|かいご][福祉職|ふくししょく|h]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "「[誰|だれ]も[盗|と]っていませんよ」と[説明|せつめい]する。",
+    "「いっしょに[探|さが]しましょう」と[声|こえ]をかける。",
+    "「またですか」と[言|い]って[話|はなし]を[終|お]える。",
+    "「[自分|じぶん]でしまったのでしょう」と[伝|つた]える。",
+    "[聞|き]こえないふりをする。"
+  ],
+  "answer": 1,
+  "explanation": {
+    "ne": "उहाँको चिन्ता स्वीकार गरेर सँगै खोज्नु सबैभन्दा उपयुक्त हो।",
+    "en": "Accepting their worry and searching together is the most suitable."
+  },
+  "optionNotes": [
+    {
+      "ne": "इन्कार गर्दा उहाँ झन् चिन्तित वा रिसाउन सक्नुहुन्छ।",
+      "en": "Denying can make them more anxious or upset."
+    },
+    {
+      "ne": "सही। भावना स्वीकार गर्दै सँगै खोज्ने।",
+      "en": "Correct. Accept the feeling and search together."
+    },
+    {
+      "ne": "अपमानजनक; सम्मानजनक व्यवहार होइन।",
+      "en": "Dismissive; not respectful."
+    },
+    {
+      "ne": "उहाँलाई दोष दिने जस्तो सुनिन्छ।",
+      "en": "Sounds like blaming them."
+    },
+    {
+      "ne": "बेवास्ता गर्नु उपयुक्त होइन।",
+      "en": "Ignoring them is not suitable."
+    }
+  ]
+}

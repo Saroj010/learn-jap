@@ -1,0 +1,48 @@
+{
+  "id": "q-caremanager-1",
+  "type": "question",
+  "origin": "practice",
+  "subject": "shakai",
+  "lesson": "scene-caremanager",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "System fact: confirm with reviewer"
+  ],
+  "stem": "[居宅|きょたく|h]サービス[計画|けいかく]（ケアプラン）を[作成|さくせい]する[職種|しょくしゅ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[介護|かいご][支援|しえん|h][専門員|せんもんいん|h]",
+    "[介護|かいご][福祉士|ふくしし]",
+    "[看護師|かんごし]",
+    "[理学|りがく|h][療法士|りょうほうし|h]",
+    "[医師|いし]"
+  ],
+  "answer": 0,
+  "explanation": {
+    "ne": "केयर प्लान सामान्यतया केयर म्यानेजर (介護支援専門員) ले बनाउँछन्।",
+    "en": "The care plan is usually made by the care manager (介護支援専門員)."
+  },
+  "optionNotes": [
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "介護福祉士 ले प्लान अनुसार हेरचाह गर्छन्।",
+      "en": "Care workers provide care following the plan."
+    },
+    {
+      "ne": "नर्सले स्वास्थ्य हेरचाह गर्छन्।",
+      "en": "Nurses provide health care."
+    },
+    {
+      "ne": "फिजियोथेरापिस्टले पुनर्स्थापना (リハビリ) गर्छन्।",
+      "en": "Physical therapists do rehabilitation."
+    },
+    {
+      "ne": "डाक्टरले उपचार र राय दिन्छन्।",
+      "en": "Doctors give treatment and opinions."
+    }
+  ]
+}

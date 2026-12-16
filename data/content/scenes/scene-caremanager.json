@@ -1,0 +1,81 @@
+{
+  "id": "scene-caremanager",
+  "type": "scene",
+  "track": "exam",
+  "subject": "shakai",
+  "level": "N3",
+  "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "System fact: confirm with a qualified 介護福祉士",
+    "Nepali wording"
+  ],
+  "words": [
+    "w-caremanager",
+    "w-kyotakuplan",
+    "w-yokaigonintei"
+  ],
+  "title": {
+    "ne": "परिवारको प्रश्न: सेवा कसरी थप्ने?",
+    "en": "A family asks: how do we add a service?"
+  },
+  "cast": {
+    "suni": {
+      "ne": "सुनिता (केयरवर्कर)",
+      "en": "Sunita (care worker)",
+      "ja": "スニタ"
+    },
+    "musume": {
+      "ne": "बासिन्दाकी छोरी",
+      "en": "Resident's daughter",
+      "ja": "[娘|むすめ]さん"
+    }
+  },
+  "lines": [
+    {
+      "who": "musume",
+      "ja": "[母|はは]に、もう[少|すこ]しデイサービスを[使|つか]わせたいんですが…。",
+      "ne": "आमालाई अलि बढी डे–सर्भिस दिन चाहन्छु…",
+      "en": "I'd like my mother to use day service a bit more…"
+    },
+    {
+      "who": "suni",
+      "ja": "そうなんですね。サービスの[回数|かいすう]は、ケアプランで[決|き]まっています。",
+      "ne": "हो र? सेवा कति पटक भन्ने कुरा केयर प्लानमा तय हुन्छ।",
+      "en": "I see. How often she uses services is set in the care plan."
+    },
+    {
+      "who": "musume",
+      "ja": "ケアプランは、だれが[作|つく]るんですか。",
+      "ne": "केयर प्लान कसले बनाउँछ?",
+      "en": "Who makes the care plan?"
+    },
+    {
+      "who": "suni",
+      "ja": "[担当|たんとう]のケアマネジャーさんです。[介護|かいご][支援|しえん][専門員|せんもんいん]とも[言|い]います。",
+      "ne": "जिम्मेवार केयर म्यानेजरले। उहाँलाई 介護支援専門員 पनि भनिन्छ।",
+      "en": "The care manager in charge. They are also called 介護支援専門員."
+    },
+    {
+      "who": "musume",
+      "ja": "じゃあ、ケアマネジャーさんに[相談|そうだん]してみます。",
+      "ne": "त्यसो भए केयर म्यानेजरसँग सल्लाह गर्छु।",
+      "en": "Then I'll talk to the care manager."
+    },
+    {
+      "who": "suni",
+      "ja": "はい。[連絡先|れんらくさき]をお[伝|つた]えしますね。",
+      "ne": "हुन्छ। सम्पर्क नम्बर दिन्छु है।",
+      "en": "Yes. I'll give you their contact details."
+    }
+  ],
+  "idea": {
+    "title": {
+      "ne": "आजको परीक्षा कुरा: केयर प्लान कसले बनाउँछ",
+      "en": "Today's exam idea: who makes the care plan"
+    },
+    "ne": "घरमै पाइने सेवाको योजना (居宅サービス計画 = केयर प्लान) सामान्यतया केयर म्यानेजर (介護支援専門員) ले बनाउँछन्। सेवा बढाउन वा फेर्न परिवारले केयर म्यानेजरसँग सल्लाह गर्छन्। केयरवर्करले आफैँ निर्णय नगरी जिम्मेवार व्यक्तिलाई जोडिदिनु राम्रो हुन्छ।",
+    "en": "The home care service plan (居宅サービス計画 = care plan) is usually made by the care manager (介護支援専門員). To add or change services, the family consults the care manager. A care worker connects them to the right person rather than deciding alone.",
+    "keyPhrase": "ケアマネジャーに[相談|そうだん]する"
+  }
+}

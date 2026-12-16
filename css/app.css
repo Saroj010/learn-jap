@@ -219,3 +219,31 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .finish h1 { margin-top: 0; }
 .big-emoji { font-size: 3rem; margin: 0; }
 .needs { color: var(--warn-ink); background: var(--warn-bg); padding: .3rem .6rem; border-radius: 8px; }
+
+/* Setup and today's session */
+.choices.col { flex-direction: column; }
+.big-choice { min-height: 68px; font-size: 1.05rem; flex: 1 1 28%; }
+.choices.col .big-choice { flex: none; width: 100%; }
+.big-choice .small { font-weight: 400; opacity: .85; }
+.start.done { background: var(--soft); color: var(--accent); box-shadow: none; border: 2px solid var(--accent); }
+.stepper { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; padding: 0; margin: .2rem 0 .8rem; }
+.stepper li { display: flex; flex-direction: column; align-items: center; font-size: .72rem; color: var(--muted); text-align: center; line-height: 1.2; }
+.stepper span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--line); font-weight: 700; margin-bottom: .15rem; }
+.stepper li.on { color: var(--accent); font-weight: 700; }
+.stepper li.on span { border-color: var(--accent); }
+.stepper li.done span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.scene { list-style: none; padding: 0; }
+.line { background: var(--card); border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; padding: .5rem .9rem; margin: .5rem 2.2rem .5rem 0; }
+.line.me { background: var(--soft); border-radius: 16px 16px 4px 16px; margin: .5rem 0 .5rem 2.2rem; }
+.line .who { font-size: .78rem; color: var(--muted); font-weight: 700; }
+.line p.ja { font-size: 1.15rem; margin: 0; }
+.line summary { font-size: .8rem; color: var(--accent); cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.idea .key { background: var(--card); border-radius: 12px; padding: .5rem .8rem; }
+.idea .key .ja { font-size: 1.3rem; font-weight: 700; }
+.welcome { background: var(--soft); }
+.why { list-style: none; padding: 0; margin: .4rem 0; }
+.why li { padding: .35rem 0; border-top: 1px solid var(--line); font-size: .9rem; }
+.why li.ok { color: var(--ok); font-weight: 700; }
+.why .num { font-weight: 800; margin-right: .3rem; }
+.focus { padding-left: 1.4rem; }
+.focus li { margin: .3rem 0; }

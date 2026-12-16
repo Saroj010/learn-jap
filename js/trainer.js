@@ -11,6 +11,7 @@ export const readingOf = (ja) => String(ja).replace(TOKEN, '$2');
 const hasKanji = (ja) => /[一-鿿]/.test(plainJa(ja));
 
 let ctx = null;        // { glossary, toNe }
+const toNe = (n) => (ctx?.toNe ? ctx.toNe(n) : String(n));
 let session = null;    // { list: [ids], done: n, again: n, startedWith: n }
 
 export function initTrainer(c) { ctx = c; }
@@ -65,26 +66,32 @@ function rateButtons(state, only) {
   const rs = only || ['again', 'hard', 'good', 'easy'];
   return `<div class="rates">${rs.map((r) => {
     const w = whenLabel(state, r);
-    const when = w.unit === 'min' ? t('words.inMin', { n: ctx.toNe(w.n) }) : t('words.inDays', { n: ctx.toNe(w.n) });
+    const when = w.unit === 'min' ? t('words.inMin', { n: toNe(w.n) }) : t('words.inDays', { n: toNe(w.n) });
     return `<button class="rate ${r}" data-act="rate" data-r="${r}"><b>${t('words.r.' + r)}</b><small>${when}</small></button>`;
   }).join('')}</div>`;
 }
 
 export async function reviewScreen() {
   if (!session) await startSession();
-  const words = await allWords();
   if (!session.list.length) return finishedScreen();
-  const id = session.list[0];
+  const html = await cardHtml(session.list[0], { left: session.list.length, done: session.done, back: '#/learn' });
+  if (html) return html;
+  session.list.shift();
+  return reviewScreen();
+}
+
+// One practice card. Used by Learn and by today's session.
+export async function cardHtml(id, { left, done, back, mode = 'learn' }) {
+  const words = await allWords();
   const w = words.find((x) => x.id === id);
-  if (!w) { session.list.shift(); return reviewScreen(); }
+  if (!w) return null;
   const rec = store.getItemProgress(id);
   const state = rec?.srs || newCard();
   const isNew = !rec?.srs;
   const type = isNew ? 'new' : pickType(state, { hasKanji: hasKanji(w.g.ja), canListen: canSpeak(), seed: [...id].reduce((n, ch) => n + ch.charCodeAt(0), 0) });
-  const left = session.list.length;
-  const head = `<div class="trainer-top"><a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
-    <span class="muted small">${t('words.left', { n: ctx.toNe(left) })}</span></div>
-    <div class="bar"><i style="width:${Math.round(100 * session.done / Math.max(1, session.done + left))}%"></i></div>
+  const head = `<div class="trainer-top"><a class="back" href="${back}">‹ ${t('lesson.back')}</a>
+    <span class="muted small">${t('words.left', { n: toNe(left) })}</span></div>
+    <div class="bar"><i style="width:${Math.round(100 * done / Math.max(1, done + left))}%"></i></div>
     ${w.set.status === 'draft' ? '<span class="tag">DRAFT</span>' : ''}`;
   const listenBtn = canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.g.ja))}">🔊 ${t('learn.listen')}</button>` : '';
   const answer = `
@@ -113,14 +120,14 @@ export async function reviewScreen() {
       ${type === 'choose' ? `<p class="prompt"><b>${esc(pick(w.g))}</b></p>`
         : `<button class="btn listen-big" data-act="speak" data-text="${esc(plainJa(w.g.ja))}" data-autoplay="1">🔊 ${t('words.playAgain')}</button>`}
       <ol class="options">${opts.map((o, i) => `<li><button class="option" data-act="pickword" data-ok="${o.id === w.id ? 1 : 0}">
-        <span class="num">${ctx.toNe(i + 1)}</span><span class="ja">${ja(o.g.ja)}</span></button></li>`).join('')}</ol>
+        <span class="num">${toNe(i + 1)}</span><span class="ja">${ja(o.g.ja)}</span></button></li>`).join('')}</ol>
       <div class="reveal" hidden>${answer}
         <div class="if-right">${rateButtons(state, ['hard', 'good', 'easy'])}</div>
         <div class="if-wrong"><p class="soft">${t('words.wrongBack')}</p>
           <button class="btn" data-act="rate" data-r="again">${t('words.next')}</button></div>
       </div>`;
   }
-  return `${head}<article class="card trainer" data-id="${esc(id)}" data-type="${type}">${body}</article>`;
+  return `${head}<article class="card trainer" data-id="${esc(id)}" data-type="${type}" data-ctx="${mode}">${body}</article>`;
 }
 
 function finishedScreen() {
@@ -129,26 +136,31 @@ function finishedScreen() {
   return `<section class="card center finish">
     <p class="big-emoji">🌿</p>
     <h1>${t('words.doneTitle')}</h1>
-    <p>${s && s.done ? t('words.doneText', { n: ctx.toNe(s.done) }) : t('words.nothingDue')}</p>
+    <p>${s && s.done ? t('words.doneText', { n: toNe(s.done) }) : t('words.nothingDue')}</p>
     <p class="muted">${t('words.doneTomorrow')}</p>
     <a class="btn" href="#/learn">${t('lesson.back')}</a></section>`;
 }
 
-export function rate(rating) {
-  if (!session || !session.list.length) return;
-  const id = session.list.shift();
+// Save a rating at once. Returns true if the card should come back in this session.
+export function applyRating(id, rating) {
   const rec = store.getItemProgress(id);
   const prev = rec?.srs || newCard();
   const next = schedule(prev, rating);
   const patch = { srs: next, correct: (rec?.correct || 0) + (rating === 'again' ? 0 : 1), wrong: (rec?.wrong || 0) + (rating === 'again' ? 1 : 0) };
   if (!rec?.introduced) patch.introduced = store.today();
   store.setItemProgress(id, patch); // saved straight away
-  session.done += 1;
-  if (next.due - Date.now() <= 10 * MIN) {
-    // Comes back in this session, after a few other cards.
-    session.list.splice(Math.min(3, session.list.length), 0, id);
-  }
+  return next.due - Date.now() <= 10 * MIN;
 }
+
+export function rate(rating) {
+  if (!session || !session.list.length) return;
+  const id = session.list.shift();
+  session.done += 1;
+  // A card that comes back soon is shown again after a few other cards.
+  if (applyRating(id, rating)) session.list.splice(Math.min(3, session.list.length), 0, id);
+}
+
+export { allWords, cardsState };
 
 export function resetSession() { session = null; }
 
@@ -160,14 +172,14 @@ export async function learnHome() {
     <h1>${t('learn.title')}</h1>
     <p class="muted">${t('learn.sub')}</p>
     ${c.total ? `<section class="card today">
-      <p class="big">${pendingNow ? t('words.today', { r: ctx.toNe(c.reviews), n: ctx.toNe(c.fresh) }) : t('words.nothingDue')}</p>
+      <p class="big">${pendingNow ? t('words.today', { r: toNe(c.reviews), n: toNe(c.fresh) }) : t('words.nothingDue')}</p>
       ${c.backlog ? `<p class="muted small">${t('words.backlog')}</p>` : ''}
       ${pendingNow ? `<a class="btn" href="#/review" data-act="startreview">${t('words.start')}</a>` : ''}
     </section>` : `<p class="card muted">${t('learn.empty')}</p>`}
     ${wordsets.map((ws) => `<a class="row" href="#/wordset/${encodeURIComponent(ws.id)}">
       <span class="row-main">${esc(pick(ws.title))}${ws.status === 'draft' ? ' <span class="tag">DRAFT</span>' : ''}<br>
       <span class="muted small">${ja(ctx.glossary.terms.find((x) => x.id === ws.subject)?.ja || '')}</span></span>
-      <span class="row-side">${ctx.toNe(ws.words.length)}</span></a>`).join('')}
+      <span class="row-side">${toNe(ws.words.length)}</span></a>`).join('')}
     <a class="row" href="#/words"><span class="row-main">${t('learn.glossary')}</span><span class="row-side">›</span></a>`;
 }
 

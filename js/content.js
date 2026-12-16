@@ -25,9 +25,9 @@ export async function loadContent() {
   const index = await fetch('data/content/index.json').then((r) => r.json());
   const load = (paths) => Promise.all((paths || []).map((p) =>
     fetch(`data/content/${p}`).then((r) => r.json()).catch(() => null)));
-  const [words, lessons, questions] = await Promise.all([load(index.words), load(index.lessons), load(index.questions)]);
+  const [words, lessons, questions, scenes] = await Promise.all([load(index.words), load(index.lessons), load(index.questions), load(index.scenes)]);
   const keep = (arr) => arr.filter(Boolean).filter(isVisible);
-  cache = { wordsets: keep(words), lessons: keep(lessons), questions: keep(questions) };
+  cache = { wordsets: keep(words), lessons: keep(lessons), questions: keep(questions), scenes: keep(scenes) };
   return cache;
 }
 

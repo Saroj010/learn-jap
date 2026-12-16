@@ -1,0 +1,80 @@
+{
+  "id": "scene-goen",
+  "type": "scene",
+  "track": "exam",
+  "subject": "seikatsu",
+  "level": "N3",
+  "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Posture advice: confirm with a qualified 介護福祉士",
+    "Nepali wording"
+  ],
+  "words": [
+    "w-goen",
+    "w-enge"
+  ],
+  "title": {
+    "ne": "खाना खाँदा खोकी",
+    "en": "Coughing at mealtime"
+  },
+  "cast": {
+    "suni": {
+      "ne": "सुनिता (केयरवर्कर)",
+      "en": "Sunita (care worker)",
+      "ja": "スニタ"
+    },
+    "tanaka": {
+      "ne": "तानाका-सान (बासिन्दा)",
+      "en": "Mr Tanaka (resident)",
+      "ja": "[田中|たなか]さん"
+    }
+  },
+  "lines": [
+    {
+      "who": "tanaka",
+      "ja": "ゴホッ、ゴホッ。",
+      "ne": "(खोकी लाग्छ)",
+      "en": "(coughs)"
+    },
+    {
+      "who": "suni",
+      "ja": "[田中|たなか]さん、だいじょうぶですか。ゆっくりでいいですよ。",
+      "ne": "तानाका-सान, ठीक हुनुहुन्छ? बिस्तारै खाए हुन्छ।",
+      "en": "Mr Tanaka, are you all right? Slowly is fine."
+    },
+    {
+      "who": "tanaka",
+      "ja": "[少|すこ]しむせただけだよ。",
+      "ne": "अलिकति सर्किएको मात्र हो।",
+      "en": "I just choked a little."
+    },
+    {
+      "who": "suni",
+      "ja": "[背中|せなか]をまっすぐにして、[少|すこ]しあごを[引|ひ]きましょう。",
+      "ne": "ढाड सीधा गरौँ, अनि चिउँडो अलिकति तल झारौँ।",
+      "en": "Let's sit up straight and tuck your chin in a little."
+    },
+    {
+      "who": "tanaka",
+      "ja": "こうかな。",
+      "ne": "यसरी हो?",
+      "en": "Like this?"
+    },
+    {
+      "who": "suni",
+      "ja": "はい、いいですね。[一口|ひとくち]ずつ、ゆっくり[食|た]べましょう。",
+      "ne": "हो, राम्रो। एक–एक गाँस गरेर बिस्तारै खाऔँ।",
+      "en": "Yes, good. Let's eat slowly, one bite at a time."
+    }
+  ],
+  "idea": {
+    "title": {
+      "ne": "आजको परीक्षा कुरा: 誤嚥 रोक्ने आसन",
+      "en": "Today's exam idea: posture to prevent aspiration"
+    },
+    "ne": "खाना श्वासनलीमा जान (誤嚥) नदिन, बसेर ढाड सीधा राख्ने र चिउँडो अलिकति तल झार्ने (あごを引く) आसन राम्रो हुन्छ। चिउँडो माथि उठाउँदा (あごを上げる) खाना श्वासनलीमा जान सजिलो हुन्छ। परीक्षामा \"あごを引く\" सही उत्तरमा धेरै आउँछ।",
+    "en": "To prevent aspiration (誤嚥), sit upright and tuck the chin in slightly (あごを引く). Raising the chin (あごを上げる) makes it easier for food to enter the airway. In the exam, \"あごを引く\" often appears in the right answer.",
+    "keyPhrase": "あごを[引|ひ]く"
+  }
+}

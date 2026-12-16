@@ -1,0 +1,48 @@
+{
+  "id": "q-goen-1",
+  "type": "question",
+  "origin": "practice",
+  "subject": "seikatsu",
+  "lesson": "scene-goen",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Care fact: confirm with reviewer"
+  ],
+  "stem": "[誤嚥|ごえん|h]を[防|ふせ]ぐための[食事|しょくじ]の[姿勢|しせい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "あごを[上|あ]げて[食|た]べる。",
+    "[体|からだ]を[後|うし]ろに[大|おお]きく[倒|たお]して[食|た]べる。",
+    "[横|よこ]になったまま[食|た]べる。",
+    "あごを[軽|かる]く[引|ひ]いて[食|た]べる。",
+    "[急|いそ]いで[食|た]べる。"
+  ],
+  "answer": 3,
+  "explanation": {
+    "ne": "बसेर चिउँडो अलिकति तल झार्दा खाना श्वासनलीमा जान गाह्रो हुन्छ।",
+    "en": "Sitting with the chin slightly tucked makes aspiration less likely."
+  },
+  "optionNotes": [
+    {
+      "ne": "चिउँडो उठाउँदा श्वासनली खुल्छ र 誤嚥 सजिलो हुन्छ।",
+      "en": "Raising the chin opens the airway, making aspiration easier."
+    },
+    {
+      "ne": "धेरै पछाडि ढल्किँदा निल्न गाह्रो हुन्छ।",
+      "en": "Leaning far back makes swallowing harder."
+    },
+    {
+      "ne": "सुतेर खाँदा 誤嚥 को जोखिम बढ्छ।",
+      "en": "Eating lying down raises the risk of aspiration."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "हतार गर्दा सर्किने सम्भावना बढ्छ।",
+      "en": "Rushing makes choking more likely."
+    }
+  ]
+}

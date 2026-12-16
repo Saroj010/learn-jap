@@ -4,6 +4,8 @@ import * as store from './storage.js';
 import { loadContent, loadJSON, PREVIEW } from './content.js';
 import { speak, canSpeak } from './audio.js';
 import * as trainer from './trainer.js';
+import * as today from './today.js';
+import { questionHtml, recordAnswer } from './question.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -65,6 +67,15 @@ function weekDays() {
 
 // ---------- Screens ----------
 
+function startButton() {
+  const mins = S().sessionMinutes || 10;
+  if (today.needsSetup()) return `<a class="start" href="#/setup">${t('home.startFirst')}<small>${t('home.startFirstSub')}</small></a>`;
+  const st = today.sessionStatus();
+  if (st === 'running') return `<a class="start" href="#/today">${t('home.continue')}<small>${t('home.continueSub')}</small></a>`;
+  if (st === 'done') return `<a class="start done" href="#/today">✓ ${t('home.doneToday')}<small>${t('home.doneSub')}</small></a>`;
+  return `<a class="start" href="#/today">${t('home.start')}<small>${t('home.startSub', { n: toNe(mins) })}</small></a>`;
+}
+
 function home() {
   const e = myExam();
   const p = store.getState().progress;
@@ -83,7 +94,7 @@ function home() {
   return `
     <section class="home">
       <h1>${greeting()}</h1>
-      <p class="muted">${t('home.sub')}</p>
+      <p class="muted">${(today.lastStudyGap() ?? 0) >= 3 ? t('home.welcomeBack') : t('home.sub')}</p>
       <p class="chip">${chip}</p>
       <section class="card">
         <p>${studied >= goal ? `<b>${t('home.goalMet')}</b>` : `<b>${t('home.goal')}</b> ${t('home.goalText', { g: toNe(goal), d: toNe(studied) })}`}</p>
@@ -101,21 +112,8 @@ function home() {
         <p class="muted small">${t('home.restHint')}</p>
       </section>
       <div class="spacer"></div>
-      <a class="start" href="#/session">${t('home.start')}<small>${t('home.startSub', { n: toNe(10) })}</small></a>
+      ${startButton()}
     </section>`;
-}
-
-function session() {
-  return `
-    <a class="back" href="#/home">‹ ${t('lesson.back')}</a>
-    <h1>${t('session.title')}</h1>
-    <p class="card muted">${t('session.soon')}</p>
-    <ol class="steps">
-      <li class="card">${t('session.s1')}</li>
-      <li class="card">${t('session.s2')}</li>
-      <li class="card">${t('session.s3')}</li>
-      <li class="card">${t('session.s4')}</li>
-    </ol>`;
 }
 
 function words() {
@@ -145,6 +143,7 @@ async function practice() {
     <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">›</span></a>`;
 }
 
+const practiceAnswers = {};
 async function practiceSubject(id) {
   const { questions } = await loadContent();
   const qs = questions.filter((q) => q.subject === id);
@@ -153,17 +152,8 @@ async function practiceSubject(id) {
     <a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
     <h1>${ja(g.ja)}</h1>
     <p class="muted">${esc(pick(g))}</p>
-    ${qs.length ? qs.map((q) => `
-      <article class="card question" data-qid="${esc(q.id)}">
-        ${draftBanner(q)}
-        ${q.origin === 'practice' ? `<p class="tag-line">${t('practice.label')}</p>` : ''}
-        <p class="ja stem">${ja(q.stem)}</p>
-        <ol class="options">${q.options.map((o, i) => `
-          <li><button class="option" data-act="answer" data-qid="${esc(q.id)}" data-i="${i}">
-            <span class="num">${i + 1}</span><span class="ja">${ja(o)}</span></button></li>`).join('')}</ol>
-        <div class="feedback" hidden></div>
-        <p class="muted small">${esc(q.source)}</p>
-      </article>`).join('') : `<p class="card muted">${t('practice.none')}</p>`}`;
+    ${qs.length ? qs.map((q) => questionHtml(q, { answered: practiceAnswers[q.id], ctx: 'practice', toNe })).join('')
+      : `<p class="card muted">${t('practice.none')}</p>`}`;
 }
 
 function examInfo() {
@@ -264,6 +254,7 @@ async function progress() {
     <section class="card">
       <p>${done || p.studyDays.length ? t('progress.stats', { done: toNe(done), days: toNe(p.studyDays.length) }) : t('progress.none')}</p>
     </section>
+    ${store.getState().plan ? `<a class="row" href="#/plan"><span class="row-main">${t('plan.title')}</span><span class="row-side">›</span></a>` : ''}
     <h2>${t('progress.map')}</h2>
     <p class="muted small">${t('progress.mapHint')}</p>
     <ol class="map">${exam.passRules.groups.map((g, i) => {
@@ -325,6 +316,13 @@ function settings() {
       }).join('')}</div>
     </section>
     <section class="card">
+      <h2>${t('setup.minutes')}</h2>
+      <div class="choices">${[5, 10, 20].map((n) => {
+        const on = (s.sessionMinutes || 10) === n;
+        return `<button class="choice${on ? ' on' : ''}" data-set="sessionMinutes" data-value="${n}" data-num="1" aria-pressed="${on}">${t('setup.minN', { n: toNe(n) })}</button>`;
+      }).join('')}</div>
+    </section>
+    <section class="card">
       <h2>${t('settings.newPerDay')}</h2>
       <div class="choices">${[5, 8, 10, 15].map((n) => {
         const on = (s.newPerDay || 8) === n;
@@ -342,11 +340,11 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  home, session, learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, practice, exam: examInfo, work, progress, settings,
+  home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, practice, exam: examInfo, work, progress, settings,
   lesson: (a) => lesson(a),
   practiceSubject: (a) => practiceSubject(a)
 };
-const TAB_OF = { home: 'home', session: 'home', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
+const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
 
 async function render() {
   let [, screen = 'home', arg] = location.hash.replace(/^#\/?/, '#/').split('/');
@@ -366,27 +364,6 @@ async function render() {
   if (screen === 'review') trainer.autoplay();
 }
 
-async function answer(btn) {
-  const { questions } = await loadContent();
-  const q = questions.find((x) => x.id === btn.dataset.qid);
-  const card = btn.closest('.question');
-  if (!q || card.dataset.answered) return;
-  card.dataset.answered = '1';
-  const i = Number(btn.dataset.i);
-  const right = i === q.answer;
-  card.querySelectorAll('.option').forEach((b, j) => {
-    b.disabled = true;
-    if (j === q.answer) b.classList.add('right');
-    else if (j === i) b.classList.add('wrong');
-  });
-  const prev = store.getItemProgress(q.id) || { correct: 0, wrong: 0 };
-  store.setItemProgress(q.id, right ? { correct: prev.correct + 1 } : { wrong: prev.wrong + 1 });
-  const fb = card.querySelector('.feedback');
-  fb.hidden = false;
-  fb.innerHTML = `<p class="${right ? 'ok' : 'soft'}"><b>${right ? t('practice.correct') : t('practice.wrong') + toNe(q.answer + 1)}</b></p>
-    <p class="note-label small">${t('lesson.ourNote')}</p><p>${esc(pick(q.explanation))}</p>`;
-}
-
 document.body.addEventListener('click', async (e) => {
   if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
   const b = e.target.closest('button');
@@ -403,13 +380,33 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'done' || act === 'undo') {
     store.setItemProgress(b.dataset.id, { status: act === 'done' ? 'done' : 'seen' }); render();
   } else if (act === 'rate') {
-    trainer.rate(b.dataset.r); render(); window.scrollTo(0, 0);
+    if (b.closest('[data-ctx=today]')) today.onRate(b.dataset.r); else trainer.rate(b.dataset.r);
+    render(); window.scrollTo(0, 0);
+  } else if (act === 'setup') {
+    await today.onSetup(b); render(); window.scrollTo(0, 0);
+  } else if (act === 'startSession') {
+    await today.onStart(b.dataset.min); if (location.hash !== '#/today') location.hash = '#/today'; else render(); window.scrollTo(0, 0);
+  } else if (act === 'lessonNext') {
+    today.onLessonNext(); render(); window.scrollTo(0, 0);
+  } else if (act === 'qnext') {
+    if (b.dataset.ctx === 'today') { today.onQNext(); render(); window.scrollTo(0, 0); }
+  } else if (act === 'speakScene') {
+    today.speakScene();
+  } else if (act === 'redoSetup') {
+    today.redoSetup(); location.hash = '#/setup';
   } else if (act === 'reveal') {
     trainer.onReveal(b);
   } else if (act === 'pickword') {
     trainer.onPickWord(b);
   } else if (act === 'answer') {
-    answer(b);
+    const c = b.dataset.ctx;
+    if (c === 'check') { await today.onCheckAnswer(b); render(); }
+    else if (c === 'today') { await today.onAnswer(b); render(); }
+    else {
+      const { questions } = await loadContent();
+      const q = questions.find((x) => x.id === b.dataset.qid);
+      if (q && practiceAnswers[q.id] === undefined) { practiceAnswers[q.id] = Number(b.dataset.i); recordAnswer(q, Number(b.dataset.i)); render(); }
+    }
   } else if (act === 'speak') {
     speak(b.dataset.text);
   } else if (act === 'backup') {
@@ -453,6 +450,7 @@ if (navigator.serviceWorker) {
   applySettings();
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
+  today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
   await loadLang(S().lang);
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();

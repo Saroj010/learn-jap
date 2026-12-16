@@ -1,0 +1,86 @@
+{
+  "id": "scene-monotorare",
+  "type": "scene",
+  "track": "exam",
+  "subject": "ninchisho",
+  "level": "N3",
+  "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Care response: confirm with a qualified 介護福祉士",
+    "Nepali wording"
+  ],
+  "words": [
+    "w-monotorare",
+    "w-bpsd"
+  ],
+  "title": {
+    "ne": "\"मेरो पर्स चोरियो!\"",
+    "en": "\"My wallet was stolen!\""
+  },
+  "cast": {
+    "suni": {
+      "ne": "सुनिता (केयरवर्कर)",
+      "en": "Sunita (care worker)",
+      "ja": "スニタ"
+    },
+    "yamada": {
+      "ne": "यामादा-सान (बासिन्दा)",
+      "en": "Mrs Yamada (resident)",
+      "ja": "[山田|やまだ]さん"
+    }
+  },
+  "lines": [
+    {
+      "who": "yamada",
+      "ja": "[財布|さいふ]がない！だれかに[盗|と]られた！",
+      "ne": "मेरो पर्स छैन! कसैले चोर्यो!",
+      "en": "My wallet is gone! Someone stole it!"
+    },
+    {
+      "who": "suni",
+      "ja": "[山田|やまだ]さん、お[財布|さいふ]がないんですね。それは[心配|しんぱい]ですね。",
+      "ne": "यामादा-सान, पर्स छैन है? चिन्ता लाग्ने कुरा हो।",
+      "en": "Mrs Yamada, your wallet is missing? That's worrying."
+    },
+    {
+      "who": "yamada",
+      "ja": "[大事|だいじ]なお[金|かね]が[入|はい]っているのよ。",
+      "ne": "त्यसमा महत्त्वपूर्ण पैसा छ।",
+      "en": "It has important money in it."
+    },
+    {
+      "who": "suni",
+      "ja": "いっしょに[探|さが]しましょう。どこに[置|お]いたか、[覚|おぼ]えていますか。",
+      "ne": "सँगै खोजौँ। कहाँ राख्नुभएको थियो, सम्झनुहुन्छ?",
+      "en": "Let's look for it together. Do you remember where you put it?"
+    },
+    {
+      "who": "yamada",
+      "ja": "たんすの[中|なか]だったかしら…。",
+      "ne": "दराजभित्र थियो कि…",
+      "en": "Maybe it was in the chest of drawers…"
+    },
+    {
+      "who": "suni",
+      "ja": "あ、ありました。よかったですね。",
+      "ne": "ए, भेटियो। राम्रो भयो है।",
+      "en": "Oh, here it is. I'm so glad."
+    },
+    {
+      "who": "yamada",
+      "ja": "ああ、よかった。ありがとう。",
+      "ne": "ओहो, राम्रो भयो। धन्यवाद।",
+      "en": "Oh, thank goodness. Thank you."
+    }
+  ],
+  "idea": {
+    "title": {
+      "ne": "आजको परीक्षा कुरा: चोरीको भ्रममा कसरी व्यवहार गर्ने",
+      "en": "Today's exam idea: responding to a delusion of theft"
+    },
+    "ne": "डिमेन्सिया भएका व्यक्तिले \"चोरियो\" भन्दा उहाँलाई गलत भनेर विवाद नगर्नुहोस्। पहिले उहाँको चिन्ता स्वीकार गर्नुहोस्, अनि सँगै खोज्नुहोस्। सम्भव भए उहाँ आफैँले भेट्टाउन सक्ने गरी सहयोग गर्नुहोस्। परीक्षामा \"誰も盗っていません\" जस्तो इन्कार गर्ने उत्तर प्रायः गलत हुन्छ।",
+    "en": "When a person with dementia says something was stolen, don't argue that they are wrong. First accept their worry, then search together. If possible, help them find it themselves. In the exam, answers that deny (\"nobody stole it\") are usually wrong.",
+    "keyPhrase": "いっしょに[探|さが]しましょう"
+  }
+}
