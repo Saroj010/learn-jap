@@ -3,6 +3,7 @@ import { loadLang, t, pick, currentLang } from './i18n.js';
 import * as store from './storage.js';
 import { loadContent, loadJSON, PREVIEW } from './content.js';
 import { speak, canSpeak } from './audio.js';
+import * as trainer from './trainer.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -115,29 +116,6 @@ function session() {
       <li class="card">${t('session.s3')}</li>
       <li class="card">${t('session.s4')}</li>
     </ol>`;
-}
-
-async function learn() {
-  const { wordsets } = await loadContent();
-  const words = wordsets.flatMap((ws) => ws.words.map((w) => ({ ...w, set: ws })));
-  return `
-    <h1>${t('learn.title')}</h1>
-    <p class="muted">${t('learn.sub')}</p>
-    ${words.length ? words.map((w) => {
-      const g = term(w.term);
-      return `<article class="card word">
-        ${w.set.status === 'draft' ? '<span class="tag">DRAFT</span>' : ''}
-        <p class="ja big-ja">${ja(g.ja)}</p>
-        <details><summary class="btn secondary">${t('learn.show')}</summary>
-          <p><b>${esc(pick(g))}</b></p>
-          <p class="ja">${ja(w.example.ja)}</p>
-          <p class="muted">${esc(pick(w.example))}</p>
-        </details>
-        ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">🔊 ${t('learn.listen')}</button>` : ''}
-        <p class="muted small">${ja(term(w.set.subject)?.ja || '')} · ${esc(w.set.level)}</p>
-      </article>`;
-    }).join('') : `<p class="card muted">${t('learn.empty')}</p>`}
-    <a class="row" href="#/words"><span class="row-main">${t('learn.glossary')}</span><span class="row-side">›</span></a>`;
 }
 
 function words() {
@@ -347,6 +325,13 @@ function settings() {
       }).join('')}</div>
     </section>
     <section class="card">
+      <h2>${t('settings.newPerDay')}</h2>
+      <div class="choices">${[5, 8, 10, 15].map((n) => {
+        const on = (s.newPerDay || 8) === n;
+        return `<button class="choice${on ? ' on' : ''}" data-set="newPerDay" data-value="${n}" data-num="1" aria-pressed="${on}">${toNe(n)}</button>`;
+      }).join('')}</div>
+    </section>
+    <section class="card">
       <p>${t('settings.saved')}</p>
       <p class="muted">${t('settings.account')}</p>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button>
@@ -357,11 +342,11 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  home, session, learn, words, practice, exam: examInfo, work, progress, settings,
+  home, session, learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, practice, exam: examInfo, work, progress, settings,
   lesson: (a) => lesson(a),
   practiceSubject: (a) => practiceSubject(a)
 };
-const TAB_OF = { home: 'home', session: 'home', learn: 'learn', words: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
+const TAB_OF = { home: 'home', session: 'home', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
 
 async function render() {
   let [, screen = 'home', arg] = location.hash.replace(/^#\/?/, '#/').split('/');
@@ -378,6 +363,7 @@ async function render() {
   document.querySelector('.gear')?.setAttribute('aria-label', t('nav.settings'));
   const ver = document.getElementById('ver');
   if (ver) ver.textContent = window.APP_VERSION || '';
+  if (screen === 'review') trainer.autoplay();
 }
 
 async function answer(btn) {
@@ -402,6 +388,7 @@ async function answer(btn) {
 }
 
 document.body.addEventListener('click', async (e) => {
+  if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
   const b = e.target.closest('button');
   if (!b || !$app.contains(b)) return;
   const act = b.dataset.act;
@@ -415,6 +402,12 @@ document.body.addEventListener('click', async (e) => {
     store.toggleRestDay(b.dataset.day); render();
   } else if (act === 'done' || act === 'undo') {
     store.setItemProgress(b.dataset.id, { status: act === 'done' ? 'done' : 'seen' }); render();
+  } else if (act === 'rate') {
+    trainer.rate(b.dataset.r); render(); window.scrollTo(0, 0);
+  } else if (act === 'reveal') {
+    trainer.onReveal(b);
+  } else if (act === 'pickword') {
+    trainer.onPickWord(b);
   } else if (act === 'answer') {
     answer(b);
   } else if (act === 'speak') {
@@ -439,9 +432,9 @@ function updateOnline() { showStatus(navigator.onLine ? '' : t('status.offline')
 window.addEventListener('online', updateOnline);
 window.addEventListener('offline', updateOnline);
 
-if ('serviceWorker' in navigator) {
+if (navigator.serviceWorker) {
   navigator.serviceWorker.register('sw.js').then((reg) => {
-    reg.addEventListener('updatefound', () => {
+    reg?.addEventListener('updatefound', () => {
       const w = reg.installing;
       w?.addEventListener('statechange', () => {
         if (w.state !== 'installed') return;
@@ -459,6 +452,7 @@ if ('serviceWorker' in navigator) {
 (async function start() {
   applySettings();
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
+  trainer.initTrainer({ glossary, toNe });
   await loadLang(S().lang);
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();

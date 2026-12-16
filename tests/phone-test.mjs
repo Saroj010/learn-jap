@@ -77,9 +77,8 @@ await p.click('[data-set=lang][data-value=ne]'); await p.waitForTimeout(300);
 
 // Reviewer view with drafts, dark + largest text
 await p.click('[data-set=textSize][data-value=xl]');
-await p.goto(base + '?preview=draft#/learn'); await p.waitForSelector('.word');
-ok(await p.locator('.word').count() === 3, 'reviewer view: 3 sample word cards');
-await p.locator('.word summary').first().click();
+await p.goto(base + '?preview=draft#/wordset/words-body-care'); await p.waitForSelector('.word');
+ok(await p.locator('.word').count() === 10, 'reviewer view: 10 body-care word cards');
 await shot('06-learn-dark-xl');
 ok(await noOverflow(), 'no sideways scrolling at largest text (Learn)');
 await go('#/home'); await shot('07-home-dark-xl');
@@ -104,7 +103,7 @@ await p.reload({ waitUntil: 'domcontentloaded' }).catch((e) => errors.push('offl
 await p.waitForSelector('.home', { timeout: 5000 }).catch(() => {});
 ok(await p.locator('.home').count() === 1, 'opens with no internet');
 ok(!(await p.isHidden('#status')), 'offline notice shown');
-await go('#/learn'); ok(await p.locator('.word').count() === 3, 'word cards work offline');
+await go('#/wordset/words-dementia'); ok(await p.locator('.word').count() === 10, 'word cards work offline');
 await ctx.setOffline(false);
 
 // Desktop side menu

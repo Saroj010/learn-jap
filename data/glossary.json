@@ -160,6 +160,277 @@
       "status": "draft",
       "needsCheck": true,
       "source": "Our draft translation"
+    },
+    {
+      "id": "taiihenkan",
+      "ja": "[体位|たいい|h][変換|へんかん]",
+      "ne": "शरीरको आसन फेर्ने काम (कोल्टो फेराउने)",
+      "en": "Repositioning (changing body position)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "seishiki",
+      "ja": "[清拭|せいしき|h]",
+      "ne": "भिजेको कपडाले शरीर पुछ्ने",
+      "en": "Bed bath (wiping the body)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kokucare",
+      "ja": "[口腔|こうくう|h]ケア",
+      "ne": "मुखको सरसफाइ हेरचाह",
+      "en": "Oral care",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "haisetsu",
+      "ja": "[排泄|はいせつ|h]",
+      "ne": "दिसा–पिसाब गर्ने काम",
+      "en": "Toileting (excretion)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "nyuyoku",
+      "ja": "[入浴|にゅうよく]",
+      "ne": "नुहाउने",
+      "en": "Bathing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "enge",
+      "ja": "[嚥下|えんげ|h]",
+      "ne": "निल्ने काम",
+      "en": "Swallowing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "dassui",
+      "ja": "[脱水|だっすい|h]",
+      "ne": "शरीरमा पानीको कमी",
+      "en": "Dehydration",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "ninchisho_w",
+      "ja": "[認知症|にんちしょう|h]",
+      "ne": "डिमेन्सिया (स्मरण र सोच्ने क्षमता घट्ने रोग)",
+      "en": "Dementia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "chukaku",
+      "ja": "[中核|ちゅうかく|h][症状|しょうじょう]",
+      "ne": "मुख्य लक्षण (केन्द्रीय लक्षण)",
+      "en": "Core symptoms",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "bpsd",
+      "ja": "[行動|こうどう]・[心理|しんり][症状|しょうじょう]",
+      "ne": "व्यवहार र मनसँग सम्बन्धित लक्षण (BPSD)",
+      "en": "Behavioural and psychological symptoms (BPSD)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kioku",
+      "ja": "[記憶|きおく][障害|しょうがい|h]",
+      "ne": "स्मरणशक्ति कमजोर हुनु",
+      "en": "Memory impairment",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kentoshiki",
+      "ja": "[見当識|けんとうしき|h][障害|しょうがい|h]",
+      "ne": "समय, ठाउँ वा मान्छे चिन्न गाह्रो हुनु",
+      "en": "Disorientation (time, place, people)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "haikai",
+      "ja": "[徘徊|はいかい|h]",
+      "ne": "उद्देश्य नबुझिने गरी घुमिरहनु",
+      "en": "Wandering",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation",
+      "note": "Many care workplaces now avoid this word and describe the behaviour instead. NEEDS CHECK which term to teach."
+    },
+    {
+      "id": "monotorare",
+      "ja": "[物盗|ものと]られ[妄想|もうそう|h]",
+      "ne": "सामान चोरियो भन्ने भ्रम",
+      "en": "Delusion of theft",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "alzheimer",
+      "ja": "アルツハイマー[型|がた][認知症|にんちしょう|h]",
+      "ne": "अल्जाइमर प्रकारको डिमेन्सिया",
+      "en": "Alzheimer's-type dementia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kekkansei",
+      "ja": "[血管性|けっかんせい|h][認知症|にんちしょう|h]",
+      "ne": "रक्तनलीसम्बन्धी डिमेन्सिया",
+      "en": "Vascular dementia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "lewy",
+      "ja": "レビー[小体型|しょうたいがた|h][認知症|にんちしょう|h]",
+      "ne": "लुई बडी डिमेन्सिया",
+      "en": "Dementia with Lewy bodies",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kaigohoken",
+      "ja": "[介護|かいご][保険|ほけん]",
+      "ne": "हेरचाह बीमा",
+      "en": "Long-term care insurance",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "yokaigonintei",
+      "ja": "[要|よう][介護|かいご][認定|にんてい|h]",
+      "ne": "हेरचाह कति चाहिन्छ भन्ने आधिकारिक मूल्याङ्कन",
+      "en": "Care-need certification",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "yoshien",
+      "ja": "[要|よう][支援|しえん|h]",
+      "ne": "सहयोग आवश्यक (हल्का तह)",
+      "en": "Support required (lighter level)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "caremanager",
+      "ja": "[介護|かいご][支援|しえん|h][専門員|せんもんいん|h]",
+      "ne": "केयर म्यानेजर",
+      "en": "Care manager",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kyotakuplan",
+      "ja": "[居宅|きょたく|h]サービス[計画|けいかく]",
+      "ne": "घरमै पाइने सेवाको योजना (केयर प्लान)",
+      "en": "Home care service plan (care plan)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "hihokensha",
+      "ja": "[被保険者|ひほけんしゃ|h]",
+      "ne": "बीमा भएको व्यक्ति",
+      "en": "Insured person",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "hokensha",
+      "ja": "[保険者|ほけんしゃ|h]",
+      "ne": "बीमा चलाउने निकाय",
+      "en": "Insurer",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "chiikihokatsu",
+      "ja": "[地域|ちいき][包括|ほうかつ|h][支援|しえん]センター",
+      "ne": "सामुदायिक सहयोग केन्द्र",
+      "en": "Community general support centre",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "jikofutan",
+      "ja": "[自己|じこ][負担|ふたん|h]",
+      "ne": "आफैँले तिर्ने भाग",
+      "en": "Out-of-pocket cost (co-payment)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "tokuyo",
+      "ja": "[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]",
+      "ne": "वृद्धहरूका लागि हेरचाह आवास (विशेष नर्सिङ होम)",
+      "en": "Nursing home (special elderly nursing home)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "id": "words-care-insurance",
+  "type": "wordset",
+  "title": {
+    "ne": "हेरचाह बीमा प्रणाली",
+    "en": "Care insurance system"
+  },
+  "subject": "shakai",
+  "level": "N3",
+  "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Example sentences are our own; care facts marked per word"
+  ],
+  "words": [
+    {
+      "id": "w-kaigohoken",
+      "term": "kaigohoken",
+      "example": {
+        "ja": "[介護|かいご][保険|ほけん]のサービスを[使|つか]うには、[申請|しんせい|h]が[必要|ひつよう]です。",
+        "ne": "हेरचाह बीमाको सेवा लिन आवेदन चाहिन्छ।",
+        "en": "To use care insurance services, you need to apply."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    },
+    {
+      "id": "w-yokaigonintei",
+      "term": "yokaigonintei",
+      "example": {
+        "ja": "[市町村|しちょうそん|h]に[要|よう][介護|かいご][認定|にんてい|h]を[申請|しんせい|h]します。",
+        "ne": "नगरपालिकामा हेरचाह आवश्यकता मूल्याङ्कनका लागि आवेदन दिइन्छ।",
+        "en": "You apply to the municipality for care-need certification."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    },
+    {
+      "id": "w-yoshien",
+      "term": "yoshien",
+      "example": {
+        "ja": "[要|よう][支援|しえん|h]の[方|かた]は、[介護|かいご][予防|よぼう|h]サービスを[使|つか]えます。",
+        "ne": "सहयोग आवश्यक तहका व्यक्तिले हेरचाह रोकथाम सेवा लिन सक्छन्।",
+        "en": "People at the support-required level can use preventive care services."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    },
+    {
+      "id": "w-caremanager",
+      "term": "caremanager",
+      "example": {
+        "ja": "[介護|かいご][支援|しえん|h][専門員|せんもんいん|h]がケアプランを[作|つく]ります。",
+        "ne": "केयर म्यानेजरले केयर प्लान बनाउँछन्।",
+        "en": "The care manager makes the care plan."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    },
+    {
+      "id": "w-kyotakuplan",
+      "term": "kyotakuplan",
+      "example": {
+        "ja": "[居宅|きょたく|h]サービス[計画|けいかく]は、ケアプランとも[言|い]います。",
+        "ne": "घरमै पाइने सेवाको योजनालाई केयर प्लान पनि भनिन्छ।",
+        "en": "A home care service plan is also called a care plan."
+      }
+    },
+    {
+      "id": "w-hihokensha",
+      "term": "hihokensha",
+      "example": {
+        "ja": "65[歳|さい][以上|いじょう]の[人|ひと]は、[第|だい]1[号|ごう][被保険者|ひほけんしゃ|h]です。",
+        "ne": "६५ वर्ष वा माथिका व्यक्ति पहिलो प्रकारका बीमित हुन्।",
+        "en": "People aged 65 and over are Category 1 insured persons."
+      },
+      "needsCheck": [
+        "System fact with a number"
+      ]
+    },
+    {
+      "id": "w-hokensha",
+      "term": "hokensha",
+      "example": {
+        "ja": "[介護|かいご][保険|ほけん]の[保険者|ほけんしゃ|h]は、[市町村|しちょうそん|h]です。",
+        "ne": "हेरचाह बीमा चलाउने निकाय नगरपालिका हो।",
+        "en": "The insurer for care insurance is the municipality."
+      },
+      "needsCheck": [
+        "System fact: also Tokyo's special wards"
+      ]
+    },
+    {
+      "id": "w-chiikihokatsu",
+      "term": "chiikihokatsu",
+      "example": {
+        "ja": "[困|こま]ったときは、[地域|ちいき][包括|ほうかつ|h][支援|しえん]センターに[相談|そうだん]できます。",
+        "ne": "समस्या हुँदा सामुदायिक सहयोग केन्द्रमा सल्लाह लिन सकिन्छ।",
+        "en": "When in difficulty, you can consult the community general support centre."
+      }
+    },
+    {
+      "id": "w-jikofutan",
+      "term": "jikofutan",
+      "example": {
+        "ja": "サービスを[使|つか]うと、[費用|ひよう]の[一部|いちぶ]を[自己|じこ][負担|ふたん|h]します。",
+        "ne": "सेवा लिँदा खर्चको केही भाग आफैँ तिर्नुपर्छ।",
+        "en": "When using services, you pay part of the cost yourself."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    },
+    {
+      "id": "w-tokuyo",
+      "term": "tokuyo",
+      "example": {
+        "ja": "[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]は、[特別|とくべつ][養護|ようご|h][老人|ろうじん]ホームとも[言|い]います。",
+        "ne": "वृद्ध हेरचाह आवासलाई विशेष नर्सिङ होम पनि भनिन्छ।",
+        "en": "A 介護老人福祉施設 is also called a special elderly nursing home."
+      },
+      "needsCheck": [
+        "System fact"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "words-dementia",
+  "type": "wordset",
+  "title": {
+    "ne": "डिमेन्सिया",
+    "en": "Dementia"
+  },
+  "subject": "ninchisho",
+  "level": "N3",
+  "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Example sentences are our own; care facts marked per word"
+  ],
+  "words": [
+    {
+      "id": "w-ninchisho_w",
+      "term": "ninchisho_w",
+      "example": {
+        "ja": "[認知症|にんちしょう|h]の[方|かた]には、ゆっくり[話|はな]します。",
+        "ne": "डिमेन्सिया भएका व्यक्तिसँग बिस्तारै बोल्छु।",
+        "en": "I speak slowly with people with dementia."
+      }
+    },
+    {
+      "id": "w-chukaku",
+      "term": "chukaku",
+      "example": {
+        "ja": "[記憶|きおく][障害|しょうがい|h]は[中核|ちゅうかく|h][症状|しょうじょう]の[一|ひと]つです。",
+        "ne": "स्मरणशक्ति कमजोर हुनु मुख्य लक्षणमध्ये एक हो।",
+        "en": "Memory impairment is one of the core symptoms."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-bpsd",
+      "term": "bpsd",
+      "example": {
+        "ja": "[行動|こうどう]・[心理|しんり][症状|しょうじょう]は、[環境|かんきょう]や[関|かか]わり[方|かた]で[変|か]わることがあります。",
+        "ne": "व्यवहार र मनका लक्षण वातावरण र व्यवहार गर्ने तरिकाले फेरिन सक्छन्।",
+        "en": "BPSD can change with the environment and how people are treated."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-kioku",
+      "term": "kioku",
+      "example": {
+        "ja": "[記憶|きおく][障害|しょうがい|h]があると、[新|あたら]しいことを[覚|おぼ]えにくくなります。",
+        "ne": "स्मरणशक्ति कमजोर हुँदा नयाँ कुरा सम्झन गाह्रो हुन्छ।",
+        "en": "With memory impairment, new things become hard to remember."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-kentoshiki",
+      "term": "kentoshiki",
+      "example": {
+        "ja": "[見当識|けんとうしき|h][障害|しょうがい|h]があると、[今日|きょう]の[日付|ひづけ]がわからなくなることがあります。",
+        "ne": "समय–ठाउँ चिन्न गाह्रो हुँदा आजको मिति थाहा नहुन सक्छ।",
+        "en": "With disorientation, a person may not know today's date."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-haikai",
+      "term": "haikai",
+      "example": {
+        "ja": "[外|そと]に[出|で]て[歩|ある]き[回|まわ]ることを[徘徊|はいかい|h]と[言|い]うことがあります。",
+        "ne": "बाहिर निस्केर घुमिरहनुलाई 徘徊 भनिन्छ।",
+        "en": "Walking around outside like this is sometimes called 徘徊."
+      },
+      "needsCheck": [
+        "Term is increasingly avoided; confirm whether to teach it"
+      ]
+    },
+    {
+      "id": "w-monotorare",
+      "term": "monotorare",
+      "example": {
+        "ja": "「[財布|さいふ]を[盗|と]られた」と[言|い]うのは、[物盗|ものと]られ[妄想|もうそう|h]のことがあります。",
+        "ne": "\"मेरो पर्स चोरियो\" भन्नु चोरीको भ्रम हुन सक्छ।",
+        "en": "Saying 'my wallet was stolen' can be a delusion of theft."
+      }
+    },
+    {
+      "id": "w-alzheimer",
+      "term": "alzheimer",
+      "example": {
+        "ja": "アルツハイマー[型|がた][認知症|にんちしょう|h]は、[少|すこ]しずつ[進|すす]みます。",
+        "ne": "अल्जाइमर प्रकारको डिमेन्सिया बिस्तारै बढ्दै जान्छ।",
+        "en": "Alzheimer's-type dementia progresses little by little."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-kekkansei",
+      "term": "kekkansei",
+      "example": {
+        "ja": "[血管性|けっかんせい|h][認知症|にんちしょう|h]は、[脳|のう]の[血管|けっかん]の[病気|びょうき]が[原因|げんいん]です。",
+        "ne": "रक्तनलीसम्बन्धी डिमेन्सिया मस्तिष्कको रक्तनलीको रोगले हुन्छ।",
+        "en": "Vascular dementia is caused by disease of the blood vessels in the brain."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    },
+    {
+      "id": "w-lewy",
+      "term": "lewy",
+      "example": {
+        "ja": "レビー[小体型|しょうたいがた|h][認知症|にんちしょう|h]では、[幻視|げんし|h]が[見|み]られることがあります。",
+        "ne": "लुई बडी डिमेन्सियामा नभएको कुरा देख्ने (दृष्टि भ्रम) हुन सक्छ।",
+        "en": "In dementia with Lewy bodies, visual hallucinations may occur."
+      },
+      "needsCheck": [
+        "Care fact"
+      ]
+    }
+  ]
+}

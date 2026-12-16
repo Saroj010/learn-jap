@@ -1,0 +1,111 @@
+{
+  "id": "words-body-care",
+  "type": "wordset",
+  "title": {
+    "ne": "शरीरको हेरचाह",
+    "en": "Body care"
+  },
+  "subject": "seikatsu",
+  "level": "N3",
+  "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Example sentences are our own; care facts marked per word"
+  ],
+  "words": [
+    {
+      "id": "w-jokuso",
+      "term": "jokuso",
+      "example": {
+        "ja": "[褥瘡|じょくそう|h]がないか、[皮膚|ひふ|h]を[見|み]ます。",
+        "ne": "बेडसोर छ कि छैन भनेर छाला हेर्छु।",
+        "en": "I check the skin for pressure ulcers."
+      }
+    },
+    {
+      "id": "w-goen",
+      "term": "goen",
+      "example": {
+        "ja": "[誤嚥|ごえん|h]に[気|き]をつけて、ゆっくり[食|た]べてもらいます。",
+        "ne": "खाना श्वासनलीमा नजाओस् भनेर बिस्तारै खुवाउँछु।",
+        "en": "Watching for aspiration, I have them eat slowly."
+      }
+    },
+    {
+      "id": "w-ijo",
+      "term": "ijo",
+      "example": {
+        "ja": "ベッドから[車椅子|くるまいす]へ[移乗|いじょう|h]します。",
+        "ne": "ओछ्यानबाट ह्वीलचेयरमा सार्छु।",
+        "en": "I transfer (them) from the bed to the wheelchair."
+      }
+    },
+    {
+      "id": "w-taiihenkan",
+      "term": "taiihenkan",
+      "example": {
+        "ja": "[体位|たいい|h][変換|へんかん]をする[前|まえ]に、[声|こえ]をかけます。",
+        "ne": "आसन फेर्नुअघि बोलेर जानकारी दिन्छु।",
+        "en": "Before repositioning, I speak to them first."
+      }
+    },
+    {
+      "id": "w-seishiki",
+      "term": "seishiki",
+      "example": {
+        "ja": "[入浴|にゅうよく]できない[日|ひ]は、[清拭|せいしき|h]をします。",
+        "ne": "नुहाउन नमिल्ने दिन शरीर पुछिदिन्छु।",
+        "en": "On days they cannot bathe, I give a bed bath."
+      }
+    },
+    {
+      "id": "w-kokucare",
+      "term": "kokucare",
+      "example": {
+        "ja": "[食後|しょくご]に[口腔|こうくう|h]ケアをします。",
+        "ne": "खाना खाएपछि मुख सफा गरिदिन्छु।",
+        "en": "I give oral care after meals."
+      }
+    },
+    {
+      "id": "w-haisetsu",
+      "term": "haisetsu",
+      "example": {
+        "ja": "[排泄|はいせつ|h]の[介助|かいじょ|h]では、プライバシーに[気|き]をつけます。",
+        "ne": "दिसा–पिसाबमा सहयोग गर्दा गोपनीयताको ख्याल गर्छु।",
+        "en": "When helping with toileting, I take care of their privacy."
+      }
+    },
+    {
+      "id": "w-nyuyoku",
+      "term": "nyuyoku",
+      "example": {
+        "ja": "[入浴|にゅうよく]の[前|まえ]に、[体調|たいちょう|h]を[確認|かくにん]します。",
+        "ne": "नुहाउनुअघि स्वास्थ्य अवस्था जाँच्छु।",
+        "en": "Before bathing, I check how they are feeling."
+      }
+    },
+    {
+      "id": "w-enge",
+      "term": "enge",
+      "example": {
+        "ja": "[嚥下|えんげ|h]が[難|むずか]しい[方|かた]には、[飲|の]み[物|もの]にとろみをつけることがあります。",
+        "ne": "निल्न गाह्रो हुनेलाई पेय पदार्थ बाक्लो बनाइदिने गरिन्छ।",
+        "en": "For people who find swallowing hard, drinks are sometimes thickened."
+      },
+      "needsCheck": [
+        "Care fact: confirm wording with reviewer"
+      ]
+    },
+    {
+      "id": "w-dassui",
+      "term": "dassui",
+      "example": {
+        "ja": "[脱水|だっすい|h]にならないように、[水分|すいぶん]をすすめます。",
+        "ne": "शरीरमा पानी नघटोस् भनेर पानी पिउन आग्रह गर्छु।",
+        "en": "I encourage drinking so they don't become dehydrated."
+      }
+    }
+  ]
+}
