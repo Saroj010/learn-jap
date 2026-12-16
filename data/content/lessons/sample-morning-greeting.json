@@ -1,0 +1,33 @@
+{
+  "id": "sample-morning-greeting",
+  "type": "lesson",
+  "track": "work",
+  "subject": "commu",
+  "level": "N4",
+  "source": "Our own example sentence (not from the exam centre). Written to test the app layout.",
+  "status": "draft",
+  "needsCheck": ["Nepali wording not yet reviewed by a native speaker"],
+  "title": { "ne": "बिहानको अभिवादन", "en": "Morning greeting" },
+  "minutes": 5,
+  "items": [
+    {
+      "ja": "おはようございます。",
+      "ne": "शुभ प्रभात।",
+      "en": "Good morning."
+    },
+    {
+      "ja": "[今日|きょう]の[体調|たいちょう|h]はいかがですか。",
+      "ne": "आज तपाईंको स्वास्थ्य कस्तो छ?",
+      "en": "How are you feeling today?"
+    },
+    {
+      "ja": "[何|なに]かあったら、[呼|よ]んでくださいね。",
+      "ne": "केही भयो भने मलाई बोलाउनुहोला है।",
+      "en": "If anything happens, please call me."
+    }
+  ],
+  "ourNote": {
+    "ne": "「いかがですか」 「どうですか」 भन्दा बढी विनम्र हो। बुढापाकासँग यो प्रयोग गर्नुहोस्।",
+    "en": "「いかがですか」 is more polite than 「どうですか」. Use it with older residents."
+  }
+}

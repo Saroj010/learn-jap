@@ -1,0 +1,5 @@
+{
+  "_about": "List of every lesson and question file. The app loads this list, then shows only items whose status is 'reviewed'. See docs/content-schema.md.",
+  "lessons": ["lessons/sample-morning-greeting.json"],
+  "questions": []
+}

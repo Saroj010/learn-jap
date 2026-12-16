@@ -1,0 +1,84 @@
+{
+  "_about": "The ONLY place for exam rules. Update this file when the exam changes. No exam number or rule is hard-coded anywhere else in the app.",
+  "examNumber": 39,
+  "examNameJa": "[介護|かいご][福祉士|ふくしし][国家|こっか][試験|しけん]",
+  "examDate": "2027-01-31",
+  "resultsDate": "2027-03-23",
+  "sources": [
+    {
+      "title": "厚生労働省 第39回介護福祉士国家試験の施行について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_74538.html",
+      "checked": "2026-12-16",
+      "confirms": ["examNumber", "examDate", "resultsDate", "foreign candidate furigana + extra time (exists)"]
+    },
+    {
+      "title": "Owner's brief (CLAUDE.md)",
+      "checked": "2026-12-16",
+      "confirms": ["question counts", "pass rules", "minutes"]
+    }
+  ],
+  "needsCheck": [
+    "Question counts per subject and the minutes below come from the owner's brief; not yet matched to the official 試験センター page."
+  ],
+  "format": {
+    "totalQuestions": 125,
+    "optionsPerQuestion": 5,
+    "pointsPerQuestion": 1
+  },
+  "parts": [
+    {
+      "id": "A",
+      "questions": 60,
+      "subjects": [
+        { "id": "songen", "questions": 2 },
+        { "id": "kihon", "questions": 10 },
+        { "id": "shakai", "questions": 12 },
+        { "id": "ningenkankei", "questions": 4 },
+        { "id": "commu", "questions": 6 },
+        { "id": "seikatsu", "questions": 26 }
+      ]
+    },
+    {
+      "id": "B",
+      "questions": 45,
+      "subjects": [
+        { "id": "kokoro", "questions": 12 },
+        { "id": "hattatsu", "questions": 8 },
+        { "id": "ninchisho", "questions": 10 },
+        { "id": "shogai", "questions": 10 },
+        { "id": "iryo", "questions": 5 }
+      ]
+    },
+    {
+      "id": "C",
+      "questions": 20,
+      "subjects": [
+        { "id": "katei", "questions": 8 },
+        { "id": "sogo", "questions": 12 }
+      ]
+    }
+  ],
+  "passRules": {
+    "approxPassPercent": 60,
+    "adjustedForDifficulty": true,
+    "minPointsPerGroup": 1,
+    "groups": [
+      ["songen", "kihon"],
+      ["shakai"],
+      ["ningenkankei", "commu"],
+      ["seikatsu"],
+      ["kokoro"],
+      ["hattatsu"],
+      ["ninchisho"],
+      ["shogai"],
+      ["iryo"],
+      ["katei"],
+      ["sogo"]
+    ],
+    "partsCanPassSeparately": true
+  },
+  "timeMinutes": {
+    "standard": { "morning": 105, "afternoon": 115 },
+    "foreignOnRequest": { "morning": 160, "afternoon": 175, "furiganaOnAllKanji": true }
+  }
+}
