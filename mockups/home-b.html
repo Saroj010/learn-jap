@@ -1,0 +1,36 @@
+<!doctype html><html lang="ne"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home B: Sunrise path</title>
+<style>
+:root{--bg:#fbf6ef;--ink:#33281f;--muted:#7a6a5c;--accent:#c4683b;--accent2:#e9a66b;--card:#fff;--line:#eddfd0;--track:#f1e3d3;--hero1:#fde3c8;--hero2:#fbf6ef}
+.dark{--bg:#17181c;--ink:#efe7dc;--muted:#a89c8f;--accent:#e79a6d;--accent2:#b8714a;--card:#22242a;--line:#34363d;--track:#33353b;--hero1:#2a2430;--hero2:#17181c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 system-ui,"Noto Sans Devanagari","Noto Sans JP",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.hero{background:linear-gradient(180deg,var(--hero1),var(--hero2));padding:.8rem 1rem 1.2rem;text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--accent)}
+.gear{font-size:1.4rem;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;color:var(--muted)}
+.days{font-size:3.4rem;font-weight:800;line-height:1;margin:1rem 0 0;color:var(--accent)}
+.dlabel{color:var(--muted);margin:.2rem 0 0}
+main{flex:1;padding:0 1.2rem;display:flex;flex-direction:column;align-items:center;text-align:center}
+.start{width:210px;height:210px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,var(--accent2),var(--accent));color:#fff;font:inherit;font-size:1.35rem;font-weight:800;box-shadow:0 10px 30px rgba(196,104,59,.3);margin:.4rem 0 1rem;padding:1rem}
+.start small{display:block;font-size:.8rem;font-weight:500}
+.goal{width:100%;text-align:left}
+.bar{height:16px;border-radius:99px;background:var(--track);overflow:hidden;margin:.4rem 0}
+.bar i{display:block;height:100%;width:50%;background:var(--accent)}
+.muted{color:var(--muted)}p{margin:.2rem 0}
+nav{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line)}
+nav a{min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.72rem;color:var(--muted);text-decoration:none}
+nav a i{font-style:normal;font-size:1.3rem}nav a.on{color:var(--accent);font-weight:700}
+</style></head><body>
+<div class="hero">
+  <div class="top"><span>🌸 Learn Jap</span><span class="gear">⚙</span></div>
+  <p class="days">४६</p><p class="dlabel">परीक्षासम्म दिन बाँकी</p>
+</div>
+<main>
+  <button class="start">सुरु गरौँ<small>Start today<br>करिब १० मिनेट</small></button>
+  <div class="goal">
+    <p><b>यो हप्ता:</b> ४ मध्ये २ दिन पढियो</p>
+    <div class="bar"><i></i></div>
+    <p class="muted" style="font-size:.85rem">रात्रि सिफ्ट र आरामका दिन गनिँदैनन्। बिस्तारै, तर नियमित।</p>
+  </div>
+</main>
+<nav><a class="on"><i>⌂</i>गृह</a><a><i>あ</i>सिक्नुहोस्</a><a><i>✎</i>परीक्षा</a><a><i>💬</i>कामको भाषा</a><a><i>◔</i>प्रगति</a></nav>
+</body></html>

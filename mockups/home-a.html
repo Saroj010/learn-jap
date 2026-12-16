@@ -1,0 +1,42 @@
+<!doctype html><html lang="ne"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home A: Calm card</title>
+<style>
+:root{--bg:#f7f1e8;--card:#fffdf9;--ink:#2f2a25;--muted:#6e655c;--accent:#2f6f5e;--soft:#e6efe9;--line:#e4dacd;--rest:#d9cbb8}
+.dark{--bg:#1c1d1f;--card:#26282b;--ink:#ece6dc;--muted:#a59d92;--accent:#7fc2a8;--soft:#2c3a35;--line:#3a3c40;--rest:#55514b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 system-ui,"Noto Sans Devanagari","Noto Sans JP",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;color:var(--accent);font-weight:700}
+.gear{font-size:1.4rem;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--muted)}
+main{flex:1;padding:0 1rem;display:flex;flex-direction:column}
+h1{font-size:1.45rem;margin:.6rem 0 .2rem}p{margin:.2rem 0}.muted{color:var(--muted)}
+.chip{display:inline-block;background:var(--soft);color:var(--accent);font-weight:700;border-radius:999px;padding:.35rem .9rem;margin:.8rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem;margin:.6rem 0}
+.week{display:flex;justify-content:space-between;margin-top:.6rem}
+.d{width:38px;text-align:center;font-size:.75rem;color:var(--muted)}
+.d b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:2px solid var(--line);margin-bottom:.2rem;font-size:1rem;color:var(--card)}
+.d.ok b{background:var(--accent);border-color:var(--accent)}.d.rest b{background:var(--rest);border-color:var(--rest);color:var(--ink)}
+.d.today b{border-color:var(--accent);border-style:dashed}
+.spacer{flex:1}
+.start{display:block;width:100%;min-height:84px;border:0;border-radius:22px;background:var(--accent);color:var(--card);font:inherit;font-size:1.45rem;font-weight:800;margin:.8rem 0 .3rem}
+.start small{display:block;font-size:.85rem;font-weight:500;opacity:.9}
+nav{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line)}
+nav a{min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.72rem;color:var(--muted);text-decoration:none}
+nav a i{font-style:normal;font-size:1.3rem}nav a.on{color:var(--accent);font-weight:700}
+</style></head><body>
+<header><span>🌸 Learn Jap</span><span class="gear">⚙</span></header>
+<main>
+  <h1>शुभ साँझ</h1>
+  <p class="muted">आज १० मिनेट पढे पुग्छ।</p>
+  <span class="chip">परीक्षासम्म ४६ दिन</span>
+  <div class="card">
+    <p><b>यो हप्ताको लक्ष्य:</b> ४ दिन पढ्ने · <span class="muted">२ सकियो</span></p>
+    <div class="week">
+      <div class="d ok"><b>✓</b>आइत</div><div class="d rest"><b>☾</b>सोम</div><div class="d ok"><b>✓</b>मंगल</div>
+      <div class="d today"><b></b>बुध</div><div class="d"><b></b>बिहि</div><div class="d"><b></b>शुक्र</div><div class="d"><b></b>शनि</div>
+    </div>
+    <p class="muted" style="font-size:.8rem;margin-top:.5rem">☾ = रात्रि सिफ्ट / आराम: छुटेको गनिँदैन</p>
+  </div>
+  <div class="spacer"></div>
+  <button class="start">आजको पढाइ सुरु गर्नुहोस्<small>Start today · करिब १० मिनेट</small></button>
+</main>
+<nav><a class="on"><i>⌂</i>गृह</a><a><i>あ</i>सिक्नुहोस्</a><a><i>✎</i>परीक्षा</a><a><i>💬</i>कामको भाषा</a><a><i>◔</i>प्रगति</a></nav>
+</body></html>
