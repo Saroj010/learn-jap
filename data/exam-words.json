@@ -1,0 +1,19 @@
+{
+  "_about": "Exam wording that often decides the answer. Shown as tips on questions. Our own explanations (not from the exam centre). NEEDS CHECK by reviewer.",
+  "stem": [
+    { "ja": "最も適切なもの", "ne": "सबैभन्दा उपयुक्त एउटा मात्र छान्नुहोस्। अरू विकल्प पनि अलिअलि ठीक लाग्न सक्छन्।", "en": "Choose the ONE most suitable. Other options may look partly right." },
+    { "ja": "適切でないもの", "ne": "उपयुक्त नभएको छान्नुहोस् — उल्टो प्रश्न! ध्यान दिनुहोस्।", "en": "Choose the one that is NOT suitable — a reversed question!" },
+    { "ja": "誤っているもの", "ne": "गलत भएको छान्नुहोस् — उल्टो प्रश्न!", "en": "Choose the WRONG one — a reversed question!" },
+    { "ja": "正しいもの", "ne": "सही भएको छान्नुहोस्।", "en": "Choose the correct one." }
+  ],
+  "absolute": [
+    { "ja": "必ず", "ne": "\"सधैँ, अनिवार्य\" — निरपेक्ष शब्द। यस्तो विकल्प प्रायः गलत हुन्छ।", "en": "\"always, without fail\" — absolute; such options are often wrong." },
+    { "ja": "すべて", "ne": "\"सबै\" — निरपेक्ष शब्द। प्रायः गलत।", "en": "\"all\" — absolute; often wrong." },
+    { "ja": "常に", "ne": "\"सधैँ\" — निरपेक्ष शब्द।", "en": "\"always\" — absolute." },
+    { "ja": "いつも", "ne": "\"सधैँ\" — निरपेक्ष शब्द।", "en": "\"always\" — absolute." },
+    { "ja": "絶対", "ne": "\"कुनै हालतमा\" — निरपेक्ष शब्द।", "en": "\"absolutely\" — absolute." },
+    { "ja": "決して", "ne": "\"कहिल्यै होइन\" — निरपेक्ष शब्द।", "en": "\"never\" — absolute." },
+    { "ja": "だけ", "ne": "\"मात्र\" — सीमित गर्ने शब्द। ध्यान दिनुहोस्।", "en": "\"only\" — limiting word; read carefully." },
+    { "ja": "全く", "ne": "\"पटक्कै\" — निरपेक्ष शब्द।", "en": "\"not at all / completely\" — absolute." }
+  ]
+}

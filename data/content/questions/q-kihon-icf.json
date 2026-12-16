@@ -1,0 +1,48 @@
+{
+  "id": "q-kihon-icf",
+  "type": "question",
+  "origin": "practice",
+  "subject": "kihon",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "ICF fact: confirm"
+  ],
+  "stem": "ICF（[国際|こくさい][生活|せいかつ][機能|きのう][分類|ぶんるい|h]）の[背景|はいけい|h][因子|いんし|h]に[含|ふく]まれるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[活動|かつどう]",
+    "[環境|かんきょう][因子|いんし|h]",
+    "[参加|さんか]",
+    "[心身|しんしん][機能|きのう]",
+    "[健康|けんこう][状態|じょうたい]"
+  ],
+  "answer": 1,
+  "explanation": {
+    "ne": "ICF को 背景因子 दुई छन्: 環境因子 (वातावरण) र 個人因子 (व्यक्तिगत कुरा)।",
+    "en": "ICF background factors are environmental factors and personal factors."
+  },
+  "optionNotes": [
+    {
+      "ne": "活動 生活機能 भित्र पर्छ।",
+      "en": "Activity is part of functioning."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "参加 पनि 生活機能 भित्र पर्छ।",
+      "en": "Participation is part of functioning."
+    },
+    {
+      "ne": "心身機能 पनि 生活機能 भित्र पर्छ।",
+      "en": "Body functions are part of functioning."
+    },
+    {
+      "ne": "健康状態 छुट्टै भाग हो, 背景因子 होइन।",
+      "en": "Health condition is separate, not a background factor."
+    }
+  ],
+  "keyPhrase": "[背景|はいけい][因子|いんし]＝[環境|かんきょう][因子|いんし]・[個人|こじん][因子|いんし]"
+}

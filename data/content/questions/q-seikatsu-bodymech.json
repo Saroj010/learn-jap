@@ -1,0 +1,48 @@
+{
+  "id": "q-seikatsu-bodymech",
+  "type": "question",
+  "origin": "practice",
+  "subject": "seikatsu",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Body mechanics: confirm"
+  ],
+  "stem": "ボディメカニクスの[原則|げんそく|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[重心|じゅうしん|h]を[高|たか]くする。",
+    "[支持|しじ|h][基底面|きていめん|h]を[広|ひろ]くする。",
+    "[利用者|りようしゃ]から[離|はな]れて[介助|かいじょ|h]する。",
+    "[体|からだ]をねじって[持|も]ち[上|あ]げる。",
+    "[小|ちい]さな[筋肉|きんにく]だけを[使|つか]う。"
+  ],
+  "answer": 1,
+  "explanation": {
+    "ne": "खुट्टा फैलाएर आधार (支持基底面) चौडा बनाउँदा शरीर स्थिर हुन्छ।",
+    "en": "Widening the base of support (feet apart) makes the body stable."
+  },
+  "optionNotes": [
+    {
+      "ne": "गुरुत्व केन्द्र तल राख्ने।",
+      "en": "Keep the centre of gravity low."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "व्यक्तिको नजिक भएर सहयोग गर्ने।",
+      "en": "Stay close to the person."
+    },
+    {
+      "ne": "शरीर नबटार्ने।",
+      "en": "Don't twist your body."
+    },
+    {
+      "ne": "ठूला मांसपेशी प्रयोग गर्ने।",
+      "en": "Use large muscles."
+    }
+  ],
+  "keyPhrase": "[支持|しじ][基底面|きていめん]を[広|ひろ]くする"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "q-songen-jikokettei",
+  "type": "question",
+  "origin": "practice",
+  "subject": "songen",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Principle: confirm wording"
+  ],
+  "stem": "[利用者|りようしゃ]の[自己|じこ][決定|けってい|h]を[尊重|そんちょう|h]した[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[介護|かいご][福祉職|ふくししょく|h]が[服|ふく]を[選|えら]んで[着|き]せる。",
+    "[家族|かぞく]が[決|き]めた[服|ふく]を[着|き]せる。",
+    "[時間|じかん]がないので、[毎日|まいにち][同|おな]じ[服|ふく]を[着|き]せる。",
+    "[利用者|りようしゃ]に[着|き]たい[服|ふく]を[選|えら]んでもらう。",
+    "[季節|きせつ]に[関係|かんけい]なく、[同|おな]じ[服|ふく]にする。"
+  ],
+  "answer": 3,
+  "explanation": {
+    "ne": "आफ्नो कुरा आफैँ छान्न दिनु (自己決定) सम्मान हो।",
+    "en": "Letting the person choose (self-determination) respects them."
+  },
+  "optionNotes": [
+    {
+      "ne": "केयरवर्करले छान्दा व्यक्तिको इच्छा हराउँछ।",
+      "en": "The worker choosing removes the person's choice."
+    },
+    {
+      "ne": "परिवारले होइन, व्यक्ति आफैँले छान्ने।",
+      "en": "The person, not the family, should choose."
+    },
+    {
+      "ne": "कामको सुविधाका लागि इच्छा बेवास्ता गर्नु उपयुक्त होइन।",
+      "en": "Ignoring wishes for convenience is not suitable."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "मौसमअनुसार पनि विचार गर्नुपर्छ र छान्ने अवसर दिनुपर्छ।",
+      "en": "Season matters, and the person should get to choose."
+    }
+  ],
+  "keyPhrase": "[自己|じこ][決定|けってい]を[尊重|そんちょう]する"
+}

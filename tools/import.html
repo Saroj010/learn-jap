@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn Jap — import questions</title>
+<link rel="stylesheet" href="../css/app.css">
+<style>body{padding:1rem}main{max-width:720px}pre{white-space:pre-wrap;background:var(--card);padding:.8rem;border-radius:12px;border:1px solid var(--line)}</style>
+</head><body><main>
+<h1>Import questions from a spreadsheet</h1>
+<ol class="bullets">
+  <li>Copy <a href="questions-template.csv" download>questions-template.csv</a> into Excel or Google Sheets. Keep the first row (column names).</li>
+  <li>One question per row. <b>answer</b> = 1 to 5. Furigana: <code>[漢字|かんじ]</code>, hard words <code>[漢字|かんじ|h]</code>.</li>
+  <li>Official past questions: <b>origin</b> = official, fill <b>exam_number</b> and <b>question_number</b>, copy the wording exactly.</li>
+  <li>Save as <b>CSV UTF-8</b>, choose it below, and download the JSON file.</li>
+  <li>On GitHub, open <code>data/content/questions/</code>, use "Add file → Upload files", and add the file name to <code>data/content/index.json</code> under "questions".</li>
+</ol>
+<p><input type="file" id="f" accept=".csv,text/csv"></p>
+<p><label>Batch name: <input id="n" value="batch-1"></label></p>
+<div id="out"></div>
+</main>
+<script type="module">
+import { parseCsv, rowsToQuestions } from '../js/csv.js';
+const out = document.getElementById('out');
+document.getElementById('f').addEventListener('change', async (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  const { questions, errors } = rowsToQuestions(parseCsv(await file.text()));
+  if (errors.length) { out.innerHTML = '<p class="banner draft">Fix these rows first:</p><pre></pre>'; out.querySelector('pre').textContent = errors.join('\n'); return; }
+  const name = (document.getElementById('n').value || 'batch').replace(/[^a-z0-9-]/gi, '-');
+  const blob = new Blob([JSON.stringify(questions, null, 2) + '\n'], { type: 'application/json' });
+  out.innerHTML = `<p class="card">${questions.length} questions ready (${questions.filter((q) => q.status === 'draft').length} draft).</p>`;
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: name + '.json', className: 'btn', textContent: 'Download ' + name + '.json' });
+  out.appendChild(a);
+  const p = document.createElement('p'); p.className = 'muted small';
+  p.textContent = `Then add "questions/${name}.json" to data/content/index.json.`; out.appendChild(p);
+});
+</script></body></html>

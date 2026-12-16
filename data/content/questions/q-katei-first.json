@@ -1,0 +1,48 @@
+{
+  "id": "q-katei-first",
+  "type": "question",
+  "origin": "practice",
+  "subject": "katei",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Care process: confirm"
+  ],
+  "stem": "[介護|かいご][過程|かてい|h]の[最初|さいしょ]に[行|おこな]うこととして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "アセスメント",
+    "[実施|じっし]",
+    "[評価|ひょうか]",
+    "[介護|かいご][計画|けいかく]の[立案|りつあん|h]",
+    "[記録|きろく]の[廃棄|はいき|h]"
+  ],
+  "answer": 0,
+  "explanation": {
+    "ne": "介護過程 को क्रम: アセスメント → योजना (計画の立案) → कार्यान्वयन (実施) → मूल्याङ्कन (評価)।",
+    "en": "The care process: assessment → planning → implementation → evaluation."
+  },
+  "optionNotes": [
+    {
+      "ne": "सही। पहिले जानकारी जम्मा गरेर विश्लेषण।",
+      "en": "Correct. First gather and analyse information."
+    },
+    {
+      "ne": "実施 योजना बनाएपछि।",
+      "en": "Implementation comes after planning."
+    },
+    {
+      "ne": "評価 अन्तिममा।",
+      "en": "Evaluation comes last."
+    },
+    {
+      "ne": "योजना アセスメント पछि।",
+      "en": "Planning comes after assessment."
+    },
+    {
+      "ne": "रेकर्ड फाल्नु 介護過程 को चरण होइन।",
+      "en": "Discarding records is not a step."
+    }
+  ],
+  "keyPhrase": "アセスメント→[計画|けいかく]→[実施|じっし]→[評価|ひょうか]"
+}

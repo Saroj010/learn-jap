@@ -6,7 +6,7 @@ import * as store from './storage.js';
 import { loadContent } from './content.js';
 import { buildQueue } from './srs.js';
 import * as trainer from './trainer.js';
-import { questionHtml, recordAnswer } from './question.js';
+import { questionHtml, recordAnswer, isDueMistake } from './question.js';
 import { speak, canSpeak } from './audio.js';
 
 let X = null; // { exam, glossary, toNe, myExam, daysUntil, term }
@@ -122,7 +122,7 @@ export async function setupScreen() {
     return `<p class="muted small">${t('setup.checkN', { n: X.toNe(idx + 1), of: X.toNe(ids.length) })}</p>
       <div class="bar"><i style="width:${Math.round(100 * idx / ids.length)}%"></i></div>
       <p class="muted small">${t('setup.checkHint')}</p>
-      ${questionHtml(q, { ctx: 'check', toNe: X.toNe })}
+      ${questionHtml(q, { ctx: 'check', toNe: X.toNe, check: true })}
       <button class="btn ghost" data-act="setup" data-key="dontKnow" data-qid="${esc(q.id)}">${t('setup.dontKnow')}</button>`;
   }
   return planScreen();
@@ -243,7 +243,7 @@ async function newSession(minutes) {
   const qs = [];
   const add = (id) => { if (id && !qs.includes(id) && qs.length < L.questions) qs.push(id); };
   if (lesson) questions.filter((x) => x.lesson === lesson.id).slice(0, 2).forEach((x) => add(x.id));
-  questions.filter((x) => answered(x.id) && answered(x.id).lastRight === false).forEach((x) => add(x.id));
+  questions.filter((x) => isDueMistake(x.id)).forEach((x) => add(x.id));
   questions.filter((x) => !answered(x.id)).sort((a, b) => rank(a) - rank(b)).forEach((x) => add(x.id));
   const known = words.filter((w) => cards[w.id]).map((w) => 'wq:' + w.id);
   seededShuffle(known, hash(store.today())).forEach(add);

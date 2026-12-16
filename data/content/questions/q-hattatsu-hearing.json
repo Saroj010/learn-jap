@@ -1,0 +1,48 @@
+{
+  "id": "q-hattatsu-hearing",
+  "type": "question",
+  "origin": "practice",
+  "subject": "hattatsu",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Ageing fact: confirm"
+  ],
+  "stem": "[加齢|かれい|h]に[伴|ともな|h]う[聴力|ちょうりょく|h]の[変化|へんか]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[低|ひく]い[音|おと]から[聞|き]こえにくくなる。",
+    "[高|たか]い[音|おと]から[聞|き]こえにくくなる。",
+    "[聞|き]こえ[方|かた]は[変|か]わらない。",
+    "[音|おと]が[大|おお]きく[聞|き]こえるようになる。",
+    "[片方|かたほう]の[耳|みみ]だけ[必|かなら]ず[聞|き]こえなくなる。"
+  ],
+  "answer": 1,
+  "explanation": {
+    "ne": "उमेरसँगै प्रायः पहिले उच्च (पातलो) आवाज सुन्न गाह्रो हुन्छ।",
+    "en": "With age, high-pitched sounds usually become hard to hear first."
+  },
+  "optionNotes": [
+    {
+      "ne": "पहिले होइन; उच्च आवाज पहिले।",
+      "en": "Not first; high sounds go first."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "उमेरसँगै सुन्ने क्षमता प्रायः घट्छ।",
+      "en": "Hearing usually declines with age."
+    },
+    {
+      "ne": "उल्टो।",
+      "en": "The opposite."
+    },
+    {
+      "ne": "必ず (सधैँ) भन्ने निरपेक्ष शब्द प्रायः गलत हुन्छ।",
+      "en": "The absolute word 必ず (always) usually makes it wrong."
+    }
+  ],
+  "keyPhrase": "[高|たか]い[音|おと]から[聞|き]こえにくくなる"
+}

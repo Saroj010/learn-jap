@@ -14,6 +14,7 @@ const DEFAULT_STATE = () => ({
   setup: null,   // first-visit answers + placement check
   plan: null,    // study plan made from the check
   session: null, // today's session in progress (saved after every answer)
+  reports: [],   // "Report a mistake" notes, kept on the phone until accounts exist
   updatedAt: 0
 });
 

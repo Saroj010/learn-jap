@@ -1,0 +1,48 @@
+{
+  "id": "q-kokoro-nutrients",
+  "type": "question",
+  "origin": "practice",
+  "subject": "kokoro",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Nutrition fact: confirm"
+  ],
+  "stem": "エネルギー[源|げん]となる[三大|さんだい][栄養素|えいようそ|h]に[含|ふく]まれるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "ビタミン",
+    "ミネラル",
+    "[食物|しょくもつ][繊維|せんい|h]",
+    "[水|みず]",
+    "たんぱく[質|しつ]"
+  ],
+  "answer": 4,
+  "explanation": {
+    "ne": "三大栄養素: कार्बोहाइड्रेट (炭水化物), बोसो (脂質), प्रोटिन (たんぱく質)।",
+    "en": "The three major nutrients: carbohydrate, fat and protein."
+  },
+  "optionNotes": [
+    {
+      "ne": "भिटामिन शरीरको काम मिलाउँछ, ऊर्जा स्रोत होइन।",
+      "en": "Vitamins regulate the body; not an energy source."
+    },
+    {
+      "ne": "खनिज पनि ऊर्जा स्रोत होइन।",
+      "en": "Minerals are not an energy source."
+    },
+    {
+      "ne": "रेसा ऊर्जाको मुख्य स्रोत होइन।",
+      "en": "Fibre is not a main energy source."
+    },
+    {
+      "ne": "पानी ऊर्जा दिँदैन।",
+      "en": "Water gives no energy."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    }
+  ],
+  "keyPhrase": "[三大|さんだい][栄養素|えいようそ]"
+}

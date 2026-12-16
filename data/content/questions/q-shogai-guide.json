@@ -1,0 +1,48 @@
+{
+  "id": "q-shogai-guide",
+  "type": "question",
+  "origin": "practice",
+  "subject": "shogai",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Guiding technique: confirm"
+  ],
+  "stem": "[視覚|しかく|h][障害|しょうがい|h]のある[人|ひと]を[歩|ある]いて[誘導|ゆうどう|h]するときの[介護|かいご][福祉職|ふくししょく|h]の[位置|いち]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[利用者|りようしゃ]の[真後|まうし]ろに[立|た]つ。",
+    "[利用者|りようしゃ]の[手|て]を[強|つよ]く[引|ひ]いて[前|まえ]を[歩|ある]く。",
+    "[利用者|りようしゃ]の[半歩|はんぽ|h][前|まえ]に[立|た]つ。",
+    "[利用者|りようしゃ]の[背中|せなか]を[押|お]す。",
+    "[離|はな]れた[所|ところ]から[声|こえ]だけで[誘導|ゆうどう|h]する。"
+  ],
+  "answer": 2,
+  "explanation": {
+    "ne": "केयरवर्कर आधा पाइला अगाडि उभिन्छन्, र व्यक्तिले कुहिनोभन्दा अलि माथि समात्छन्।",
+    "en": "The worker stands half a step ahead; the person holds just above the worker's elbow."
+  },
+  "optionNotes": [
+    {
+      "ne": "पछाडिबाट बाटो देखाउन सकिँदैन।",
+      "en": "You can't guide from behind."
+    },
+    {
+      "ne": "जोडले तान्दा डर र खतरा हुन्छ।",
+      "en": "Pulling hard is frightening and unsafe."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "धकेल्दा डर र खतरा हुन्छ।",
+      "en": "Pushing is frightening and unsafe."
+    },
+    {
+      "ne": "टाढाबाट मात्र बोल्दा सुरक्षित हुँदैन।",
+      "en": "Voice only from a distance is not safe."
+    }
+  ],
+  "keyPhrase": "[半歩|はんぽ][前|まえ]に[立|た]つ"
+}

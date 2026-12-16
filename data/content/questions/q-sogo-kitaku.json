@@ -1,0 +1,48 @@
+{
+  "id": "q-sogo-kitaku",
+  "type": "question",
+  "origin": "practice",
+  "subject": "sogo",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Case response: confirm"
+  ],
+  "stem": "Aさん（85[歳|さい]、[女性|じょせい]）はアルツハイマー[型|がた][認知症|にんちしょう|h]である。[最近|さいきん]、[夕方|ゆうがた]になると「[家|いえ]に[帰|かえ]ります」と[言|い]って[玄関|げんかん|h]に[向|む]かう。[介護|かいご][福祉職|ふくししょく|h]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "「ここがあなたの[家|いえ]です」と[強|つよ]く[言|い]う。",
+    "[玄関|げんかん|h]に[鍵|かぎ]をかけて、[何|なに]も[言|い]わない。",
+    "[話|はなし]を[聞|き]き、[帰|かえ]りたい[気持|きも]ちを[受|う]け[止|と]める。",
+    "[家族|かぞく]に[薬|くすり]で[落|お]ち[着|つ]かせるよう[頼|たの]む。",
+    "[他|ほか]の[利用者|りようしゃ]の[介助|かいじょ|h]を[優先|ゆうせん]し、[声|こえ]をかけない。"
+  ],
+  "answer": 2,
+  "explanation": {
+    "ne": "घर फर्कन चाहने भावना स्वीकार गरेर, कारण र भावना सुन्नु सबैभन्दा उपयुक्त हो।",
+    "en": "Listening and accepting the wish to go home is the most suitable."
+  },
+  "optionNotes": [
+    {
+      "ne": "जोड दिएर भन्दा झन् अशान्त हुन सक्छ।",
+      "en": "Insisting can increase distress."
+    },
+    {
+      "ne": "ताला लगाएर चुप लाग्नु सम्मानजनक होइन।",
+      "en": "Locking the door without words is not respectful."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "औषधि पहिलो उपाय होइन; केयरवर्करले निर्णय गर्ने कुरा पनि होइन।",
+      "en": "Medicine is not the first response, nor the worker's decision."
+    },
+    {
+      "ne": "बेवास्ता गर्नु उपयुक्त होइन।",
+      "en": "Ignoring is not suitable."
+    }
+  ],
+  "keyPhrase": "[気持|きも]ちを[受|う]け[止|と]める"
+}

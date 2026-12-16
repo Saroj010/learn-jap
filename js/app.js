@@ -5,7 +5,8 @@ import { loadContent, loadJSON, PREVIEW } from './content.js';
 import { speak, canSpeak } from './audio.js';
 import * as trainer from './trainer.js';
 import * as today from './today.js';
-import { questionHtml, recordAnswer } from './question.js';
+import { initQuestion } from './question.js';
+import * as practice from './practice.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -124,36 +125,6 @@ function words() {
     ${list.length ? `<ul class="list">${list.map((g) => `<li class="row">
       <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}${draftTag(g)}</span></li>`).join('')}</ul>`
       : `<p class="card muted">${t('words.empty')}</p>`}`;
-}
-
-async function practice() {
-  const { questions } = await loadContent();
-  const count = (id) => questions.filter((q) => q.subject === id).length;
-  return `
-    <h1>${t('practice.title')}</h1>
-    <p class="muted">${t('practice.sub')}</p>
-    ${exam.parts.map((p) => `
-      <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: toNe(p.questions) })}</h2>
-      <ul class="list">${p.subjects.map((s) => {
-        const n = count(s.id);
-        return `<li><a class="row" href="#/practice/${s.id}">
-          <span class="row-main">${ja(term(s.id).ja)}<br><span class="muted small">${esc(pick(term(s.id)))}</span></span>
-          <span class="row-side small">${n ? t('practice.count', { n: toNe(n) }) : '›'}</span></a></li>`;
-      }).join('')}</ul>`).join('')}
-    <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">›</span></a>`;
-}
-
-const practiceAnswers = {};
-async function practiceSubject(id) {
-  const { questions } = await loadContent();
-  const qs = questions.filter((q) => q.subject === id);
-  const g = term(id);
-  return `
-    <a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
-    <h1>${ja(g.ja)}</h1>
-    <p class="muted">${esc(pick(g))}</p>
-    ${qs.length ? qs.map((q) => questionHtml(q, { answered: practiceAnswers[q.id], ctx: 'practice', toNe })).join('')
-      : `<p class="card muted">${t('practice.none')}</p>`}`;
 }
 
 function examInfo() {
@@ -333,6 +304,8 @@ function settings() {
       <p>${t('settings.saved')}</p>
       <p class="muted">${t('settings.account')}</p>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button>
+      ${(store.getState().reports || []).length ? `<p class="muted small">${t('report.saved', { n: toNe(store.getState().reports.length) })}</p>
+      <button class="btn ghost" data-act="reports">${t('report.download')}</button>` : ''}
     </section>
     <p class="muted small center">v<span id="ver"></span></p>`;
 }
@@ -340,17 +313,18 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, practice, exam: examInfo, work, progress, settings,
-  lesson: (a) => lesson(a),
-  practiceSubject: (a) => practiceSubject(a)
+  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work, progress, settings,
+  lesson: (a) => lesson(a)
 };
 const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
 
 async function render() {
-  let [, screen = 'home', arg] = location.hash.replace(/^#\/?/, '#/').split('/');
+  let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
   if (!ROUTES[screen]) screen = 'home';
-  const fn = screen === 'practice' && arg ? ROUTES.practiceSubject : ROUTES[screen];
-  $app.innerHTML = await fn(decodeURIComponent(arg || ''));
+  if (screen === 'practice' && arg && arg !== 'run') { location.replace('#/practice/run/' + arg); return; }
+  $app.innerHTML = screen === 'practice' && arg === 'run'
+    ? await practice.runScreen(decodeURIComponent(arg2 || 'weak'))
+    : await ROUTES[screen](decodeURIComponent(arg || ''));
   $app.dataset.screen = screen;
   document.querySelectorAll('[data-tab]').forEach((a) => {
     const on = a.dataset.tab === TAB_OF[screen];
@@ -364,8 +338,15 @@ async function render() {
   if (screen === 'review') trainer.autoplay();
 }
 
+document.body.addEventListener('keydown', (e) => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-act=tapword]')) { e.preventDefault(); e.target.click(); }
+});
+
 document.body.addEventListener('click', async (e) => {
   if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
+  if (e.target.closest('[data-act=startpractice]')) practice.resetRun();
+  const w = e.target.closest('[data-act=tapword]');
+  if (w && $app.contains(w)) { await practice.onTapWord(w); render(); return; }
   const b = e.target.closest('button');
   if (!b || !$app.contains(b)) return;
   const act = b.dataset.act;
@@ -389,7 +370,18 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'lessonNext') {
     today.onLessonNext(); render(); window.scrollTo(0, 0);
   } else if (act === 'qnext') {
-    if (b.dataset.ctx === 'today') { today.onQNext(); render(); window.scrollTo(0, 0); }
+    if (b.dataset.ctx === 'today') today.onQNext(); else practice.onNext();
+    render(); window.scrollTo(0, 0);
+  } else if (act === 'reason') {
+    await practice.onReason(b.dataset.qid, b.dataset.r); render();
+  } else if (act === 'report') {
+    practice.onReport(b.dataset.qid); render();
+  } else if (act === 'sendReport') {
+    practice.onSendReport(b.closest('form')); render();
+  } else if (act === 'reports') {
+    const blob = new Blob([JSON.stringify(store.getState().reports || [], null, 2)], { type: 'application/json' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `learn-jap-reports-${store.today()}.json` });
+    a.click(); URL.revokeObjectURL(a.href);
   } else if (act === 'speakScene') {
     today.speakScene();
   } else if (act === 'redoSetup') {
@@ -402,11 +394,7 @@ document.body.addEventListener('click', async (e) => {
     const c = b.dataset.ctx;
     if (c === 'check') { await today.onCheckAnswer(b); render(); }
     else if (c === 'today') { await today.onAnswer(b); render(); }
-    else {
-      const { questions } = await loadContent();
-      const q = questions.find((x) => x.id === b.dataset.qid);
-      if (q && practiceAnswers[q.id] === undefined) { practiceAnswers[q.id] = Number(b.dataset.i); recordAnswer(q, Number(b.dataset.i)); render(); }
-    }
+    else { await practice.onAnswer(b.dataset.qid, Number(b.dataset.i)); render(); }
   } else if (act === 'speak') {
     speak(b.dataset.text);
   } else if (act === 'backup') {
@@ -451,6 +439,10 @@ if (navigator.serviceWorker) {
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
   today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
+  practice.initPractice({ exam, term, toNe });
+  const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
+  const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
+  initQuestion({ glossary, examWords, wordIdsByTerm, toNe });
   await loadLang(S().lang);
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();

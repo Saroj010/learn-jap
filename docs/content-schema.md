@@ -62,3 +62,21 @@ Furigana setting: **all** shows every reading, **hard** shows only `|h`, **off**
 Rules: official past questions keep their exact wording; questions we write are
 labelled "practice question"; never invent laws, numbers or medical facts —
 mark `needsCheck` and tell the owner.
+
+## Extra question fields (Prompt 6)
+
+| Field | Meaning |
+|---|---|
+| `optionNotes` | 5 notes `{ne, en}`: why each option is right or wrong (shown after answering) |
+| `keyPhrase` | The Japanese phrase to remember, with furigana markup |
+| `lesson` | Scene id this question belongs to (used in today's session) |
+| `examNumber`, `questionNumber` | Required when `origin` is `official` |
+
+A question file may hold one question or a list of questions.
+
+## Importing questions from a spreadsheet
+
+- Template: `tools/questions-template.csv` (one row per question, `answer` = 1–5).
+- In the browser: open `/tools/import.html` on the site, choose the CSV, download the JSON, upload it to `data/content/questions/` and add it to `index.json`.
+- Or on a computer: `node tools/import-questions.mjs my.csv batch-name`.
+- Exam wording tips live in `data/exam-words.json`.

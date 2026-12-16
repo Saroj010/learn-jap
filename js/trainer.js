@@ -87,7 +87,7 @@ export async function cardHtml(id, { left, done, back, mode = 'learn' }) {
   if (!w) return null;
   const rec = store.getItemProgress(id);
   const state = rec?.srs || newCard();
-  const isNew = !rec?.srs;
+  const isNew = !rec?.srs || (rec.srs.fromTap && !rec.introduced);
   const type = isNew ? 'new' : pickType(state, { hasKanji: hasKanji(w.g.ja), canListen: canSpeak(), seed: [...id].reduce((n, ch) => n + ch.charCodeAt(0), 0) });
   const head = `<div class="trainer-top"><a class="back" href="${back}">‹ ${t('lesson.back')}</a>
     <span class="muted small">${t('words.left', { n: toNe(left) })}</span></div>
@@ -148,6 +148,7 @@ export function applyRating(id, rating) {
   const next = schedule(prev, rating);
   const patch = { srs: next, correct: (rec?.correct || 0) + (rating === 'again' ? 0 : 1), wrong: (rec?.wrong || 0) + (rating === 'again' ? 1 : 0) };
   if (!rec?.introduced) patch.introduced = store.today();
+  if (next.fromTap) delete next.fromTap;
   store.setItemProgress(id, patch); // saved straight away
   return next.due - Date.now() <= 10 * MIN;
 }

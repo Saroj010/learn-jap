@@ -247,3 +247,27 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .why .num { font-weight: 800; margin-right: .3rem; }
 .focus { padding-left: 1.4rem; }
 .focus li { margin: .3rem 0; }
+
+/* Exam practice */
+.small-start { min-height: 76px; font-size: 1.2rem; position: static; }
+.parts { margin: .8rem 0; }
+.parts .choice { flex-direction: column; text-decoration: none; }
+.h-small { font-size: 1.15rem; }
+.w { cursor: pointer; border-bottom: 2px dotted var(--accent); border-radius: 2px; }
+.w:active, .w:focus-visible { background: var(--soft); outline: none; }
+.tapnote { margin-top: -.2rem; }
+.wordpop { background: var(--soft); border: 2px solid var(--accent); border-radius: 14px; padding: .6rem .9rem; margin: .4rem 0; }
+.wordpop p { margin: .1rem 0; }
+.wordpop .reading { color: var(--accent); font-weight: 700; }
+.tips { background: var(--warn-bg); color: var(--warn-ink); border-radius: 12px; padding: .5rem .8rem; margin: .5rem 0; font-size: .9rem; }
+.tips p { margin: .2rem 0; }
+.hl { font-weight: 800; background: rgba(224, 163, 74, .25); padding: 0 .2rem; border-radius: 4px; }
+.reason { margin: .5rem 0; }
+.reason .btn { margin: .3rem 0; }
+.question .key { background: var(--soft); border-radius: 12px; padding: .5rem .8rem; }
+.question .key .ja { font-size: 1.2rem; font-weight: 700; }
+.linkbtn { font: inherit; background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; min-height: 48px; padding: 0; }
+.report textarea { width: 100%; font: inherit; border-radius: 12px; border: 2px solid var(--line); padding: .5rem; background: var(--bg); color: var(--ink); }
+.radio { display: flex; align-items: center; gap: .5rem; min-height: 44px; }
+.radio input { width: 22px; height: 22px; }
+.tag-line.official { background: var(--warn-bg); color: var(--warn-ink); }

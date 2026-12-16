@@ -1,0 +1,48 @@
+{
+  "id": "q-iryo-suction",
+  "type": "question",
+  "origin": "practice",
+  "subject": "iryo",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Medical care rule: confirm with a qualified reviewer"
+  ],
+  "stem": "[介護|かいご][福祉士|ふくしし]が[行|おこな]う[口腔内|こうくうない|h]の[喀痰|かくたん|h][吸引|きゅういん|h]の[範囲|はんい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "[気管|きかん|h]の[中|なか]まで",
+    "[食道|しょくどう|h]まで",
+    "[範囲|はんい]の[決|き]まりはない",
+    "[咽頭|いんとう|h]の[手前|てまえ]まで",
+    "[胃|い]まで"
+  ],
+  "answer": 3,
+  "explanation": {
+    "ne": "मुखभित्रको खकार तान्दा (口腔内吸引) घाँटी (咽頭) भन्दा अगाडिसम्म मात्र गरिन्छ।",
+    "en": "Suction inside the mouth goes only as far as just before the pharynx (咽頭)."
+  },
+  "optionNotes": [
+    {
+      "ne": "気管カニューレ भित्रको बेग्लै नियम हो; मुखबाट श्वासनलीसम्म होइन।",
+      "en": "Inside a tracheostomy tube is a separate rule; not into the airway via the mouth."
+    },
+    {
+      "ne": "食道 मा होइन।",
+      "en": "Not into the oesophagus."
+    },
+    {
+      "ne": "सीमा तोकिएको छ।",
+      "en": "There is a set limit."
+    },
+    {
+      "ne": "सही।",
+      "en": "Correct."
+    },
+    {
+      "ne": "पेटसम्म होइन।",
+      "en": "Not to the stomach."
+    }
+  ],
+  "keyPhrase": "[咽頭|いんとう]の[手前|てまえ]まで"
+}

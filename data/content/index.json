@@ -15,7 +15,17 @@
     "questions/q-goen-1.json",
     "questions/q-goen-2.json",
     "questions/q-caremanager-1.json",
-    "questions/q-caremanager-2.json"
+    "questions/q-caremanager-2.json",
+    "questions/q-songen-jikokettei.json",
+    "questions/q-kihon-icf.json",
+    "questions/q-commu-open.json",
+    "questions/q-hattatsu-hearing.json",
+    "questions/q-shogai-guide.json",
+    "questions/q-iryo-suction.json",
+    "questions/q-katei-first.json",
+    "questions/q-seikatsu-bodymech.json",
+    "questions/q-kokoro-nutrients.json",
+    "questions/q-sogo-kitaku.json"
   ],
   "scenes": [
     "scenes/scene-monotorare.json",

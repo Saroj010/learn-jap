@@ -1,0 +1,48 @@
+{
+  "id": "q-commu-open",
+  "type": "question",
+  "origin": "practice",
+  "subject": "commu",
+  "level": "N3",
+  "source": "Our own practice question (not from the exam centre).",
+  "status": "draft",
+  "needsCheck": [
+    "Communication term: confirm"
+  ],
+  "stem": "[開|ひら]かれた[質問|しつもん]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+  "options": [
+    "「[痛|いた]いですか」",
+    "「お[茶|ちゃ]にしますか」",
+    "「[昨日|きのう]は[眠|ねむ]れましたか」",
+    "「[寒|さむ]くないですか」",
+    "「[今日|きょう]はどんな[一日|いちにち]でしたか」"
+  ],
+  "answer": 4,
+  "explanation": {
+    "ne": "開かれた質問 मा \"हो/होइन\" ले मात्र उत्तर दिन सकिँदैन; व्यक्तिले आफ्नै शब्दमा भन्छ।",
+    "en": "An open question can't be answered with just yes/no; the person answers in their own words."
+  },
+  "optionNotes": [
+    {
+      "ne": "हो/होइनमा उत्तर आउने 閉じられた質問।",
+      "en": "Closed question (yes/no)."
+    },
+    {
+      "ne": "हो/होइन वा छान्ने प्रश्न।",
+      "en": "Closed or choice question."
+    },
+    {
+      "ne": "हो/होइनमा उत्तर आउँछ।",
+      "en": "Answered yes/no."
+    },
+    {
+      "ne": "हो/होइनमा उत्तर आउँछ।",
+      "en": "Answered yes/no."
+    },
+    {
+      "ne": "सही। आफ्नै शब्दमा भन्न सकिन्छ।",
+      "en": "Correct. They can answer in their own words."
+    }
+  ],
+  "keyPhrase": "[開|ひら]かれた[質問|しつもん]"
+}
