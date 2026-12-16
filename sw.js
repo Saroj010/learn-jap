@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever any file changes so phones get the update.
-const VERSION = 'v0.2.0';
+const VERSION = 'v0.2.1';
 const CACHE = `learnjap-${VERSION}`;
 const SHELL = [
   './',

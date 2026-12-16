@@ -43,11 +43,29 @@
         "pass rules",
         "minutes"
       ]
+    },
+    {
+      "title": "社会福祉振興・試験センター 第38回 合格基準・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/pdf/no38/k_kijun_seitou.pdf",
+      "checked": "2026-12-16",
+      "confirms": [
+        "38th pass mark 64/125",
+        "part pass marks",
+        "subject group question ranges"
+      ]
+    },
+    {
+      "title": "社会福祉振興・試験センター パート合格について",
+      "url": "https://www.sssc.or.jp/kaigo/info/info_part.html",
+      "checked": "2026-12-16",
+      "confirms": [
+        "part pass validity: following year and the year after"
+      ]
     }
   ],
   "needsCheck": [
-    "Question counts per subject and the minutes below come from the owner's brief; not yet matched to the official 試験センター page.",
-    "Pass mark 64 at the 38th exam, and part-pass validity, come from the owner's guideline; not yet matched to the official page."
+    "Subject group totals match the 38th official answer list; the split 人間関係とコミュニケーション 4 / コミュニケーション技術 6 is not yet confirmed from an official PDF.",
+    "Exam minutes come from the owner's brief; not yet matched to the official 試験センター page."
   ],
   "format": {
     "totalQuestions": 125,
@@ -185,8 +203,13 @@
       "exam": 38,
       "passMark": 64,
       "outOf": 125,
-      "source": "Owner's guideline PDF (16 Dec 2026), from MHLW 38th results",
-      "needsCheck": true
+      "partPassMarks": {
+        "A": 32.23,
+        "B": 20.43,
+        "C": 11.33
+      },
+      "source": "https://www.sssc.or.jp/kaigo/past_exam/pdf/no38/k_kijun_seitou.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "practiceTarget": {
@@ -195,9 +218,9 @@
     "note": "Our own safe practice target, not official"
   },
   "partPassValidity": {
-    "text": "A passed Part stays valid until the end of the second year after that exam",
-    "source": "Owner's guideline PDF",
-    "needsCheck": true
+    "text": "A passed part is exempt for the following year and the year after (翌年、翌々年まで). Part pass began with the 38th exam.",
+    "source": "https://www.sssc.or.jp/kaigo/info/info_part.html",
+    "checked": "2026-12-16"
   },
   "sswVisaInfoUrl": null
 }
