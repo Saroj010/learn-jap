@@ -1,6 +1,6 @@
 # Learn Jap — build plan
 
-Status: **waiting for owner approval** (guideline Prompt 2). No new website code until approved.
+Status: owner answered the open questions on 16 Dec 2026; building step 1 (Prompt 3).
 Written 16 Dec 2026. Follows `CLAUDE.md` and the owner's step-by-step guideline.
 
 ## 0. Where we are now
@@ -123,8 +123,8 @@ Content batches (the guideline's content prompt, 10 items at a time) run alongsi
 - Practice target for mocks: 75 / 125 (our own target, not official)
 - Link learners to the ministry page about the Specified Skilled Worker visa; no visa advice in the app
 
-## 7. Questions for the owner (these change what gets built)
+## 7. Owner's answers (16 Dec 2026)
 
-1. **Reviewer:** who checks care facts and Nepali? Your guideline says: without one, keep the first version to vocabulary and official past questions. Until you say otherwise, I'll write drafts only.
-2. **Free or paid?** GitHub Pages doesn't allow paid services, and the exam centre's rules on past questions don't cover paid products. I'll assume free for now.
-3. **Target exam:** 31 Jan 2027 (a little last practice) or late Jan 2028 (main target)? I'll assume 2028 as the main target, with the 2027 date shown now.
+1. **Reviewer:** the owner reviews content. Items stay `draft` until the owner marks them `reviewed`.
+2. **Free or paid:** free while testing. (Ask again before anything paid; paid use would need a check of the exam centre's past-question rules and a move off GitHub Pages.)
+3. **Target exam:** any year: 2027, 2028 or 2029. The learner picks their exam year in first-visit setup. The settings file will hold one entry per exam (dates, links), and the study plan counts down to the learner's chosen exam. Years with no official dates yet show "dates not announced" rather than a guessed date.
