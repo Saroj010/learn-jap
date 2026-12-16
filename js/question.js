@@ -36,7 +36,7 @@ function originLabel(q) {
 }
 
 // state: { answered: index|undefined, reason, popup: {base, reading}, report: bool, reported: bool, message }
-export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nextLabel, check = false } = {}) {
+export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nextLabel, check = false, noReason = false } = {}) {
   const ui = UI[q.id] || {};
   const done = answered !== undefined && answered !== null;
   const right = done && answered === q.answer;
@@ -65,7 +65,7 @@ export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nex
     }).join('')}</ol>
     ${done ? `<div class="feedback">
       <p class="${right ? 'ok' : 'soft'}"><b>${right ? t('practice.correct') : t('practice.wrong') + toNe(q.answer + 1)}</b></p>
-      ${!right && !check && q.origin !== 'word' ? (ui.reason
+      ${!right && !check && !noReason && q.origin !== 'word' ? (ui.reason
         ? `<p class="card note small">${esc(ui.message || '')}</p>`
         : `<div class="reason"><p><b>${t('practice.why')}</b></p>
           <button class="btn secondary" data-act="reason" data-r="fact" data-ctx="${ctx}" data-qid="${esc(q.id)}">${t('practice.whyFact')}</button>

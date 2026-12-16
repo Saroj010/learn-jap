@@ -7,6 +7,7 @@ import * as trainer from './trainer.js';
 import * as today from './today.js';
 import { initQuestion } from './question.js';
 import * as practice from './practice.js';
+import * as mock from './mock.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -314,9 +315,10 @@ function settings() {
 
 const ROUTES = {
   practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work, progress, settings,
-  lesson: (a) => lesson(a)
+  lesson: (a) => lesson(a),
+  mock: (a) => (a === 'run' ? mock.runScreen() : a === 'result' ? mock.resultScreen() : mock.mockHome())
 };
-const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
+const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', settings: 'settings' };
 
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
@@ -336,6 +338,21 @@ async function render() {
   const ver = document.getElementById('ver');
   if (ver) ver.textContent = window.APP_VERSION || '';
   if (screen === 'review') trainer.autoplay();
+  startMockTimer(screen === 'mock' && arg === 'run');
+}
+
+let mockTimer = null;
+function startMockTimer(on) {
+  clearInterval(mockTimer); mockTimer = null;
+  if (!on) return;
+  mockTimer = setInterval(() => {
+    if (document.visibilityState !== 'visible') return;
+    const r = mock.tick(1);
+    if (!r) return;
+    const el = document.getElementById('mocktime');
+    if (el) { el.textContent = r.text; el.classList.toggle('low', r.left < 300); }
+    if (r.timeUp) render();
+  }, 1000);
 }
 
 document.body.addEventListener('keydown', (e) => {
@@ -372,6 +389,26 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'qnext') {
     if (b.dataset.ctx === 'today') today.onQNext(); else practice.onNext();
     render(); window.scrollTo(0, 0);
+  } else if (act === 'mockTiming') {
+    mock.onTiming(b.dataset.v); render();
+  } else if (act === 'mockMode') {
+    if (await mock.onMode(b.dataset.mode, b.dataset.sure === '1')) location.hash = '#/mock/run'; else render();
+  } else if (act === 'mockCancel') {
+    mock.cancelConfirm(); render();
+  } else if (act === 'mockAnswer') {
+    mock.onAnswer(b.dataset.i); render();
+  } else if (act === 'mockFlag') {
+    mock.onFlag(); render();
+  } else if (act === 'mockGo') {
+    mock.onGo(b.dataset.d); render(); window.scrollTo(0, 0);
+  } else if (act === 'mockJump') {
+    mock.onJump(b.dataset.i); render(); window.scrollTo(0, 0);
+  } else if (act === 'mockEnd') {
+    mock.onEnd(b.dataset.sure === '1'); render(); window.scrollTo(0, 0);
+  } else if (act === 'mockNextSession') {
+    mock.onNextSession(); render(); window.scrollTo(0, 0);
+  } else if (act === 'mockStopHere') {
+    mock.onStopHere(); location.hash = '#/mock/result';
   } else if (act === 'reason') {
     await practice.onReason(b.dataset.qid, b.dataset.r); render();
   } else if (act === 'report') {
@@ -440,6 +477,7 @@ if (navigator.serviceWorker) {
   trainer.initTrainer({ glossary, toNe });
   today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
   practice.initPractice({ exam, term, toNe });
+  mock.initMock({ exam, term, toNe });
   const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
   const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
   initQuestion({ glossary, examWords, wordIdsByTerm, toNe });

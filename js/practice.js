@@ -56,6 +56,7 @@ export async function practiceHome() {
     <p class="muted">${t('practice.sub')}</p>
     ${questions.length ? `<a class="start small-start" href="#/practice/run/weak" data-act="startpractice">${t('practice.weak')}
       <small>${mistakes ? t('practice.mistakesBack', { n: X.toNe(mistakes) }) : t('practice.weakSub')}</small></a>
+    <a class="row mockrow" href="#/mock"><span class="row-main"><b>📝 ${t('mock.title')}</b><br><span class="muted small">${t('mock.rowSub')}</span></span><span class="row-side">›</span></a>
     <div class="choices parts">${X.exam.parts.map((p) => {
       const n = count(p.subjects.map((s) => s.id));
       return `<a class="choice" href="#/practice/run/part-${p.id}" data-act="startpractice">${t('exam.part', { id: p.id })}<span class="small">${n ? t('practice.count', { n: X.toNe(n) }) : '—'}</span></a>`;
