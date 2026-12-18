@@ -1,0 +1,232 @@
+{
+  "id": "work-family",
+  "type": "situation",
+  "track": "work",
+  "topic": "family",
+  "order": 5,
+  "subject": "commu",
+  "level": "N3",
+  "minutes": 8,
+  "source": "Our own situation and explanation (not from the exam centre). All names and the facility are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Who may share a resident's health news with family differs by facility: check with your leader"
+  ],
+  "title": {
+    "ne": "परिवार र फोनमा विनम्र जापानी",
+    "en": "Polite Japanese with families and on the phone"
+  },
+  "intro": {
+    "ne": "फोन र परिवारसँग धेरै विनम्र भाषा ([敬語|けいご]) प्रयोग हुन्छ। स्वास्थ्यको विस्तृत कुरा आफैँ नभनी, जिम्मेवार व्यक्ति वा नर्सलाई जोड्नुहोस्।",
+    "en": "With families and on the phone, use very polite Japanese ([敬語|けいご]). Don't give health details yourself: pass them to the person in charge or the nurse."
+  },
+  "cast": {
+    "suni": {
+      "ja": "スニタ",
+      "ne": "सुनिता (तपाईं, केयरवर्कर)",
+      "en": "Sunita (you, care worker)"
+    },
+    "musume": {
+      "ja": "ご[家族|かぞく]",
+      "ne": "परिवारका सदस्य",
+      "en": "Family member"
+    }
+  },
+  "listen": {
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "お[電話|でんわ]ありがとうございます。さくら[苑|えん]、スニタでございます。",
+        "ne": "फोन गर्नुभएकोमा धन्यवाद। साकुरा-एन, सुनिता बोल्दैछु।",
+        "en": "Thank you for calling. Sakura-en, this is Sunita speaking."
+      },
+      {
+        "who": "musume",
+        "ja": "[田中|たなか]の[娘|むすめ]ですが、[父|ちち]の[様子|ようす]はどうですか。",
+        "ne": "म तानाकाकी छोरी। बुबा कस्तो हुनुहुन्छ?",
+        "en": "I'm Mr Tanaka's daughter. How is my father?"
+      },
+      {
+        "who": "suni",
+        "ja": "いつもお[世話|せわ]になっております。[少々|しょうしょう]お[待|ま]ちください。",
+        "ne": "सधैँ सहयोगका लागि धन्यवाद। एकछिन पर्खनुहोस्।",
+        "en": "Thank you for your continued support. One moment, please."
+      },
+      {
+        "who": "suni",
+        "ja": "[申|もう]し[訳|わけ]ございません。[担当|たんとう]の[者|もの]が[今|いま]、[席|せき]を[外|はず]しております。",
+        "ne": "माफ गर्नुहोस्। जिम्मेवार व्यक्ति अहिले सिटमा हुनुहुन्न।",
+        "en": "I'm very sorry. The person in charge is away from their desk right now."
+      },
+      {
+        "who": "suni",
+        "ja": "[確認|かくにん]して、[折|お]り[返|かえ]しお[電話|でんわ]いたします。",
+        "ne": "बुझेर, फेरि फोन गर्छौँ।",
+        "en": "We will check and call you back."
+      },
+      {
+        "who": "musume",
+        "ja": "はい、お[願|ねが]いします。",
+        "ne": "हुन्छ, गर्नुहोस्।",
+        "en": "Yes, please."
+      },
+      {
+        "who": "suni",
+        "ja": "かしこまりました。[失礼|しつれい]いたします。",
+        "ne": "बुझेँ। नमस्कार (फोन राख्दा)।",
+        "en": "Certainly. Goodbye."
+      }
+    ]
+  },
+  "keyPhrases": [
+    {
+      "ja": "お[電話|でんわ]ありがとうございます。",
+      "ne": "फोन गर्नुभएकोमा धन्यवाद।",
+      "en": "Thank you for calling."
+    },
+    {
+      "ja": "いつもお[世話|せわ]になっております。",
+      "ne": "सधैँ सहयोगका लागि धन्यवाद (औपचारिक अभिवादन)।",
+      "en": "Thank you for your continued support (formal greeting)."
+    },
+    {
+      "ja": "[少々|しょうしょう]お[待|ま]ちください。",
+      "ne": "एकछिन पर्खनुहोस्।",
+      "en": "One moment, please."
+    },
+    {
+      "ja": "[確認|かくにん]して、[折|お]り[返|かえ]しお[電話|でんわ]いたします。",
+      "ne": "बुझेर फेरि फोन गर्छौँ।",
+      "en": "We'll check and call you back."
+    },
+    {
+      "ja": "かしこまりました。",
+      "ne": "बुझेँ (धेरै विनम्र)।",
+      "en": "Certainly (very polite)."
+    }
+  ],
+  "roleplay": [
+    {
+      "prompt": {
+        "ne": "सुविधाको फोन बज्यो। उठाउँदा के भन्ने?",
+        "en": "The facility phone rings. What do you say when you answer?"
+      },
+      "options": [
+        {
+          "ja": "お[電話|でんわ]ありがとうございます。さくら[苑|えん]でございます。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। धन्यवाद र सुविधाको नाम।",
+            "en": "Right. Thanks, plus the facility's name."
+          }
+        },
+        {
+          "ja": "もしもし、だれ？",
+          "ok": false,
+          "why": {
+            "ne": "धेरै अनौपचारिक। काममा नचल्ने।",
+            "en": "Far too casual for work."
+          }
+        },
+        {
+          "ja": "はい。",
+          "ok": false,
+          "why": {
+            "ne": "धेरै छोटो। कहाँ फोन लाग्यो थाहा हुँदैन।",
+            "en": "Too short. The caller can't tell where they reached."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "भेट्न आएका परिवारले 'औषधि फेरियो?' सोध्नुभयो। तपाईंलाई निश्चित थाहा छैन।",
+        "en": "A visiting family member asks, 'Has the medicine changed?' You're not sure."
+      },
+      "options": [
+        {
+          "ja": "[看護師|かんごし]に[確認|かくにん]して、お[伝|つた]えします。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। अनुमान नगरी, जिम्मेवारसँग सोधेर भन्ने।",
+            "en": "Right. Don't guess: check with the person in charge, then tell them."
+          }
+        },
+        {
+          "ja": "たぶん[変|か]わっていないと[思|おも]います。",
+          "ok": false,
+          "why": {
+            "ne": "स्वास्थ्यमा अनुमान गर्नु खतरनाक।",
+            "en": "Guessing about health is risky."
+          }
+        },
+        {
+          "ja": "わかりません。",
+          "ok": false,
+          "why": {
+            "ne": "मात्र 'थाहा छैन' चिसो सुनिन्छ। बुझेर भन्छु भन्नुहोस्।",
+            "en": "Just 'I don't know' sounds cold. Offer to check."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "परिवारले 'सधैँ धन्यवाद' भन्नुभयो। जवाफ?",
+        "en": "The family says, 'Thank you for always looking after him.' Your reply?"
+      },
+      "options": [
+        {
+          "ja": "こちらこそ、いつもありがとうございます。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। 'हामीले पो धन्यवाद दिनुपर्छ' भन्ने न्यानो जवाफ।",
+            "en": "Right. A warm 'thank you, too'."
+          }
+        },
+        {
+          "ja": "はい。",
+          "ok": false,
+          "why": {
+            "ne": "धेरै छोटो र चिसो।",
+            "en": "Too short and cold."
+          }
+        },
+        {
+          "ja": "[仕事|しごと]ですから。",
+          "ok": false,
+          "why": {
+            "ne": "'काम हो त्यसैले' भन्दा चिसो सुनिन्छ।",
+            "en": "'It's my job' sounds cold."
+          }
+        }
+      ]
+    }
+  ],
+  "produce": {
+    "prompt": {
+      "ne": "फोनमा कसैले टोली नेता सातोलाई खोज्नुभयो। सातो बैठकमा हुनुहुन्छ। के भन्ने? (बाहिरका मान्छेसँग आफ्नो सहकर्मीलाई 'さん' नलगाउने)",
+      "en": "A caller asks for Sato, the team leader, who is in a meeting. What do you say? (With outside callers, don't add 'さん' to your own colleague's name.)"
+    },
+    "model": "[申|もう]し[訳|わけ]ございません。[佐藤|さとう]はただいま[会議中|かいぎちゅう]です。[終|お]わりましたら、[折|お]り[返|かえ]しお[電話|でんわ]いたします。お[名前|なまえ]とお[電話番号|でんわばんごう]をお[願|ねが]いできますか。",
+    "checklist": [
+      {
+        "ne": "माफी माग्नुभयो ([申|もう]し[訳|わけ]ございません)",
+        "en": "Apologised ([申|もう]し[訳|わけ]ございません)"
+      },
+      {
+        "ne": "सहकर्मीको नाममा 'さん' लगाउनुभएन",
+        "en": "No 'さん' on your colleague's name"
+      },
+      {
+        "ne": "फेरि फोन गर्छु भन्नुभयो",
+        "en": "Offered to call back"
+      },
+      {
+        "ne": "नाम र फोन नम्बर सोध्नुभयो",
+        "en": "Asked for name and phone number"
+      }
+    ]
+  }
+}

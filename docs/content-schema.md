@@ -80,3 +80,16 @@ A question file may hold one question or a list of questions.
 - In the browser: open `/tools/import.html` on the site, choose the CSV, download the JSON, upload it to `data/content/questions/` and add it to `index.json`.
 - Or on a computer: `node tools/import-questions.mjs my.csv batch-name`.
 - Exam wording tips live in `data/exam-words.json`.
+
+## Japanese for work (Prompt 8)
+
+Files live in `data/content/work/` and are listed under `work` in `index.json`.
+
+**Situation** (`type: "situation"`, `track: "work"`): `topic`, `order`, `minutes`, `title`, `intro`, `cast` (fictional names only),
+`listen.lines[] {who, ja, ne, en}` (optional `listen.modelRecord`), optional `task {prompt, facts[] {ja, ne, en, important}, note}`,
+`keyPhrases[] {ja, ne, en}`, `roleplay[] {prompt, options[] {ja, ok, why}}`, `produce {prompt, model, checklist[]}`.
+Progress: `progress.items[id] = {status, used: [dates]}` ("I used this at work"). Learners' own writing is never saved.
+
+**Word pack** (`type: "pack"`): `packKind` = `elders` | `regional` | `dialect`, `title`, `intro`,
+`groups[] {title, items[] {ja, std, ne, en, region?, ex? {ja, ne, en}}}`, `tip`.
+To add a new region, copy `pack-kansai.json`, change the words, and add it to `index.json`.

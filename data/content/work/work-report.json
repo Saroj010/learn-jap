@@ -1,0 +1,242 @@
+{
+  "id": "work-report",
+  "type": "situation",
+  "track": "work",
+  "topic": "report",
+  "order": 4,
+  "subject": "commu",
+  "level": "N3",
+  "minutes": 8,
+  "source": "Our own situation and explanation (not from the exam centre). All names and the facility are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "What to do after a fall follows your facility's rules: check with your leader"
+  ],
+  "title": {
+    "ne": "नर्सलाई जानकारी ([報告|ほうこく]): लड्नु, ज्वरो",
+    "en": "Reporting to a nurse ([報告|ほうこく]): falls, fever"
+  },
+  "intro": {
+    "ne": "निष्कर्ष पहिले भन्नुहोस्: को, के भयो। त्यसपछि समय, अङ्क, र बासिन्दाका शब्द। कारण अनुमान नगर्नुहोस्।",
+    "en": "Say the main point first: who, what happened. Then time, numbers and the resident's words. Don't guess the cause."
+  },
+  "cast": {
+    "suni": {
+      "ja": "スニタ",
+      "ne": "सुनिता (तपाईं, केयरवर्कर)",
+      "en": "Sunita (you, care worker)"
+    },
+    "kimura": {
+      "ja": "[木村|きむら][看護師|かんごし]",
+      "ne": "किमुरा (नर्स)",
+      "en": "Kimura (nurse)"
+    }
+  },
+  "listen": {
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[木村|きむら]さん、[報告|ほうこく]です。[今|いま]よろしいですか。",
+        "ne": "किमुरा-सान, जानकारी दिनु छ। अहिले मिल्छ?",
+        "en": "Ms Kimura, I have something to report. Is now OK?"
+      },
+      {
+        "who": "kimura",
+        "ja": "はい、どうぞ。",
+        "ne": "हुन्छ, भन्नुहोस्।",
+        "en": "Yes, go ahead."
+      },
+      {
+        "who": "suni",
+        "ja": "[山田|やまだ]さんが[居室|きょしつ]の[床|ゆか]に[座|すわ]っているのを[発見|はっけん]しました。",
+        "ne": "यामादा-सान कोठाको भुइँमा बसिरहनुभएको भेट्टाएँ।",
+        "en": "I found Mrs Yamada sitting on the floor of her room."
+      },
+      {
+        "who": "kimura",
+        "ja": "いつですか。けがはありますか。",
+        "ne": "कहिले? चोट छ?",
+        "en": "When? Is she hurt?"
+      },
+      {
+        "who": "suni",
+        "ja": "10[時|じ]5[分|ふん]です。[右|みぎ]のひざが[少|すこ]し[赤|あか]くなっています。",
+        "ne": "१० बजेर ५ मिनेटमा। दाहिने घुँडा अलि रातो भएको छ।",
+        "en": "At 10:05. Her right knee is a little red."
+      },
+      {
+        "who": "suni",
+        "ja": "[本人|ほんにん]は「[痛|いた]くない」と[言|い]っています。",
+        "ne": "उहाँ आफैँ 'दुखेको छैन' भन्नुहुन्छ।",
+        "en": "She says, 'It doesn't hurt.'"
+      },
+      {
+        "who": "kimura",
+        "ja": "すぐ[行|い]きます。[動|うご]かさないでください。",
+        "ne": "तुरुन्त आउँछु। नचलाउनुहोस्।",
+        "en": "I'll come right away. Please don't move her."
+      },
+      {
+        "who": "suni",
+        "ja": "はい、そばにいます。",
+        "ne": "हुन्छ, म छेउमै छु।",
+        "en": "OK, I'll stay with her."
+      }
+    ]
+  },
+  "keyPhrases": [
+    {
+      "ja": "[報告|ほうこく]です。[今|いま]よろしいですか。",
+      "ne": "जानकारी दिनु छ। अहिले मिल्छ?",
+      "en": "I have a report. Is now OK?"
+    },
+    {
+      "ja": "〜を[発見|はっけん]しました。",
+      "ne": "…भेट्टाएँ।",
+      "en": "I found…"
+    },
+    {
+      "ja": "〇[時|じ]〇[分|ふん]です。",
+      "ne": "… बजेर … मिनेट।",
+      "en": "At … o'clock … minutes."
+    },
+    {
+      "ja": "[本人|ほんにん]は「〜」と[言|い]っています。",
+      "ne": "उहाँ आफैँ '…' भन्नुहुन्छ।",
+      "en": "The resident says '…'."
+    },
+    {
+      "ja": "そばにいます。",
+      "ne": "छेउमै छु।",
+      "en": "I'll stay with them."
+    }
+  ],
+  "roleplay": [
+    {
+      "prompt": {
+        "ne": "नर्स व्यस्त हुनुहुन्छ। कसरी सुरु गर्ने?",
+        "en": "The nurse is busy. How do you start?"
+      },
+      "options": [
+        {
+          "ja": "[報告|ほうこく]です。[今|いま]よろしいですか。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। छोटो, विनम्र, र 'जानकारी' भनेर स्पष्ट।",
+            "en": "Right. Short, polite, and clear that it's a report."
+          }
+        },
+        {
+          "ja": "[今日|きょう]は[朝|あさ]から[山田|やまだ]さんが…",
+          "ok": false,
+          "why": {
+            "ne": "सुरुबाट लामो कथा। निष्कर्ष पहिले भन्नुहोस्।",
+            "en": "A long story from the start. Say the main point first."
+          }
+        },
+        {
+          "ja": "あのう…すみません…なんでもないです。",
+          "ok": false,
+          "why": {
+            "ne": "चिन्ता भए जे भए पनि भन्नुहोस्। सानो कुरा पनि महत्त्वपूर्ण।",
+            "en": "If you are worried, say it. Small things matter."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "बासिन्दाको जिउ तातो छ। नापेँ: ३७.८ डिग्री। के भन्ने?",
+        "en": "The resident feels hot. You measured 37.8°C. What do you say?"
+      },
+      "options": [
+        {
+          "ja": "[佐藤|さとう]さん、37.8[度|ど]の[熱|ねつ]があります。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। को र अङ्क।",
+            "en": "Right. Who, and the number."
+          }
+        },
+        {
+          "ja": "ちょっと[熱|ねつ]っぽいです。",
+          "ok": false,
+          "why": {
+            "ne": "'अलि ज्वरो जस्तो' मात्र। नापेको अङ्क भन्नुहोस्।",
+            "en": "Only 'a bit feverish'. Say the number you measured."
+          }
+        },
+        {
+          "ja": "たぶん[風邪|かぜ]です。",
+          "ok": false,
+          "why": {
+            "ne": "रोग अनुमान गर्नु हाम्रो काम होइन। देखेको कुरा भन्नुहोस्।",
+            "en": "Guessing the illness is not our job. Say what you saw."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "नर्सले 'कहिले नाप्नुभयो?' सोध्नुभयो।",
+        "en": "The nurse asks, 'When did you measure it?'"
+      },
+      "options": [
+        {
+          "ja": "14[時|じ]に[測|はか]りました。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। स्पष्ट समय।",
+            "en": "Right. A clear time."
+          }
+        },
+        {
+          "ja": "さっきです。",
+          "ok": false,
+          "why": {
+            "ne": "'भर्खरै' कति बेला? समय भन्नुहोस्।",
+            "en": "When is 'just now'? Say the time."
+          }
+        },
+        {
+          "ja": "わかりません。",
+          "ok": false,
+          "why": {
+            "ne": "नाप्दा घडी हेर्ने बानी बसाउनुहोस्।",
+            "en": "Make a habit of checking the clock when you measure."
+          }
+        }
+      ]
+    }
+  ],
+  "produce": {
+    "prompt": {
+      "ne": "नर्सलाई जानकारी दिनुहोस्: सुजुकी-सानले दिउँसो १ बजेतिर एक पटक बान्ता गर्नुभयो। उहाँ 「[気持|きも]ち[悪|わる]い」 भन्नुहुन्छ।",
+      "en": "Report to the nurse: Mr Suzuki vomited once at about 13:00. He says 「[気持|きも]ち[悪|わる]い」."
+    },
+    "model": "[木村|きむら]さん、[報告|ほうこく]です。[今|いま]よろしいですか。[鈴木|すずき]さんが13[時|じ]ごろ、1[回|かい][嘔吐|おうと|h]しました。[本人|ほんにん]は「[気持|きも]ち[悪|わる]い」と[言|い]っています。",
+    "checklist": [
+      {
+        "ne": "विनम्र रूपमा ध्यान खिच्नुभयो",
+        "en": "Got attention politely"
+      },
+      {
+        "ne": "को र के भयो पहिले",
+        "en": "Who and what happened, first"
+      },
+      {
+        "ne": "समय र पटक (अङ्क)",
+        "en": "Time and how many times (numbers)"
+      },
+      {
+        "ne": "बासिन्दाका शब्द",
+        "en": "The resident's own words"
+      },
+      {
+        "ne": "कारण अनुमान गर्नुभएन",
+        "en": "Did not guess the cause"
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "pack-kanto",
+  "type": "pack",
+  "track": "work",
+  "packKind": "dialect",
+  "order": 4,
+  "subject": "ningenkankei",
+  "level": "N3",
+  "source": "Our own list from general knowledge of Japanese (not from the exam centre). Check with people from each region.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Check with a native speaker from Tokyo / Kanto (some words are used mostly by older people)"
+  ],
+  "title": {
+    "ne": "[関東|かんとう] — टोकियो र वरपर (बुढापाकाको बोली)",
+    "en": "[関東|かんとう] — Tokyo and around (older people's speech)"
+  },
+  "intro": {
+    "ne": "टोकियोको बोली मानक जापानीनजिक छ, तर बुढापाका, विशेष गरी पुरानो टोकियो ([下町|したまち]) र आसपासका प्रान्तका मान्छेले यी शब्द प्रयोग गर्छन्।",
+    "en": "Tokyo speech is close to standard Japanese, but older people, especially from old Tokyo ([下町|したまち]) and nearby prefectures, use these words."
+  },
+  "groups": [
+    {
+      "title": {
+        "ne": "शब्द",
+        "en": "Words"
+      },
+      "items": [
+        {
+          "ja": "かたす",
+          "std": "[片付|かたづ]ける",
+          "ne": "ठाउँमा राख्नु, मिलाउनु",
+          "en": "put away, tidy up",
+          "ex": {
+            "ja": "[布団|ふとん]をかたしてくれる？",
+            "ne": "ओछ्यान मिलाइदिन्छौ?",
+            "en": "Could you put the futon away?"
+          }
+        },
+        {
+          "ja": "おっかない",
+          "std": "[怖|こわ]い",
+          "ne": "डरलाग्दो",
+          "en": "scary"
+        },
+        {
+          "ja": "めっける",
+          "std": "[見|み]つける",
+          "ne": "भेट्टाउनु",
+          "en": "to find"
+        },
+        {
+          "ja": "うっちゃる",
+          "std": "[捨|す]てる・ほうっておく",
+          "ne": "फाल्नु, छोडिदिनु",
+          "en": "throw away, leave alone"
+        },
+        {
+          "ja": "かったるい",
+          "std": "だるい・[面倒|めんどう]",
+          "ne": "थकित, झन्झट",
+          "en": "sluggish, a bother"
+        },
+        {
+          "ja": "しょっぱい",
+          "std": "[塩辛|しおから]い",
+          "ne": "नुनिलो",
+          "en": "salty (Kansai often says からい)"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ne": "बोलीको तरिका",
+        "en": "Ways of speaking"
+      },
+      "items": [
+        {
+          "ja": "〜べ・〜べえ",
+          "std": "〜よう・〜だろう",
+          "ne": "…गरौँ / होला",
+          "en": "let's / probably (older Kanto, outside Tokyo)",
+          "ex": {
+            "ja": "[行|い]くべ。",
+            "ne": "जाऔँ।",
+            "en": "Let's go."
+          }
+        },
+        {
+          "ja": "〜じゃん",
+          "std": "〜じゃないか",
+          "ne": "…हैन र?",
+          "en": "isn't it?",
+          "ex": {
+            "ja": "いいじゃん。",
+            "ne": "राम्रो छ नि।",
+            "en": "That's nice, isn't it."
+          }
+        },
+        {
+          "ja": "〜ねえ",
+          "std": "〜ない",
+          "ne": "…दैन",
+          "en": "not (rough)",
+          "ex": {
+            "ja": "わからねえ。",
+            "ne": "थाहा छैन।",
+            "en": "I don't know."
+          }
+        },
+        {
+          "ja": "〜ちまう",
+          "std": "〜てしまう",
+          "ne": "…गरिहाल्यो",
+          "en": "end up doing",
+          "ex": {
+            "ja": "[食|た]べちまった。",
+            "ne": "खाइहालेँ।",
+            "en": "I've eaten it all."
+          }
+        },
+        {
+          "ja": "「ひ」→「し」",
+          "std": "ひ",
+          "ne": "पुरानो टोकियोका केहीले 'हि' लाई 'सि' भन्छन्",
+          "en": "some old Tokyo speakers say 'shi' for 'hi'",
+          "ex": {
+            "ja": "しがし(ひがし)",
+            "ne": "पूर्व",
+            "en": "east"
+          }
+        }
+      ]
+    }
+  ],
+  "tip": {
+    "ne": "「〜べ」 र 「〜ねえ」 कडा सुनिन सक्छ तर रिस होइन। जवाफ विनम्र भाषामै दिनुहोस्।",
+    "en": "「〜べ」 and 「〜ねえ」 can sound rough but aren't anger. Reply in polite Japanese."
+  }
+}

@@ -31,5 +31,16 @@
     "scenes/scene-monotorare.json",
     "scenes/scene-goen.json",
     "scenes/scene-caremanager.json"
+  ],
+  "work": [
+    "work/work-handover.json",
+    "work/work-records.json",
+    "work/work-koekake.json",
+    "work/work-report.json",
+    "work/work-family.json",
+    "work/pack-elders.json",
+    "work/pack-regional.json",
+    "work/pack-kansai.json",
+    "work/pack-kanto.json"
   ]
 }

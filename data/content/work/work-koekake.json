@@ -1,0 +1,241 @@
+{
+  "id": "work-koekake",
+  "type": "situation",
+  "track": "work",
+  "topic": "koekake",
+  "order": 3,
+  "subject": "seikatsu",
+  "level": "N4",
+  "minutes": 7,
+  "source": "Our own situation and explanation (not from the exam centre). All names and the facility are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording"
+  ],
+  "title": {
+    "ne": "[声|こえ]かけ — खाना, नुहाउने, शौचालय, सार्दा",
+    "en": "[声|こえ]かけ — meals, bath, toilet, transfer"
+  },
+  "intro": {
+    "ne": "छुनुअघि सधैँ भन्नुहोस्। आदेश होइन, सोध्नुहोस्। शौचालयको कुरा बिस्तारै, अरूले नसुन्ने गरी।",
+    "en": "Always speak before you touch. Ask, don't order. Talk about the toilet quietly, so others don't hear."
+  },
+  "cast": {
+    "suni": {
+      "ja": "スニタ",
+      "ne": "सुनिता (तपाईं, केयरवर्कर)",
+      "en": "Sunita (you, care worker)"
+    },
+    "tanaka": {
+      "ja": "[田中|たなか]さん",
+      "ne": "तानाका-सान (बासिन्दा)",
+      "en": "Mr Tanaka (resident)"
+    }
+  },
+  "listen": {
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[田中|たなか]さん、お[昼|ひる]ごはんの[時間|じかん]です。[食堂|しょくどう]に[行|い]きましょうか。",
+        "ne": "तानाका-सान, दिउँसोको खानाको समय भयो। भोजन कक्षमा जाऔँ?",
+        "en": "Mr Tanaka, it's lunchtime. Shall we go to the dining room?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "ああ、もうそんな[時間|じかん]か。",
+        "ne": "ए, त्यत्तिको बेला भइसक्यो?",
+        "en": "Oh, is it that time already?"
+      },
+      {
+        "who": "suni",
+        "ja": "[車|くるま]いすに[移|うつ]りますね。いち、にの、さんで[立|た]ちましょう。",
+        "ne": "ह्वीलचेयरमा सरौँ है। एक, दुई, तीन भनेपछि उठौँ।",
+        "en": "Let's move to the wheelchair. We'll stand up on one, two, three."
+      },
+      {
+        "who": "suni",
+        "ja": "[熱|あつ]いので、ゆっくり[召|め]し[上|あ]がってください。",
+        "ne": "तातो छ, बिस्तारै खानुहोस्।",
+        "en": "It's hot, so please eat slowly."
+      },
+      {
+        "who": "suni",
+        "ja": "(小さい声で)お[手洗|てあら]いに[行|い]きませんか。",
+        "ne": "(सानो स्वरमा) शौचालय जाने हो कि?",
+        "en": "(quietly) Would you like to go to the restroom?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "そうだな、[行|い]こうか。",
+        "ne": "हो, जाऔँ।",
+        "en": "Yes, let's go."
+      },
+      {
+        "who": "suni",
+        "ja": "お[風呂|ふろ]の[準備|じゅんび]ができました。お[湯|ゆ]の[温度|おんど]はいかがですか。",
+        "ne": "नुहाउने तयारी भयो। पानीको तापक्रम कस्तो छ?",
+        "en": "The bath is ready. How is the water temperature?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "ちょうどいいよ。",
+        "ne": "ठिक्क छ।",
+        "en": "Just right."
+      }
+    ]
+  },
+  "keyPhrases": [
+    {
+      "ja": "〜ましょうか。",
+      "ne": "…गरौँ कि? (सोधेर)",
+      "en": "Shall we…? (asking, not ordering)"
+    },
+    {
+      "ja": "〜ますね。",
+      "ne": "…गर्दैछु है (छुनुअघि भन्ने)",
+      "en": "I'm going to… (say before you touch)"
+    },
+    {
+      "ja": "いち、にの、さんで[立|た]ちましょう。",
+      "ne": "एक, दुई, तीनमा उठौँ।",
+      "en": "Let's stand on one, two, three."
+    },
+    {
+      "ja": "お[手洗|てあら]いに[行|い]きませんか。",
+      "ne": "शौचालय जाने हो कि? (विनम्र, सानो स्वरमा)",
+      "en": "Would you like to go to the restroom? (polite, quietly)"
+    },
+    {
+      "ja": "〜はいかがですか。",
+      "ne": "…कस्तो छ? (विनम्र)",
+      "en": "How is…? (polite)"
+    }
+  ],
+  "roleplay": [
+    {
+      "prompt": {
+        "ne": "ओछ्यानमा सुत्नुभएको बासिन्दालाई उठाउनुअघि के भन्ने?",
+        "en": "Before you help a resident sit up in bed, what do you say?"
+      },
+      "options": [
+        {
+          "ja": "[今|いま]から[体|からだ]を[起|お]こしますね。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। पहिले भनेपछि उहाँ तयार हुनुहुन्छ र डराउनुहुन्न।",
+            "en": "Right. Saying it first lets them get ready and not be startled."
+          }
+        },
+        {
+          "ja": "…([何|なに]も[言|い]わずに[起|お]こす)",
+          "ok": false,
+          "why": {
+            "ne": "नभनी छुँदा डर लाग्छ, खतरा पनि हुन्छ।",
+            "en": "Touching without words frightens people and can be unsafe."
+          }
+        },
+        {
+          "ja": "[早|はや]く[起|お]きて。",
+          "ok": false,
+          "why": {
+            "ne": "आदेश र हतार। सम्मानजनक छैन।",
+            "en": "An order, and rushed. Not respectful."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "भोजन कक्षमा अरू पनि हुनुहुन्छ। शौचालयको कुरा कसरी सोध्ने?",
+        "en": "Other residents are in the dining room. How do you ask about the toilet?"
+      },
+      "options": [
+        {
+          "ja": "(小さい声で)お[手洗|てあら]いに[行|い]きませんか。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। सानो स्वरमा, विनम्र शब्दले। मर्यादा जोगिन्छ।",
+            "en": "Right. Quiet and polite. It protects their dignity."
+          }
+        },
+        {
+          "ja": "[田中|たなか]さん、おしっこ[大丈夫|だいじょうぶ]？!",
+          "ok": false,
+          "why": {
+            "ne": "ठूलो स्वरमा सबैले सुन्छन्। लाज लाग्छ।",
+            "en": "Loud, and everyone hears. Embarrassing."
+          }
+        },
+        {
+          "ja": "おむつを[替|か]えましょう!",
+          "ok": false,
+          "why": {
+            "ne": "अरूको अगाडि भन्नु मर्यादाविरुद्ध।",
+            "en": "Saying this in front of others hurts their dignity."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "बासिन्दाले 'आज नुहाउँदिनँ' भन्नुभयो। के भन्ने?",
+        "en": "The resident says, 'I don't want a bath today.' What do you say?"
+      },
+      "options": [
+        {
+          "ja": "では、[少|すこ]し[後|あと]でまた[声|こえ]をかけますね。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। उहाँको इच्छा सम्मान, पछि फेरि सोध्ने।",
+            "en": "Right. Respect their wish and ask again later."
+          }
+        },
+        {
+          "ja": "だめです。[入|はい]ってください。",
+          "ok": false,
+          "why": {
+            "ne": "जबरजस्ती। आफ्नो निर्णयको अधिकार ([自己決定|じこけってい|h]) सम्मान गर्नुहोस्।",
+            "en": "Forcing. Respect their right to decide ([自己決定|じこけってい|h])."
+          }
+        },
+        {
+          "ja": "みんな[入|はい]っていますよ。",
+          "ok": false,
+          "why": {
+            "ne": "अरूसँग तुलना गरेर दबाब दिनु राम्रो होइन।",
+            "en": "Pressure by comparing with others is not good."
+          }
+        }
+      ]
+    }
+  ],
+  "produce": {
+    "prompt": {
+      "ne": "यामामोतो-सान बाहिर जानुहुँदैछ। ज्याकेट लगाउन मद्दत गर्दा के भन्ने? लेख्नुहोस् वा भन्नुहोस्।",
+      "en": "Mrs Yamamoto is going outside. What do you say as you help her put on a jacket? Write or say it."
+    },
+    "model": "[山本|やまもと]さん、[外|そと]は[寒|さむ]いので、[上着|うわぎ]を[着|き]ましょうか。[右|みぎ]の[腕|うで]から[通|とお]しますね。",
+    "checklist": [
+      {
+        "ne": "नाम लिएर बोलाउनुभयो",
+        "en": "Called her by name"
+      },
+      {
+        "ne": "किन भन्नुभयो (बाहिर जाडो)",
+        "en": "Said why (cold outside)"
+      },
+      {
+        "ne": "सोध्नुभयो (〜ましょうか)",
+        "en": "Asked (〜ましょうか)"
+      },
+      {
+        "ne": "छुनुअघि के गर्ने भन्नुभयो (〜ますね)",
+        "en": "Said what you will do before touching (〜ますね)"
+      },
+      {
+        "ne": "विनम्र भाषा, आदेश होइन",
+        "en": "Polite, not an order"
+      }
+    ]
+  }
+}

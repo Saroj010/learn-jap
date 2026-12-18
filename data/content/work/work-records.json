@@ -1,0 +1,249 @@
+{
+  "id": "work-records",
+  "type": "situation",
+  "track": "work",
+  "topic": "records",
+  "order": 2,
+  "subject": "commu",
+  "level": "N3",
+  "minutes": 8,
+  "source": "Our own situation and explanation (not from the exam centre). All names and the facility are fictional.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Record style (半量摂取, 〜との訴えあり) differs by facility: follow your facility's rules"
+  ],
+  "title": {
+    "ne": "[介護|かいご][記録|きろく] — हेरचाह रेकर्ड लेख्ने",
+    "en": "[介護|かいご][記録|きろく] — writing care records"
+  },
+  "intro": {
+    "ne": "रेकर्डमा तथ्य लेखिन्छ: समय, के भयो, कति (अङ्कमा), र बासिन्दाले भनेका शब्द।",
+    "en": "Records hold facts: when, what, how much (in numbers), and the resident's own words."
+  },
+  "cast": {
+    "suni": {
+      "ja": "スニタ",
+      "ne": "सुनिता (तपाईं, केयरवर्कर)",
+      "en": "Sunita (you, care worker)"
+    },
+    "sato": {
+      "ja": "[佐藤|さとう]リーダー",
+      "ne": "सातो (टोली नेता)",
+      "en": "Sato (team leader)"
+    }
+  },
+  "listen": {
+    "lines": [
+      {
+        "who": "sato",
+        "ja": "スニタさん、[昼食|ちゅうしょく]の[記録|きろく]を[見|み]せてください。",
+        "ne": "सुनिता-सान, दिउँसोको खानाको रेकर्ड देखाउनुहोस्।",
+        "en": "Sunita, please show me your lunch record."
+      },
+      {
+        "who": "suni",
+        "ja": "「[昼食|ちゅうしょく]をあまり[食|た]べなかった。[元気|げんき]がないと[思|おも]う。」と[書|か]きました。",
+        "ne": "'खाना धेरै खानुभएन। थकित देखिनुहुन्छ जस्तो लाग्छ।' लेखेँ।",
+        "en": "I wrote: 'Didn't eat much lunch. I think she has no energy.'"
+      },
+      {
+        "who": "sato",
+        "ja": "「あまり」ではなく、[量|りょう]を[書|か]きましょう。どのぐらいですか。",
+        "ne": "'धेरै होइन' नभनी मात्रा लेखौँ। कति जति?",
+        "en": "Instead of 'not much', write the amount. How much?"
+      },
+      {
+        "who": "suni",
+        "ja": "[半分|はんぶん]ぐらいです。",
+        "ne": "आधा जति।",
+        "en": "About half."
+      },
+      {
+        "who": "sato",
+        "ja": "[本人|ほんにん]は[何|なに]か[言|い]っていましたか。",
+        "ne": "उहाँले केही भन्नुभयो?",
+        "en": "Did she say anything?"
+      },
+      {
+        "who": "suni",
+        "ja": "「おなかが[重|おも]い」と[言|い]っていました。",
+        "ne": "'पेट भारी छ' भन्नुभयो।",
+        "en": "She said, 'My stomach feels heavy.'"
+      },
+      {
+        "who": "sato",
+        "ja": "[本人|ほんにん]の[言葉|ことば]は「 」で[書|か]きます。「[元気|げんき]がないと[思|おも]う」は[事実|じじつ]ではなく、[感想|かんそう]ですね。",
+        "ne": "उहाँका शब्द 「 」 मा लेख्ने। 'थकित जस्तो लाग्छ' तथ्य होइन, आफ्नो विचार हो।",
+        "en": "Write her words in 「 」. 'I think she has no energy' is your opinion, not a fact."
+      },
+      {
+        "who": "suni",
+        "ja": "わかりました。お[茶|ちゃ]は200ml[飲|の]みました。",
+        "ne": "बुझेँ। चिया २०० मिलि पिउनुभयो।",
+        "en": "I see. She drank 200 ml of tea."
+      },
+      {
+        "who": "sato",
+        "ja": "いいですね。それも[書|か]きましょう。",
+        "ne": "राम्रो। त्यो पनि लेखौँ।",
+        "en": "Good. Write that too."
+      }
+    ],
+    "modelRecord": "12:30　[昼食|ちゅうしょく][半量|はんりょう][摂取|せっしゅ|h]。「おなかが[重|おも]い」との[訴|うった]えあり。お[茶|ちゃ]200ml[摂取|せっしゅ|h]。"
+  },
+  "keyPhrases": [
+    {
+      "ja": "[全量|ぜんりょう][摂取|せっしゅ|h]／[半量|はんりょう][摂取|せっしゅ|h]",
+      "ne": "सबै खानुभयो / आधा खानुभयो (रेकर्डको भाषा)",
+      "en": "Ate all / ate half (record style)"
+    },
+    {
+      "ja": "お[茶|ちゃ]200ml[摂取|せっしゅ|h]",
+      "ne": "चिया २०० मिलि पिउनुभयो",
+      "en": "Drank 200 ml of tea"
+    },
+    {
+      "ja": "「〜」との[訴|うった]えあり",
+      "ne": "'…' भनेर गुनासो/भन्नुभयो",
+      "en": "Said '…' (complaint noted)"
+    },
+    {
+      "ja": "〜の[様子|ようす]が[見|み]られた",
+      "ne": "…जस्तो अवस्था देखियो",
+      "en": "…was observed"
+    },
+    {
+      "ja": "[事実|じじつ]を[書|か]く。[感想|かんそう]は[書|か]かない。",
+      "ne": "तथ्य लेख्ने। आफ्नो विचार नलेख्ने।",
+      "en": "Write facts, not your opinion."
+    }
+  ],
+  "roleplay": [
+    {
+      "prompt": {
+        "ne": "खाना आधा खानुभयो। राम्रो रेकर्ड कुन?",
+        "en": "She ate half her lunch. Which is the better record?"
+      },
+      "options": [
+        {
+          "ja": "[昼食|ちゅうしょく][半量|はんりょう][摂取|せっしゅ|h]。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। मात्रा स्पष्ट।",
+            "en": "Right. The amount is clear."
+          }
+        },
+        {
+          "ja": "ご[飯|はん]をあまり[食|た]べなかった。",
+          "ok": false,
+          "why": {
+            "ne": "'धेरै होइन' भनेको कति? अङ्क चाहिन्छ।",
+            "en": "How much is 'not much'? Use an amount."
+          }
+        },
+        {
+          "ja": "わがままで[食|た]べない。",
+          "ok": false,
+          "why": {
+            "ne": "बासिन्दालाई दोष दिने शब्द कहिल्यै नलेख्ने।",
+            "en": "Never write words that blame the resident."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "उहाँले 'टाउको दुख्यो' भन्नुभयो। कसरी लेख्ने?",
+        "en": "He said his head hurts. How do you write it?"
+      },
+      "options": [
+        {
+          "ja": "「[頭|あたま]が[痛|いた]い」との[訴|うった]えあり。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। उहाँकै शब्द 「 」 मा।",
+            "en": "Right. His own words in 「 」."
+          }
+        },
+        {
+          "ja": "[頭|あたま]が[痛|いた]いふりをしていた。",
+          "ok": false,
+          "why": {
+            "ne": "'नाटक गरे' भन्नु आफ्नो अनुमान र अपमान हो।",
+            "en": "'Pretending' is a guess and disrespectful."
+          }
+        },
+        {
+          "ja": "[頭|あたま]が[痛|いた]そう。",
+          "ok": false,
+          "why": {
+            "ne": "'जस्तो देखियो' मात्र। उहाँले के भन्नुभयो लेख्नुहोस्।",
+            "en": "Only how it looked. Write what he said."
+          }
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "ne": "पानी १५० मिलि पिउनुभयो। कुन ठीक?",
+        "en": "She drank 150 ml of water. Which is right?"
+      },
+      "options": [
+        {
+          "ja": "[水分|すいぶん]150ml[摂取|せっしゅ|h]。",
+          "ok": true,
+          "why": {
+            "ne": "ठीक। अङ्कमा।",
+            "en": "Right. In numbers."
+          }
+        },
+        {
+          "ja": "[水|みず]をたくさん[飲|の]んだ。",
+          "ok": false,
+          "why": {
+            "ne": "'धेरै' कति? अङ्क लेख्नुहोस्।",
+            "en": "How much is 'a lot'? Write the number."
+          }
+        },
+        {
+          "ja": "[水|みず]を[飲|の]んだと[思|おも]う。",
+          "ok": false,
+          "why": {
+            "ne": "'जस्तो लाग्छ' होइन, निश्चित कुरा लेख्ने।",
+            "en": "Not 'I think'. Write what you know."
+          }
+        }
+      ]
+    }
+  ],
+  "produce": {
+    "prompt": {
+      "ne": "रेकर्ड लेख्नुहोस्: ३ बजे जुस १५० मिलि पिउनुभयो, 「[眠|ねむ]い」 भन्नुभयो, ३:३० बजे कोठामा सुत्नुभयो।",
+      "en": "Write the record: at 15:00 she drank 150 ml of juice and said 「[眠|ねむ]い」. At 15:30 she fell asleep in her room."
+    },
+    "model": "15:00　ジュース150ml[摂取|せっしゅ|h]。「[眠|ねむ]い」との[訴|うった]えあり。15:30より[居室|きょしつ]にて[入眠|にゅうみん|h]。",
+    "checklist": [
+      {
+        "ne": "समय लेख्नुभयो",
+        "en": "Wrote the time"
+      },
+      {
+        "ne": "मात्रा अङ्कमा (ml)",
+        "en": "Amount in numbers (ml)"
+      },
+      {
+        "ne": "बासिन्दाका शब्द 「 」 मा",
+        "en": "Resident's words in 「 」"
+      },
+      {
+        "ne": "तथ्य मात्र, आफ्नो विचार होइन",
+        "en": "Facts only, not your opinion"
+      },
+      {
+        "ne": "दोष दिने शब्द छैन",
+        "en": "No blaming words"
+      }
+    ]
+  }
+}

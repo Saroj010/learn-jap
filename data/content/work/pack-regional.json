@@ -1,0 +1,195 @@
+{
+  "id": "pack-regional",
+  "type": "pack",
+  "track": "work",
+  "packKind": "regional",
+  "order": 2,
+  "subject": "ningenkankei",
+  "level": "N3",
+  "source": "Our own list from general knowledge of Japanese (not from the exam centre). Check with people from each region.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Regions are approximate: meanings can differ by town and generation"
+  ],
+  "title": {
+    "ne": "ठाउँअनुसार अर्थ फेरिने शब्द",
+    "en": "Words that change meaning by region"
+  },
+  "intro": {
+    "ne": "जापानभरि काम गर्दा यी शब्दले अलमल पार्न सक्छन्: एउटै शब्द, फरक अर्थ। नबुझे सोध्नुहोस्: 「すみません、〇〇はどういう[意味|いみ]ですか。」",
+    "en": "Wherever you work in Japan, these can confuse you: the same word, a different meaning. If unsure, ask: 「すみません、〇〇はどういう[意味|いみ]ですか。」"
+  },
+  "groups": [
+    {
+      "title": {
+        "ne": "एउटै शब्द, फरक अर्थ",
+        "en": "Same word, different meaning"
+      },
+      "items": [
+        {
+          "ja": "なおす",
+          "std": "[片付|かたづ]ける",
+          "ne": "ठाउँमा राख्नु (मानक जापानीमा 'बनाउनु/मर्मत')",
+          "en": "put away (in standard Japanese: fix)",
+          "region": {
+            "ne": "पश्चिम जापान (कान्साई, चुगोकु, शिकोकु, क्युशु)",
+            "en": "West Japan (Kansai, Chugoku, Shikoku, Kyushu)"
+          },
+          "ex": {
+            "ja": "これ、なおしといて。",
+            "ne": "यो ठाउँमा राखिदेऊ।",
+            "en": "Put this away for me."
+          }
+        },
+        {
+          "ja": "えらい",
+          "std": "[疲|つか]れた・つらい",
+          "ne": "थकित, गाह्रो (मानकमा 'महान्')",
+          "en": "tired, hard (standard: great)",
+          "region": {
+            "ne": "चुबु (आइची, गिफु आदि), कान्साईका केही भाग",
+            "en": "Chubu (Aichi, Gifu etc.), parts of Kansai"
+          },
+          "ex": {
+            "ja": "[今日|きょう]はえらいわ。",
+            "ne": "आज थाकेँ।",
+            "en": "I'm worn out today."
+          }
+        },
+        {
+          "ja": "こわい",
+          "std": "[疲|つか]れた",
+          "ne": "थकित (मानकमा 'डरलाग्दो')",
+          "en": "tired (standard: scary)",
+          "region": {
+            "ne": "होक्काइदो, तोहोकु",
+            "en": "Hokkaido, Tohoku"
+          },
+          "ex": {
+            "ja": "[歩|ある]いたらこわくなった。",
+            "ne": "हिँडेपछि थाकेँ।",
+            "en": "I got tired from walking."
+          }
+        },
+        {
+          "ja": "なげる",
+          "std": "[捨|す]てる",
+          "ne": "फाल्नु (फोहोर) (मानकमा 'हुत्याउनु')",
+          "en": "throw away (standard: throw)",
+          "region": {
+            "ne": "होक्काइदो, तोहोकु",
+            "en": "Hokkaido, Tohoku"
+          },
+          "ex": {
+            "ja": "このゴミ、なげといて。",
+            "ne": "यो फोहोर फालिदेऊ।",
+            "en": "Throw this rubbish away for me."
+          }
+        },
+        {
+          "ja": "つる",
+          "std": "([机|つくえ]などを)[運|はこ]ぶ",
+          "ne": "(टेबुल आदि) बोकेर सार्नु",
+          "en": "carry (a desk, etc.)",
+          "region": {
+            "ne": "चुबु, कान्साई, शिकोकु आदि",
+            "en": "Chubu, Kansai, Shikoku etc."
+          },
+          "ex": {
+            "ja": "[机|つくえ]をつって。",
+            "ne": "टेबुल सारौँ।",
+            "en": "Carry the desk."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ne": "अरू क्षेत्रका सामान्य शब्द",
+        "en": "Common words from other regions"
+      },
+      "items": [
+        {
+          "ja": "ほかす",
+          "std": "[捨|す]てる",
+          "ne": "फाल्नु",
+          "en": "throw away",
+          "region": {
+            "ne": "कान्साई",
+            "en": "Kansai"
+          }
+        },
+        {
+          "ja": "いずい",
+          "std": "[違和感|いわかん]がある・しっくりこない",
+          "ne": "असहज, केही मिलेन जस्तो (आँखा, लुगा)",
+          "en": "uncomfortable, something feels off",
+          "region": {
+            "ne": "तोहोकु, होक्काइदो",
+            "en": "Tohoku, Hokkaido"
+          }
+        },
+        {
+          "ja": "しばれる",
+          "std": "とても[寒|さむ]い",
+          "ne": "धेरै जाडो",
+          "en": "freezing cold",
+          "region": {
+            "ne": "होक्काइदो, तोहोकु",
+            "en": "Hokkaido, Tohoku"
+          }
+        },
+        {
+          "ja": "めんこい",
+          "std": "かわいい",
+          "ne": "राम्री/प्यारो",
+          "en": "cute, sweet",
+          "region": {
+            "ne": "होक्काइदो, तोहोकु",
+            "en": "Hokkaido, Tohoku"
+          }
+        },
+        {
+          "ja": "〜けん",
+          "std": "〜から",
+          "ne": "…किनभने",
+          "en": "because",
+          "region": {
+            "ne": "चुगोकु, शिकोकु, क्युशु",
+            "en": "Chugoku, Shikoku, Kyushu"
+          },
+          "ex": {
+            "ja": "[寒|さむ]いけん、[上着|うわぎ][着|き]て。",
+            "ne": "जाडो छ, ज्याकेट लगाऊ।",
+            "en": "It's cold, so put a jacket on."
+          }
+        },
+        {
+          "ja": "よか",
+          "std": "いい",
+          "ne": "ठीक, राम्रो",
+          "en": "good, fine",
+          "region": {
+            "ne": "क्युशु",
+            "en": "Kyushu"
+          }
+        },
+        {
+          "ja": "ばってん",
+          "std": "けれども",
+          "ne": "तर",
+          "en": "but",
+          "region": {
+            "ne": "क्युशु",
+            "en": "Kyushu"
+          }
+        }
+      ]
+    }
+  ],
+  "tip": {
+    "ne": "थप क्षेत्रहरू (तोहोकु, क्युशु आदि) को प्याक पछि थपिनेछ।",
+    "en": "Packs for more regions (Tohoku, Kyushu and others) can be added later."
+  }
+}

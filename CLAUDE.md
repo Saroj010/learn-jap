@@ -134,6 +134,7 @@ planner for this project.
 - `data/exam-settings.json` — exam settings file (the only place for exam rules).
 - `data/glossary.json` — glossary (Japanese → Nepali → English). Check before translating.
 - `data/content/` — lessons and questions; schema in `docs/content-schema.md`.
+- `data/content/work/` + `js/work.js` — Japanese for work (situations and dialect/word packs).
 - `i18n/ne.json`, `i18n/en.json` — menu text.
 - `js/storage.js` — saved progress (on the phone); sync adapter hook for Firebase.
 - `sw.js` — offline cache. Bump `VERSION` (and `APP_VERSION` in `index.html`) on every release.

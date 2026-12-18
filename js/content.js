@@ -25,10 +25,10 @@ export async function loadContent() {
   const index = await fetch('data/content/index.json').then((r) => r.json());
   const load = (paths) => Promise.all((paths || []).map((p) =>
     fetch(`data/content/${p}`).then((r) => r.json()).catch(() => null)));
-  const [words, lessons, questions, scenes] = await Promise.all([load(index.words), load(index.lessons), load(index.questions), load(index.scenes)]);
+  const [words, lessons, questions, scenes, work] = await Promise.all([load(index.words), load(index.lessons), load(index.questions), load(index.scenes), load(index.work)]);
   // A file may hold one item or a list of items (spreadsheet imports make lists).
   const keep = (arr) => arr.flat().filter(Boolean).filter(isVisible);
-  cache = { wordsets: keep(words), lessons: keep(lessons), questions: keep(questions), scenes: keep(scenes) };
+  cache = { wordsets: keep(words), lessons: keep(lessons), questions: keep(questions), scenes: keep(scenes), work: keep(work) };
   return cache;
 }
 

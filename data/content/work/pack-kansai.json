@@ -1,0 +1,165 @@
+{
+  "id": "pack-kansai",
+  "type": "pack",
+  "track": "work",
+  "packKind": "dialect",
+  "order": 3,
+  "subject": "ningenkankei",
+  "level": "N3",
+  "source": "Our own list from general knowledge of Japanese (not from the exam centre). Check with people from each region.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Check with a native Kansai speaker"
+  ],
+  "title": {
+    "ne": "[関西弁|かんさいべん] — ओसाका, क्योतो, कोबे",
+    "en": "[関西弁|かんさいべん] — Osaka, Kyoto, Kobe"
+  },
+  "intro": {
+    "ne": "कान्साईका बासिन्दा र सहकर्मीले प्रायः यी शब्द प्रयोग गर्छन्। बुझ्न सिक्नुहोस्; तपाईं मानक विनम्र जापानीमै जवाफ दिनुहोस्।",
+    "en": "Residents and coworkers in Kansai often use these. Learn to understand them; reply in standard polite Japanese."
+  },
+  "groups": [
+    {
+      "title": {
+        "ne": "धेरै सुनिने शब्द",
+        "en": "Words you'll hear a lot"
+      },
+      "items": [
+        {
+          "ja": "おおきに",
+          "std": "ありがとう",
+          "ne": "धन्यवाद",
+          "en": "thank you",
+          "ex": {
+            "ja": "おおきに、[助|たす]かったわ。",
+            "ne": "धन्यवाद, धेरै सहयोग भयो।",
+            "en": "Thanks, that really helped."
+          }
+        },
+        {
+          "ja": "あかん",
+          "std": "だめ",
+          "ne": "हुँदैन, भएन",
+          "en": "no good, don't",
+          "ex": {
+            "ja": "そっち[行|い]ったらあかん。",
+            "ne": "त्यता नजानू।",
+            "en": "Don't go over there."
+          }
+        },
+        {
+          "ja": "ほんま",
+          "std": "[本当|ほんとう]",
+          "ne": "साँच्चै",
+          "en": "really"
+        },
+        {
+          "ja": "なんぼ",
+          "std": "いくら・いくつ",
+          "ne": "कति (पैसा/सङ्ख्या)",
+          "en": "how much, how many"
+        },
+        {
+          "ja": "かまへん",
+          "std": "かまわない・いい",
+          "ne": "ठीक छ, फरक पर्दैन",
+          "en": "it's fine, no problem"
+        },
+        {
+          "ja": "はよ",
+          "std": "[早|はや]く",
+          "ne": "छिटो",
+          "en": "quickly, hurry"
+        },
+        {
+          "ja": "ちゃう",
+          "std": "[違|ちが]う",
+          "ne": "होइन, फरक",
+          "en": "no, that's wrong"
+        },
+        {
+          "ja": "ええ",
+          "std": "いい",
+          "ne": "राम्रो, ठीक",
+          "en": "good, OK"
+        },
+        {
+          "ja": "せや・そや",
+          "std": "そうだ",
+          "ne": "हो",
+          "en": "that's right"
+        },
+        {
+          "ja": "しんどい",
+          "std": "つらい・[疲|つか]れた",
+          "ne": "गाह्रो, थकित",
+          "en": "tiring, hard"
+        },
+        {
+          "ja": "[堪忍|かんにん]して",
+          "std": "[許|ゆる]して・ごめん",
+          "ne": "माफ गर",
+          "en": "forgive me, sorry"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ne": "व्याकरण",
+        "en": "Grammar"
+      },
+      "items": [
+        {
+          "ja": "〜へん",
+          "std": "〜ない",
+          "ne": "नकारात्मक (…दैन)",
+          "en": "negative ending",
+          "ex": {
+            "ja": "わからへん。",
+            "ne": "बुझिनँ।",
+            "en": "I don't understand."
+          }
+        },
+        {
+          "ja": "おる",
+          "std": "いる",
+          "ne": "हुनु, बस्नु",
+          "en": "to be (people)",
+          "ex": {
+            "ja": "[息子|むすこ]はどこにおるん？",
+            "ne": "छोरा कहाँ छ?",
+            "en": "Where is my son?"
+          }
+        },
+        {
+          "ja": "〜はる",
+          "std": "〜ていらっしゃる・〜なさる",
+          "ne": "आदरार्थी (हुनुहुन्छ)",
+          "en": "respectful ending",
+          "ex": {
+            "ja": "[先生|せんせい]が[来|き]はった。",
+            "ne": "डाक्टर आउनुभयो।",
+            "en": "The doctor has come."
+          }
+        },
+        {
+          "ja": "〜や",
+          "std": "〜だ",
+          "ne": "हो (वाक्यको अन्त्य)",
+          "en": "is (sentence ending)",
+          "ex": {
+            "ja": "[雨|あめ]や。",
+            "ne": "पानी पर्‍यो।",
+            "en": "It's raining."
+          }
+        }
+      ]
+    }
+  ],
+  "tip": {
+    "ne": "「あかん」 भन्नु रिस होइन, कान्साईमा सामान्य हो। तर बासिन्दाले 「しんどい」 भन्नुभयो भने अवस्था हेर्नुहोस् र आवश्यक भए रिपोर्ट गर्नुहोस्।",
+    "en": "「あかん」 is normal in Kansai, not anger. But if a resident says 「しんどい」, check how they are and report it if needed."
+  }
+}

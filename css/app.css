@@ -303,3 +303,20 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .group.okg { border-left-color: var(--accent); }
 .warn { color: var(--bad-ink); font-size: .85rem; }
 .warn2 { color: var(--warn-ink); font-size: .8rem; }
+
+/* Japanese for work */
+.opt-body { display: block; flex: 1; }
+.option.fact.ok { border-color: var(--ok); background: var(--soft); }
+.option.fact.miss { border-color: #e0a34a; border-style: dashed; }
+.option.fact.bad { border-color: var(--bad-ink); background: var(--bad-bg); }
+.option.fact:disabled { opacity: 1; }
+.stepbtn { font: inherit; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.big-ja { font-size: 1.2rem; margin: .2rem 0; }
+.speak-sm { width: auto; min-width: 56px; padding: 0 .8rem; }
+.worktext { width: 100%; font: inherit; font-size: 1.1rem; border-radius: 12px; border: 2px solid var(--line); padding: .6rem; background: var(--bg); color: var(--ink); }
+.model summary { font-weight: 700; color: var(--accent); min-height: 48px; display: flex; align-items: center; cursor: pointer; }
+.checks { list-style: none; padding: 0; margin: .3rem 0; }
+.packword .word-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.packword p { margin: .25rem 0; }
+.packword .ex { background: var(--soft); border-radius: 10px; padding: .4rem .7rem; }
+.intro { background: var(--soft); }

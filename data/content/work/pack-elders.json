@@ -1,0 +1,175 @@
+{
+  "id": "pack-elders",
+  "type": "pack",
+  "track": "work",
+  "packKind": "elders",
+  "order": 1,
+  "subject": "ningenkankei",
+  "level": "N3",
+  "source": "Our own list from general knowledge of Japanese (not from the exam centre). Check with people from each region.",
+  "status": "draft",
+  "needsCheck": [
+    "Nepali wording",
+    "Some words are less common now: check which ones residents at your facility use"
+  ],
+  "title": {
+    "ne": "बुढापाकाले प्रयोग गर्ने शब्द",
+    "en": "Words older residents use"
+  },
+  "intro": {
+    "ne": "धेरै बासिन्दा पुरानो वा नरम शब्द प्रयोग गर्नुहुन्छ। जापानभरि सुनिन्छ। अर्थ बुझ्नुहोस्; तपाईं आफैँ सामान्य शब्द प्रयोग गर्न सक्नुहुन्छ।",
+    "en": "Many residents use older or softer words. You'll hear them all over Japan. Learn what they mean; you can keep using the standard word yourself."
+  },
+  "groups": [
+    {
+      "title": {
+        "ne": "शौचालय र शरीर",
+        "en": "Toilet and body"
+      },
+      "items": [
+        {
+          "ja": "はばかり",
+          "std": "トイレ",
+          "ne": "शौचालय (पुरानो शब्द)",
+          "en": "toilet (old word)",
+          "ex": {
+            "ja": "はばかりに[行|い]きたい。",
+            "ne": "शौचालय जान मन लाग्यो।",
+            "en": "I want to go to the toilet."
+          }
+        },
+        {
+          "ja": "[厠|かわや]",
+          "std": "トイレ",
+          "ne": "शौचालय (धेरै पुरानो)",
+          "en": "toilet (very old)"
+        },
+        {
+          "ja": "お[通|つう]じ",
+          "std": "[便|べん]・[排便|はいべん|h]",
+          "ne": "दिसा (नरम शब्द)",
+          "en": "bowel movement (soft word)",
+          "ex": {
+            "ja": "お[通|つう]じが3[日|か]ないんです。",
+            "ne": "३ दिनदेखि दिसा भएको छैन।",
+            "en": "I haven't had a bowel movement for 3 days."
+          }
+        },
+        {
+          "ja": "お[小水|しょうすい]",
+          "std": "[尿|にょう]・おしっこ",
+          "ne": "पिसाब (विनम्र शब्द)",
+          "en": "urine (polite word)"
+        },
+        {
+          "ja": "[入|い]れ[歯|ば]",
+          "std": "[義歯|ぎし|h]",
+          "ne": "नक्कली दाँत",
+          "en": "dentures"
+        },
+        {
+          "ja": "[寝間着|ねまき]",
+          "std": "パジャマ",
+          "ne": "सुत्ने लुगा",
+          "en": "nightclothes, pyjamas"
+        },
+        {
+          "ja": "[手拭|てぬぐ]い",
+          "std": "タオル",
+          "ne": "सानो कपडाको रुमाल/तौलिया",
+          "en": "thin cotton towel"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ne": "शरीरको अवस्था",
+        "en": "How they feel"
+      },
+      "items": [
+        {
+          "ja": "あんばいが[悪|わる]い",
+          "std": "[体調|たいちょう]が[悪|わる]い",
+          "ne": "सन्चो छैन",
+          "en": "not feeling well",
+          "ex": {
+            "ja": "[今日|きょう]はどうもあんばいが[悪|わる]い。",
+            "ne": "आज किन हो सन्चो छैन।",
+            "en": "I don't feel quite right today."
+          }
+        },
+        {
+          "ja": "だるい",
+          "std": "[体|からだ]が[重|おも]い・[疲|つか]れた",
+          "ne": "जिउ भारी, थकित",
+          "en": "heavy, sluggish, tired"
+        },
+        {
+          "ja": "しんどい",
+          "std": "つらい・[疲|つか]れた",
+          "ne": "गाह्रो, थकित",
+          "en": "worn out, hard (from Kansai, heard widely)"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ne": "दुखाइ बताउने शब्द",
+        "en": "Words for pain"
+      },
+      "items": [
+        {
+          "ja": "ずきずき",
+          "std": "[脈|みゃく]を[打|う]つように[痛|いた]い",
+          "ne": "धड्किने गरी दुख्ने",
+          "en": "throbbing pain",
+          "ex": {
+            "ja": "[頭|あたま]がずきずきする。",
+            "ne": "टाउको धड्किने गरी दुख्छ।",
+            "en": "My head is throbbing."
+          }
+        },
+        {
+          "ja": "がんがん",
+          "std": "[強|つよ]く[響|ひび]くように[痛|いた]い",
+          "ne": "हथौडाले हानेजस्तो कडा दुखाइ (टाउको)",
+          "en": "pounding (headache)"
+        },
+        {
+          "ja": "ちくちく",
+          "std": "[針|はり]で[刺|さ]すように[痛|いた]い",
+          "ne": "सियोले घोचेजस्तो",
+          "en": "prickling, like needles"
+        },
+        {
+          "ja": "ひりひり",
+          "std": "[皮膚|ひふ]が[焼|や]けるように[痛|いた]い",
+          "ne": "छाला पोलेजस्तो",
+          "en": "stinging, burning (skin)"
+        },
+        {
+          "ja": "しくしく",
+          "std": "[弱|よわ]い[痛|いた]みが[続|つづ]く",
+          "ne": "हल्का दुखाइ लगातार (पेट)",
+          "en": "dull, ongoing ache (stomach)"
+        },
+        {
+          "ja": "むかむか",
+          "std": "[吐|は]き[気|け]がする",
+          "ne": "वाकवाक लाग्ने",
+          "en": "nausea, feeling sick"
+        },
+        {
+          "ja": "ごろごろ",
+          "std": "[目|め]に[何|なに]か[入|はい]った[感|かん]じ",
+          "ne": "आँखामा केही परेजस्तो (पेट गुडगुड पनि)",
+          "en": "something in the eye (also a rumbling stomach)"
+        }
+      ]
+    }
+  ],
+  "tip": {
+    "ne": "दुखाइको शब्द सुन्नुभयो भने बासिन्दाकै शब्द 「 」 मा रेकर्ड र नर्सलाई भन्नुहोस्: 「[頭|あたま]がずきずきする」と[言|い]っています。",
+    "en": "When you hear a pain word, put the resident's own words in 「 」 in the record and tell the nurse: 「[頭|あたま]がずきずきする」と[言|い]っています。"
+  }
+}

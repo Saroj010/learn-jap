@@ -431,6 +431,96 @@
       "status": "draft",
       "needsCheck": true,
       "source": "Our draft translation"
+    },
+    {
+      "id": "moshiokuri",
+      "ja": "[申|もう]し[送|おく]り",
+      "ne": "सिफ्ट हस्तान्तरण",
+      "en": "Shift handover",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "kaigokiroku",
+      "ja": "[介護|かいご][記録|きろく]",
+      "ne": "हेरचाह रेकर्ड",
+      "en": "Care record",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "koekake",
+      "ja": "[声|こえ]かけ",
+      "ne": "बोलेर सूचना/सोधपुछ (छुनुअघि बोल्ने)",
+      "en": "Speaking to a resident before and during care",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "hokoku",
+      "ja": "[報告|ほうこく]",
+      "ne": "जानकारी दिनु (रिपोर्ट)",
+      "en": "Report (to a nurse or leader)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "tento",
+      "ja": "[転倒|てんとう|h]",
+      "ne": "लड्नु",
+      "en": "A fall",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "furatsuki",
+      "ja": "ふらつき",
+      "ne": "लरखराउनु",
+      "en": "Unsteadiness on the feet",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "sesshu",
+      "ja": "[摂取|せっしゅ|h]",
+      "ne": "खानु/पिउनु (रेकर्डको शब्द)",
+      "en": "Intake (eating or drinking, record word)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "oto",
+      "ja": "[嘔吐|おうと|h]",
+      "ne": "बान्ता",
+      "en": "Vomiting",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
+    },
+    {
+      "id": "hogen",
+      "ja": "[方言|ほうげん]",
+      "ne": "स्थानीय बोली",
+      "en": "Dialect",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft translation"
     }
   ]
 }

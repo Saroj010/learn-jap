@@ -8,6 +8,7 @@ import * as today from './today.js';
 import { initQuestion } from './question.js';
 import * as practice from './practice.js';
 import * as mock from './mock.js';
+import * as work from './work.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -166,20 +167,6 @@ function examInfo() {
     </section>`;
 }
 
-async function work() {
-  const { lessons } = await loadContent();
-  const scenes = lessons.filter((l) => l.track === 'work');
-  const topics = ['handover', 'records', 'koekake', 'report', 'family'];
-  return `
-    <h1>${t('work.title')}</h1>
-    <p class="muted">${t('work.sub')}</p>
-    ${scenes.length ? `<ul class="list">${scenes.map((l) => `<li><a class="row" href="#/lesson/${encodeURIComponent(l.id)}">
-      <span class="row-main">${esc(pick(l.title))}${draftTag(l)}</span>
-      <span class="row-side">${store.getItemProgress(l.id)?.status === 'done' ? '✓' : t('lesson.min', { n: toNe(l.minutes || 5) })}</span></a></li>`).join('')}</ul>` : ''}
-    <ul class="list">${topics.map((k) => `<li class="row disabled"><span class="row-main">${esc(t('work.' + k))}</span>
-      <span class="row-side small muted">${t('work.soon')}</span></li>`).join('')}</ul>`;
-}
-
 async function lesson(id) {
   const { lessons } = await loadContent();
   const l = lessons.find((x) => x.id === id);
@@ -314,7 +301,7 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work, progress, settings,
+  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work: (a, b) => work.route(a, b), progress, settings,
   lesson: (a) => lesson(a),
   mock: (a) => (a === 'run' ? mock.runScreen() : a === 'result' ? mock.resultScreen() : mock.mockHome())
 };
@@ -326,7 +313,7 @@ async function render() {
   if (screen === 'practice' && arg && arg !== 'run') { location.replace('#/practice/run/' + arg); return; }
   $app.innerHTML = screen === 'practice' && arg === 'run'
     ? await practice.runScreen(decodeURIComponent(arg2 || 'weak'))
-    : await ROUTES[screen](decodeURIComponent(arg || ''));
+    : await ROUTES[screen](decodeURIComponent(arg || ''), decodeURIComponent(arg2 || ''));
   $app.dataset.screen = screen;
   document.querySelectorAll('[data-tab]').forEach((a) => {
     const on = a.dataset.tab === TAB_OF[screen];
@@ -409,6 +396,9 @@ document.body.addEventListener('click', async (e) => {
     mock.onNextSession(); render(); window.scrollTo(0, 0);
   } else if (act === 'mockStopHere') {
     mock.onStopHere(); location.hash = '#/mock/result';
+  } else if (act?.startsWith('work')) {
+    const r = await work.onAct(b);
+    if (r !== 'none') { render(); if (r === 'top') window.scrollTo(0, 0); }
   } else if (act === 'reason') {
     await practice.onReason(b.dataset.qid, b.dataset.r); render();
   } else if (act === 'report') {
@@ -478,6 +468,7 @@ if (navigator.serviceWorker) {
   today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
   practice.initPractice({ exam, term, toNe });
   mock.initMock({ exam, term, toNe });
+  work.initWork({ term, toNe });
   const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
   const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
   initQuestion({ glossary, examWords, wordIdsByTerm, toNe });
