@@ -10,6 +10,8 @@ import * as practice from './practice.js';
 import * as mock from './mock.js';
 import * as work from './work.js';
 import * as prog from './progress.js';
+import * as account from './account.js';
+import * as cloud from './cloud.js';
 
 const $app = document.getElementById('app');
 let exam = null;
@@ -256,9 +258,11 @@ function settings() {
       }).join('')}</div>
     </section>
     ${prog.reminderCard()}
+    ${account.offlineCard()}
     <section class="card">
       <p>${t('settings.saved')}</p>
-      <p class="muted">${t('settings.account')}</p>
+      <a class="row" href="#/account"><span class="row-main">👤 ${t('acct.title')}<br><span class="small muted">${cloud.status().user ? esc(cloud.status().user.email || '') : t('acct.rowSub')}</span></span><span class="row-side">›</span></a>
+      <a class="row" href="#/privacy"><span class="row-main">🔒 ${t('priv.title')}</span><span class="row-side">›</span></a>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button>
       ${(store.getState().reports || []).length ? `<p class="muted small">${t('report.saved', { n: toNe(store.getState().reports.length) })}</p>
       <button class="btn ghost" data-act="reports">${t('report.download')}</button>` : ''}
@@ -269,11 +273,11 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work: (a, b) => work.route(a, b), progress: () => prog.progressScreen(), group: (a, b) => prog.groupScreen(a, b), settings,
+  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work: (a, b) => work.route(a, b), progress: () => prog.progressScreen(), group: (a, b) => prog.groupScreen(a, b), settings, account: () => account.accountScreen(), privacy: () => account.privacyScreen(), admin: () => account.adminScreen(),
   lesson: (a) => lesson(a),
   mock: (a) => (a === 'run' ? mock.runScreen() : a === 'result' ? mock.resultScreen() : mock.mockHome())
 };
-const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', group: 'progress', settings: 'settings' };
+const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', group: 'progress', settings: 'settings', account: 'settings', privacy: 'settings', admin: 'settings' };
 
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
@@ -365,6 +369,13 @@ document.body.addEventListener('click', async (e) => {
     mock.onNextSession(); render(); window.scrollTo(0, 0);
   } else if (act === 'mockStopHere') {
     mock.onStopHere(); location.hash = '#/mock/result';
+  } else if (act?.startsWith('acct') || act?.startsWith('priv') || act?.startsWith('admin') || act?.startsWith('off')) {
+    b.disabled = true;
+    if (act.startsWith('acct')) await account.onAccountAct(b);
+    else if (act.startsWith('priv')) await account.onPrivacyAct(b);
+    else if (act.startsWith('admin')) await account.onAdminAct(b);
+    else await account.onOfflineAct(b, render);
+    await render();
   } else if (act?.startsWith('group') || act?.startsWith('rem')) {
     const r = act.startsWith('group') ? await prog.onGroupAct(b) : prog.onReminderAct(b);
     if (r !== 'none') render();
@@ -442,6 +453,9 @@ if (navigator.serviceWorker) {
   mock.initMock({ exam, term, toNe });
   work.initWork({ term, toNe });
   prog.initProgress({ exam, term, toNe, formatDate, weekCard });
+  account.initAccount({ toNe });
+  cloud.onChange(() => { if (['account', 'admin'].includes($app.dataset.screen)) render(); });
+  if (cloud.available() && cloud.wasSignedIn()) cloud.init();
   const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
   const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
   initQuestion({ glossary, examWords, wordIdsByTerm, toNe });

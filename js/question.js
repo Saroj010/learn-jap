@@ -141,4 +141,6 @@ export function recordTap(q, base) {
 export function saveReport(qid, kind, text) {
   const reports = [...(store.getState().reports || []), { qid, kind, text: String(text || '').slice(0, 500), at: new Date().toISOString(), app: window.APP_VERSION }];
   store.setPart('reports', reports);
+  // Also send it to the owner when online (no account needed). It stays on the phone either way.
+  import('./cloud.js').then((c) => c.sendReport({ qid, kind, text, lang: store.getState().settings.lang })).catch(() => {});
 }

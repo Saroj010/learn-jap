@@ -1,0 +1,54 @@
+// Security rules test (Firestore emulator). Run: npm run test:rules (see tests/README-firebase.md)
+// Needs FIRESTORE_EMULATOR_HOST, started by `firebase emulators:exec`.
+import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { readFileSync } from 'fs';
+import { doc, getDoc, setDoc, deleteDoc, collection, getDocs, addDoc } from 'firebase/firestore';
+
+const env = await initializeTestEnvironment({ projectId: 'demo-learnjap', firestore: { rules: readFileSync('firestore.rules', 'utf8') } });
+let fails = 0;
+const ok = async (p, m) => { try { await p; console.log('PASS ' + m); } catch (e) { console.log('FAIL ' + m + ' ' + e.message); fails++; } };
+const state = (x) => ({ state: JSON.stringify({ progress: { items: x } }), updatedAt: Date.now(), schema: 1 });
+
+await env.withSecurityRulesDisabled(async (c) => {
+  await setDoc(doc(c.firestore(), 'admins/owner'), { role: 'owner' });
+  await setDoc(doc(c.firestore(), 'users/bob'), state({ q1: { correct: 1 } }));
+  await setDoc(doc(c.firestore(), 'stats/bob'), { q: { q1: { c: 1, w: 0 } }, updatedAt: 1 });
+  await setDoc(doc(c.firestore(), 'reports/r1'), { qid: 'q1', kind: 'fact', text: 'typo', lang: 'ne', createdAt: 1, appVersion: '0.9.0' });
+});
+const alice = env.authenticatedContext('alice').firestore();
+const bob = env.authenticatedContext('bob').firestore();
+const owner = env.authenticatedContext('owner').firestore();
+const anon = env.unauthenticatedContext().firestore();
+
+console.log('— One learner can never see another learner\'s data');
+await ok(assertSucceeds(setDoc(doc(alice, 'users/alice'), state({ q2: { correct: 2 } }))), 'Alice saves her own progress');
+await ok(assertSucceeds(getDoc(doc(alice, 'users/alice'))), 'Alice reads her own progress');
+await ok(assertFails(getDoc(doc(alice, 'users/bob'))), 'Alice cannot read Bob\'s progress');
+await ok(assertFails(setDoc(doc(alice, 'users/bob'), state({}))), 'Alice cannot overwrite Bob\'s progress');
+await ok(assertFails(deleteDoc(doc(alice, 'users/bob'))), 'Alice cannot delete Bob\'s progress');
+await ok(assertFails(getDocs(collection(alice, 'users'))), 'Alice cannot list all learners');
+await ok(assertFails(getDoc(doc(alice, 'stats/bob'))), 'Alice cannot read Bob\'s question stats');
+await ok(assertFails(getDocs(collection(alice, 'stats'))), 'Alice cannot list stats');
+await ok(assertFails(getDoc(doc(anon, 'users/bob'))), 'Someone not signed in cannot read any progress');
+await ok(assertFails(setDoc(doc(alice, 'users/alice'), { ...state({}), email: 'x@y.z', visa: 'x' })), 'Extra fields (e.g. visa) are refused');
+await ok(assertSucceeds(deleteDoc(doc(bob, 'users/bob'))), 'Bob can delete his own data');
+
+console.log('— Only the owner can open admin data');
+await ok(assertFails(getDocs(collection(alice, 'reports'))), 'A learner cannot read mistake reports');
+await ok(assertFails(getDoc(doc(anon, 'reports/r1'))), 'Someone not signed in cannot read reports');
+await ok(assertSucceeds(getDocs(collection(owner, 'reports'))), 'Owner reads mistake reports');
+await ok(assertSucceeds(getDocs(collection(owner, 'stats'))), 'Owner reads question stats (counts only)');
+await ok(assertFails(getDoc(doc(owner, 'users/alice'))), 'Even the owner cannot read a learner\'s full progress');
+await ok(assertFails(setDoc(doc(alice, 'public/content'), { status: { q1: 'reviewed' } })), 'A learner cannot mark content reviewed');
+await ok(assertSucceeds(setDoc(doc(owner, 'public/content'), { status: { q1: 'reviewed' }, items: [], updatedAt: 1 })), 'Owner marks content reviewed');
+await ok(assertSucceeds(getDoc(doc(anon, 'public/content'))), 'Everyone can read public content');
+await ok(assertFails(setDoc(doc(alice, 'admins/alice'), { role: 'owner' })), 'Nobody can make themselves admin');
+await ok(assertFails(getDoc(doc(alice, 'admins/owner'))), 'A learner cannot see who is admin');
+
+console.log('— Mistake reports');
+await ok(assertSucceeds(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'Wrong option', lang: 'ne', createdAt: 1, appVersion: '0.9.0' })), 'Anyone can send a report (no account needed)');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'x'.repeat(1001), lang: 'ne', createdAt: 1, appVersion: '0' })), 'Very long reports are refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'x', lang: 'ne', createdAt: 1, appVersion: '0', email: 'a@b.c' })), 'Reports cannot carry extra personal fields');
+
+await env.cleanup();
+console.log(fails ? `${fails} FAILED` : 'ALL PASSED'); process.exit(fails ? 1 : 0);

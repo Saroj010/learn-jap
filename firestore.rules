@@ -1,0 +1,48 @@
+rules_version = '2';
+// Learn Jap security rules. Paste into Firebase console → Firestore → Rules, or `firebase deploy --only firestore:rules`.
+// - A learner can read and write only their own documents.
+// - Only an admin (a document in /admins/{uid}, created by hand in the console) can read reports and statistics,
+//   or change public content. Nobody can make themselves admin from the website.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function isAdmin() { return signedIn() && exists(/databases/$(db)/documents/admins/$(request.auth.uid)); }
+    function only(keys) { return request.resource.data.keys().hasOnly(keys); }
+
+    // One saved copy of each learner's progress.
+    match /users/{uid} {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && only(['state', 'updatedAt', 'schema'])
+        && request.resource.data.state is string && request.resource.data.state.size() < 800000;
+    }
+
+    // Per-question right/wrong counts only (no names, no email): used for "questions most learners get wrong".
+    match /stats/{uid} {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && only(['q', 'updatedAt']) && request.resource.data.q is map;
+      allow read: if isAdmin();
+    }
+
+    // "Report a mistake" notes. Anyone can send one (no account needed); only the admin can read them.
+    match /reports/{id} {
+      allow create: if only(['qid', 'kind', 'text', 'lang', 'createdAt', 'appVersion'])
+        && request.resource.data.qid is string && request.resource.data.qid.size() <= 100
+        && request.resource.data.kind is string && request.resource.data.kind.size() <= 20
+        && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+      allow read, delete: if isAdmin();
+    }
+
+    // Public content changes made on the admin page (status changes, added items). Everyone can read.
+    match /public/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Admin list: a person can check only whether they themselves are admin. Created only in the console.
+    match /admins/{uid} {
+      allow get: if isOwner(uid);
+      allow write: if false;
+    }
+  }
+}

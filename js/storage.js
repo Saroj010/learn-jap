@@ -155,7 +155,14 @@ export function mergeStates(a, b) {
     log[d] = { sec: Math.max(x.sec || 0, r.sec || 0), c: Math.max(x.c || 0, r.c || 0), n: Math.max(x.n || 0, r.n || 0), words: Math.max(x.words || 0, r.words || 0) };
   }
   const milestones = { ...(b.milestones || {}), ...(a.milestones || {}) };
-  return { ...a, settings, milestones, progress: { items, studyDays, restDays, log }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
+  // Things set once (first-visit setup, plan, group): keep this phone's, else take the other's.
+  const pickOne = (k) => a[k] ?? b[k] ?? null;
+  // Mock history: keep every mock from both phones (same date + mode + score = same mock).
+  const mockKey = (m) => `${m.date}|${m.mode}|${m.right}|${m.total}`;
+  const mocks = [...new Map([...(b.mocks || []), ...(a.mocks || [])].map((m) => [mockKey(m), m])).values()]
+    .sort((x, y) => (x.date < y.date ? -1 : 1)).slice(-20);
+  return { ...a, settings, milestones, setup: pickOne('setup'), plan: pickOne('plan'), group: pickOne('group'), mocks,
+    progress: { items, studyDays, restDays, log }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
 }
 
 // adapter: { push(state) => Promise, pull() => Promise<state|null> }
@@ -164,6 +171,19 @@ export async function setSyncAdapter(adapter) {
   if (!adapter) return;
   const remote = await adapter.pull().catch(() => null);
   if (remote) { state = mergeStates(state, migrate(remote)); persist(); }
+}
+
+// Replace the saved state (after merging with the account copy).
+export function replaceState(next) {
+  state = migrate(next);
+  persist();
+}
+
+// Remove everything saved on this phone (privacy: delete my data).
+export function clearAll() {
+  localStorage.removeItem(KEY);
+  state = DEFAULT_STATE();
+  listeners.forEach((fn) => fn(state));
 }
 
 export function setPart(key, value) {

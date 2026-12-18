@@ -1,0 +1,271 @@
+// Screens for the optional account, privacy, offline download and the owner's admin page.
+import { escapeHtml as esc, renderJa } from './furigana.js';
+import { t, currentLang } from './i18n.js';
+import * as store from './storage.js';
+import * as cloud from './cloud.js';
+import { loadAllContent, resetContentCache } from './content.js';
+
+let X = null; // { toNe }
+export function initAccount(ctx) { X = ctx; }
+let ui = { mode: 'signup', msg: null, err: null, confirm: null, admin: null, adminMsg: null, offline: null };
+const say = (key) => { ui.msg = key; ui.err = null; };
+const fail = (code) => { ui.err = code; ui.msg = null; };
+const errText = (code) => t('acct.err.' + code) !== 'acct.err.' + code ? t('acct.err.' + code) : t('acct.err.unknown', { c: code });
+const when = (ms) => new Date(ms).toLocaleString(currentLang() === 'ne' ? 'ne-NP' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+const download = (name, text, type = 'application/json') => {
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text], { type })), download: name });
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+const notes = () => `${ui.msg ? `<p class="ok small">${t(ui.msg)}</p>` : ''}${ui.err ? `<p class="soft small" role="alert">${esc(errText(ui.err))}</p>` : ''}`;
+
+// ---------- Account ----------
+export async function accountScreen() {
+  const back = `<a class="back" href="#/settings">‹ ${t('lesson.back')}</a><h1>${t('acct.title')}</h1>`;
+  if (!cloud.available()) {
+    return `${back}<section class="card"><p>${t('acct.soon')}</p><p class="muted small">${t('acct.soonSub')}</p>
+      <button class="btn secondary" data-act="backup">${t('settings.backup')}</button></section>
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+  }
+  await cloud.init();
+  const s = cloud.status();
+  if (!s.user) {
+    const up = ui.mode === 'signup';
+    return `${back}
+      <section class="card intro"><p>${t('acct.why')}</p><p class="small">${t('acct.keep')}</p></section>
+      <button class="btn google" data-act="acctGoogle">G ${t('acct.google')}</button>
+      <p class="center muted small">${t('acct.or')}</p>
+      <form class="card acctform" onsubmit="return false">
+        <h2 class="h-small">${up ? t('acct.signup') : t('acct.signin')}</h2>
+        <label for="aemail">${t('acct.email')}</label><input id="aemail" name="email" type="email" autocomplete="email" inputmode="email">
+        <label for="apass">${t('acct.password')}</label><input id="apass" name="password" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" minlength="8">
+        ${up ? `<p class="small muted">${t('acct.passHint')}</p>` : ''}
+        ${notes()}
+        <button class="btn" data-act="${up ? 'acctSignup' : 'acctSignin'}">${up ? t('acct.signup') : t('acct.signin')}</button>
+        <button class="linkbtn" data-act="acctMode">${up ? t('acct.haveOne') : t('acct.newOne')}</button>
+        ${up ? '' : `<button class="linkbtn" data-act="acctReset">${t('acct.forgot')}</button>`}
+      </form>
+      <p class="small muted">${t('acct.only')}</p>
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+  }
+  const syncLine = s.syncing ? t('acct.syncing') : s.syncError === 'offline' || !navigator.onLine ? t('acct.offlineSaved')
+    : s.syncError ? t('acct.syncFail') : s.lastSync ? t('acct.synced', { t: when(s.lastSync) }) : '';
+  return `${back}
+    <section class="card">
+      <p>${t('acct.signedAs')}<br><b>${esc(s.user.email || '')}</b></p>
+      <p class="small ${s.syncError && s.syncError !== 'offline' ? 'soft' : 'muted'}" id="syncline">${syncLine}</p>
+      ${notes()}
+      <button class="btn" data-act="acctSync">🔄 ${t('acct.syncNow')}</button>
+      <button class="btn secondary" data-act="acctSignout">${t('acct.signout')}</button>
+    </section>
+    <p class="small muted">${t('acct.syncHow')}</p>
+    ${s.isAdmin ? `<a class="row mockrow" href="#/admin"><span class="row-main">🛠 ${t('admin.title')}</span><span class="row-side">›</span></a>` : ''}
+    <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+}
+
+export async function onAccountAct(b) {
+  const f = b.closest('form');
+  const email = f?.elements.email?.value.trim() || '';
+  const pass = f?.elements.password?.value || '';
+  const act = b.dataset.act;
+  if (act === 'acctMode') { ui.mode = ui.mode === 'signup' ? 'signin' : 'signup'; ui.err = ui.msg = null; return; }
+  if (act === 'acctSignup') {
+    if (pass.length < 8) return fail('weak-password');
+    const e = await cloud.signUpEmail(email, pass); e ? fail(e) : say('acct.welcome');
+  } else if (act === 'acctSignin') {
+    const e = await cloud.signInEmail(email, pass); e ? fail(e) : say('acct.welcome');
+  } else if (act === 'acctGoogle') {
+    const e = await cloud.signInGoogle(); e ? fail(e) : say('acct.welcome');
+  } else if (act === 'acctReset') {
+    if (!email) return fail('invalid-email');
+    const e = await cloud.resetPassword(email); e ? fail(e) : say('acct.resetSent');
+  } else if (act === 'acctSync') {
+    const ok = await cloud.syncNow(); ok ? say('acct.syncOk') : fail(navigator.onLine ? (cloud.status().syncError || 'unknown') : 'offline');
+  } else if (act === 'acctSignout') {
+    await cloud.signOutNow(); say('acct.signedOut');
+  }
+}
+
+// ---------- Privacy (Nepali, Japanese, English) ----------
+const PRIV = ['ne', 'ja', 'en'];
+export function privacyScreen() {
+  const first = currentLang() === 'en' ? ['en', 'ne', 'ja'] : PRIV;
+  const signed = cloud.status().user;
+  const c = ui.confirm;
+  return `<a class="back" href="#/settings">‹ ${t('lesson.back')}</a>
+    <h1>${t('priv.title')}</h1>
+    <nav class="choices langtabs">${first.map((l) => `<button type="button" class="choice" onclick="document.getElementById('priv-${l}').scrollIntoView({behavior:'smooth'})">${{ ne: 'नेपाली', ja: '日本語', en: 'English' }[l]}</button>`).join('')}</nav>
+    ${first.map((l) => `<section class="card priv" id="priv-${l}" lang="${l}">${PRIVACY[l]}</section>`).join('')}
+    <section class="card">
+      <h2 class="h-small">${t('priv.mine')}</h2>
+      <button class="btn secondary" data-act="privDownload">⬇ ${t('priv.download')}</button>
+      ${notes()}
+      ${c === 'local' || c === 'all' ? `<div class="confirm card"><p>${t(c === 'all' ? 'priv.sureAll' : 'priv.sureLocal')}</p>
+        <div class="mocknav"><button class="btn secondary" data-act="privCancel">${t('group.stay')}</button>
+        <button class="btn danger" data-act="${c === 'all' ? 'privDeleteAll' : 'privDeleteLocal'}" data-sure="1">${t('priv.deleteYes')}</button></div></div>`
+      : `<button class="btn ghost" data-act="privDeleteLocal">${t('priv.deleteLocal')}</button>
+        ${signed ? `<button class="btn ghost danger-text" data-act="privDeleteAll">${t('priv.deleteAll')}</button>` : ''}`}
+    </section>`;
+}
+
+export async function onPrivacyAct(b) {
+  const act = b.dataset.act;
+  if (act === 'privCancel') { ui.confirm = null; return; }
+  if (act === 'privDownload') {
+    const data = { onThisPhone: store.getState() };
+    try { const cc = await cloud.cloudCopy(); if (cc) data.inMyAccount = cc; } catch { /* offline */ }
+    download(`learn-jap-my-data-${store.today()}.json`, JSON.stringify(data, null, 2));
+    return;
+  }
+  if (act === 'privDeleteLocal') {
+    if (b.dataset.sure !== '1') { ui.confirm = 'local'; return; }
+    ui.confirm = null; store.clearAll(); say('priv.deletedLocal');
+  }
+  if (act === 'privDeleteAll') {
+    if (b.dataset.sure !== '1') { ui.confirm = 'all'; return; }
+    ui.confirm = null;
+    const e = await cloud.deleteAccount();
+    if (e) return fail(e);
+    store.clearAll(); say('priv.deletedAll');
+  }
+}
+
+// ---------- Offline: install + download for the next 7 days ----------
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; });
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent);
+
+export function offlineCard() {
+  const saved = localStorage.getItem('learnjap.offlineAt');
+  return `<section class="card" id="offline">
+      <h2>📶 ${t('off.title')}</h2>
+      <p class="small muted">${t('off.sub')}</p>
+      ${standalone() ? `<p class="small ok">${t('off.installed')}</p>`
+        : installEvt ? `<button class="btn secondary" data-act="offInstall">📲 ${t('off.install')}</button>`
+        : `<p class="small">${t(isIos() ? 'off.iosHow' : 'off.androidHow')}</p>`}
+      <button class="btn" data-act="offDownload" ${ui.offline === 'busy' ? 'disabled' : ''}>⬇ ${ui.offline === 'busy' ? t('off.busy') : t('off.download')}</button>
+      ${ui.offline === 'fail' ? `<p class="soft small">${t('off.fail')}</p>` : saved ? `<p class="small ok">${t('off.ready', { t: when(Number(saved)) })}</p>` : ''}
+    </section>`;
+}
+
+export async function onOfflineAct(b, render) {
+  if (b.dataset.act === 'offInstall' && installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; return; }
+  if (b.dataset.act !== 'offDownload') return;
+  ui.offline = 'busy'; render();
+  try { await downloadAll(); localStorage.setItem('learnjap.offlineAt', String(Date.now())); ui.offline = null; } catch { ui.offline = 'fail'; }
+}
+
+// Save every content file (and the account code) so the next week of study works with no internet.
+export async function downloadAll() {
+  const index = await fetch('data/content/index.json').then((r) => r.json());
+  const urls = ['data/content/index.json', 'data/glossary.json', 'data/exam-settings.json', 'data/exam-words.json',
+    ...Object.values(index).filter(Array.isArray).flat().map((p) => 'data/content/' + p)];
+  if (cloud.available()) urls.push('vendor/firebase.js');
+  if (!('caches' in window)) { await Promise.all(urls.map((u) => fetch(u))); return urls.length; }
+  const cache = await caches.open('learnjap-v' + (window.APP_VERSION || ''));
+  for (const u of urls) {
+    const res = await fetch(u, { cache: 'reload' });
+    if (!res.ok) throw new Error(u);
+    await cache.put(new URL(u, location.href).href, res);
+  }
+  return urls.length;
+}
+
+// ---------- Admin page (owner only; the database rules enforce this too) ----------
+export async function adminScreen() {
+  const back = `<a class="back" href="#/account">‹ ${t('lesson.back')}</a><h1>🛠 ${t('admin.title')}</h1>`;
+  if (!cloud.available()) return back + `<p class="card">${t('acct.soon')}</p>`;
+  await cloud.init();
+  const s = cloud.status();
+  if (!s.user || !s.isAdmin) return back + `<p class="card" id="noaccess">${t('admin.noAccess')}</p>`;
+  if (!ui.admin) {
+    try { ui.admin = await cloud.adminData(); } catch (e) { return back + `<p class="card soft">${t('admin.loadFail')} (${esc(e.code || e.message)})</p>`; }
+  }
+  const A = ui.admin;
+  resetContentCache();
+  const content = await loadAllContent();
+  const lists = [['questions', t('admin.questions')], ['wordsets', t('admin.words')], ['scenes', t('admin.scenes')], ['work', t('admin.work')], ['lessons', t('admin.lessons')]];
+  const statusOf = (it) => A.content.status?.[it.id] || it.status;
+  // Hardest questions: wrong answers across all learners (counts only).
+  const agg = {};
+  for (const q of A.stats) for (const [id, r] of Object.entries(q)) { const a = agg[id] || (agg[id] = { c: 0, w: 0, learners: 0 }); a.c += r.c; a.w += r.w; a.learners++; }
+  const hard = Object.entries(agg).filter(([, a]) => a.c + a.w >= 3).map(([id, a]) => ({ id, ...a, rate: a.w / (a.c + a.w) }))
+    .sort((x, y) => y.rate - x.rate).slice(0, 15);
+  const title = (it) => esc(typeof it.title === 'object' ? (it.title.en || it.title.ne) : (it.stem ? String(it.stem).replace(/\[([^|\]]+)\|[^\]]+\]/g, '$1').slice(0, 60) : it.id));
+  return `${back}
+    <p class="small muted">${t('admin.sub', { n: X.toNe(A.stats.length) })}</p>
+    ${ui.adminMsg ? `<p class="ok small">${t(ui.adminMsg)}</p>` : ''}
+    <section class="card"><h2 class="h-small">${t('admin.hardest')}</h2>
+      ${hard.length ? `<table class="cmp"><thead><tr><th>${t('admin.q')}</th><th>${t('admin.wrong')}</th><th>${t('admin.learners')}</th></tr></thead><tbody>
+        ${hard.map((h) => `<tr><th scope="row">${esc(h.id)}</th><td>${Math.round(h.rate * 100)}% (${h.w}/${h.c + h.w})</td><td>${h.learners}</td></tr>`).join('')}</tbody></table>`
+        : `<p class="muted small">${t('admin.noStats')}</p>`}
+    </section>
+    <section class="card"><h2 class="h-small">${t('admin.reports', { n: A.reports.length })}</h2>
+      ${A.reports.length ? `<ul class="list">${A.reports.map((r) => `<li class="report-item"><b>${esc(r.qid)}</b> · ${esc(r.kind)} · <span class="small muted">${when(r.createdAt)}</span>
+        <p>${esc(r.text)}</p><button class="btn ghost" data-act="adminDelReport" data-id="${esc(r.id)}">${t('admin.done')}</button></li>`).join('')}</ul>
+        <button class="btn secondary" data-act="adminReportsDl">⬇ ${t('report.download')}</button>` : `<p class="muted small">${t('admin.noReports')}</p>`}
+    </section>
+    <section class="card"><h2 class="h-small">${t('admin.add')}</h2>
+      <p class="small muted">${t('admin.addSub')}</p>
+      <input type="file" id="adminfile" accept=".json,application/json">
+      <button class="btn secondary" data-act="adminAdd">${t('admin.addBtn')}</button>
+    </section>
+    <h2>${t('admin.review')}</h2>
+    <p class="small muted">${t('admin.reviewSub')}</p>
+    ${lists.map(([k, label]) => `<details class="card"><summary><b>${label}</b> · ${content[k].filter((i) => statusOf(i) === 'reviewed').length}/${content[k].length} ${t('admin.reviewed')}</summary>
+      <ul class="list">${content[k].map((it) => {
+        const st = statusOf(it);
+        return `<li class="admin-item"><span class="row-main"><b>${title(it)}</b><br><span class="small muted">${esc(it.id)}${it.addedOnline ? ' · ' + t('admin.online') : ''}</span></span>
+          <button class="choice ${st === 'reviewed' ? 'on' : ''}" data-act="adminStatus" data-id="${esc(it.id)}" data-to="${st === 'reviewed' ? 'draft' : 'reviewed'}" aria-pressed="${st === 'reviewed'}">${st === 'reviewed' ? '✓ ' + t('admin.reviewed') : t('admin.markReviewed')}</button></li>`;
+      }).join('')}</ul></details>`).join('')}`;
+}
+
+export async function onAdminAct(b) {
+  const A = ui.admin; if (!A) return;
+  const act = b.dataset.act;
+  try {
+    if (act === 'adminStatus') {
+      const status = { ...(A.content.status || {}), [b.dataset.id]: b.dataset.to };
+      await cloud.adminSaveContent({ ...A.content, status }); A.content.status = status; ui.adminMsg = 'admin.saved';
+      localStorage.removeItem('learnjap.public');
+    } else if (act === 'adminDelReport') {
+      await cloud.adminDeleteReport(b.dataset.id); A.reports = A.reports.filter((r) => r.id !== b.dataset.id); ui.adminMsg = 'admin.saved';
+    } else if (act === 'adminReportsDl') {
+      download(`learn-jap-reports-${store.today()}.json`, JSON.stringify(A.reports, null, 2));
+    } else if (act === 'adminAdd') {
+      const file = document.getElementById('adminfile')?.files?.[0]; if (!file) return;
+      const parsed = JSON.parse(await file.text());
+      const list = (Array.isArray(parsed) ? parsed : [parsed]).filter((x) => x && x.id && x.subject && x.level && x.source);
+      const items = [...(A.content.items || []).filter((s) => !list.some((x) => s.includes(`"id":"${x.id}"`)))];
+      for (const x of list) items.push(JSON.stringify({ ...x, status: 'draft' }));
+      await cloud.adminSaveContent({ ...A.content, items }); A.content.items = items; ui.adminMsg = 'admin.added';
+      localStorage.removeItem('learnjap.public');
+    }
+  } catch (e) { ui.adminMsg = null; ui.err = e.code || 'unknown'; }
+}
+export function resetAdmin() { ui.admin = null; ui.adminMsg = null; }
+
+// ---------- Privacy text (our draft: NEEDS CHECK by the owner) ----------
+const PRIVACY = {
+  ne: `<h2>गोपनीयता</h2>
+    <p><b>खाता बिना:</b> तपाईंको प्रगति (शब्द, उत्तर, सेटिङ) यही फोनमा मात्र सेभ हुन्छ। हामीले हेर्न सक्दैनौँ।</p>
+    <p><b>खाता बनाए:</b> तपाईंको इमेल र प्रगतिको प्रतिलिपि Google Firebase (टोकियो क्षेत्र) मा सेभ हुन्छ, ताकि अर्को फोनमा पनि प्रयोग गर्न सकियोस्। यो तपाईंले मात्र पढ्न सक्नुहुन्छ।</p>
+    <p><b>हामी कहिल्यै सोध्दैनौँ:</b> भिसा, पासपोर्ट, काम गर्ने ठाउँ (रोजगारदाता), वा स्वास्थ्यको जानकारी। बासिन्दाको नाम वा स्वास्थ्य विवरण पनि कहिल्यै नलेख्नुहोस्।</p>
+    <p><b>प्रशासक (एप चलाउने व्यक्ति) ले देख्ने:</b> नाम बिना, कुन प्रश्न धेरैले गल्ती गर्छन् भन्ने सङ्ख्या मात्र, र तपाईंले पठाएको "गल्ती रिपोर्ट"।</p>
+    <p><b>तपाईंको अधिकार:</b> तलको बटनबाट आफ्नो सबै डाटा डाउनलोड गर्न वा मेटाउन सक्नुहुन्छ।</p>
+    <p class="small muted">विज्ञापन छैन। डाटा बेचिँदैन।</p>`,
+  ja: `<h2>プライバシー</h2>
+    <p><b>アカウントなし：</b>学習の記録（ことば・答え・設定）はこの端末だけに保存されます。運営者は見ることができません。</p>
+    <p><b>アカウントあり：</b>メールアドレスと学習記録のコピーが Google Firebase（東京リージョン）に保存され、ほかの端末でも続けられます。読めるのはご本人だけです。</p>
+    <p><b>集めない情報：</b>在留資格・ビザ、パスポート、勤務先、健康に関する情報は集めません。利用者さんの名前や健康情報も書かないでください。</p>
+    <p><b>運営者が見られるもの：</b>名前のない「どの問題をまちがえる人が多いか」の数と、送られた「まちがいの報告」だけです。</p>
+    <p><b>あなたの権利：</b>下のボタンで、自分のデータをダウンロード・削除できます。</p>
+    <p class="small muted">広告はありません。データを売ることはありません。</p>`,
+  en: `<h2>Privacy</h2>
+    <p><b>Without an account:</b> your progress (words, answers, settings) is saved only on this phone. We cannot see it.</p>
+    <p><b>With an account:</b> your email and a copy of your progress are saved in Google Firebase (Tokyo region), so you can continue on another phone. Only you can read it.</p>
+    <p><b>We never ask for:</b> visa, passport, employer or health information. Please never write a resident's name or health details either.</p>
+    <p><b>What the admin can see:</b> only counts of which questions many learners get wrong (no names), and the "report a mistake" notes you send.</p>
+    <p><b>Your rights:</b> use the buttons below to download or delete all your data.</p>
+    <p class="small muted">No ads. Your data is never sold.</p>`
+};
