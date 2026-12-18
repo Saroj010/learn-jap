@@ -93,3 +93,10 @@ Progress: `progress.items[id] = {status, used: [dates]}` ("I used this at work")
 **Word pack** (`type: "pack"`): `packKind` = `elders` | `regional` | `dialect`, `title`, `intro`,
 `groups[] {title, items[] {ja, std, ne, en, region?, ex? {ja, ne, en}}}`, `tip`.
 To add a new region, copy `pack-kansai.json`, change the words, and add it to `index.json`.
+
+## Progress data (Prompt 9)
+
+- `progress.log[day] = { sec, c, n, words }`: active study seconds (gaps under 3 minutes count), exam answers right / total, words remembered (snapshot when the progress page opens).
+- "Remembered" word = SRS card with 2+ good reviews. "Read without furigana" = rated good on a reading card (furigana hidden).
+- `milestones[id] = day first reached`. `group = { name, goal, members[], me }` (local until accounts). `settings.reminder = { time, days[] }` (calendar file).
+- Exam dates and the exam centre link come from `data/exam-settings.json` (`exams[].applicationOpened/Closed`, `examCentreUrl`).

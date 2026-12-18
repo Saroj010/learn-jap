@@ -108,6 +108,7 @@ export function recordAnswer(q, i) {
     correct: prev.correct + (right ? 1 : 0), wrong: prev.wrong + (right ? 0 : 1),
     lastRight: right, lastDay: day, subject: q.subject, wrongOpen, rightDays
   });
+  store.logAnswer(right);
   return right;
 }
 

@@ -10,7 +10,10 @@ const DEFAULT_STATE = () => ({
   deviceId: (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random(),
   settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, sessionMinutes: 10, level: null, updatedAt: 0 },
   // progress.items[itemId] = { status: 'done'|'seen', correct, wrong, updatedAt }
-  progress: { items: {}, studyDays: [], restDays: [] },
+  progress: { items: {}, studyDays: [], restDays: [], log: {} },
+  // progress.log[day] = { sec: active study seconds, c: right answers, n: answers, words: words remembered (snapshot) }
+  milestones: {}, // milestone id -> day first reached
+  group: null,    // optional study group { name, goal, members[] } (local until accounts exist)
   setup: null,   // first-visit answers + placement check
   plan: null,    // study plan made from the check
   session: null, // today's session in progress (saved after every answer)
@@ -75,7 +78,39 @@ export function markStudiedToday() {
   }
 }
 
+// Active study time: time between actions counts if the gap is under 3 minutes.
+let lastActive = 0;
+function addActiveTime() {
+  const now = Date.now();
+  const gap = now - lastActive;
+  const add = lastActive && gap > 0 && gap < 3 * 60000 ? gap / 1000 : 20;
+  lastActive = now;
+  const d = today();
+  const log = state.progress.log || {};
+  const rec = log[d] || {};
+  state.progress.log = { ...log, [d]: { ...rec, sec: Math.round((rec.sec || 0) + add) } };
+}
+
+// Called after every exam-question answer (practice, session, mock).
+export function logAnswer(right) {
+  const d = today();
+  const log = state.progress.log || {};
+  const rec = log[d] || {};
+  state.progress.log = { ...log, [d]: { ...rec, c: (rec.c || 0) + (right ? 1 : 0), n: (rec.n || 0) + 1 } };
+  state.updatedAt = Date.now();
+  persist();
+}
+
+export function snapshotWords(count) {
+  const d = today();
+  const log = state.progress.log || {};
+  if (log[d]?.words === count) return;
+  state.progress.log = { ...log, [d]: { ...(log[d] || {}), words: count } };
+  persist();
+}
+
 export function setItemProgress(itemId, patch) {
+  addActiveTime();
   const prev = state.progress.items[itemId] || { correct: 0, wrong: 0 };
   state.progress.items = {
     ...state.progress.items,
@@ -114,7 +149,13 @@ export function mergeStates(a, b) {
   const studyDays = union('studyDays');
   const restDays = union('restDays'); // NOTE: an un-marked rest day can come back after merge; fix with per-day timestamps at the sync step
   const settings = (b.settings?.updatedAt || 0) > (a.settings?.updatedAt || 0) ? b.settings : a.settings;
-  return { ...a, settings, progress: { items, studyDays, restDays }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
+  const log = { ...(a.progress.log || {}) };
+  for (const [d, r] of Object.entries(b.progress.log || {})) {
+    const x = log[d] || {};
+    log[d] = { sec: Math.max(x.sec || 0, r.sec || 0), c: Math.max(x.c || 0, r.c || 0), n: Math.max(x.n || 0, r.n || 0), words: Math.max(x.words || 0, r.words || 0) };
+  }
+  const milestones = { ...(b.milestones || {}), ...(a.milestones || {}) };
+  return { ...a, settings, milestones, progress: { items, studyDays, restDays, log }, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
 }
 
 // adapter: { push(state) => Promise, pull() => Promise<state|null> }

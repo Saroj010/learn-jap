@@ -6,8 +6,10 @@
       "number": 39,
       "examDate": "2027-01-31",
       "resultsDate": "2027-03-23",
+      "applicationOpened": "2026-07-22",
       "applicationClosed": "2026-09-02",
-      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_74538.html"
+      "officialUrl": "https://www.mhlw.go.jp/stf/newpage_74538.html",
+      "applicationSource": "MHLW newpage_74538 (internet application 2026-07-22 9:30 to 2026-09-02 23:59; mail by 2026-09-02), checked 2026-12-18"
     },
     {
       "number": 40,
@@ -222,5 +224,6 @@
     "source": "https://www.sssc.or.jp/kaigo/info/info_part.html",
     "checked": "2026-12-16"
   },
-  "sswVisaInfoUrl": null
+  "sswVisaInfoUrl": null,
+  "examCentreUrl": "https://www.sssc.or.jp/kaigo/"
 }

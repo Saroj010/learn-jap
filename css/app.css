@@ -320,3 +320,22 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .packword p { margin: .25rem 0; }
 .packword .ex { background: var(--soft); border-radius: 10px; padding: .4rem .7rem; }
 .intro { background: var(--soft); }
+
+/* Progress and motivation */
+.summary { background: var(--soft); }
+.summary p { margin: .4rem 0; }
+.cmp { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.cmp th, .cmp td { padding: .45rem .3rem; border-top: 1px solid var(--line); text-align: right; }
+.cmp th[scope=row] { text-align: left; font-weight: 400; }
+.cmp thead th { border-top: 0; font-size: .8rem; color: var(--muted); }
+.ms { list-style: none; padding: 0; margin: .3rem 0; }
+.ms li { padding: .4rem 0; }
+.ms li.got { font-weight: 700; }
+.groupform label, .remform label { display: block; font-weight: 700; margin-top: .6rem; }
+.groupform input[type=text], .groupform input:not([type]), .remform input[type=time] {
+  width: 100%; font: inherit; font-size: 1.1rem; min-height: var(--tap); border-radius: 12px; border: 2px solid var(--line); padding: .4rem .7rem; background: var(--bg); color: var(--ink); }
+.radio-choice { display: flex; flex-direction: row; gap: .4rem; align-items: center; justify-content: center; font-weight: 400 !important; margin: 0 !important; }
+.radio-choice input { width: 20px; height: 20px; }
+.remdays .day { display: flex; flex-direction: column; align-items: center; gap: .2rem; margin: 0 !important; font-weight: 400 !important; }
+.remdays input { width: 26px; height: 26px; }
+p.ok { color: var(--ok); font-weight: 700; }
