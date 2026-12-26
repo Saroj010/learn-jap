@@ -8,7 +8,8 @@ import { passedParts, togglePart, isPassedSubject, isPassedGroup } from './parts
 import { loadContent } from './content.js';
 import { buildQueue } from './srs.js';
 import * as trainer from './trainer.js';
-import { questionHtml, recordAnswer, isDueMistake } from './question.js';
+import { questionHtml, recordAnswer } from './question.js';
+import { focusOrder, newQuestions, mixQuestions } from './picker.js';
 import { speak, canSpeak } from './audio.js';
 
 let X = null; // { exam, glossary, toNe, myExam, daysUntil, term }
@@ -30,6 +31,15 @@ function groupOf(subject) {
 }
 function groupName(i) {
   return X.exam.passRules.groups[i].map((id) => ja(X.term(id).ja)).join(' ＋ ');
+}
+const groupSizes = () => {
+  const size = Object.fromEntries(X.exam.parts.flatMap((p) => p.subjects).map((s) => [s.id, s.questions]));
+  return X.exam.passRules.groups.map((g) => g.reduce((n, id) => n + (size[id] || 0), 0));
+};
+// Weakest groups first, from the start check plus every answer since. Passed groups go last.
+function currentFocus(questions) {
+  const order = focusOrder({ questions, rec: store.getItemProgress, groups: X.exam.passRules.groups, score: st().plan?.score, sizes: groupSizes() });
+  return [...order.filter((i) => !isPassedGroup(i)), ...order.filter(isPassedGroup)];
 }
 function seededShuffle(arr, seed) {
   const a = [...arr]; let s = seed || 1;
@@ -96,7 +106,7 @@ export async function setupScreen() {
   if (s.step === 'exam') {
     const cur = S.examNumber ?? X.exam.defaultExam;
     return head(1, t('setup.exam'), t('setup.examSub')) + `<div class="choices col">${X.exam.exams.map((e) =>
-      choice('examNumber', e.number, `${t('settings.examN', { n: X.toNe(e.number) })} · ${e.examDate ? e.examDate.slice(0, 4) + ' ' + t('setup.jan') : t('progress.notAnnounced')}`, e.number === cur)).join('')}</div>`;
+      choice('examNumber', e.number, `${t('settings.examN', { n: X.toNe(e.number) })} · ${e.examDate ? X.toNe(e.examDate.slice(0, 4)) + ' ' + t('setup.jan') : t('progress.notAnnounced')}`, e.number === cur)).join('')}</div>`;
   }
   if (s.step === 'parts') {
     const pp = passedParts();
@@ -170,7 +180,7 @@ async function finishCheck() {
     score[gi].n += 1;
     if (s.check.answers[id] === 1) score[gi].c += 1;
   }
-  const weight = groups.map((g) => g.reduce((n, id) => n + (X.exam.parts.flatMap((p) => p.subjects).find((x) => x.id === id)?.questions || 0), 0));
+  const weight = groupSizes();
   // Weakest first; untested groups count as "to learn"; bigger groups first when equal.
   const focus = groups.map((_, i) => i).sort((a, b) => {
     if (isPassedGroup(a) !== isPassedGroup(b)) return isPassedGroup(a) ? 1 : -1;
@@ -188,11 +198,12 @@ async function finishCheck() {
   if (s.check.ids.length) store.markStudiedToday();
 }
 
-export function planScreen() {
+export async function planScreen() {
   const p = st().plan;
   if (!p) return '';
   const S = st().settings;
   const e = X.myExam();
+  const focus = currentFocus((await loadContent()).questions);
   const tested = p.score.reduce((n, g) => n + g.n, 0);
   return `<h1>${t('plan.title')}</h1>
     <section class="card">
@@ -207,7 +218,7 @@ export function planScreen() {
       <span class="gstate">${X.toNe(g.c)}/${X.toNe(g.n)}</span></li>` : '').join('')}</ol>
     <p class="muted small">${t('plan.checkNote')}</p>` : ''}
     <h2>${t('plan.focus')}</h2>
-    <ol class="focus">${p.focus.filter((i) => !isPassedGroup(i)).slice(0, 3).map((i) => `<li>${groupName(i)}</li>`).join('')}</ol>
+    <ol class="focus">${focus.filter((i) => !isPassedGroup(i)).slice(0, 3).map((i) => `<li>${groupName(i)}</li>`).join('')}</ol>
     <a class="btn" href="#/today">${t('plan.go')}</a>
     <button class="btn ghost" data-act="redoSetup">${t('plan.redo')}</button>`;
 }
@@ -247,18 +258,19 @@ async function newSession(minutes) {
   const welcomeBack = gap !== null && gap >= 3;
   const fresh = welcomeBack ? [] : q.fresh.slice(0, Math.min(L.fresh, st().settings.newPerDay || 8));
   // Lesson: next unfinished scene, in the order of the plan's focus groups.
-  const focus = st().plan?.focus || [];
+  const focus = currentFocus(questions);
   const rank = (sc) => { const i = focus.indexOf(groupOf(sc.subject)); return i < 0 ? 99 : i; };
   const notDone = scenes.filter((sc) => store.getItemProgress(sc.id)?.status !== 'done' && !isPassedSubject(sc.subject)).sort((a, b) => rank(a) - rank(b));
   const lesson = notDone[0] || null;
-  // Questions: today's idea first, then older mistakes, then others by focus.
-  const answered = (id) => store.getItemProgress(id);
+  // Questions: today's idea first, then a mix of mistakes and new questions (see picker.js).
   const qs = [];
   const add = (id) => { if (id && !qs.includes(id) && qs.length < L.questions) qs.push(id); };
   if (lesson) questions.filter((x) => x.lesson === lesson.id).slice(0, 2).forEach((x) => add(x.id));
   const needed = questions.filter((x) => !isPassedSubject(x.subject));
-  needed.filter((x) => isDueMistake(x.id)).forEach((x) => add(x.id));
-  needed.filter((x) => !answered(x.id)).sort((a, b) => rank(a) - rank(b)).forEach((x) => add(x.id));
+  const rec = store.getItemProgress;
+  const others = needed.filter((x) => !qs.includes(x.id));
+  const newOnes = newQuestions({ questions: others, rec, groups: X.exam.passRules.groups, sizes: groupSizes(), focus, count: L.questions });
+  mixQuestions({ questions: others, rec, today: store.today(), count: L.questions - qs.length, fresh: newOnes }).forEach((x) => add(x.id));
   const known = words.filter((w) => cards[w.id]).map((w) => 'wq:' + w.id);
   seededShuffle(known, hash(store.today())).forEach(add);
   const reviewList = [];

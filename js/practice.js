@@ -4,7 +4,8 @@ import { t, pick } from './i18n.js';
 import * as store from './storage.js';
 import { isPassedSubject, passedParts } from './parts.js';
 import { loadContent } from './content.js';
-import { questionHtml, recordAnswer, isDueMistake, UI, termsIn, addWordToReviews, recordTap, saveReport } from './question.js';
+import { mistakesDue, newQuestions, mixQuestions } from './picker.js';
+import { questionHtml, recordAnswer, UI, termsIn, addWordToReviews, recordTap, saveReport } from './question.js';
 
 let X = null; // { exam, term, toNe }
 const st = () => store.getState();
@@ -38,9 +39,7 @@ async function buildList(mode) {
     const ids = part ? part.subjects.map((s) => s.id) : [];
     pool = questions.filter((q) => ids.includes(q.subject));
   } else pool = questions.filter((q) => q.subject === mode);
-  const mistakes = pool.filter((q) => isDueMistake(q.id));
-  const fresh = pool.filter((q) => !rec(q.id));
-  const rest = pool.filter((q) => !mistakes.includes(q) && !fresh.includes(q));
+  let fresh = pool.filter((q) => !rec(q.id));
   if (mode === 'weak') {
     const focus = store.getState().plan?.focus || [];
     const weakScore = (q) => {
@@ -49,15 +48,18 @@ async function buildList(mode) {
       return (a.acc === null ? 0.5 : a.acc) - a.facts * 0.1 + (f < 0 ? 0.5 : f * 0.03);
     };
     fresh.sort((a, b) => weakScore(a) - weakScore(b));
-    rest.sort((a, b) => weakScore(a) - weakScore(b));
+  } else if (mode.startsWith('part-')) {
+    // Every subject group of the Part, not only the first one in the list.
+    const size = Object.fromEntries(X.exam.parts.flatMap((p) => p.subjects).map((s) => [s.id, s.questions]));
+    fresh = newQuestions({ questions: pool, rec, groups, focus: store.getState().plan?.focus || [], sizes: groups.map((g) => g.reduce((n, id) => n + size[id], 0)) });
   }
-  return [...mistakes, ...fresh, ...rest].slice(0, 10).map((q) => q.id);
+  return mixQuestions({ questions: pool, rec, today: store.today(), count: 10, fresh }).map((q) => q.id);
 }
 
 export async function practiceHome() {
   const { questions } = await loadContent();
   const count = (ids) => questions.filter((q) => ids.includes(q.subject)).length;
-  const mistakes = questions.filter((q) => isDueMistake(q.id)).length;
+  const mistakes = mistakesDue(questions, rec, store.today()).length;
   return `
     <h1>${t('practice.title')}</h1>
     <p class="muted">${t('practice.sub')}</p>
@@ -99,6 +101,10 @@ export async function runScreen(mode) {
   if (!run || run.mode !== mode) { run = { mode, list: await buildList(mode), idx: 0, answers: {}, day: store.today() }; saveRun(); }
   const title = mode === 'sample' ? t('sample.title') : mode === 'weak' ? t('practice.weak') : mode.startsWith('part-') ? t('exam.part', { id: mode.slice(5) }) : ja(X.term(mode)?.ja || mode);
   const back = `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>`;
+  const { questions } = await loadContent();
+  run.qs = Object.fromEntries(questions.map((q) => [q.id, q]));
+  // A question taken back by the reviewer since this run started is skipped.
+  while (run.idx < run.list.length && !run.qs[run.list[run.idx]]) run.list.splice(run.idx, 1);
   if (!run.list.length) return `${back}<h1>${title}</h1><p class="card muted">${t('practice.none')}</p>`;
   if (run.idx >= run.list.length) {
     const right = Object.entries(run.answers).filter(([id, i]) => { const q = run.qs?.[id]; return q && q.answer === i; }).length;
@@ -109,8 +115,6 @@ export async function runScreen(mode) {
       ${mode === 'sample' ? `<p>${t('sample.next')}</p><a class="btn" href="#/setup">${t('sample.start')}</a>` : `<a class="btn" href="#/practice/run/${mode}" data-act="startpractice" data-fresh="1">${t('practice.again')}</a>`}
       <a class="btn secondary" href="#/practice">${t('lesson.back')}</a></section>`;
   }
-  const { questions } = await loadContent();
-  run.qs = Object.fromEntries(questions.map((q) => [q.id, q]));
   const q = run.qs[run.list[run.idx]];
   const last = run.idx === run.list.length - 1;
   return `${back}<h1 class="h-small">${title}</h1>

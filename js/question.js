@@ -14,6 +14,12 @@ export function initQuestion(ctx) { Q = { ...Q, ...ctx }; }
 const fg = () => store.getState().settings.furigana;
 const ja = (x, opts) => renderJa(x, fg(), opts);
 
+// "How is this word read?": the furigana would give the answer away, so it is left off until answered.
+export function hiddenReadings(q) {
+  const options = q.options.map(plainJa);
+  return new Set([...String(q.stem).matchAll(/\[[^\[\]|]+\|([^\[\]|]+)/g)].map((m) => m[1]).filter((r) => options.includes(r)));
+}
+
 function stemTips(q) {
   const text = plainJa(q.stem);
   return Q.examWords.stem.filter((w) => text.includes(w.ja));
@@ -47,14 +53,14 @@ export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nex
     const g = Q.glossary.terms.find((x) => plainJa(x.ja).includes(pop.base) && (plainJa(q.stem) + q.options.map(plainJa).join('')).includes(plainJa(x.ja)));
     popHtml = `<div class="wordpop" role="status"><p class="ja big">${esc(g ? plainJa(g.ja) : pop.base)}</p>
       <p class="reading">${esc(g ? g.ja.replace(/\[([^\]|]+)\|([^\]|]+)(\|h)?\]/g, '$2') : pop.reading)}</p>
-      <p>${g ? `<b>${esc(pick(g))}</b>${g.status === 'draft' ? ' <span class="tag">DRAFT</span>' : ''}` : `<span class="muted">${t('practice.noMeaning')}</span>`}</p>
+      <p>${g ? `<b>${esc(pick(g))}</b>${g.status === 'draft' && !Q.wordIdsByTerm[g.id] ? ' <span class="tag">' + t('draft.tag') + '</span>' : ''}` : `<span class="muted">${t('practice.noMeaning')}</span>`}</p>
       <p class="muted small">${t('practice.tapAdded')}</p></div>`;
   }
   const abs = done ? absoluteIn(q) : [];
   return `<article class="card question" data-qid="${esc(q.id)}" data-ctx="${ctx}" ${done ? 'data-answered="1"' : ''}>
     ${q.status === 'draft' ? `<p class="banner draft">${t('draft.banner')}</p>` : ''}
     ${originLabel(q)}
-    <p class="ja stem">${ja(q.stem, { tappable: !check && !done })}</p>
+    <p class="ja stem">${ja(q.stem, { tappable: !check && !done, hide: done ? null : hiddenReadings(q) })}</p>
     ${!check && !done ? `<p class="muted small tapnote">${t('practice.tapHint')}</p>` : ''}
     ${popHtml}
     ${tips.length ? `<div class="tips">${tips.map((w) => `<p><span class="ja hl">${esc(w.ja)}</span> ${esc(pick(w))}</p>`).join('')}</div>` : ''}
@@ -77,7 +83,7 @@ export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nex
       ${nextLabel ? `<button class="btn" data-act="qnext" data-ctx="${ctx}">${nextLabel}</button>` : ''}
     </div>` : ''}
     ${!check && q.origin !== 'word' ? reportHtml(q, ui, ctx) : ''}
-    ${q.source ? `<p class="muted small">${esc(q.source)}</p>` : ''}
+    ${q.source && (q.origin !== 'practice' || q.status === 'draft') ? `<p class="muted small">${esc(q.source)}</p>` : ''}
   </article>`;
 }
 
@@ -110,12 +116,6 @@ export function recordAnswer(q, i) {
   });
   store.logAnswer(right, Q.groupOf ? Q.groupOf(q.subject) : -1);
   return right;
-}
-
-// Should this question come back now? (open mistake, not already seen today)
-export function isDueMistake(id) {
-  const r = store.getItemProgress(id);
-  return !!(r && r.wrongOpen && r.lastDay !== store.today());
 }
 
 // Put a word card into today's reviews (used for tapped words and "I didn't understand the Japanese").

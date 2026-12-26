@@ -4,7 +4,7 @@ import { renderJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
 import { loadContent } from './content.js';
-import { questionHtml } from './question.js';
+import { questionHtml, recordAnswer, hiddenReadings } from './question.js';
 import { passedParts, neededParts } from './parts.js';
 
 let X = null; // { exam, term, toNe }
@@ -18,7 +18,7 @@ const allSubjects = () => X.exam.parts.flatMap((p) => p.subjects.map((s) => ({ .
 const groupOf = (subj) => X.exam.passRules.groups.findIndex((g) => g.includes(subj));
 const partOf = (subj) => allSubjects().find((s) => s.id === subj)?.part;
 const fmtTime = (sec) => { sec = Math.max(0, Math.round(sec)); const m = Math.floor(sec / 60), s = sec % 60; return `${X.toNe(m)}:${X.toNe(String(s).padStart(2, '0'))}`; };
-const jaFg = (x, force) => renderJa(x, force || st().settings.furigana);
+const jaFg = (x, force, opts) => renderJa(x, force || st().settings.furigana, opts);
 
 // How many questions to take per subject.
 function allocation(mode) {
@@ -39,8 +39,10 @@ function allocation(mode) {
 function pickQuestions(questions, subjects, alloc) {
   const out = [];
   for (const s of subjects) {
+    // Never answered first, then the ones answered longest ago, so each mock is different.
+    const last = (q) => { const r = st().progress.items[q.id]; return r ? r.lastDay || '0' : ''; };
     const pool = questions.filter((q) => q.subject === s.id && q.origin !== 'word')
-      .sort((a, b) => (st().progress.items[a.id] ? 1 : 0) - (st().progress.items[b.id] ? 1 : 0));
+      .sort((a, b) => (last(a) < last(b) ? -1 : last(a) > last(b) ? 1 : 0));
     out.push(...pool.slice(0, alloc[s.id] || 0).map((q) => q.id));
   }
   return out;
@@ -129,7 +131,9 @@ export async function runScreen() {
   if (s.done) return breakScreen(m);
   const { questions } = await loadContent();
   const byId = Object.fromEntries(questions.map((q) => [q.id, q]));
-  if (!s.qids.length) { s.done = true; save(m); return runScreen(); }
+  // Questions taken back by the reviewer since this mock started are left out.
+  if (s.qids.some((id) => !byId[id])) { s.qids = s.qids.filter((id) => byId[id]); m.idx = Math.max(0, Math.min(m.idx, s.qids.length - 1)); save(m); }
+  if (!s.qids.length) { endSession(m); save(m); return runScreen(); }
   const qid = s.qids[m.idx];
   const q = byId[qid];
   const force = m.timing === 'extended' ? 'all' : null;
@@ -143,7 +147,7 @@ export async function runScreen() {
     <article class="card question mockq" data-qid="${esc(qid)}">
       ${q.status === 'draft' ? '<span class="tag">DRAFT</span>' : ''}
       ${q.origin === 'practice' ? `<p class="tag-line">${t('practice.label')}</p>` : ''}
-      <p class="ja stem"><b>${t('mock.q')}${X.toNe(offset + m.idx + 1)}</b>　${jaFg(q.stem, force)}</p>
+      <p class="ja stem"><b>${t('mock.q')}${X.toNe(offset + m.idx + 1)}</b>　${jaFg(q.stem, force, { hide: hiddenReadings(q) })}</p>
       <ol class="options">${q.options.map((o, i) => `<li><button class="option${m.answers[qid] === i ? ' chosen' : ''}" data-act="mockAnswer" data-i="${i}" aria-pressed="${m.answers[qid] === i}">
         <span class="num">${X.toNe(i + 1)}</span><span class="ja">${jaFg(o, force)}</span></button></li>`).join('')}</ol>
     </article>
@@ -206,6 +210,8 @@ async function finish(m) {
   const right = all.filter((id) => byId[id] && m.answers[id] === byId[id].answer).length;
   const hist = [...(st().mocks || []), { date: store.today(), mode: m.mode, timing: m.timing, right, total: all.length }].slice(-20);
   store.setPart('mocks', hist);
+  // Answers count like any other practice: mistakes come back in the daily study. Blanks are not recorded.
+  for (const id of all) if (byId[id] && m.answers[id] !== undefined) recordAnswer(byId[id], m.answers[id]);
   save(m);
 }
 
