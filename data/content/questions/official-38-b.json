@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "official-38-061",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 61,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題61（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[比較|ひかく][的|てき][短|みじか]い[時間|じかん]に[限|かぎ]られる[大|おお]きな[感情|かんじょう]の[動|うご]きに[該当|がいとう]するものとして，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[条件|じょうけん]づけ",
+      "[短期|たんき][記憶|きおく]",
+      "[気分|きぶん]",
+      "[思考|しこう]",
+      "[情動|じょうどう]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "情動 छोटो समयको तीव्र भावना हो (रिस, डर)। 気分 लामो र हल्का हुन्छ।",
+      "en": "情動 is a short, strong emotion. 気分 is longer and milder."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो सिकाइको तरिका हो।",
+        "en": "This is a type of learning."
+      },
+      {
+        "ne": "यो सम्झना हो।",
+        "en": "This is memory."
+      },
+      {
+        "ne": "मुड लामो समय रहन्छ।",
+        "en": "Mood lasts longer."
+      },
+      {
+        "ne": "यो सोच्ने काम हो।",
+        "en": "This is thinking."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[情動|じょうどう]＝[短|みじか]く[強|つよ]い[感情|かんじょう]"
+  },
+  {
+    "id": "official-38-062",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 62,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題62（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[脳|のう]のしくみとその[働|はたら]きとして，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[神経|しんけい][細胞|さいぼう]は，[神経膠細胞|しんけいこうさいぼう|h]（グリア[細胞|さいぼう]）を[支|ささ]える。",
+      "[神経膠細胞|しんけいこうさいぼう|h]（グリア[細胞|さいぼう]）は，[情報|じょうほう][伝達|でんたつ]をつかさどる。",
+      "セロトニン（serotonin）は，[神経|しんけい][伝達|でんたつ][物質|ぶっしつ]の1つである。",
+      "[頭頂|とうちょう][葉|よう]には，[運動|うんどう|h][野|や]が[存在|そんざい]する。",
+      "[海馬|かいば]は，[視覚|しかく]をつかさどる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "セロトニン मुड र निद्रासँग सम्बन्धित स्नायु सन्देशवाहक हो।",
+      "en": "Serotonin is a neurotransmitter linked to mood and sleep."
+    },
+    "optionNotes": [
+      {
+        "ne": "उल्टो: グリア細胞 ले स्नायु कोषलाई सघाउँछ।",
+        "en": "It is the reverse: glial cells support nerve cells."
+      },
+      {
+        "ne": "सन्देश पठाउने काम स्नायु कोषको हो।",
+        "en": "Nerve cells pass on information."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "運動野 前頭葉 मा हुन्छ।",
+        "en": "The motor area is in the frontal lobe."
+      },
+      {
+        "ne": "海馬 सम्झनाको काम गर्छ।",
+        "en": "The hippocampus handles memory."
+      }
+    ],
+    "keyPhrase": "セロトニンは[神経|しんけい][伝達|でんたつ][物質|ぶっしつ]"
+  },
+  {
+    "id": "official-38-063",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 63,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題63（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[循環|じゅんかん][器|き][系|けい]のしくみとして，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "[心臓|しんぞう]は[体性|たいせい][神経|しんけい]が[支配|しはい]している。",
+      "[肺|はい][動脈|どうみゃく]には[静脈|じょうみゃく|h][血|けつ]が[流|なが]れている。",
+      "[左|さ][心室|しんしつ|h]から[出|で]た[血液|けつえき]は[大|だい][静脈|じょうみゃく|h]へ[流|なが]れる。",
+      "リンパ[管|かん]には[血液|けつえき]が[流|なが]れている。",
+      "[静脈|じょうみゃく|h][血|けつ]とは[酸素|さんそ]を[多|おお]く[含|ふく]む[血液|けつえき]である。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "肺動脈 ले अक्सिजन कम भएको रगत फोक्सोतिर लैजान्छ।",
+      "en": "The pulmonary artery carries low-oxygen blood to the lungs."
+    },
+    "optionNotes": [
+      {
+        "ne": "मुटु 自律神経 ले चलाउँछ।",
+        "en": "The heart is controlled by autonomic nerves."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "左心室 बाट 大動脈 मा जान्छ।",
+        "en": "Blood from the left ventricle enters the aorta."
+      },
+      {
+        "ne": "लसिका नलीमा リンパ液 बग्छ।",
+        "en": "Lymph vessels carry lymph."
+      },
+      {
+        "ne": "अक्सिजन धेरै हुने 動脈血 हो।",
+        "en": "Oxygen-rich blood is arterial blood."
+      }
+    ],
+    "keyPhrase": "[肺|はい][動脈|どうみゃく]には[静脈|じょうみゃく|h][血|けつ]"
+  },
+  {
+    "id": "official-38-064",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 64,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題64（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[人|ひと]の[動作|どうさ][時|じ]に[収縮|しゅうしゅく]する[筋肉|きんにく]に[関|かん]する[説明|せつめい]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[立位|りつい]を[保持|ほじ]するときは[大|だい][殿筋|でんきん]が[収縮|しゅうしゅく]する。",
+      "[膝|ひざ|h]の[屈曲|くっきょく]には[大腿四頭筋|だいたいしとうきん|h]が[収縮|しゅうしゅく]する。",
+      "[肘|ひじ]の[屈曲|くっきょく]には[上腕|じょうわん][三頭|さんとう][筋|きん]が[収縮|しゅうしゅく]する。",
+      "[肩|かた][関節|かんせつ|h]を[内転|ないてん]するときは[三角筋|さんかくきん]が[収縮|しゅうしゅく]する。",
+      "[足関節|そくかんせつ]の[底屈|ていくつ]では[前脛骨筋|ぜんけいこつきん|h]が[収縮|しゅうしゅく]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "大殿筋 (नितम्ब) ले उभिँदा शरीर सीधा राख्छ।",
+      "en": "The gluteus maximus keeps the body upright."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "घुँडा मोड्ने ハムストリングス हो; यसले सीधा पार्छ।",
+        "en": "The quadriceps straightens the knee."
+      },
+      {
+        "ne": "कुहिनो मोड्ने 上腕二頭筋 हो।",
+        "en": "The biceps bends the elbow."
+      },
+      {
+        "ne": "三角筋 ले पाखुरा बाहिर उठाउँछ।",
+        "en": "The deltoid lifts the arm outward."
+      },
+      {
+        "ne": "यसले पैताला माथि उठाउँछ।",
+        "en": "This muscle lifts the foot up."
+      }
+    ],
+    "keyPhrase": "[立位|りつい]の[保持|ほじ]は[大|だい][殿筋|でんきん]"
+  },
+  {
+    "id": "official-38-065",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 65,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題65（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[白内障|はくないしょう]（cataract）で[混濁|こんだく]する[部位|ぶい]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[網膜|もうまく]",
+      "[角膜|かくまく]",
+      "[脈絡|みゃくらく][膜|まく]",
+      "[硝子体|しょうしたい]",
+      "[水晶|すいしょう][体|たい]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "मोतीबिन्दु (白内障) मा लेन्स (水晶体) धमिलो हुन्छ।",
+      "en": "In a cataract, the lens becomes cloudy."
+    },
+    "optionNotes": [
+      {
+        "ne": "प्रकाश लिने भाग हो।",
+        "en": "The retina receives light."
+      },
+      {
+        "ne": "आँखाको अगाडिको पारदर्शी भाग हो।",
+        "en": "The cornea is the clear front of the eye."
+      },
+      {
+        "ne": "रगत पुर्‍याउने तह हो।",
+        "en": "The choroid supplies blood."
+      },
+      {
+        "ne": "आँखाभित्रको जेली जस्तो भाग हो।",
+        "en": "The vitreous is the jelly inside."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[白内障|はくないしょう]は[水晶|すいしょう][体|たい]がにごる"
+  },
+  {
+    "id": "official-38-066",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 66,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題66（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[低|てい][栄養|えいよう|h]の[高齢|こうれい][者|しゃ]にみられる[症状|しょうじょう]や[行動|こうどう]の[特徴|とくちょう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[唾液|だえき|h]の[分泌|ぶんぴつ|h]が[増加|ぞうか]する。",
+      "[腸|ちょう|h][蠕動|ぜんどう|h]が[亢進|こうしん|h]する。",
+      "[食|た]べこぼしが[減|へ]る。",
+      "[偏|かたよ]りのある[食|た]べ[方|かた]をする。",
+      "[体重|たいじゅう]が[増|ふ]える。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "एउटै खाना मात्र खाँदा पोषण पुग्दैन र कमजोर भइन्छ।",
+      "en": "Eating only certain foods leads to poor nutrition."
+    },
+    "optionNotes": [
+      {
+        "ne": "र्‍याल घट्न सक्छ।",
+        "en": "Saliva tends to decrease."
+      },
+      {
+        "ne": "आन्द्राको चाल घट्न सक्छ।",
+        "en": "Bowel movement tends to slow."
+      },
+      {
+        "ne": "खाना खसाल्नु बढ्न सक्छ।",
+        "en": "Spilling food tends to increase."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "तौल घट्छ।",
+        "en": "Weight falls."
+      }
+    ],
+    "keyPhrase": "[偏|かたよ]りのある[食|た]べ[方|かた]"
+  },
+  {
+    "id": "official-38-067",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 67,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題67（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，バリア[機能|きのう]をもつ[表皮|ひょうひ]の[構造|こうぞう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[汗腺|かんせん]",
+      "[角質|かくしつ][層|そう]",
+      "[基底|きてい][層|そう]",
+      "[有棘|ゆうきょく|h][層|そう|h]",
+      "[顆粒|かりゅう|h][層|そう|h]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "छालाको सबैभन्दा बाहिरी 角質層 ले पानी जोगाउँछ र कीटाणु रोक्छ।",
+      "en": "The outermost horny layer keeps moisture in and germs out."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो पसिना ग्रन्थि हो।",
+        "en": "This is a sweat gland."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "नयाँ कोष बन्ने तह हो।",
+        "en": "New cells are made here."
+      },
+      {
+        "ne": "बीचको तह हो।",
+        "en": "This is a middle layer."
+      },
+      {
+        "ne": "角質層 मुनिको तह हो।",
+        "en": "This lies below the horny layer."
+      }
+    ],
+    "keyPhrase": "[角質|かくしつ][層|そう]のバリア[機能|きのう]"
+  },
+  {
+    "id": "official-38-068",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 68,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題68（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（98[歳|さい]，[女性|じょせい]）は，[認知|にんち][症|しょう]（dementia）があるが，[食事|しょくじ][動作|どうさ]は[自立|じりつ]していた。[最近|さいきん]，[配膳|はいぜん]されても[食事|しょくじ][動作|どうさ]が[始|はじ]まらないことが[増|ふ]えてきた。[介護|かいご][福祉|ふくし][職|しょく]が[献立|こんだて]や[食材|しょくざい]などの[説明|せつめい]をしたところ，Ａさんは[食|た]べ[始|はじ]めるようになった。　[次|つぎ]の[摂食|せっしょく|h][嚥下|えんげ|h]の5[期|き]のうち，[介護|かいご][福祉|ふくし][職|しょく]が[支援|しえん|h]した[期|き]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[先行|せんこう][期|き]",
+      "[準備|じゅんび][期|き]",
+      "[口腔期|こうくうき]",
+      "[咽頭|いんとう][期|き]",
+      "[食道|しょくどう][期|き]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "खानाको नाम भनेर \"खाना हो\" भनी बुझाउनु 先行期 को सहयोग हो।",
+      "en": "Describing the food helps recognition, the anticipatory stage."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "चपाउने चरण हो।",
+        "en": "This is the chewing stage."
+      },
+      {
+        "ne": "जिब्रोले पछाडि पठाउने चरण हो।",
+        "en": "The tongue sends food back in this stage."
+      },
+      {
+        "ne": "घाँटीबाट जाने चरण हो।",
+        "en": "Food passes the throat in this stage."
+      },
+      {
+        "ne": "食道 बाट जाने चरण हो।",
+        "en": "Food passes the oesophagus in this stage."
+      }
+    ],
+    "keyPhrase": "[食|た]べ[物|もの]を[認識|にんしき]する＝[先行|せんこう][期|き]"
+  },
+  {
+    "id": "official-38-069",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 69,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題69（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[健康|けんこう]な[成人|せいじん]において，[横行|おうこう][結腸|けっちょう]の[次|つぎ]に[便|べん]が[通過|つうか]する[部位|ぶい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[盲腸|もうちょう]",
+      "[上行結腸|じょうこうけっちょう]",
+      "[下行結腸|かこうけっちょう]",
+      "Ｓ[状|じょう][結腸|けっちょう]",
+      "[直腸|ちょくちょう]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "क्रम: 盲腸 → 上行 → 横行 → 下行 → Ｓ状 → 直腸।",
+      "en": "Order: caecum, ascending, transverse, descending, sigmoid, rectum."
+    },
+    "optionNotes": [
+      {
+        "ne": "सुरुको भाग हो।",
+        "en": "This is the beginning."
+      },
+      {
+        "ne": "横行 अघि आउँछ।",
+        "en": "This comes before the transverse colon."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "下行 पछि आउँछ।",
+        "en": "This comes after the descending colon."
+      },
+      {
+        "ne": "अन्तिम भाग हो।",
+        "en": "This is the last part."
+      }
+    ],
+    "keyPhrase": "[横行|おうこう][結腸|けっちょう]の[次|つぎ]は[下行|げぎょう][結腸|けっちょう]"
+  },
+  {
+    "id": "official-38-070",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 70,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題70（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（80[歳|さい]，[男性|だんせい]）は，[半年|はんとし][前|まえ]から[急|きゅう]に[便秘|べんぴ|h]になり，[最近|さいきん]では[排便|はいべん][回数|かいすう]が[5日|いつか]に1[回|かい][程度|ていど]となった。[腹部|ふくぶ]は[膨満|ぼうまん]していて，[便|べん]は[細|ほそ]く，[血液|けつえき]が[付着|ふちゃく]することがあるという。　[次|つぎ]の[記述|きじゅつ]のうち，Ａさんの[便秘|べんぴ|h]に[対|たい]する[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[水分|すいぶん][摂取|せっしゅ|h]を[促|うなが]す。",
+      "[食物|しょくもつ][繊維|せんい]の[摂取|せっしゅ|h]を[促|うなが]す。",
+      "[散歩|さんぽ]などの[運動|うんどう|h]を[促|うなが]す。",
+      "[腹部|ふくぶ]のマッサージを[行|おこな]う。",
+      "[医療|いりょう][機関|きかん]の[受診|じゅしん]を[促|うなが]す。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "अचानक कब्जियत, मसिनो दिसा र रगत 大腸がん को सङ्केत हुन सक्छ। छिटो डाक्टर।",
+      "en": "Sudden constipation, thin stool and blood may be bowel cancer. See a doctor soon."
+    },
+    "optionNotes": [
+      {
+        "ne": "साधारण कब्जियतको उपाय हो।",
+        "en": "This is for ordinary constipation."
+      },
+      {
+        "ne": "साधारण कब्जियतको उपाय हो।",
+        "en": "This is for ordinary constipation."
+      },
+      {
+        "ne": "कारण थाहा नभई पुग्दैन।",
+        "en": "This is not enough without knowing the cause."
+      },
+      {
+        "ne": "पेट फुलेको बेला मालिस खतरनाक हुन सक्छ।",
+        "en": "Massaging a swollen belly may be unsafe."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[血便|けつべん]・[細|ほそ]い[便|びん]は[受診|じゅしん]をすすめる"
+  },
+  {
+    "id": "official-38-071",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 71,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題71（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，65[歳|さい]の[人|ひと]の[妥当|だとう]な[睡眠|すいみん|h][時間|じかん]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[約|やく]12[時間|じかん]",
+      "[約|やく]10[時間|じかん]",
+      "[約|やく]8[時間|じかん]",
+      "[約|やく]6[時間|じかん]",
+      "[約|やく]4[時間|じかん]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "उमेरसँगै निद्रा घट्छ; 65 वर्षमा करिब 6 घण्टा।",
+      "en": "Sleep shortens with age; about 6 hours at 65."
+    },
+    "optionNotes": [
+      {
+        "ne": "धेरै लामो हो।",
+        "en": "This is too long."
+      },
+      {
+        "ne": "धेरै लामो हो।",
+        "en": "This is too long."
+      },
+      {
+        "ne": "यो युवा उमेरको नजिक हो।",
+        "en": "This is closer to younger people."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "धेरै छोटो हो।",
+        "en": "This is too short."
+      }
+    ],
+    "keyPhrase": "[高齢|こうれい][者|しゃ]の[睡眠|すいみん|h]は[約|やく]6[時間|じかん]"
+  },
+  {
+    "id": "official-38-072",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 72,
+    "subject": "kokoro",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題72（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "キューブラー・ロス（Kubler-Ross, E.）が[示|しめ]した[終末|しゅうまつ][期|き]にある[人|ひと]の[死|し]の[受容|じゅよう|h]プロセスのうち「[抑|よく|h]うつ」の[段階|だんかい|h]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[第|だい]1[段階|だんかい|h]",
+      "[第|だい]2[段階|だんかい|h]",
+      "[第|だい]3[段階|だんかい|h]",
+      "[第|だい]4[段階|だんかい|h]",
+      "[第|だい]5[段階|だんかい|h]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "否認 → 怒り → 取引 → 抑うつ (4) → 受容।",
+      "en": "Denial, anger, bargaining, depression (4), acceptance."
+    },
+    "optionNotes": [
+      {
+        "ne": "पहिलो 否認 हो।",
+        "en": "The first is denial."
+      },
+      {
+        "ne": "दोस्रो 怒り हो।",
+        "en": "The second is anger."
+      },
+      {
+        "ne": "तेस्रो 取引 हो।",
+        "en": "The third is bargaining."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पाँचौँ 受容 हो।",
+        "en": "The fifth is acceptance."
+      }
+    ],
+    "keyPhrase": "[抑|よく|h]うつは[第|だい]4[段階|だんかい|h]"
+  },
+  {
+    "id": "official-38-073",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 73,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題73（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，ハヴィガースト（Havighurst, R.）の[示|しめ]す[中年|ちゅうねん][期|き]の[発達|はったつ|h][課題|かだい|h]に[該当|がいとう]するものとして，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[良心|りょうしん]，[道徳|どうとく][心|しん]，[価値|かち|h][尺度|しゃくど]を[発達|はったつ|h]させる。",
+      "[成人|せいじん]としての[市民|しみん][的|てき]・[社会|しゃかい][的|てき][責任|せきにん]を[達成|たっせい|h]する。",
+      "[満足|まんぞく]できる[住宅|じゅうたく]を[確保|かくほ]する。",
+      "[男性|だんせい]あるいは[女性|じょせい]の[社会|しゃかい][的|てき][役割|やくわり]を[身|み]につける。",
+      "[気心|きごころ]の[合|あ]う[社交|しゃこう][集団|しゅうだん]を[見|み]つける。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "मध्यम उमेर (中年期) मा समाज र नागरिकको जिम्मेवारी निभाउनु काम हो।",
+      "en": "In middle age the task is to carry out civic and social responsibility."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो बाल्यकालको काम हो।",
+        "en": "This belongs to childhood."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो बुढ्यौलीको काम हो।",
+        "en": "This belongs to old age."
+      },
+      {
+        "ne": "यो किशोरावस्थाको काम हो।",
+        "en": "This belongs to adolescence."
+      },
+      {
+        "ne": "यो युवा वयस्कको काम हो।",
+        "en": "This belongs to early adulthood."
+      }
+    ],
+    "keyPhrase": "[中年|ちゅうねん][期|き]＝[市民|しみん][的|てき]・[社会|しゃかい][的|てき][責任|せきにん]"
+  },
+  {
+    "id": "official-38-074",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 74,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題74（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[自閉|じへい|h][症|しょう]スペクトラム[障害|しょうがい|h]（autism spectrum disorder）の[特徴|とくちょう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[文字|もじ]のつづりがうまく[書|か]けず，[類似|るいじ]の[文字|もじ]を[間違|まちが]えたりする。",
+      "[同|おな]じ[動作|どうさ]や[行動|こうどう]を[繰|く]り[返|かえ]す。",
+      "[注意|ちゅうい]の[持続|じぞく]が[難|むずか]しい。",
+      "[順番|じゅんばん]を[待|ま]てずに[割|わ]り[込|こ]む。",
+      "[数|かず]の[大小|だいしょう]の[比較|ひかく]が[難|むずか]しい。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "उही काम दोहोर्‍याउनु र विशेष रुचि हुनु यसको विशेषता हो।",
+      "en": "Repeating the same actions and strong special interests are typical."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 学習障害 (लेख्ने) हो।",
+        "en": "This is a learning disability (writing)."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो ＡＤＨＤ को ध्यान नटिक्नु हो।",
+        "en": "This is inattention in ADHD."
+      },
+      {
+        "ne": "यो ＡＤＨＤ को हतार हो।",
+        "en": "This is impulsiveness in ADHD."
+      },
+      {
+        "ne": "यो 学習障害 (गणित) हो।",
+        "en": "This is a learning disability (maths)."
+      }
+    ],
+    "keyPhrase": "[同|おな]じ[動作|どうさ]や[行動|こうどう]を[繰|く]り[返|かえ]す"
+  },
+  {
+    "id": "official-38-075",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 75,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題75（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[健康|けんこう]な[状態|じょうたい]と[心身|しんしん]の[機能|きのう]が[低下|ていか]して[介護|かいご][等|とう]が[必要|ひつよう]な[状態|じょうたい]の[中間|ちゅうかん]を[示|しめ]す[用語|ようご]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "エイジング（aging）",
+      "サルコペニア（sarcopenia）",
+      "ロコモティブシンドローム",
+      "ホメオスタシス（homeostasis）",
+      "フレイル（frailty）"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "フレイル स्वस्थ र हेरचाह चाहिने बीचको अवस्था हो। व्यायाम र पोषणले फर्कन सकिन्छ।",
+      "en": "Frailty lies between healthy and needing care. Exercise and nutrition can reverse it."
+    },
+    "optionNotes": [
+      {
+        "ne": "उमेर बढ्नु हो।",
+        "en": "This means ageing."
+      },
+      {
+        "ne": "मांसपेशी घट्नु हो।",
+        "en": "This is loss of muscle."
+      },
+      {
+        "ne": "हाडजोर्नीले हिँड्न गाह्रो हुनु हो।",
+        "en": "This is trouble moving because of bones and joints."
+      },
+      {
+        "ne": "शरीरलाई स्थिर राख्ने काम हो।",
+        "en": "This keeps the body in balance."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "フレイル＝[健康|けんこう]と[要|よう][介護|かいご]の[中間|ちゅうかん]"
+  },
+  {
+    "id": "official-38-076",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 76,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題76（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[高齢|こうれい][者|しゃ]のセクシュアリティ（sexuality）に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[高齢|こうれい]になると[性|せい]への[関心|かんしん]がなくなる。",
+      "[男性|だんせい]は，[高齢|こうれい]になっても[性|せい]ホルモンの[分泌|ぶんぴつ|h]が[維持|いじ]される。",
+      "[女性|じょせい]は，[高齢|こうれい]になると[性交|せいこう][痛|つう]を[感|かん]じやすくなる。",
+      "[高齢|こうれい][者|しゃ]は[生殖|せいしょく][機能|きのう]の[喪失|そうしつ]と[同時|どうじ]にセクシュアリティ（sexuality）を[喪失|そうしつ]する。",
+      "[高齢|こうれい][者|しゃ]の[性的|せいてき][欲求|よっきゅう|h]に，[性差|せいさ]はみられない。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "महिनावारी बन्द भएपछि हर्मोन घट्दा सुक्खापन र दुखाइ हुन सक्छ।",
+      "en": "After menopause, lower hormones can cause dryness and pain."
+    },
+    "optionNotes": [
+      {
+        "ne": "रुचि हराउँदैन।",
+        "en": "Interest does not disappear."
+      },
+      {
+        "ne": "पुरुषको हर्मोन पनि बिस्तारै घट्छ।",
+        "en": "Men's hormones also fall slowly."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "लैङ्गिकता जीवनभर रहन्छ।",
+        "en": "Sexuality stays for life."
+      },
+      {
+        "ne": "पुरुष र महिलामा फरक देखिन्छ।",
+        "en": "Differences between the sexes are seen."
+      }
+    ],
+    "keyPhrase": "ホルモンの[低下|ていか]と[性交|せいこう][痛|つう]"
+  },
+  {
+    "id": "official-38-077",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 77,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題77（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（22[歳|さい]，[女性|じょせい]）は，[施設|しせつ|h]で[介護|かいご][福祉|ふくし][職|しょく]として[勤務|きんむ]し，[食事|しょくじ]や[睡眠|すいみん|h]を[工夫|くふう]しながら，[一人|ひとり][暮|ぐ]らしをしている。[日々|ひび]の[生活|せいかつ]や[勤務|きんむ][状況|じょうきょう]に[問題|もんだい]はない。[職場|しょくば]にＡさんと[年齢|ねんれい]の[近|ちか]い[介護|かいご][福祉|ふくし][職|しょく]はおらず，[休憩|きゅうけい][時間|じかん]や[休|やす]みの[日|ひ]も[一人|ひとり]で[過|す]ごしている。Ａさんは，「[自分|じぶん]の[仕事|しごと]ぶりを[上司|じょうし]に[認|みと]めてほしいという[気持|きも]ちはない。それよりも，[仕事|しごと]やそれ[以外|いがい]のことを[深|ふか]く[話|はな]せる[同|どう][年代|ねんだい]の[同僚|どうりょう]がほしい」と[思|おも]っている。　[次|つぎ]のマズロー（Maslow, A.H.）の[欲求|よっきゅう|h][階層|かいそう|h][説|せつ]の[各|かく][段階|だんかい|h]のうち，Ａさんの[現在|げんざい]の[気持|きも]ちが[当|あ]てはまるものとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[生理|せいり|h][的|てき][欲求|よっきゅう|h]",
+      "[所属|しょぞく]・[愛情|あいじょう][欲求|よっきゅう|h]",
+      "[安全|あんぜん][欲求|よっきゅう|h]",
+      "[承認|しょうにん|h][欲求|よっきゅう|h]",
+      "[自己|じこ][実現|じつげん][欲求|よっきゅう|h]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "मन मिल्ने साथी चाहनु 所属・愛情欲求 हो।",
+      "en": "Wanting a close colleague is the need for belonging and love."
+    },
+    "optionNotes": [
+      {
+        "ne": "खाना र निद्रा पुगेको छ।",
+        "en": "Food and sleep are already met."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "सुरक्षित जीवन छ।",
+        "en": "Her life is already safe."
+      },
+      {
+        "ne": "मान्यता चाहन्न भन्नुभएको छ।",
+        "en": "She says she does not seek recognition."
+      },
+      {
+        "ne": "सम्भावना पूरा गर्ने कुरा होइन।",
+        "en": "It is not about reaching her potential."
+      }
+    ],
+    "keyPhrase": "[仲間|なかま]がほしい＝[所属|しょぞく]・[愛情|あいじょう][欲求|よっきゅう|h]"
+  },
+  {
+    "id": "official-38-078",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 78,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題78（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[加齢|かれい]に[伴|ともな]い[階段|かいだん]を[上|のぼ]ると[息切|いきぎ]れしやすくなる[現象|げんしょう]に[関係|かんけい]する[恒常|こうじょう][性|せい]の[機能|きのう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[予備|よび][力|りょく]",
+      "[適応|てきおう][力|りょく]",
+      "[免疫|めんえき][力|りょく]",
+      "[抵抗|ていこう][力|りょく]",
+      "[回復|かいふく][力|りょく]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "予備力 भनेको थप काम गर्दा प्रयोग हुने जगेडा शक्ति हो। घट्दा भर्‍याङमा सास फुल्छ।",
+      "en": "Reserve capacity is the extra power for effort. When it falls, stairs leave you breathless."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "वातावरणमा मिल्ने शक्ति हो।",
+        "en": "This is adapting to surroundings."
+      },
+      {
+        "ne": "रोगसँग लड्ने शक्ति हो।",
+        "en": "This fights disease."
+      },
+      {
+        "ne": "हानि रोक्ने शक्ति हो।",
+        "en": "This resists harm."
+      },
+      {
+        "ne": "निको हुने शक्ति हो।",
+        "en": "This is the power to recover."
+      }
+    ],
+    "keyPhrase": "[予備|よび][力|りょく]の[低下|ていか]"
+  },
+  {
+    "id": "official-38-079",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 79,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題79（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[高齢|こうれい][者|しゃ]の[疾患|しっかん|h]や[症状|しょうじょう]の[特徴|とくちょう]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[典型|てんけい|h][的|てき]な[症状|しょうじょう]を[呈|てい]する。",
+      "[生活|せいかつ]が[活発|かっぱつ]になる。",
+      "[痛|いた]みに[敏感|びんかん]になる。",
+      "[複数|ふくすう]の[疾患|しっかん|h]を[持|も]ちやすい。",
+      "[慢性|まんせい][的|てき]な[疾患|しっかん|h]は[少|すく]ない。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "वृद्धमा एकैपटक धेरै रोग हुने र लक्षण प्रस्ट नहुने हुन्छ।",
+      "en": "Older people often have several illnesses, and signs are unclear."
+    },
+    "optionNotes": [
+      {
+        "ne": "लक्षण प्रायः प्रस्ट हुँदैन।",
+        "en": "Symptoms are often not typical."
+      },
+      {
+        "ne": "गतिविधि घट्छ।",
+        "en": "Activity decreases."
+      },
+      {
+        "ne": "दुखाइ कम महसुस हुन सक्छ।",
+        "en": "Pain may be felt less."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "दीर्घ रोग धेरै हुन्छ।",
+        "en": "Chronic illness is common."
+      }
+    ],
+    "keyPhrase": "[複数|ふくすう]の[疾患|しっかん|h]を[持|も]ちやすい"
+  },
+  {
+    "id": "official-38-080",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 80,
+    "subject": "hattatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題80（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（82[歳|さい]，[女性|じょせい]）は，[介護|かいご][老人|ろうじん][保健|ほけん][施設|しせつ|h]に[入所|にゅうしょ]している。[朝|あさ]，[眠|ねむ]そうな[様子|ようす]であったため，[介護|かいご][福祉|ふくし][職|しょく]がどうしたのかと[尋|たず]ねると，Ａさんは，「[夜|よる]，[足|あし]や[背中|せなか]がかゆくてあまり[眠|ねむ]れなかった」と[話|はな]した。[看護|かんご][師|し]と[共|とも]に[足|あし]や[背中|せなか]を[観察|かんさつ]すると，[皮膚|ひふ]が[乾燥|かんそう]していて，[引|ひ]っ[掻|か|h]いたような[傷|きず]があった。そのほかに[皮膚|ひふ]の[異常|いじょう]はみられなかった。Ａさんは[寒|さむ]さに[弱|よわ]く，[今|いま]は[冬|ふゆ]なので[常|つね]に[電気|でんき][毛布|もうふ]を[使用|しよう]している。[昨日|きのう]は[入浴日|にゅうよくび]であった。　[次|つぎ]のうち，Ａさんに[生|しょう]じている[可能|かのう][性|せい]がある[疾患|しっかん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[角化|かくか|h][型|がた|h][疥癬|かいせん|h]（hyperkeratotic scabies）",
+      "[帯状|たいじょう|h][疱疹|ほうしん|h]（herpes zoster）",
+      "[褥瘡|じょくそう|h]",
+      "[老人|ろうじん|h][性|せい|h][皮膚|ひふ|h][掻痒|そうよう|h][症|しょう|h]（senile pruritus）",
+      "[閉塞|へいそく][性|せい][動脈|どうみゃく][硬化|こうか|h][症|しょう]（arteriosclerosis obliterans）"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "सुक्खा छाला मात्र छ, दाना छैन: बुढ्यौलीको चिलाउने छाला। बिजुलीको कम्बलले झन् सुक्खा बनाउँछ।",
+      "en": "Only dry skin and no rash suggests senile itching. Electric blankets dry it more."
+    },
+    "optionNotes": [
+      {
+        "ne": "बाक्लो पत्र देखिन्थ्यो।",
+        "en": "There would be thick crusts."
+      },
+      {
+        "ne": "एक पट्टि फोका र दुखाइ हुन्थ्यो।",
+        "en": "There would be painful blisters on one side."
+      },
+      {
+        "ne": "थिचिएको ठाउँमा रातो वा घाउ हुन्थ्यो।",
+        "en": "There would be redness or a sore at pressure points."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "खुट्टा चिसो र हिँड्दा दुख्ने हुन्थ्यो।",
+        "en": "There would be cold feet and pain when walking."
+      }
+    ],
+    "keyPhrase": "[皮膚|ひふ|h]の[乾燥|かんそう]とかゆみ"
+  },
+  {
+    "id": "official-38-081",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 81,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題81（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[認知|にんち][症|しょう]（dementia）のある[人|ひと]にみられる[妄想|もうそう|h]の[説明|せつめい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自分|じぶん]でしまい[忘|わす]れた[物|もの]が[見|み]つからず，[誰|だれ]かが[盗|ぬす]んだと[思|おも]い[込|こ]むのは，[嫉妬|しっと][妄想|もうそう|h]である。",
+      "[孫|まご]と[会|あ]って[話|はなし]をしたにもかかわらず，[孫|まご]にずっと[会|あ]わせてもらえていないと[主張|しゅちょう]するのは，カプグラ[症候|しょうこう|h][群|ぐん]である。",
+      "[介護|かいご][支援|しえん|h][専門|せんもん][員|いん]（ケアマネジャー）と[妻|つま]が[話|はな]しているのを[見|み]て，[妻|つま]の[浮気|うわき][相手|あいて]だと[思|おも]い[込|こ]むのは，[幻|まぼろし]の[同居|どうきょ][人|にん]である。",
+      "[家族|かぞく]など[身近|みぢか]な[人|ひと]がよく[似|に]た[偽物|にせもの]と[入|い]れ[替|か]わっていると[主張|しゅちょう]するのは，[被害|ひがい][妄想|もうそう|h]である。",
+      "[身体|しんたい][的|てき][疾患|しっかん|h]がないにもかかわらず，[自分|じぶん]が[病気|びょうき]だと[思|おも]い[込|こ]むのは，[心気|しんき][妄想|もうそう|h]である。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "शरीरमा रोग नभए पनि \"म बिरामी छु\" भन्ठान्नु 心気妄想 हो।",
+      "en": "Believing one is ill with no physical illness is hypochondriacal delusion."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 物盗られ妄想 हो।",
+        "en": "This is delusion of theft."
+      },
+      {
+        "ne": "यो सम्झनाको समस्या हो, カプグラ होइन।",
+        "en": "This is memory loss, not Capgras."
+      },
+      {
+        "ne": "यो 嫉妬妄想 हो।",
+        "en": "This is delusional jealousy."
+      },
+      {
+        "ne": "यो カプグラ症候群 हो।",
+        "en": "This is Capgras syndrome."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[心気|しんき][妄想|もうそう|h]＝[病気|びょうき]だと[思|おも]い[込|こ]む"
+  },
+  {
+    "id": "official-38-082",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 82,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題82（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[認知|にんち][症|しょう]（dementia）の[人|ひと]への[取|と]り[組|く]みとその[説明|せつめい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]ミーティングでは，[当事|とうじ][者|しゃ]たちが[語|かた]り[合|あ]い[社会|しゃかい]に[発信|はっしん]も[行|おこな]う。",
+      "[認知|にんち][症|しょう][初期|しょき][集中|しゅうちゅう][支援|しえん|h]チームは，[要|よう][介護|かいご][認定|にんてい|h]を[行|おこな]う。",
+      "[若年|じゃくねん|h][性|せい][認知|にんち][症|しょう][支援|しえん|h]コーディネーターは，[認知|にんち][症|しょう]（dementia）の[診断|しんだん|h]を[行|おこな]う。",
+      "[認知|にんち][症|しょう][疾患|しっかん|h][医療|いりょう]センターは，[地域|ちいき]ケア[会議|かいぎ]を[開催|かいさい]する。",
+      "[認知|にんち][症|しょう]カフェは，[認知|にんち][症|しょう][介護|かいご][指導|しどう][者|しゃ]を[養成|ようせい]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "本人ミーティング मा डिमेन्सिया भएका व्यक्ति आफैँ कुरा गर्छन् र समाजलाई विचार सुनाउँछन्।",
+      "en": "In these meetings, people with dementia talk together and share their views with society."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "मूल्याङ्कन 市町村 ले गर्छ; यो टोलीले सुरुको सहयोग गर्छ।",
+        "en": "Certification is the municipality's; this team gives early support."
+      },
+      {
+        "ne": "रोग पत्ता लगाउने डाक्टर हो।",
+        "en": "Diagnosis is by a doctor."
+      },
+      {
+        "ne": "यो 地域包括支援センター आदिले गर्छ।",
+        "en": "This is held by the community support centre or municipality."
+      },
+      {
+        "ne": "क्याफे भेटघाटको ठाउँ हो, तालिम होइन।",
+        "en": "The café is a place to meet, not to train instructors."
+      }
+    ],
+    "keyPhrase": "[本人|ほんにん]ミーティング"
+  },
+  {
+    "id": "official-38-083",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 83,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題83（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[認知|にんち][症|しょう]（dementia）の[行動|こうどう]・[心理|しんり][症状|しょうじょう]（ＢＰＳＤ）に[該当|がいとう]するものとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "10[分前|ぷんまえ]に[施設|しせつ|h][職員|しょくいん]が[挨拶|あいさつ]しに[来|き]たことを，[覚|おぼ]えていない。",
+      "[病院|びょういん]にいるのに，[自宅|じたく]にいると[思|おも]っている。",
+      "[通所|つうしょ][介護|かいご]（デイサービス）を[利用|りよう][中|ちゅう]に，[出口|でぐち]を[探|さが]して[歩|ある]き[回|まわ]る。",
+      "[薬|くすり]を[処方|しょほう]されても，[服薬|ふくやく][管理|かんり]ができない。",
+      "[入浴|にゅうよく]を[促|うなが]すと，[湯|ゆ]につかるだけで[出|で]てくる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "बाहिर निस्कन खोजेर घुम्नु व्यवहारको लक्षण (BPSD) हो।",
+      "en": "Walking around looking for the exit is a behavioural symptom (BPSD)."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 記憶障害 (मुख्य लक्षण) हो।",
+        "en": "This is memory impairment, a core symptom."
+      },
+      {
+        "ne": "यो 見当識障害 (मुख्य लक्षण) हो।",
+        "en": "This is disorientation, a core symptom."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो काम मिलाउन नसक्ने मुख्य लक्षण हो।",
+        "en": "This comes from core symptoms."
+      },
+      {
+        "ne": "यो नुहाउने क्रम नजान्ने मुख्य लक्षण हो।",
+        "en": "This comes from core symptoms: not managing the steps."
+      }
+    ],
+    "keyPhrase": "[歩|ある]き[回|まわ]る＝ＢＰＳＤ"
+  },
+  {
+    "id": "official-38-084",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 84,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題84（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，アルツハイマー[型|がた][認知|にんち][症|しょう]（dementia of the Alzheimer’s type）の[説明|せつめい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[古|ふる]い[記憶|きおく]から[障害|しょうがい|h]され，[徐々|じょじょ]に[新|あたら]しい[記憶|きおく]も[障害|しょうがい|h]される。",
+      "[認知|にんち][機能|きのう]が[変動|へんどう]することが[特徴|とくちょう][的|てき]である。",
+      "ＡＤＬ（Activities of Daily Living：[日常|にちじょう][生活|せいかつ][動作|どうさ]）の[障害|しょうがい|h]は，[重度|じゅうど][期|き][以降|いこう]に[認|みと]められる。",
+      "[見当|けんとう][識|しき][障害|しょうがい|h]は，[中期|ちゅうき][以降|いこう]に[認|みと]められる。",
+      "[記憶|きおく][障害|しょうがい|h]は，[初期|しょき]から[認|みと]められる。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "アルツハイマー型 मा बिर्सने समस्या सुरुदेखि नै देखिन्छ।",
+      "en": "In Alzheimer's type, memory loss appears from the start."
+    },
+    "optionNotes": [
+      {
+        "ne": "नयाँ कुरा पहिला बिर्सिन्छ।",
+        "en": "Recent memories go first."
+      },
+      {
+        "ne": "यो レビー小体型 को विशेषता हो।",
+        "en": "This is typical of the Lewy body type."
+      },
+      {
+        "ne": "सुरु र मध्य चरणदेखि नै काममा गाह्रो हुन्छ।",
+        "en": "Daily tasks become hard earlier than that."
+      },
+      {
+        "ne": "समय नचिन्ने समस्या सुरुदेखि देखिन सक्छ।",
+        "en": "Losing track of time can appear early."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[記憶|きおく][障害|しょうがい|h]は[初期|しょき]から"
+  },
+  {
+    "id": "official-38-085",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 85,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題85（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，レビー[小体型認知症|しょうたいがたにんちしょう]（dementia with Lewy bodies）の[症状|しょうじょう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ノンレム[睡眠|すいみん|h][行動|こうどう][障害|しょうがい|h]による[大声|おおごえ]",
+      "[自律|じりつ][神経|しんけい][症状|しょうじょう]による[起立|きりつ][性|せい][低|てい][血圧|けつあつ]（orthostatic hypotension）",
+      "[聴覚|ちょうかく|h][認知|にんち][機能|きのう]の[障害|しょうがい|h]による[幻聴|げんちょう|h]",
+      "[側頭|そくとう|h][葉|よう]の[萎縮|いしゅく|h]による[意味|いみ][性|せい][失語|しつご|h]",
+      "[嚥下|えんげ|h][機能|きのう|h]の[促進|そくしん]による[食欲|しょくよく][増加|ぞうか]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "レビー小体型 मा उठ्दा रक्तचाप घटेर रिँगटा लाग्छ। बिस्तारै उठाउनुहोस्।",
+      "en": "In Lewy body dementia, blood pressure drops on standing. Help the person rise slowly."
+    },
+    "optionNotes": [
+      {
+        "ne": "レム睡眠 को समस्या हो, ノンレム होइन।",
+        "en": "It is a REM sleep disorder, not non-REM."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "मुख्य रूपमा देखिने भ्रम (幻視) हुन्छ।",
+        "en": "Visual hallucinations are typical."
+      },
+      {
+        "ne": "यो 前頭側頭型 तिर देखिन्छ।",
+        "en": "This is seen in the frontotemporal group."
+      },
+      {
+        "ne": "निल्ने क्षमता घट्छ।",
+        "en": "Swallowing becomes weaker."
+      }
+    ],
+    "keyPhrase": "[起立|きりつ][性|せい][低|てい][血圧|けつあつ]"
+  },
+  {
+    "id": "official-38-086",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 86,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題86（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[認知|にんち][症|しょう]（dementia）の[人|ひと]の[生活|せいかつ]をアセスメントするうえで，[身体|しんたい][的|てき][要因|よういん]に[含|ふく]まれる[項目|こうもく]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[性格|せいかく]",
+      "[居住|きょじゅう][環境|かんきょう]",
+      "[人的|じんてき][環境|かんきょう]",
+      "ＩＡＤＬ（Instrumental Activities of Daily Living：[手段|しゅだん][的|てき][日常|にちじょう][生活|せいかつ][動作|どうさ]）",
+      "[社会|しゃかい]とのつながり"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "यी विकल्पमा शरीरको क्षमतासँग जोडिएको कुरा ＩＡＤＬ (किनमेल, खाना पकाउने) हो।",
+      "en": "Among these, IADL such as shopping and cooking relates to physical ability."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो मानसिक वा व्यक्तिगत पक्ष हो।",
+        "en": "This is a psychological or personal factor."
+      },
+      {
+        "ne": "यो वातावरण हो।",
+        "en": "This is the environment."
+      },
+      {
+        "ne": "यो मानिसको वातावरण हो।",
+        "en": "This is the human environment."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो सामाजिक पक्ष हो।",
+        "en": "This is a social factor."
+      }
+    ],
+    "keyPhrase": "ＩＡＤＬ＝[買|か]い[物|もの]や[調理|ちょうり]など"
+  },
+  {
+    "id": "official-38-087",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 87,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題87（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[認知|にんち][症|しょう]（dementia）の[人|ひと]への[環境|かんきょう]の[配慮|はいりょ|h]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[視覚|しかく][的|てき][認識|にんしき]を[容易|ようい]にするために，[廊下|ろうか|h]の[手|て]すりに[色|いろ]をつけて[目立|めだ]つようにする。",
+      "[聴覚|ちょうかく|h]に[影響|えいきょう]を[与|あた]えるために，ピクトグラム（pictogram）を[表示|ひょうじ]する。",
+      "[音|おと]の[選択|せんたく][的|てき][聴取|ちょうしゅ]の[力|ちから]を[高|たか]めるために，ＢＧＭ（background music）の[音量|おんりょう]を[大|おお]きくする。",
+      "[穏|おだ]やかに[生活|せいかつ]するために，[居室|きょしつ]の[光|ひかり]の[刺激|しげき]を[強|つよ]くする。",
+      "[落|お]ち[着|つ]く[空間|くうかん]をつくるために，[居室|きょしつ]を[細|こま]かい[模様|もよう]の[壁紙|かべがみ]で[統一|とういつ]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "ह्यान्डरेलमा फरक रङ राख्दा सजिलै देखिन्छ।",
+      "en": "Coloured handrails are easy to see."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "चित्र आँखाका लागि हो, कानका लागि होइन।",
+        "en": "Pictograms are for the eyes, not the ears."
+      },
+      {
+        "ne": "ठूलो सङ्गीतले सुन्न झन् गाह्रो बनाउँछ।",
+        "en": "Loud music makes listening harder."
+      },
+      {
+        "ne": "चर्को उज्यालोले शान्ति बिगार्छ।",
+        "en": "Strong light is not calming."
+      },
+      {
+        "ne": "साना बुट्टाले भ्रम ल्याउन सक्छ।",
+        "en": "Fine patterns can cause illusions."
+      }
+    ],
+    "keyPhrase": "[手|て]すりに[色|いろ]をつけて[目立|めだ]たせる"
+  },
+  {
+    "id": "official-38-088",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 88,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題88（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[認知|にんち][症|しょう]（dementia）の[人|ひと]の[遂行|すいこう|h][機能|きのう][障害|しょうがい|h]の[症状|しょうじょう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ご[飯|はん]を[食|た]べたことを[忘|わす]れて，ご[飯|はん]をほしいと[言|い]う。",
+      "[包丁|ほうちょう]の[使|つか]い[方|かた]を[忘|わす]れて，うまく[使|つか]うことができない。",
+      "[食事|しょくじ]が[配膳|はいぜん]されているが，[左側|ひだりがわ]のものを[残|のこ]す。",
+      "[調理|ちょうり]の[手順|てじゅん]を[順序|じゅんじょ]だてて[行|おこな]うことができない。",
+      "[皿|さら]の[模様|もよう]をおかずと[間違|まちが]えて，スプーンですくおうとする。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "पकाउने काम क्रमले गर्न नसक्नु 遂行機能障害 हो।",
+      "en": "Not being able to cook step by step is executive dysfunction."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 記憶障害 हो।",
+        "en": "This is memory impairment."
+      },
+      {
+        "ne": "यो 失行 हो।",
+        "en": "This is apraxia."
+      },
+      {
+        "ne": "यो 半側空間無視 हो।",
+        "en": "This is one-sided neglect."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो 失認 वा गलत देखाइ हो।",
+        "en": "This is agnosia or misperception."
+      }
+    ],
+    "keyPhrase": "[手順|てじゅん]を[順序|じゅんじょ]だてて[行|おこな]えない"
+  },
+  {
+    "id": "official-38-089",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 89,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題89（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（75[歳|さい]，[男性|だんせい]）は，[認知|にんち][症|しょう]（dementia）で，[通所|つうしょ][介護|かいご]（デイサービス）を[利用|りよう]している。[介護|かいご][福祉|ふくし][職|しょく]が，「[今日|きょう]は[何|なん][月|がつ][何|なん][日|にち]でしょうか」と[聞|き]くと，Ａさんは，「9[月|がつ]」と[答|こた]えた。[介護|かいご][福祉|ふくし][職|しょく]が，「[今朝|けさ]，Ａさんの[家|いえ]の[庭|にわ]にあじさいが[咲|さ]いていましたね」と[言|い]うと，Ｂさんが，「あじさいが[咲|さ]くのは6[月|がつ]？」と[答|こた]えた。[介護|かいご][福祉|ふくし][職|しょく]は，「そうです。[今日|きょう]は6[月|がつ]22[日|にち]です」と[言|い]い，ホワイトボードに[日付|ひづけ]とあじさいの[絵|え]を[描|えが]いた。[介護|かいご][福祉|ふくし][職|しょく]が，「6[月|がつ][生|う]まれの[方|かた]はいますか」と[聞|き]くが，[返事|へんじ]がない。[介護|かいご][福祉|ふくし][職|しょく]は，「[今日|きょう]は6[月|がつ]22[日|にち]ですが，あと3[日|か]でＡさんの[誕生|たんじょう][日|び]ですね」と[伝|つた]えた。　[次|つぎ]のうち，[介護|かいご][福祉|ふくし][職|しょく]が[実施|じっし]した[技法|ぎほう|h]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "タッチケア（touch care）",
+      "アートセラピー（art therapy）",
+      "リアリティ・オリエンテーション（reality orientation）",
+      "ライフレビュー（life review）",
+      "グリーフケア（grief care）"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "मिति, मौसम दोहोर्‍याएर बताउने リアリティ・オリエンテーション हो।",
+      "en": "Repeating the date and season is reality orientation."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो छोएर ढाडस दिने हो।",
+        "en": "This is comfort by touch."
+      },
+      {
+        "ne": "यो चित्र बनाउने उपचार हो।",
+        "en": "This is therapy through art making."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो आफ्नो जीवन फर्केर हेर्ने हो।",
+        "en": "This is looking back on one's life."
+      },
+      {
+        "ne": "यो शोकमा साथ दिने हो।",
+        "en": "This is support in grief."
+      }
+    ],
+    "keyPhrase": "リアリティ・オリエンテーション"
+  },
+  {
+    "id": "official-38-090",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 90,
+    "subject": "ninchisho",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題90（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（88[歳|さい]，[女性|じょせい]）は，4[年|ねん][前|まえ]に，[認知|にんち][症|しょう]（dementia）と[診断|しんだん|h]された。[在宅|ざいたく]で[長男|ちょうなん]が[介護|かいご]している。Ａさんは，3か[月|げつ][前|まえ]から，[何|なん][度|ど]もトイレ[以外|いがい]で[排泄|はいせつ|h]しようとする[様子|ようす]がみられた。[長男|ちょうなん]が[繰|く]り[返|かえ]しトイレの[場所|ばしょ]を[教|おし]えているが，[状態|じょうたい]は[変|か]わらない。[長男|ちょうなん]はＡさんに[対|たい]して，「[何|なん][回|かい]，[同|おな]じことを[言|い]ったら，わかるんだ」と[大声|おおごえ]でどなってしまい，その[後|あと]で[落|お]ち[込|こ]むようになった。また，[長男|ちょうなん]は，「[認知|にんち][症|しょう]（dementia）がいつまで[続|つづ]くのか」「[自分|じぶん]に[何|なに]か[問題|もんだい]があったのではないか」と[言|い]って，[自分|じぶん]を[強|つよ]く[責|せ]めている。　[次|つぎ]のうち，Ａさんの[認知|にんち][症|しょう]（dementia）を[長男|ちょうなん]が[受|う]け[入|い]れる[過程|かてい|h]と[考|かんが]えた[場合|ばあい]，このときの[長男|ちょうなん]の[心理|しんり][的|てき][特徴|とくちょう]に[該当|がいとう]する[段階|だんかい|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ショック[期|き]",
+      "[否認|ひにん|h][期|き]",
+      "[混乱|こんらん][期|き]",
+      "[解決|かいけつ]への[努力|どりょく][期|き]",
+      "[受容|じゅよう|h][期|き]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "रिस, दोष दिने र \"कहिलेसम्म?\" भन्ने अन्योल 混乱期 मा देखिन्छ।",
+      "en": "Anger, self-blame and \"how long?\" are signs of the confusion stage."
+    },
+    "optionNotes": [
+      {
+        "ne": "थाहा पाएको बेलाको झट्का हो।",
+        "en": "This is the first shock."
+      },
+      {
+        "ne": "\"होइन होला\" भनी नमान्ने बेला हो।",
+        "en": "This is when a person denies it."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "समाधान खोज्न थाल्ने बेला हो।",
+        "en": "This is when a person starts to seek solutions."
+      },
+      {
+        "ne": "जस्तो छ त्यस्तै मान्ने बेला हो।",
+        "en": "This is when a person accepts it."
+      }
+    ],
+    "keyPhrase": "[混乱|こんらん][期|き]＝[怒|いか]りや[自責|じせき]"
+  },
+  {
+    "id": "official-38-091",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 91,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題91（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[障害|しょうがい|h][福祉|ふくし]におけるソーシャルインクルージョン（social inclusion）の[考|かんが]え[方|かた]の[説明|せつめい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[障害|しょうがい|h]のある[人|ひと]とない[人|ひと]を[統合|とうごう|h]する[社会|しゃかい]",
+      "[障害|しょうがい|h]のある[人|ひと]を[権利|けんり|h][侵害|しんがい]から[守|まも]る[社会|しゃかい]",
+      "[障害|しょうがい|h]のある[人|ひと]の[意思|いし|h][決定|けってい]を[支援|しえん|h]する[社会|しゃかい]",
+      "[障害|しょうがい|h]のある[人|ひと]の[最善|さいぜん]の[利益|りえき]を[考|かんが]える[社会|しゃかい]",
+      "[障害|しょうがい|h]のある[人|ひと]もない[人|ひと]も[包摂|ほうせつ]する[社会|しゃかい]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "कसैलाई नछुटाई सबैलाई समाजमा समेट्नु ソーシャルインクルージョン हो।",
+      "en": "Social inclusion means everyone is embraced by society."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो インテグレーション (統合) हो।",
+        "en": "This is integration."
+      },
+      {
+        "ne": "यो अधिकार जोगाउने (権利擁護) हो।",
+        "en": "This is rights protection."
+      },
+      {
+        "ne": "यो निर्णयमा सहयोग हो।",
+        "en": "This is decision support."
+      },
+      {
+        "ne": "यो 最善の利益 को सोच हो।",
+        "en": "This is the idea of best interests."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "すべての[人|ひと]を[包摂|ほうせつ]する[社会|しゃかい]"
+  },
+  {
+    "id": "official-38-092",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 92,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題92（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[知的|ちてき|h][障害|しょうがい|h]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[障害|しょうがい|h]が[発達|はったつ|h][期|き]にあらわれる。",
+      "[障害|しょうがい|h]の[原因|げんいん]は[明|あき]らかである。",
+      "[一般|いっぱん][就労|しゅうろう|h]は[不|ふ][可能|かのう]である。",
+      "[療育|りょういく][手帳|てちょう]の[等級|とうきゅう]は[障害|しょうがい|h][支援|しえん|h][区分|くぶん]で[決|き]める。",
+      "[運動|うんどう|h][発達|はったつ|h]の[遅|おく]れは[伴|ともな]わない。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "知的障害 विकासको उमेर (करिब 18 वर्षसम्म) मा देखिन्छ।",
+      "en": "Intellectual disability appears in the developmental period, up to about 18."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "धेरैमा कारण थाहा हुँदैन।",
+        "en": "The cause is often unknown."
+      },
+      {
+        "ne": "साधारण काम गर्ने पनि धेरै छन्।",
+        "en": "Many people work in regular jobs."
+      },
+      {
+        "ne": "療育手帳 र 障害支援区分 फरक प्रणाली हुन्।",
+        "en": "The certificate and the support category are separate systems."
+      },
+      {
+        "ne": "शरीरको विकास पनि ढिलो हुन सक्छ।",
+        "en": "Motor development can also be delayed."
+      }
+    ],
+    "keyPhrase": "[発達|はったつ|h][期|き]にあらわれる"
+  },
+  {
+    "id": "official-38-093",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 93,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題93（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[後遺|こうい][症|しょう]によって[片麻痺|かたまひ|h]や[言語|げんご|h][障害|しょうがい|h]を[伴|ともな]うことがある[疾患|しっかん|h]や[病態|びょうたい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[脳|のう][血管|けっかん][障害|しょうがい|h]（cerebrovascular disorder）",
+      "[糖尿|とうにょう|h][病|びょう]（diabetes mellitus）",
+      "[脊髄|せきずい][損傷|そんしょう|h]（spinal cord injury）",
+      "[慢性|まんせい][閉塞|へいそく][性|せい][肺|はい][疾患|しっかん|h]（chronic obstructive pulmonary disease）",
+      "クローン[病|びょう]（Crohn disease）"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "स्ट्रोकपछि एक पट्टि लकवा र बोल्न गाह्रो हुन सक्छ।",
+      "en": "After a stroke, one-sided paralysis and speech problems can remain."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "आँखा, मिर्गौला र स्नायुमा असर पर्छ।",
+        "en": "This affects eyes, kidneys and nerves."
+      },
+      {
+        "ne": "दुवै खुट्टा वा चारै हात–खुट्टामा लकवा हुन्छ।",
+        "en": "This paralyses both legs or all limbs."
+      },
+      {
+        "ne": "सास फेर्न गाह्रो हुन्छ।",
+        "en": "This makes breathing hard."
+      },
+      {
+        "ne": "आन्द्राको रोग हो।",
+        "en": "This is a bowel disease."
+      }
+    ],
+    "keyPhrase": "[脳|のう][血管|けっかん][障害|しょうがい|h]の[後遺|こうい][症|しょう]"
+  },
+  {
+    "id": "official-38-094",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 94,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題94（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[国際|こくさい][障害|しょうがい|h][者|しゃ][年|ねん]を[契機|けいき]に，[日本|にほん]の[障害|しょうがい|h][福祉|ふくし]に[起|お]きた[変化|へんか]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[障害|しょうがい|h][者|しゃ]を[弱者|じゃくしゃ]として[保護|ほご]する[捉|とら]え[方|かた]が[広|ひろ]まった。",
+      "ノーマライゼーションの[理念|りねん]が[徐々|じょじょ]に[浸透|しんとう]した。",
+      "[身体|しんたい][障害|しょうがい|h][者|しゃ][福祉|ふくし][法|ほう]の[制定|せいてい]につながった。",
+      "[障害|しょうがい|h][種別|しゅべつ]ごとの[福祉|ふくし]サービス[給付|きゅうふ|h]が[始|はじ]まった。",
+      "[措置|そち][制度|せいど]から[自立|じりつ][支援|しえん|h][医療|いりょう][制度|せいど]へ[移行|いこう]した。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "1981 को अन्तर्राष्ट्रिय वर्षपछि ノーマライゼーション को सोच जापानमा फैलियो।",
+      "en": "After the International Year in 1981, normalization spread in Japan."
+    },
+    "optionNotes": [
+      {
+        "ne": "कमजोर मानेर बचाउने सोच पुरानो हो।",
+        "en": "Protecting people as weak is the older view."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "त्यो ऐन 1949 को हो।",
+        "en": "That law dates from 1949."
+      },
+      {
+        "ne": "सेवालाई पछि एकै ठाउँ मिलाइयो।",
+        "en": "Services were later brought together, not divided."
+      },
+      {
+        "ne": "措置 बाट करार (支援費制度) मा गएको हो।",
+        "en": "The change was to a contract system."
+      }
+    ],
+    "keyPhrase": "1981[年|ねん] [国際|こくさい][障害|しょうがい|h][者|しゃ][年|ねん]"
+  },
+  {
+    "id": "official-38-095",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 95,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題95（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[筋萎縮性側索硬化症|きんいしゅくせいそくさくこうかしょう]（amyotrophic lateral sclerosis：ＡＬＳ）によくみられる[症状|しょうじょう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[感覚|かんかく][障害|しょうがい|h]",
+      "[失禁|しっきん]",
+      "[嚥下|えんげ|h][障害|しょうがい|h]",
+      "[視力|しりょく][障害|しょうがい|h]",
+      "[便秘|べんぴ|h]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "ＡＬＳ मा निल्ने मांसपेशी कमजोर हुन्छ। खाना र र्‍यालमा ध्यान दिनुहोस्।",
+      "en": "In ALS the swallowing muscles weaken. Take care with food and saliva."
+    },
+    "optionNotes": [
+      {
+        "ne": "छोएको थाहा पाउने क्षमता रहन्छ।",
+        "en": "Feeling usually remains."
+      },
+      {
+        "ne": "पिसाब रोक्ने क्षमता प्रायः रहन्छ।",
+        "en": "Bladder control usually remains."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "आँखा प्रायः ठीक रहन्छ।",
+        "en": "Sight usually remains."
+      },
+      {
+        "ne": "यो मुख्य लक्षण मानिँदैन।",
+        "en": "This is not counted as a main sign."
+      }
+    ],
+    "keyPhrase": "ＡＬＳの[嚥下|えんげ|h][障害|しょうがい|h]"
+  },
+  {
+    "id": "official-38-096",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 96,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題96（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（50[歳|さい]，[男性|だんせい]）は，[以前|いぜん]は[一人|ひとり][暮|ぐ]らしをしていたが，[現在|げんざい]は[統合|とうごう|h][失調|しっちょう|h][症|しょう]（schizophrenia）のため[長期|ちょうき][入院|にゅういん]をしている。[症状|しょうじょう]が[軽快|けいかい]して[安定|あんてい]したため，[医師|いし]から[間|ま]もなく[退院|たいいん]できるという[説明|せつめい]があった。Ａさんは[以前|いぜん]と[同|おな]じように[独居|どっきょ]を[希望|きぼう]しているが，[一人|ひとり]で[住居|じゅうきょ]を[探|さが]すのに[不安|ふあん]がある。　[次|つぎ]のうち，Ａさんの[希望|きぼう]を[実現|じつげん]するために[利用|りよう]する[公的|こうてき]な[支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[地域|ちいき][定着|ていちゃく][支援|しえん|h]",
+      "[自立|じりつ][生活|せいかつ][援助|えんじょ]",
+      "[地域|ちいき][移行|いこう][支援|しえん|h]",
+      "[生活|せいかつ][介護|かいご]",
+      "[同行|どうこう][援護|えんご|h]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "अस्पतालबाट समुदायमा सर्ने तयारी (घर खोज्ने समेत) 地域移行支援 हो।",
+      "en": "Help moving from hospital to the community, including finding a home, is 地域移行支援."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो सरेपछि आपत्‌मा सम्पर्क गर्ने सेवा हो।",
+        "en": "This is emergency contact support after moving."
+      },
+      {
+        "ne": "यो एक्लै बस्न थालेपछि भेट्ने सेवा हो।",
+        "en": "This is visits after living alone begins."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो दिउँसोको हेरचाह हो।",
+        "en": "This is daytime care."
+      },
+      {
+        "ne": "यो दृष्टि अपाङ्गताका लागि हो।",
+        "en": "This is for visual impairment."
+      }
+    ],
+    "keyPhrase": "[地域|ちいき][移行|いこう][支援|しえん|h]＝[退院|たいいん]・[住|す]まい[探|さが]し"
+  },
+  {
+    "id": "official-38-097",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 97,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題97（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（45[歳|さい]，[男性|だんせい]）は，1[年|ねん][前|まえ]，[交通|こうつう][事故|じこ]で[頭部|とうぶ][外傷|がいしょう]を[負|お]った。[四肢|しし|h]に[障害|しょうがい|h]は[残|のこ]らなかったが，[高次|こうじ|h][脳|のう][機能|きのう][障害|しょうがい|h]（higher brain dysfunction）と[診断|しんだん|h]された。　[次|つぎ]の[記述|きじゅつ]のうち，Ａさんの[障害|しょうがい|h][特性|とくせい]を[理解|りかい]した[支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[記憶|きおく][障害|しょうがい|h]によって[同|おな]じことを[何|なん][度|ど]も[質問|しつもん]するが，[一度|いちど]だけ[質問|しつもん]に[答|こた]える。",
+      "[注意|ちゅうい][障害|しょうがい|h]によって[作業|さぎょう]のミスが[多|おお]いため，その[度|たび]ごとに[強|つよ]く[注意|ちゅうい]する。",
+      "[遂行|すいこう|h][機能|きのう][障害|しょうがい|h]によって[指示|しじ]されないと[作業|さぎょう]ができないため，[自分|じぶん]の[判断|はんだん]でやるように[促|うなが]す。",
+      "[社会|しゃかい][的|てき][行動|こうどう][障害|しょうがい|h]によってすぐに[怒|おこ]りだすことがあるため，[感情|かんじょう]が[落|お]ち[着|つ]くように[場面|ばめん]や[話題|わだい]を[変|か]える。",
+      "[病識|びょうしき][低下|ていか]によってできないことを[認|みと]めないため，できないことを[指摘|してき]する。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "社会的行動障害 मा रिस उठेको बेला ठाउँ वा कुरा फेर्दा मन शान्त हुन्छ।",
+      "en": "When anger rises, changing the place or topic calms the person."
+    },
+    "optionNotes": [
+      {
+        "ne": "पटक–पटक उत्तर दिने वा लेखेर राख्ने।",
+        "en": "Answer each time or write it down."
+      },
+      {
+        "ne": "कडा गाली होइन, शान्त वातावरण बनाउने।",
+        "en": "Do not scold; make a quiet setting."
+      },
+      {
+        "ne": "काम साना चरणमा देखाउने।",
+        "en": "Show the task in small steps."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "औँल्याउँदा रिस उठ्छ; सँगै बिस्तारै बुझ्ने।",
+        "en": "Pointing out failures causes anger; go gently."
+      }
+    ],
+    "keyPhrase": "[場面|ばめん]や[話題|わだい]を[変|か]える"
+  },
+  {
+    "id": "official-38-098",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 98,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題98（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，「[障害|しょうがい|h][者|しゃ][総合|そうごう|h][支援|しえん|h][法|ほう]」に[規定|きてい]する[補装|ほそう][具|ぐ]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。　（[注|ちゅう]）「[障害|しょうがい|h][者|しゃ][総合|そうごう|h][支援|しえん|h][法|ほう]」とは，「[障害|しょうがい|h][者|しゃ]の[日常|にちじょう][生活|せいかつ][及|およ]び[社会|しゃかい][生活|せいかつ]を[総合|そうごう|h][的|てき]に[支援|しえん|h]するための[法律|ほうりつ]」のことである。",
+    "options": [
+      "[特殊|とくしゅ][寝台|しんだい]",
+      "[電動車椅子|でんどうくるまいす]",
+      "[点字|てんじ][器|き]",
+      "[電気|でんき][式|しき]たん[吸引|きゅういん|h][器|き]",
+      "ストーマ[装具|そうぐ]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "बिजुलीको ह्वीलचेयर 補装具 (शरीरको काम सघाउने सामान) हो।",
+      "en": "A powered wheelchair is a 補装具, a device that replaces body function."
+    },
+    "optionNotes": [
+      {
+        "ne": "विशेष खाट 日常生活用具 हो।",
+        "en": "A special bed is daily living equipment."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "ब्रेल लेख्ने सामान 日常生活用具 हो।",
+        "en": "A braille writer is daily living equipment."
+      },
+      {
+        "ne": "खकार तान्ने मेसिन 日常生活用具 हो।",
+        "en": "A suction machine is daily living equipment."
+      },
+      {
+        "ne": "स्टोमा झोला 日常生活用具 हो।",
+        "en": "Stoma supplies are daily living equipment."
+      }
+    ],
+    "keyPhrase": "[電動|でんどう][車椅子|くるまいす]は[補装|ほそう][具|ぐ]"
+  },
+  {
+    "id": "official-38-099",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 99,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題99（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[地域|ちいき]における[障害|しょうがい|h][者|しゃ]のサポート[体制|たいせい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[介護|かいご][支援|しえん|h][専門|せんもん][員|いん]は，サービス[等|とう][利用|りよう][計画|けいかく]を[作成|さくせい]する。",
+      "[相談|そうだん][支援|しえん|h][専門|せんもん][員|いん]は，[個別|こべつ][支援|しえん|h][計画|けいかく]を[作成|さくせい]する。",
+      "[基幹|きかん][相談|そうだん][支援|しえん|h]センターは，[障害|しょうがい|h][支援|しえん|h][区分|くぶん]を[決定|けってい]する。",
+      "[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターは，[要|よう][介護|かいご][度|ど]を[決定|けってい]する。",
+      "[市町村|しちょうそん]は，[地域|ちいき][生活|せいかつ][支援|しえん|h][事業|じぎょう]を[行|おこな]う。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "地域生活支援事業 नगरपालिका (र प्रिफेक्चर) ले चलाउँछ।",
+      "en": "Community life support projects are run by municipalities (and prefectures)."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 相談支援専門員 ले बनाउँछ।",
+        "en": "This plan is made by the consultation support specialist."
+      },
+      {
+        "ne": "यो サービス管理責任者 ले बनाउँछ।",
+        "en": "This plan is made by the service manager."
+      },
+      {
+        "ne": "नगरपालिकाले तोक्छ।",
+        "en": "The municipality decides this."
+      },
+      {
+        "ne": "नगरपालिकाले तोक्छ।",
+        "en": "The municipality decides this."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[市町村|しちょうそん|h]が[地域|ちいき][生活|せいかつ][支援|しえん|h][事業|じぎょう]を[行|おこな]う"
+  },
+  {
+    "id": "official-38-100",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 100,
+    "subject": "shogai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題100（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[障害|しょうがい|h]があるためスプーンがうまく[握|にぎ|h]れない[人|ひと]に[自助|じじょ][具|ぐ]を[作成|さくせい]する[職種|しょくしゅ]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[看護|かんご][師|し]",
+      "[義肢|ぎし][装具|そうぐ][士|し]",
+      "[理学|りがく][療法|りょうほう][士|し]",
+      "[作業|さぎょう][療法|りょうほう][士|し]",
+      "[言語|げんご|h][聴覚|ちょうかく|h][士|し]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "作業療法士 ले हातको काम र दैनिक जीवनका सामान मिलाउँछन्।",
+      "en": "Occupational therapists adapt tools for hands and daily life."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो स्वास्थ्य हेरचाह गर्ने पेसा हो।",
+        "en": "This is a nursing profession."
+      },
+      {
+        "ne": "कृत्रिम हात–खुट्टा बनाउँछन्।",
+        "en": "They make artificial limbs and braces."
+      },
+      {
+        "ne": "उठ्ने–हिँड्ने तालिम गराउँछन्।",
+        "en": "They train standing and walking."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "बोल्ने–निल्ने तालिम गराउँछन्।",
+        "en": "They train speech and swallowing."
+      }
+    ],
+    "keyPhrase": "[自助|じじょ][具|ぐ]は[作業|さぎょう][療法士|りょうほうし|h]"
+  },
+  {
+    "id": "official-38-101",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 101,
+    "subject": "iryo",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題101（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，バイタルサインを[測定|そくてい]するときの[留意|りゅうい][点|てん]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[非|ひ][接触|せっしょく|h][型|がた][体温|たいおん][計|けい]による[測定|そくてい]では，[環境|かんきょう][温度|おんど]に[注意|ちゅうい]する。",
+      "[脈拍|みゃくはく]の[測定|そくてい]では，[橈骨|とうこつ|h][動脈|どうみゃく|h]に[拇指|ぼし|h]で[触|ふ]れる。",
+      "[呼吸|こきゅう]の[測定|そくてい]では，ゆっくりと[息|いき]をするように[伝|つた]えてから[行|おこな]う。",
+      "[血圧|けつあつ][測定|そくてい]では，[上腕|じょうわん]にマンシェットを[隙間|すきま]のないように[巻|ま]く。",
+      "[意識|いしき]レベルは，まず[身体|しんたい]を[揺|ゆ]さぶって[反応|はんのう]をみる。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "नछोई नाप्ने थर्मोमिटरमा कोठाको तापक्रमले असर गर्छ।",
+      "en": "Room temperature affects non-contact thermometers."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "बुढी औँलाले आफ्नै नाडी थाहा हुन्छ; तीन औँलाले छुने।",
+        "en": "The thumb feels its own pulse; use three fingers."
+      },
+      {
+        "ne": "भनेपछि सास फेराइ बदलिन्छ; थाहा नदिई गन्ने।",
+        "en": "Breathing changes if told; count without saying so."
+      },
+      {
+        "ne": "1–2 औँला पस्ने ठाउँ राख्ने।",
+        "en": "Leave room for one or two fingers."
+      },
+      {
+        "ne": "पहिला बोलाउने, हल्लाउने होइन।",
+        "en": "Call the person first; do not shake."
+      }
+    ],
+    "keyPhrase": "[非|ひ][接触|せっしょく|h][型|がた]は[環境|かんきょう][温度|おんど]に[注意|ちゅうい]"
+  },
+  {
+    "id": "official-38-102",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 102,
+    "subject": "iryo",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題102（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[気管|きかん]カニューレの[構造|こうぞう][等|とう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "[気管|きかん]カニューレは，[咽頭|いんとう]に[挿入|そうにゅう]されている。",
+      "[気管|きかん]カニューレは，[交換|こうかん]の[必要|ひつよう]がない。",
+      "カフは，カニューレの[上端|じょうたん]についている。",
+      "カフには，[滅菌|めっきん][蒸留|じょうりゅう][水|すい]が[入|い]れてある。",
+      "サイドチューブから，カフの[上部|じょうぶ]の[貯留|ちょりゅう][物|ぶつ]を[吸引|きゅういん|h]することができる。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "サイドチューブ बाट कफमाथि जम्मा भएको कुरा तान्न सकिन्छ।",
+      "en": "Through the side tube, fluid above the cuff can be suctioned."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो श्वासनली (気管) मा राखिन्छ।",
+        "en": "It is placed in the windpipe."
+      },
+      {
+        "ne": "नियमित फेर्नुपर्छ।",
+        "en": "It must be changed regularly."
+      },
+      {
+        "ne": "कफ तल्लो छेउतिर हुन्छ।",
+        "en": "The cuff is near the lower end."
+      },
+      {
+        "ne": "कफमा हावा हालिन्छ।",
+        "en": "The cuff is filled with air."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "カフ[上部|じょうぶ]の[貯留|ちょりゅう][物|ぶつ]を[吸引|きゅういん|h]する"
+  },
+  {
+    "id": "official-38-103",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 103,
+    "subject": "iryo",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題103（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（85[歳|さい]，[男性|だんせい]）は，[慢性|まんせい][閉塞|へいそく][性|せい][肺|はい][疾患|しっかん|h]（chronic obstructive pulmonary disease）で，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]に[入所|にゅうしょ]している。ある[日|ひ]，Ａさんから，「[痰|たん|h]がからんでいて，[咳|せき|h]をしても[出|だ]せない」という[訴|うった]えがあった。[介護|かいご][福祉|ふくし][士|し]が[呼吸|こきゅう][回数|かいすう]を[確認|かくにん]すると，1[分間|ぷんかん]に22[回|かい]で，ゴロゴロという[音|おと]がしていた。[看護|かんご][職|しょく]からは，[右肺|みぎはい]に[痰|たん|h]が[貯留|ちょりゅう]しやすいという[情報|じょうほう][提供|ていきょう]があった。[口腔内吸引|こうくうないきゅういん|h]をすると，[粘性|ねんせい]の[強|つよ]い[透明|とうめい|h]な[痰|たん|h]が[吸引|きゅういん|h]できた。　このとき，[介護|かいご][福祉|ふくし][士|し]が[喀痰|かくたん|h][排出|はいしゅつ|h]を[促|うなが]すためにＡさんに[行|おこな]う[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[居室|きょしつ]の[湿度|しつど]を30％に[保|たも]つ。",
+      "[水分|すいぶん][摂取|せっしゅ|h]を[控|ひか]えるように[伝|つた]える。",
+      "[左側|ひだりがわ]を[下|した]にした[体位|たいい|h]を[勧|すす|h]める。",
+      "[太|ふと]い[吸引|きゅういん|h]チューブに[変|か]える。",
+      "ベッド[上|じょう]での[安静|あんせい]を[勧|すす|h]める。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "दायाँ फोक्सोको खकार निकाल्न दायाँ माथि, बायाँ तल पारेर सुताउने।",
+      "en": "To drain the right lung, lie with the left side down and the right side up."
+    },
+    "optionNotes": [
+      {
+        "ne": "30% धेरै सुक्खा हुन्छ; खकार साह्रो हुन्छ।",
+        "en": "30% is too dry and thickens phlegm."
+      },
+      {
+        "ne": "पानीले खकार नरम बनाउँछ।",
+        "en": "Water loosens phlegm."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "नलीको मोटाइ आफैँ फेर्न मिल्दैन।",
+        "en": "Do not change the tube size on your own."
+      },
+      {
+        "ne": "नचल्दा खकार निस्कँदैन।",
+        "en": "Lying still keeps phlegm in."
+      }
+    ],
+    "keyPhrase": "[痰|たん|h]のある[肺|はい]を[上|うえ]にする"
+  },
+  {
+    "id": "official-38-104",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 104,
+    "subject": "iryo",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題104（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[胃|い]の[構造|こうぞう]として，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "[幽門|ゆうもん]から[始|はじ]まり[噴門|ふんもん]で[終|お]わる。",
+      "[左上方|ひだりじょうほう]を[胃底|いてい][部|ぶ]といい，[食|た]べ[物|もの]を[一時|いちじ][的|てき]にためる。",
+      "[左下方|ひだりかほう]の[縁|ふち]を[小弯|しょうわん|h]という。",
+      "[胃|い]には3つの[生理|せいり|h][的|てき|h][狭窄|きょうさく|h][部|ぶ|h]がある。",
+      "[胃|い]に[続|つづ]く[小腸|しょうちょう]は，[空腸|くうちょう]という。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "माथि बायाँको 胃底部 मा खाना केही समय बस्छ।",
+      "en": "The upper left part, the fundus, holds food for a while."
+    },
+    "optionNotes": [
+      {
+        "ne": "उल्टो: 噴門 बाट सुरु, 幽門 मा अन्त्य।",
+        "en": "Reverse: it starts at the cardia and ends at the pylorus."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "बायाँ तल 大弯 हुन्छ।",
+        "en": "The lower left edge is the greater curvature."
+      },
+      {
+        "ne": "3 साँघुरा ठाउँ 食道 मा हुन्छन्।",
+        "en": "The three narrow points are in the oesophagus."
+      },
+      {
+        "ne": "पेटपछि 十二指腸 आउँछ।",
+        "en": "The duodenum follows the stomach."
+      }
+    ],
+    "keyPhrase": "[左|ひだり][上方|かみがた]が[胃底|いてい][部|ぶ]"
+  },
+  {
+    "id": "official-38-105",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 105,
+    "subject": "iryo",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題105（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，ボタン[型|がた][胃|い]ろうチューブを[挿入|そうにゅう]している[利用|りよう][者|しゃ]に[対|たい]して，[介護|かいご][福祉|ふくし][士|し]が[行|おこな]うケアとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[胃|い]ろう[周囲|しゅうい]の[皮膚|ひふ]に[発赤|ほっせき]がある[場合|ばあい]は，[軟膏|なんこう|h]を[塗布|とふ]する。",
+      "1[日|にち]に2，3[回|かい]，[胃|い]ろうチューブを[回転|かいてん]させて，[癒着|ゆちゃく]を[防|ふせ]ぐ。",
+      "[胃|い]ろうチューブの[抜去|ばっきょ][予防|よぼう|h]のため，[歩行|ほこう]は[避|さ]けるように[勧|すす|h]める。",
+      "[胃|い]ろう[周囲|しゅうい]の[皮膚|ひふ]は[石|せっ]けんとぬるま[湯|ゆ]で[洗浄|せんじょう|h]して，[清潔|せいけつ]を[保|たも]つ。",
+      "[栄養|えいよう|h][剤|ざい]を[注入|ちゅうにゅう|h]する[前|まえ]には，[胃|い]ろう[部|ぶ]を[消毒|しょうどく]する。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "हरेक दिन साबुन र मनतातो पानीले धोएर सुक्खा राख्ने।",
+      "en": "Wash daily with soap and lukewarm water, and keep it dry."
+    },
+    "optionNotes": [
+      {
+        "ne": "मलम लगाउने निर्णय डाक्टर वा नर्सको हो।",
+        "en": "Ointment is decided by a doctor or nurse."
+      },
+      {
+        "ne": "नली घुमाउने काम केयरवर्करको होइन।",
+        "en": "Turning the tube is not a care worker's task."
+      },
+      {
+        "ne": "हिँड्न रोक्नु पर्दैन।",
+        "en": "Walking does not need to stop."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "हरेक पटक कीटाणुनाशक चाहिँदैन।",
+        "en": "Disinfecting before each feed is not needed."
+      }
+    ],
+    "keyPhrase": "[石|せっ]けんとぬるま[湯|ゆ]で[清潔|せいけつ]を[保|たも]つ"
+  }
+]

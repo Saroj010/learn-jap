@@ -36,7 +36,10 @@
     "questions/exam-batch-10.json",
     "questions/exam-batch-11.json",
     "questions/exam-batch-12.json",
-    "questions/exam-batch-13.json"
+    "questions/exam-batch-13.json",
+    "questions/official-38-a.json",
+    "questions/official-38-b.json",
+    "questions/official-38-c.json"
   ],
   "scenes": [
     "scenes/scene-monotorare.json",
