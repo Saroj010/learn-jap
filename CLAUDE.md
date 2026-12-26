@@ -139,4 +139,5 @@ planner for this project.
 - `js/picker.js` — chooses the next exam questions (mistakes, new, old), used by daily study and practice.
 - `js/storage.js` — saved progress (on the phone); sync adapter hook for Firebase.
 - `js/cloud.js`, `js/account.js`, `js/firebase-config.js`, `firestore.rules` — optional accounts, sync, admin, privacy (setup: `docs/firebase-setup.md`, tests: `docs/security-tests.md`).
+- `js/welcome.js` — first-visit page. `js/motion.js` — all animation (GSAP in `vendor/`), loaded last; off for reduced motion, the Settings switch and mock exams. Test: `tests/motion-test.mjs`.
 - `sw.js` — offline cache. Bump `VERSION` (and `APP_VERSION` in `index.html`) on every release.

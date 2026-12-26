@@ -196,7 +196,11 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   main[data-screen="home"] { min-height: 70vh; }
 }
 
-@media (prefers-reduced-motion: no-preference) { .btn, .choice, .row, .option { transition: background .15s; } }
+@media (prefers-reduced-motion: no-preference) {
+  .btn, .choice, .row, .option { transition: background .15s; }
+  /* Buttons give a little under the thumb */
+  html:not([data-motion="off"]) :is(.btn, .choice, .rate, .option, a.row, .tapword-card):active { scale: .98; }
+}
 
 /* Word trainer */
 .trainer-top { display: flex; justify-content: space-between; align-items: center; }
@@ -387,3 +391,52 @@ html[data-size="xl"] .start { position: static; }
 .adminfilters select { font: inherit; min-height: 44px; padding: .3rem; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); max-width: 100%; }
 .bulkbar { display: flex; flex-direction: column; gap: .4rem; margin: .4rem 0 .8rem; }
 .admin-item .tick { width: 28px; height: 28px; flex: none; }
+
+/* First-visit page: the word card to tap */
+.tapword-card { font: inherit; width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; cursor: pointer;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 22px; padding: .8rem 1rem .7rem; margin: .8rem 0 .4rem; }
+.tw-face { display: flex; flex-direction: column; align-items: center; width: 100%; min-height: 8.6rem; }
+.tw-ja { display: block; font-size: 2.6rem; font-weight: 700; line-height: 1.9; }
+.tw-ja ruby rt { font-size: .36em; font-weight: 400; color: var(--accent); }
+.tw-rule { width: 3rem; height: 3px; border-radius: 3px; background: var(--accent); margin: .1rem 0 .5rem; }
+.tw-ne { font-size: 1.05rem; font-weight: 700; line-height: 1.45; }
+.tw-hint { color: var(--accent); font-size: .85rem; }
+
+/* First-visit page: the 10-minute session as four small scenes */
+.story-wrap { position: relative; }
+.story { list-style: none; padding: 0; margin: .4rem 0; }
+.steps.story li { position: relative; padding: 0 0 1.4rem 3rem; margin: 0; }
+.s-line { position: absolute; left: calc(1rem - 1.5px); top: 1rem; bottom: 2rem; width: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.s-line i { display: block; height: 100%; background: var(--accent); }
+.s-dot { position: absolute; left: 0; top: 0; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%;
+  background: var(--accent); color: var(--accent-ink); border: 2px solid var(--accent); font-weight: 700; line-height: 1; transition: background .3s, color .3s, border-color .3s; }
+.story.live li:not(.on) .s-dot { background: var(--bg); color: var(--muted); border-color: var(--line); }
+.s-text { margin: 0 0 .5rem; min-height: 2rem; display: flex; align-items: center; font-weight: 700; line-height: 1.45; }
+.demo { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem; overflow: hidden; }
+.demo p { margin: 0; }
+.demo p.ja { font-size: 1.1rem; line-height: 2; }
+.d-review { text-align: center; }
+.d-review p.ja { font-size: 1.7rem; font-weight: 700; }
+.d-rates { display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; margin-top: .6rem !important; }
+.d-rates span { border: 2px solid var(--line); border-radius: 10px; font-size: .75rem; padding: .3rem 0; }
+.d-rates .d-pick { border-color: var(--accent); background: var(--soft); font-weight: 700; }
+.d-new { display: grid; gap: .45rem; }
+.d-new p { display: flex; align-items: center; gap: .8rem; background: var(--soft); border-radius: 12px; padding: .1rem .8rem .3rem; line-height: 1.4; }
+.d-new .ja { font-size: 1.15rem; font-weight: 700; line-height: 2; flex: 0 0 6.2rem; }
+.demo.d-talk { background: none; border: 0; padding: 0; display: grid; gap: .5rem; }
+.d-talk p { background: var(--card); border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; padding: .2rem .8rem .4rem; margin-right: 1.4rem; }
+.d-talk p.me { background: var(--soft); border-radius: 16px 16px 4px 16px; margin: 0 0 0 1.4rem; }
+.d-opt { display: flex; align-items: center; gap: .6rem; border: 2px solid var(--line); border-radius: 12px; padding: .4rem .7rem; margin-top: .4rem !important; line-height: 1.4; font-size: .9rem; }
+.d-opt b { color: var(--accent); }
+.d-opt span { flex: 1; }
+.d-right { border-color: var(--ok); background: var(--soft); }
+.d-check { display: inline-block; font-style: normal; font-weight: 800; color: var(--ok); }
+/* Where the Start button cannot stay at the bottom, keep it above the long part of the page. */
+@media (max-height: 620px) { .welcome-page > :is(h1, .lead, .tapword-card) { order: -2; } .welcome-page > .start { order: -1; } }
+html[data-size="xl"] .welcome-page > :is(h1, .lead, .tapword-card) { order: -2; }
+html[data-size="xl"] .welcome-page > .start { order: -1; }
+
+/* A few petals when the day's study is finished */
+.finish { position: relative; }
+.petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; border-radius: inherit; }
+.petals i { position: absolute; top: -14px; width: 12px; height: 10px; background: #e9a5b4; border-radius: 80% 10% 80% 30%; }
