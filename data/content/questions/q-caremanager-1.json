@@ -16,7 +16,7 @@
     "[介護|かいご][福祉士|ふくしし]",
     "[看護師|かんごし]",
     "[理学|りがく|h][療法士|りょうほうし|h]",
-    "[医師|いし]"
+    "サービス[提供|ていきょう][責任|せきにん][者|しゃ]"
   ],
   "answer": 0,
   "explanation": {
@@ -41,8 +41,8 @@
       "en": "Physical therapists do rehabilitation."
     },
     {
-      "ne": "डाक्टरले उपचार र राय दिन्छन्।",
-      "en": "Doctors give treatment and opinions."
+      "ne": "サービス提供責任者 ले 訪問介護計画 (घरभेट हेरचाहको योजना) बनाउँछन्।",
+      "en": "They make the home-visit care plan (訪問介護計画), not the care plan."
     }
   ],
   "keyPhrase": "ケアプラン＝[介護|かいご][支援|しえん][専門員|せんもんいん]"

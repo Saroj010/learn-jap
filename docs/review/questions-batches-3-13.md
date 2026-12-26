@@ -50,7 +50,7 @@ I am least sure about these. Please compare them with your textbook before you a
 | q-shakai-hokatsu | shakai | 地域包括支援センターに配置される職種として、最も適切なものを1つ選びなさい。 | 1. 主任介護支援専門員 | [地域包括支援センターについて (MHLW)](https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link2.pdf) |
 | q-shakai-nichijo | shakai | 日常生活自立支援事業で行う援助として、最も適切なものを1つ選びなさい。 | 4. 預金の出し入れなど、日常のお金の管理を手伝う。 | [日常生活自立支援事業 (MHLW)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/chiiki-fukusi-yougo) |
 | q-shakai-seiho | shakai | 市に住む人が、生活保護を申請する窓口として、最も適切なものを1つ選びなさい。 | 3. 福祉事務所 | [生活保護制度 (MHLW)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html) |
-| q-shakai-gyakutai | shakai | 施設で働く介護福祉職が、虐待を受けたと思われる利用者を見つけたときの対応として、最も適切なものを1つ選びなさい。 | 5. 速やかに、市町村に通報する。 | [高齢者虐待防止マニュアル (MHLW)](https://www.mhlw.go.jp/content/12304250/001452979.pdf) |
+| q-shakai-gyakutai | shakai | 施設で働く介護福祉職が、虐待を受けたと思われる利用者を見つけたときの対応として、最も適切なものを1つ選びなさい。 | 5. 疑いがあれば、速やかに市町村に通報する。 | [高齢者虐待防止マニュアル (MHLW)](https://www.mhlw.go.jp/content/12304250/001452979.pdf) |
 | q-shakai-doko | shakai | 障害者総合支援法の同行援護の内容として、最も適切なものを1つ選びなさい。 | 2. 視覚障害のある人の外出を支援する。 | [障害福祉サービス等の内容 (Tokyo Metropolitan Government)](https://www.fukushi.metro.tokyo.lg.jp/shougai/shogai/naiyo) |
 
 ### Batch 5
@@ -61,7 +61,7 @@ I am least sure about these. Please compare them with your textbook before you a
 | q-ningen-rapport | ningenkankei | 利用者とのラポールとして、最も適切なものを1つ選びなさい。 | 2. 互いに信頼し合える関係 | Textbook |
 | q-ningen-kakuchi | ningenkankei | 介護福祉職に必要な自己覚知として、最も適切なものを1つ選びなさい。 | 1. 自分の価値観や感情の傾向を知ること | Textbook |
 | q-ningen-ojt | ningenkankei | OJT（On the Job Training）の例として、最も適切なものを1つ選びなさい。 | 3. 先輩と一緒に働きながら、移乗の方法を教わる。 | Textbook |
-| q-ningen-pdca | ningenkankei | PDCAサイクルの「C（Check）」に当たるものとして、最も適切なものを1つ選びなさい。 | 4. 実施した結果を、目標と比べて評価する。 | Textbook |
+| q-ningen-pdca | ningenkankei | PDCAサイクルの「C（Check）」に当たるものとして、最も適切なものを1つ選びなさい。 | 4. 実施した結果を、目標と比べる。 | Textbook |
 | q-commu-keicho | commu | 傾聴の技法を用いた対応として、最も適切なものを1つ選びなさい。 | 3. うなずきながら、相手の話を最後まで聞く。 | Textbook |
 | q-commu-closed | commu | 閉じられた質問として、最も適切なものを1つ選びなさい。 | 5. 「昼ごはんは食べましたか」 | Textbook |
 | q-commu-nancho | commu | 加齢性難聴のある利用者に話しかけるときの方法として、最も適切なものを1つ選びなさい。 | 4. 正面から、低めの声でゆっくり話す。 | Textbook |
@@ -94,8 +94,8 @@ I am least sure about these. Please compare them with your textbook before you a
 | q-seikatsu-benpi | seikatsu | 便秘を防ぐための生活上の支援として、最も適切なものを1つ選びなさい。 | 5. 水分と食物繊維を十分にとってもらう。 | Textbook |
 | q-seikatsu-kinosei | seikatsu | トイレの場所は分かるが、ズボンを下ろすのに時間がかかり、間に合わずに尿がもれる利用者への支援として、最も適切なものを1つ選びなさい。 | 3. 着脱しやすいズボンを一緒に選ぶ。 | Textbook |
 | q-seikatsu-portable | seikatsu | 左片麻痺の利用者が、夜間にベッドの横でポータブルトイレを使うときの置き場所として、最も適切なものを1つ選びなさい。 | 4. 仰向けに寝たときの、右側の足元 | Textbook |
-| q-seikatsu-jokuso | seikatsu | 自分で寝返りができない利用者の褥瘡を防ぐための対応として、最も適切なものを1つ選びなさい。 | 1. 定期的に体位変換を行う。 | [介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)](https://www.mhlw.go.jp/content/12000000/001253097.pdf) |
-| q-seikatsu-suimin | seikatsu | 夜よく眠れない利用者への支援として、最も適切なものを1つ選びなさい。 | 5. 朝起きたら、日光を浴びてもらう。 | Textbook |
+| q-seikatsu-jokuso | seikatsu | 自分で寝返りができない利用者の褥瘡を防ぐための対応として、最も適切なものを1つ選びなさい。 | 1. 体位変換を、定期的に続けて行う。 | [介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)](https://www.mhlw.go.jp/content/12000000/001253097.pdf) |
+| q-seikatsu-suimin | seikatsu | 夜よく眠れない利用者への支援として、最も適切なものを1つ選びなさい。 | 5. 朝起きたときに、日光を浴びてもらう。 | Textbook |
 | q-seikatsu-shokuchudoku | seikatsu | 食中毒予防の三原則「つけない、増やさない、やっつける」のうち、「やっつける」に当たるものとして、最も適切なものを1つ選びなさい。 | 2. 食品の中心まで、十分に加熱する。 | Textbook |
 
 ### Batch 8
@@ -154,7 +154,7 @@ I am least sure about these. Please compare them with your textbook before you a
 | q-shogai-als | shogai | 筋萎縮性側索硬化症（ALS）の特徴として、最も適切なものを1つ選びなさい。 | 4. 筋力は低下するが、感覚は保たれやすい。 | Textbook |
 | q-shogai-agata | shogai | 就労継続支援A型の説明として、最も適切なものを1つ選びなさい。 | 3. 雇用契約を結んで、働く機会を提供する。 | [障害福祉サービス等の内容 (Tokyo Metropolitan Government)](https://www.fukushi.metro.tokyo.lg.jp/shougai/shogai/naiyo) |
 | q-shogai-strength | shogai | ストレングスの視点に基づく支援として、最も適切なものを1つ選びなさい。 | 4. 本人の得意なことや、好きなことを生かす。 | Textbook |
-| q-shogai-togo | shogai | 統合失調症の陽性症状として、最も適切なものを1つ選びなさい。 | 1. 幻聴 | Textbook |
+| q-shogai-togo | shogai | 統合失調症の陽性症状として、最も適切なものを1つ選びなさい。 | 1. 幻聴や妄想 | Textbook |
 | q-iryo-keibi | iryo | 経鼻経管栄養を始める前に、栄養チューブが胃の中に入っていることを確認する職種として、最も適切なものを1つ選びなさい。 | 5. 看護職員 | [介護職員等による喀痰吸引等 (MHLW)](https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/1-1-2.pdf) |
 | q-iryo-taii | iryo | 経管栄養の栄養剤を注入するときの利用者の体位として、最も適切なものを1つ選びなさい。 | 2. 上体を30度から60度に起こす。 | [喀痰吸引等研修テキスト 経管栄養 (MHLW)](https://www.mhlw.go.jp/content/12200000/000521905.pdf) |
 
@@ -191,7 +191,7 @@ I am least sure about these. Please compare them with your textbook before you a
 ## Examiner self-check
 
 - **Answer positions:** 1: 22, 2: 22, 3: 23, 4: 22, 5: 21.
-- **Answer length:** the right answer is the single longest option in 27 of 110 questions (chance alone would give about 22).
+- **Answer length:** the right answer is the single longest option in 6 of 110 questions (chance alone would give about 22).
 - **Furigana:** made with a dictionary tool; I then read through the readings and corrected the wrong ones. Please still watch for mistakes.
 - **Nepali:** all of it is a draft, including 37 new glossary terms.
 - **Official questions:** none of these are copied from past exams.
