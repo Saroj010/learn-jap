@@ -1,5 +1,5 @@
 // The blossom branches in the corner of every page, and the petals and leaves that drift from them.
-// The branches (img/sakura.webp) are cut from the owner's cherry tree video by tools/sakura/cut.py.
+// The branches (img/sakura.webp, and sakura-night.webp for the dark theme) are cut from the owner's cherry tree video by tools/sakura/cut.py.
 //   draw()       still picture, for everyone, also with motion off
 //   start(gsap)  petals and leaves that move away from the cursor or finger; swaying branches
 //   show(...)    called after each screen: how large the branches are, and whether all must keep still
@@ -16,6 +16,7 @@ export function draw() {
   app = document.getElementById('app');
   sky = document.createElement('div'); sky.className = 'sky'; sky.setAttribute('aria-hidden', 'true');
   document.querySelector('.paper').after(sky);
+  new MutationObserver(() => { if (sky.firstChild) hang(); }).observe(document.documentElement, { attributeFilter: ['data-theme'] }); // day or night picture
   let width = innerWidth, height = innerHeight;
   addEventListener('resize', () => {
     // Ignore the small height changes from a phone's sliding address bar.
@@ -29,7 +30,7 @@ export function draw() {
 // They reach in from the top right corner and scroll away with the page, so the rest stays empty.
 // Beside long text they are smaller and sit further out, and they fade before they reach it.
 const SHAPE = 840 / 1170; // height of the picture for each px of width
-const FADE = 70;
+const FADE = 120;
 
 function hang() {
   const largest = isWide() ? Math.min(760, innerWidth * 0.5) : Math.min(430, innerWidth * 0.95);
@@ -39,17 +40,19 @@ function hang() {
     end = Math.max(0, ...boxes.filter((q) => q[1] < w * SHAPE).map((q) => q[2]));
     if (innerWidth - end > w * 0.46) break;
   }
-  const over = Math.max(0, end - (innerWidth - w)), out = Math.min(w * 0.55, Math.max(0, over - FADE * 0.35));
-  const key = [n(w), n(end), innerWidth].join();
+  const over = Math.max(0, end - (innerWidth - w)), out = Math.min(w * 0.16, Math.max(0, over - FADE * 0.35));
+  const src = document.documentElement.dataset.theme === 'dark' ? 'img/sakura-night.webp' : 'img/sakura.webp';
+  const key = [n(w), n(end), innerWidth, src].join();
   if (sky.dataset.key === key) return;
   sky.dataset.key = key;
   let im = sky.querySelector('img');
   if (!im) {
     const sway = document.createElement('span'); // this part moves
-    im = new Image(); im.alt = ''; im.decoding = 'async'; im.src = 'img/sakura.webp';
+    im = new Image(); im.alt = ''; im.decoding = 'async';
     im.onload = () => sky.classList.add('ready');
     sway.append(im); sky.append(sway);
   }
+  if (im.getAttribute('src') !== src) im.src = src;
   im.style.width = `${n(w)}px`; im.style.height = `${n(w * SHAPE)}px`;
   im.parentElement.style.right = `${n(-8 - out)}px`;
   sky.style.height = `${n(w * SHAPE + 20)}px`;

@@ -46,6 +46,10 @@ const moving = async () => {
   ok(await p.locator('.falling').count() === 0 && await p.locator('.sky img').isVisible(), 'motion off: no petals, the still branches stay');
   await p.locator('[data-set=motion][data-value=on]').click(); await p.waitForTimeout(1200);
   ok(await shown(p) > 0, 'and back on again');
+  const drawn = () => p.evaluate(() => { const im = document.querySelector('.sky img'); return im.complete && im.naturalWidth ? im.getAttribute('src') : ''; });
+  await p.evaluate(() => { document.documentElement.dataset.theme = 'dark'; }); await p.waitForTimeout(500); const night = await drawn();
+  await p.evaluate(() => { document.documentElement.dataset.theme = 'light'; }); await p.waitForTimeout(500);
+  ok(night === 'img/sakura-night.webp' && await drawn() === 'img/sakura.webp', 'the branches have a day and a night picture');
   await go(p, '#/mock'); await p.waitForSelector('[data-mode=C]'); await p.locator('[data-mode=C]').click(); await p.waitForSelector('.mockbar'); await p.waitForTimeout(3500);
   ok(await shown(p) === 0 && await frames(p) < 5, 'mock exam: everything still');
   await ctx.close();

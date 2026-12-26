@@ -11,7 +11,7 @@
   --font: system-ui, -apple-system, "Segoe UI", "Noto Sans Devanagari", "Kohinoor Devanagari",
     "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
   --font-ja: "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
-  --paper-ink: 176, 72, 110;
+  --paper-ink: 176, 72, 110; --haze: rgba(238, 150, 180, .3);
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23b0486e'%3E%3Cpath stroke-opacity='.06' d='M.5 48V.5H48'/%3E%3C/svg%3E");
   --lift: 0 1px 2px rgba(110, 40, 66, .05), 0 8px 24px -14px rgba(110, 40, 66, .3);
   color-scheme: light;
@@ -21,7 +21,7 @@ html[data-theme="dark"] {
   --accent: #f2a3bb; --accent-deep: #f8bfd0; --accent-ink: #3a1022; --soft: #452a36; --line: #47333d;
   --focus: #c9b3ff; --rest: #4b5a3c; --warn-bg: #3b3020; --warn-ink: #f1cf8f;
   --ok: #a5cf92; --ok-soft: #2c3a27; --bad-bg: #402a22; --bad-ink: #f0b49a;
-  --paper-ink: 242, 163, 187;
+  --paper-ink: 242, 163, 187; --haze: rgba(190, 90, 125, .26);
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23f2a3bb'%3E%3Cpath stroke-opacity='.05' d='M.5 48V.5H48'/%3E%3C/svg%3E");
   --lift: none;
   color-scheme: dark;
@@ -50,9 +50,9 @@ body {
 .sky { position: absolute; z-index: -1; top: 0; left: 0; right: 0; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 1s; }
 .sky.ready { opacity: 1; }
 .sky span { position: absolute; top: -10px; right: -8px; transform-origin: 100% 20%; }
-.sky img { display: block; max-width: none; }
+.sky span::before { content: ""; position: absolute; inset: -12% -8% -14% -14%; background: radial-gradient(farthest-side at 100% 0, var(--haze), transparent); } /* the air around the blossom takes its colour */
+.sky img { position: relative; display: block; max-width: none; }
 .falling { position: fixed; z-index: -1; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
-html[data-theme="dark"] .sky img { filter: brightness(.76) saturate(1.1); }
 html[data-theme="dark"] .falling { opacity: .8; }
 
 /* Icons: one set, one line weight */

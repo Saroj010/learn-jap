@@ -1,6 +1,7 @@
-# Cuts the blossom branches out of a still from the owner's cherry tree video and saves img/sakura.webp.
+# Cuts the blossom branches out of a still from the owner's cherry tree video and saves img/sakura.webp
+# and, for the dark theme, img/sakura-night.webp.
 # Everything else in the still (garden, stream, mountain, sky) is dropped.
-#   ffmpeg -i video.mp4 -frames:v 1 still.png && python3 tools/sakura/cut.py still.png img/sakura.webp
+#   ffmpeg -i video.mp4 -frames:v 1 still.png && python3 tools/sakura/cut.py still.png
 # Needs Pillow, NumPy and SciPy. Not part of the website.
 import sys
 import numpy as np
@@ -42,6 +43,33 @@ near = np.dstack([blur(a[..., i] * sure, 6) for i in range(3)]) / np.maximum(blu
 swap = np.clip(1 - np.maximum.reduce([ramp(pink, .5, .95), wood, limb]), 0, 1)[..., None]
 colour = np.clip((a * (1 - swap) + near * swap) * 1.03 + .015, 0, 1)
 
-out = Image.fromarray((np.dstack([colour, alpha]) * 255).astype('u1'), 'RGBA')
-out.save(sys.argv[2], quality=78, alpha_quality=75, method=6)
-print(out.size)
+# Blend with the page: away from the top right corner the branches grow fainter and softer, like trees in mist.
+y, x = np.mgrid[:H, :W]
+away = np.hypot((W - x) / W, y / H * .95)                    # 0 in the corner, about 1 at the tips
+mist = ramp(away, .36, 1.1)
+mist = mist * mist * (3 - 2 * mist)
+full = np.dstack([colour * alpha[..., None], alpha])         # colour times alpha, so that blurring leaves no dark rim
+soft = np.dstack([blur(full[..., i], 2.2) for i in range(4)])
+full = full * (1 - mist[..., None]) + soft * mist[..., None]
+alpha = full[..., 3]
+colour = full[..., :3] / np.maximum(alpha, 1e-3)[..., None]
+
+
+def save(name, colour, alpha):
+    colour = np.where((alpha < .02)[..., None], np.array([.7, .45, .55]), colour)
+    out = Image.fromarray((np.clip(np.dstack([colour, alpha]), 0, 1) * 255).astype('u1'), 'RGBA')
+    out.save(f'img/{name}.webp', quality=62, alpha_quality=60, method=6)
+    print(name, out.size)
+
+
+# By day the pale parts of the blossom become see-through, so the page colour shows in them.
+paper = np.array([253, 241, 244], 'f4') / 255
+cover = np.clip(((paper - colour) / paper).max(2) * 1.55 + .12, 0, 1)   # how much a spot differs from the page
+save('sakura', paper + (colour - paper) / np.maximum(cover, .05)[..., None], alpha * cover * (1 - .93 * mist))
+# By night the blossom is dimmed and sinks into the dark page. Gaps get a faint glow, or they would look like holes.
+glow = np.dstack([blur(full[..., i], 14) for i in range(4)])
+full = full + glow * (1 - alpha[..., None]) * .8
+alpha = full[..., 3]
+colour = full[..., :3] / np.maximum(alpha, 1e-3)[..., None]
+night = np.array([29, 21, 26], 'f4') / 255
+save('sakura-night', night + (colour * np.array([.8, .7, .74]) - night) * (.88 - .3 * mist)[..., None], ramp(alpha, .1, 1) * (1 - .96 * mist) * .94)
