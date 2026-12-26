@@ -29,22 +29,29 @@ export function draw() {
 // ---------- The branches ----------
 
 // They reach in from the top right corner and scroll away with the page, so the rest stays empty.
-// On a computer they fade out beside the text. On a phone they are wider than the screen, and thin out
-// to a breath of colour around each text.
-const SHAPE = 840 / 1170; // height of the picture for each px of width
-const FADE = 120;
-const BREATH = 0.08;      // what is left of the branches behind text on a phone
+// They have clean edges and no fog, so they may never touch text: the outline of the blossom is known, and
+// for each size the branches are pushed to the right until they are clear of every text without a card.
+// The size that shows the most blossom wins.
+const SHAPE = 880 / 1184; // height of the picture for each px of width
+// Where the blossom begins on each of 40 lines from top to bottom, in thousandths of the width (from cut.py)
+const OUTLINE = [47, 48, 9, 11, 29, 92, 141, 190, 149, 77, 78, 81, 46, 46, 194, 169, 157, 146, 125, 78, 59, 61, 252, 337, 320, 320, 320, 309, 298, 303, 304, 391, 399, 394, 368, 334, 367, 312, 298, 309];
+const GAP = 12;           // room for the wind
 
 function hang() {
-  const wide = isWide(), src = document.documentElement.dataset.theme === 'dark' ? 'img/sakura-night.webp' : 'img/sakura.webp';
-  let w = wide ? 0 : Math.min(860, innerWidth * 1.5), end = 0;
-  if (wide) for (const size of [1, 0.85, 0.7, 0.58, 0.48, 0.4]) {
-    w = Math.min(760, innerWidth * 0.5) * size;
-    end = Math.max(0, ...boxes.filter((q) => q[1] < w * SHAPE).map((q) => q[2]));
-    if (innerWidth - end > w * 0.46) break;
+  const src = document.documentElement.dataset.theme === 'dark' ? 'img/sakura-night.webp' : 'img/sakura.webp';
+  const largest = isWide() ? Math.min(820, innerWidth * 0.56) : Math.min(860, innerWidth * 1.5);
+  let best = { seen: -1 };
+  for (let size = 1; size > 0.24; size -= 0.05) {
+    const w = largest * size, line = (w * SHAPE) / OUTLINE.length;
+    let x = innerWidth - w;
+    OUTLINE.forEach((from, i) => {
+      const top = i * line - 10 - GAP, foot = top + line + 2 * GAP;
+      if (from < 1000) boxes.forEach((q) => { if (q[1] < foot && q[3] > top) x = Math.max(x, q[2] + GAP - (from / 1000) * w); });
+    });
+    const seen = OUTLINE.reduce((sum, from) => sum + Math.max(0, innerWidth - x - (from / 1000) * w) * line, 0);
+    if (seen > best.seen * 1.02) best = { seen, w, x };
   }
-  const h = w * SHAPE + 20, close = boxes.filter((q) => q[1] < h && q[2] > innerWidth - w);
-  const key = [n(w), innerWidth, src, ...(wide ? [n(end)] : close.flat().map(Math.round))].join();
+  const { w, x } = best, key = [n(w), n(x), innerWidth, src].join();
   if (sky.dataset.key === key) return;
   sky.dataset.key = key;
   let im = sky.querySelector('img');
@@ -54,36 +61,15 @@ function hang() {
     im.onload = () => sky.classList.add('ready');
     sway.append(im); sky.append(sway);
   }
-  const over = Math.max(0, end - (innerWidth - w)), out = Math.min(w * 0.16, Math.max(0, over - FADE * 0.35));
   if (im.getAttribute('src') !== src) im.src = src;
   im.style.width = `${n(w)}px`; im.style.height = `${n(w * SHAPE)}px`;
-  im.parentElement.style.right = `${n(-8 - out)}px`;
-  sky.style.height = `${n(h)}px`;
-  sky.style.webkitMaskImage = sky.style.maskImage = !wide ? clearing(close, h) : over ? `linear-gradient(90deg, transparent ${n(end)}px, #000 ${n(end + FADE)}px)` : 'none';
-  sky.style.webkitMaskSize = sky.style.maskSize = '100% 100%';
-}
-
-// A small soft mask. On each line it opens to the right of the text there, and the edge swings gently
-// from one text to the next, so no text leaves a box-shaped hole.
-function clearing(texts, h) {
-  const c = document.createElement('canvas'), k = 0.25, RIM = 80;
-  c.width = Math.ceil(innerWidth * k); c.height = Math.ceil(h * k);
-  const g = c.getContext('2d'), px = g.createImageData(c.width, c.height);
-  for (let y = 0, i = 3; y < c.height; y++) {
-    const row = (y + 0.5) / k;
-    const edge = Math.max(-RIM, ...texts.map((q) => { const away = Math.max(0, q[1] - row, row - q[3]); return q[2] - away * away / (away + 40) * 1.5; }));
-    for (let x = 0; x < c.width; x++, i += 4) {
-      const d = Math.max(0, Math.min(1, ((x + 0.5) / k - edge) / RIM));
-      px.data[i] = 255 * (BREATH + (1 - BREATH) * d * d * (3 - 2 * d));
-    }
-  }
-  g.putImageData(px, 0, 0);
-  return `url(${c.toDataURL()})`;
+  im.parentElement.style.left = `${n(x)}px`;
+  sky.style.height = `${n(w * SHAPE + 20)}px`;
 }
 
 // ---------- Text always comes first ----------
 
-// Text that has no card of its own. The branches fade before it, and petals turn pale as they pass
+// Text that has no card of its own. The branches end before it, and petals turn pale as they pass
 // behind it, so small text keeps a contrast of 4.5:1.
 let texts = [];
 let boxes = []; // these texts as rectangles on the page: left, top, right, bottom

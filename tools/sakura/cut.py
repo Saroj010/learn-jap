@@ -1,75 +1,80 @@
-# Cuts the blossom branches out of a still from the owner's cherry tree video and saves img/sakura.webp
-# and, for the dark theme, img/sakura-night.webp.
+# Cuts the blossom branches out of a still from the owner's cherry tree video, with clean edges, and saves
+# img/sakura.webp and, a little dimmer for the dark theme, img/sakura-night.webp.
 # Everything else in the still (garden, stream, mountain, sky) is dropped.
 #   ffmpeg -i video.mp4 -frames:v 1 still.png && python3 tools/sakura/cut.py still.png
-# Needs Pillow, NumPy and SciPy. Not part of the website.
+# Needs Pillow, NumPy, SciPy and PyMatting (pip install pymatting). Takes about 40 seconds. Not part of the website.
 import sys
 import numpy as np
 from PIL import Image, ImageOps
 from scipy import ndimage as nd
+from pymatting import estimate_alpha_cf, estimate_foreground_ml
 
-UP = 1.5  # worked on enlarged, so that the cut edges are smooth
-still = ImageOps.mirror(Image.open(sys.argv[1]).convert('RGB')).crop((150, 0, 930, 560))  # mirrored: the branches reach in from the right
-still = still.resize((round(still.width * UP), round(still.height * UP)), Image.LANCZOS)
-W, H = still.size
-a = np.asarray(still).astype('f4') / 255
-ramp = lambda v, lo, hi: np.clip((v - lo) / (hi - lo), 0, 1)
-blur = lambda v, s: nd.gaussian_filter(v, s * UP)
-light = a @ np.array([.3, .59, .11], 'f4')
-# Video stores colour in coarse blocks, so colour is judged a little blurred and brightness is not.
-r, g, b = (blur(a[..., i], 1.6) for i in range(3))
-
-# Blossom: more red and more blue than green. Red maple has little blue, so it stays out.
-pink = ramp((r - g) + 1.2 * (b - g), .07, .17) * ramp(b - g, .01, .05) * ramp(light, .28, .45)
-crowd = blur(pink, 11)
-wood = ramp(-light, -.52, -.38) * ramp(r - g, -.05, 0) * ramp(crowd, .15, .35)  # dark and brown, close to blossom
-box = np.zeros((H, W), 'f4'); box[round(170 * UP):round(238 * UP), round(550 * UP):round(665 * UP)] = 1
-limb = blur(box, 3) * ramp(-light, -.74, -.6) * ramp(r - b, -.03, .03)           # the big limb has sun on it
-inside = ramp(crowd, .5, .75)                                                  # small gaps deep in the crown
-alpha = np.maximum.reduce([pink, wood, limb, inside])
-
-# Loose spots (petals in the air, bits of the garden) go.
-spots, count = nd.label(alpha > .3)
-sizes = nd.sum(np.ones_like(alpha), spots, range(1, count + 1))
-alpha = np.minimum(alpha, blur(np.isin(spots, 1 + np.where(sizes > 1500 * UP ** 2)[0]).astype('f4'), 1.5) * 1.6)
-alpha = ramp(blur(alpha, .7), .2, .85)
-
-# A piece of a garden tree further back, below the crown
-alpha[round(350 * UP):round(425 * UP), round(262 * UP):round(306 * UP)] *= 0
-
-# Edges and gaps carry the colours of the garden: give them the colour of the blossom beside them.
-sure = pink * (pink > .9)
-near = np.dstack([blur(a[..., i] * sure, 6) for i in range(3)]) / np.maximum(blur(sure, 6), 1e-3)[..., None]
-swap = np.clip(1 - np.maximum.reduce([ramp(pink, .5, .95), wood, limb]), 0, 1)[..., None]
-colour = np.clip((a * (1 - swap) + near * swap) * 1.03 + .015, 0, 1)
-
-# Blend with the page: away from the top right corner the branches grow fainter and softer, like trees in mist.
+UP = 1.6
+still = ImageOps.mirror(Image.open(sys.argv[1]).convert('RGB')).crop((155, 0, 895, 550))  # mirrored: the branches reach in from the right
+a = np.asarray(still).astype('f8') / 255
+H, W = a.shape[:2]
 y, x = np.mgrid[:H, :W]
-away = np.hypot((W - x) / W, y / H * .95)                    # 0 in the corner, about 1 at the tips
-mist = ramp(away, .36, 1.1)
-mist = mist * mist * (3 - 2 * mist)
-full = np.dstack([colour * alpha[..., None], alpha])         # colour times alpha, so that blurring leaves no dark rim
-soft = np.dstack([blur(full[..., i], 2.2) for i in range(4)])
-full = full * (1 - mist[..., None]) + soft * mist[..., None]
-alpha = full[..., 3]
-colour = full[..., :3] / np.maximum(alpha, 1e-3)[..., None]
+blur = nd.gaussian_filter
+ramp = lambda v, lo, hi: np.clip((v - lo) / (hi - lo), 0, 1)
+r, g, b = (blur(a[..., i], .8) for i in range(3))
+light = .3 * r + .59 * g + .11 * b
+share = lambda mask, size: nd.uniform_filter(mask.astype('f8'), size)  # how much of the neighbourhood is in the mask
+def parts(mask):
+    label, count = nd.label(mask)
+    return label, range(1, count + 1)
+
+# 1. What is surely garden or sky: blue, cream, green, red maple. Small pale or green spots inside the crown
+#    are white petals and young leaves, so they stay.
+garden = (r < g) & (light > .2) | (b < g - .01) & (light > .42) | (r - g > .12) & (b - g < .02) | (g > r + .01) & (light <= .45)
+label, ids = parts(nd.binary_opening(garden, iterations=2))
+size, bright, blue, green = nd.sum(garden, label, ids), nd.mean(light, label, ids), nd.mean(b - r, label, ids), nd.mean(g - r, label, ids)
+garden = np.isin(label, 1 + np.where((size > 4000) | (size > 60) & ((blue > .03) | (green > 0) & (bright < .5)))[0])
+maple = (x < 217) & (y > 340) & (y < 460)
+# The hazy mauve tree further back shows below the crown
+r2, g2, b2 = (blur(a[..., i], 2) for i in range(3))
+haze = nd.binary_opening((r2 - b2 < np.where((y > 385) & (x > 440), .085, .055)) & (light > .45) & (light < .86) & (y > 175) & (r2 > g2), iterations=2)
+petal = np.hypot(x - 569, y - 418) < 20                                                # a petal in the air
+stub = (x > 415) & (x < 468) & (y > 420) & (y < 482) & (light < .42) & (r - g < .12)   # the trunk of the tree further back
+away = maple | petal | stub
+garden |= haze | away
+
+# 2. What is surely tree: pink blossom, and dark brown wood close to it.
+pink = (r - g + b - g > .14) & (b - g > .03) & (r > g + .05) & ~garden
+pink &= share(pink, 25) > .12
+wood = (light < .4) & (r > g - .01) & (r > b - .03) & (share(pink, 25) > .25)
+tree = (pink | wood) & ~nd.binary_dilation(garden)
+tree = nd.binary_erosion(tree) | (share(pink, 15) > .8) & ~nd.binary_dilation(garden, iterations=2)
+
+# 3. Everything between is worked out petal by petal, with the colour of the garden taken out of the edges.
+known = np.full((H, W), .5)
+known[(nd.binary_erosion(garden) | away | (share(pink, 31) < .02)) & ~tree] = 0
+known[tree] = 1
+alpha = estimate_alpha_cf(a, known)
+colour = estimate_foreground_ml(a, alpha)
+alpha *= 1 - ramp(blur(colour[..., 2] - colour[..., 0], 1), -.045, .01) * ramp(light, .4, .55)  # leftover specks of sky
+label, ids = parts(alpha > .35)
+alpha *= nd.binary_dilation(np.isin(label, 1 + np.where(nd.sum(alpha > .35, label, ids) > 1200)[0]), iterations=2)  # loose petals go
+
+# 4. Enlarged with smooth, sharp outlines.
+def enlarge(v, how):
+    return np.asarray(Image.fromarray(v.astype('f4')).resize((round(W * UP), round(H * UP)), how))
+alpha = ramp(blur(enlarge(alpha, Image.BICUBIC), .9), .22, .78)
+colour = np.dstack([enlarge(colour[..., i], Image.LANCZOS) for i in range(3)])
+colour += .5 * (colour - np.dstack([blur(colour[..., i], 1.4) for i in range(3)]))      # a little sharper
+grey = colour @ np.array([.3, .59, .11])
 
 
-def save(name, colour, alpha):
-    colour = np.where((alpha < .02)[..., None], np.array([.7, .45, .55]), colour)
-    out = Image.fromarray((np.clip(np.dstack([colour, alpha]), 0, 1) * 255).astype('u1'), 'RGBA')
-    out.save(f'img/{name}.webp', quality=62, alpha_quality=60, method=6)
+def save(name, saturation, tone, gain):
+    c = grey[..., None] + (colour - grey[..., None]) * saturation
+    c = np.clip(c, 0, 1) ** tone * np.array(gain)
+    c = np.where((alpha < .01)[..., None], np.array([.9, .6, .7]), c)
+    out = Image.fromarray((np.clip(np.dstack([c, alpha]), 0, 1) * 255).round().astype('u1'), 'RGBA')
+    out.save(f'img/{name}.webp', quality=72, alpha_quality=80, method=6)
     print(name, out.size)
 
 
-# By day the pale parts of the blossom become see-through, so the page colour shows in them.
-paper = np.array([253, 241, 244], 'f4') / 255
-cover = np.clip(((paper - colour) / paper).max(2) * 1.55 + .12, 0, 1)   # how much a spot differs from the page
-save('sakura', paper + (colour - paper) / np.maximum(cover, .05)[..., None], alpha * cover * (1 - .93 * mist))
-# By night the blossom is dimmed and sinks into the dark page. Gaps get a faint glow, or they would look like holes.
-glow = np.dstack([blur(full[..., i], 14) for i in range(4)])
-full = full + glow * (1 - alpha[..., None]) * .8
-alpha = full[..., 3]
-colour = full[..., :3] / np.maximum(alpha, 1e-3)[..., None]
-night = np.array([29, 21, 26], 'f4') / 255
-save('sakura-night', night + (colour * np.array([.8, .7, .74]) - night) * (.88 - .3 * mist)[..., None], ramp(alpha, .1, 1) * (1 - .96 * mist) * .94)
+save('sakura', 1.18, 1.18, [1, 1, 1])
+save('sakura-night', 1.05, 1.15, [.86, .8, .84])
+# For js/sakura.js: where the blossom begins on each of 40 lines, in thousandths of the width
+lines = np.array_split(alpha > .3, 40)
+print('OUTLINE', [int(1000 * np.where(q.any(0))[0].min() / q.shape[1]) if q.any() else 1000 for q in lines])
