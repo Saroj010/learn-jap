@@ -181,11 +181,14 @@ export async function adminDeleteReport(id) { await fb.deleteDoc(fb.doc(db, 'rep
 export async function fetchPublicContent() {
   if (!CONFIG) return null;
   const base = EMULATOR ? `http://127.0.0.1:8080/v1` : 'https://firestore.googleapis.com/v1';
-  const url = `${base}/projects/${CONFIG.projectId}/databases/(default)/documents/public/content`;
+  // List the small public collection (an empty list is a normal answer, not an error).
+  const url = `${base}/projects/${CONFIG.projectId}/databases/(default)/documents/public`;
   try {
     const res = await fetch(url);
     if (!res.ok) return null;
-    const j = await res.json();
+    const list = await res.json();
+    const j = (list.documents || []).find((d) => d.name.endsWith('/public/content'));
+    if (!j) return { status: {}, items: [] };
     const f = j.fields || {};
     const status = Object.fromEntries(Object.entries(f.status?.mapValue?.fields || {}).map(([k, v]) => [k, v.stringValue]));
     const items = (f.items?.arrayValue?.values || []).map((v) => { try { return JSON.parse(v.stringValue); } catch { return null; } }).filter(Boolean);
