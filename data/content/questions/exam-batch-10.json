@@ -46,7 +46,8 @@
         "en": "Correct. Signs that blood sugar is low."
       }
     ],
-    "keyPhrase": "[冷|ひ]や[汗|あせ]・[手|て]のふるえ"
+    "keyPhrase": "[冷|ひ]や[汗|あせ]・[手|て]のふるえ",
+    "lesson": "scene-teiketto"
   },
   {
     "id": "q-ninchisho-lewy",
@@ -100,7 +101,8 @@
         "en": "This is seen in the vascular type."
       }
     ],
-    "keyPhrase": "[実際|じっさい]にはないものが[見|み]える（[幻視|げんし|h]）"
+    "keyPhrase": "[実際|じっさい]にはないものが[見|み]える（[幻視|げんし|h]）",
+    "lesson": "scene-genshi"
   },
   {
     "id": "q-ninchisho-ftd",
@@ -414,7 +416,8 @@
         "en": "Forcing increases fear and mistrust."
       }
     ],
-    "keyPhrase": "[理由|りゆう]を[聞|き]き、[時間|じかん]をおく"
+    "keyPhrase": "[理由|りゆう]を[聞|き]き、[時間|じかん]をおく",
+    "lesson": "scene-furo"
   },
   {
     "id": "q-ninchisho-relocation",

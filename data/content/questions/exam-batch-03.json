@@ -149,7 +149,8 @@
         "en": "Correct. Article 46 of the Act applies even after leaving the work."
       }
     ],
-    "keyPhrase": "[秘密|ひみつ|h]を[守|まも]る"
+    "keyPhrase": "[秘密|ひみつ|h]を[守|まも]る",
+    "lesson": "scene-himitsu"
   },
   {
     "id": "q-kihon-shishitsu",
@@ -311,7 +312,8 @@
         "en": "Efficiency is never a reason for restraint."
       }
     ],
-    "keyPhrase": "[切迫|せっぱく|h][性|せい]・[非|ひ][代替|だいたい|h][性|せい]・[一|いち][時|じ][性|せい]"
+    "keyPhrase": "[切迫|せっぱく|h][性|せい]・[非|ひ][代替|だいたい|h][性|せい]・[一|いち][時|じ][性|せい]",
+    "lesson": "scene-kosoku"
   },
   {
     "id": "q-kihon-hyojun",
@@ -365,7 +367,8 @@
         "en": "Cut nails are not a target."
       }
     ],
-    "keyPhrase": "[汗|あせ]を[除|のぞ]く[体液|たいえき]"
+    "keyPhrase": "[汗|あせ]を[除|のぞ]く[体液|たいえき]",
+    "lesson": "scene-tearai"
   },
   {
     "id": "q-kihon-kekkaku",

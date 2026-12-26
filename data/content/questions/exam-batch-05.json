@@ -149,7 +149,8 @@
         "en": "It is not pushing your ideas on others."
       }
     ],
-    "keyPhrase": "[自分|じぶん]の[価値|かち|h][観|かん]を[知|し]る"
+    "keyPhrase": "[自分|じぶん]の[価値|かち|h][観|かん]を[知|し]る",
+    "lesson": "scene-jikokakuchi"
   },
   {
     "id": "q-ningen-ojt",
@@ -345,7 +346,8 @@
         "en": "Correct. It can be answered with yes or no."
       }
     ],
-    "keyPhrase": "「はい」「いいえ」で[答|こた]えられる[質問|しつもん]"
+    "keyPhrase": "「はい」「いいえ」で[答|こた]えられる[質問|しつもん]",
+    "lesson": "scene-shitsugo"
   },
   {
     "id": "q-commu-nancho",
@@ -394,7 +396,8 @@
         "en": "From behind in a high voice is hard to hear and may startle."
       }
     ],
-    "keyPhrase": "[正面|しょうめん]から、ゆっくり[話|はな]す"
+    "keyPhrase": "[正面|しょうめん]から、ゆっくり[話|はな]す",
+    "lesson": "scene-nancho"
   },
   {
     "id": "q-commu-shitsugo",
@@ -443,7 +446,8 @@
         "en": "With aphasia, using letters is also hard."
       }
     ],
-    "keyPhrase": "「はい」か「いいえ」で[答|こた]えられる[質問|しつもん]"
+    "keyPhrase": "「はい」か「いいえ」で[答|こた]えられる[質問|しつもん]",
+    "lesson": "scene-shitsugo"
   },
   {
     "id": "q-commu-kiroku",
