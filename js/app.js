@@ -20,6 +20,7 @@ import { initWelcome, welcomeHtml, nextWord } from './welcome.js';
 const $app = document.getElementById('app');
 let exam = null;
 let glossary = null;
+let scene = null;  // js/scene.js, the Japanese landscape and falling petals
 let paper = null;  // js/paper.js, the background that answers touch and scrolling
 let motion = null; // js/motion.js once it has loaded; the site works the same without it
 
@@ -352,6 +353,7 @@ async function render() {
   markTab(screen);
   motion?.after($app, was, screen, inExam());
   paper?.rest(inExam());
+  showScene();
   const ver = document.getElementById('ver');
   if (ver) ver.textContent = window.APP_VERSION || '';
   if (screen === 'review') trainer.autoplay();
@@ -365,14 +367,26 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const motionAllowed = () => S().motion !== 'off' && !calm.matches;
 const inExam = () => location.hash.startsWith('#/mock/run'); // nothing moves during a timed exam
 calm.addEventListener?.('change', () => { if (calm.matches) stopMotion(); else startMotion(); });
-function stopMotion() { motion?.stop(); paper?.stop(); }
+function stopMotion() { motion?.stop(); paper?.stop(); scene?.stop(); }
+
+// The landscape is a still picture for everyone; only its movement needs GSAP. It is drawn when the
+// lessons are ready, so it never slows the start.
+let sceneAt = null;
+function showScene() { scene?.show($app, inExam(), sceneAt !== location.hash); sceneAt = location.hash; }
+async function startScene() {
+  await contentReady;
+  await new Promise((r) => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 2000 }) : setTimeout(r, 300)));
+  try { const m = await import('./scene.js'); m.draw(); scene = m; showScene(); } catch (e) { console.warn('[scene]', e); }
+}
 
 // Fetched last, when the page and the lessons are ready, so it never slows the start.
 // On very slow internet or data saver, wait until the offline copy has it.
+let sceneReady = null;
+function moveScene() { if (!motionAllowed()) return; scene?.start(window.gsap); sceneAt = null; showScene(); }
 let motionLoading = false;
 async function startMotion() {
   if (motionLoading || !motionAllowed()) return;
-  if (motion) { paper?.start(document.querySelector('.paper')); return; }
+  if (motion) { paper?.start(document.querySelector('.paper')); moveScene(); return; }
   const net = navigator.connection;
   if (!navigator.serviceWorker?.controller && (net?.saveData || /2g/.test(net?.effectiveType || ''))) return;
   motionLoading = true;
@@ -385,6 +399,8 @@ async function startMotion() {
     paper ||= await import('./paper.js');
     paper.start(document.querySelector('.paper')); paper.rest(inExam());
     motion.firstScreen($app, $app.dataset.screen, inExam());
+    await sceneReady;
+    moveScene();
   } catch (e) { console.warn('[motion]', e); }
   motionLoading = false;
 }
@@ -594,5 +610,6 @@ if (navigator.serviceWorker) {
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();
   updateOnline();
+  sceneReady = startScene();
   startMotion();
 })();

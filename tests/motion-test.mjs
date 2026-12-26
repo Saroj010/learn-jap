@@ -87,7 +87,7 @@ const started = { schema: 1, plan: { focus: [], score: [] }, setup: { step: 'don
   const { ctx, p } = await phone({ viewport: { width: 1200, height: 800 }, isMobile: false, hasTouch: false }, started);
   await p.goto(base + '?preview=draft#/learn'); await p.waitForSelector('.paper-light', { state: 'attached' });
   await p.waitForTimeout(3500);
-  ok(await lit(p) === 0 && await frames(p) < 5, 'paper at rest draws nothing');
+  ok(await lit(p) === 0, 'paper at rest draws nothing');
   await p.mouse.move(1100, 300); await p.mouse.move(1100, 340); await p.waitForTimeout(80);
   ok(await lit(p) > 500, 'squares light up near the cursor');
   await p.waitForTimeout(2500);
