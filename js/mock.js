@@ -5,6 +5,7 @@ import { t, pick } from './i18n.js';
 import * as store from './storage.js';
 import { loadContent } from './content.js';
 import { questionHtml } from './question.js';
+import { passedParts, neededParts } from './parts.js';
 
 let X = null; // { exam, term, toNe }
 let confirming = null; // 'end' | 'replace:<mode>' — in-page confirm, no pop-up dialogs
@@ -60,7 +61,13 @@ async function create(mode, timing) {
     const base = name === 'am' ? tm.morning / fullAm : tm.afternoon / fullPm; // minutes per question
     sessions.push({ name, parts: partIds, qids, planned: full, limitSec: Math.round(base * full * 60), elapsed: 0, done: false });
   };
-  if (mode === 'full' || mode === 'short') { mk('am', ['A']); mk('pm', ['B', 'C']); }
+  if (mode === 'full' || mode === 'short') {
+    // Parts the learner already passed are left out, like in the real exam.
+    const need = neededParts();
+    if (need.includes('A')) mk('am', ['A']);
+    const pm = ['B', 'C'].filter((p) => need.includes(p));
+    if (pm.length) mk('pm', pm);
+  } else if (mode === 'BC') mk('pm', ['B', 'C']);
   else mk(mode === 'A' ? 'am' : 'pm', [mode]);
   const m = { id: Date.now(), mode, timing, sessions, cur: 0, idx: 0, answers: {}, flags: {}, started: store.today(), finished: false };
   save(m);
@@ -91,7 +98,9 @@ export async function mockHome() {
     <div class="choices col">
       ${choice('full', t('mock.full'), t('mock.fullSub'))}
       ${choice('short', t('mock.short'), t('mock.shortSub'))}
-      ${['A', 'B', 'C'].map((p) => choice(p, t('mock.partOnly', { p }), t('exam.qs', { n: X.toNe(X.exam.parts.find((x) => x.id === p).questions) }))).join('')}
+      ${passedParts().length ? `<p class="small ok">✓ ${t('mock.passedLeftOut', { p: passedParts().join('・') })}</p>` : ''}
+      ${choice('BC', t('mock.mode.BC'), t('exam.qs', { n: X.toNe(X.exam.parts.filter((x) => x.id !== 'A').reduce((n, x) => n + x.questions, 0)) }))}
+      ${['A', 'B', 'C'].map((p) => choice(p, t('mock.partOnly', { p }), t('exam.qs', { n: X.toNe(X.exam.parts.find((x) => x.id === p).questions) }) + (passedParts().includes(p) ? ' · ' + t('parts.passedTag') : ''))).join('')}
     </div>`}
     ${confirming?.startsWith('replace:') ? `<div class="card confirm"><p>${t('mock.replace')}</p>
       <button class="btn" data-act="mockMode" data-mode="${confirming.slice(8)}" data-sure="1">${t('mock.yesNew')}</button>
@@ -206,40 +215,64 @@ export async function resultScreen() {
   if (!m.finished) { location.hash = '#/mock/run'; return ''; }
   const { questions } = await loadContent();
   const byId = Object.fromEntries(questions.map((q) => [q.id, q]));
-  const taken = m.sessions.filter((s) => s.done).flatMap((s) => s.qids).filter((id) => byId[id]);
+  // A session counts once it was started, even if the learner stopped early; blanks count as wrong (like the real exam).
+  const takenSessions = m.sessions.filter((s) => s.done || s.elapsed > 0);
+  const taken = takenSessions.flatMap((s) => s.qids).filter((id) => byId[id]);
   const isRight = (id) => m.answers[id] === byId[id].answer;
   const right = taken.filter(isRight).length;
   const total = taken.length;
+  const blank = taken.filter((id) => m.answers[id] === undefined).length;
   const fullSet = total === X.exam.format.totalQuestions;
-  const parts = X.exam.parts.map((p) => {
-    const ids = taken.filter((id) => partOf(byId[id].subject) === p.id);
-    return { id: p.id, n: ids.length, c: ids.filter(isRight).length };
-  }).filter((p) => p.n);
   const groups = X.exam.passRules.groups.map((g, i) => {
     const ids = taken.filter((id) => groupOf(byId[id].subject) === i);
     return { i, g, n: ids.length, c: ids.filter(isRight).length };
   });
+  const zeroGroups = groups.filter((g) => g.n && g.c === 0);
   const target = X.exam.practiceTarget; const past = X.exam.pastResults?.[0];
   const pct = total ? right / total : 0;
   const targetPct = target.score / target.outOf;
+  // Each Part on its own: compared with the last exam's Part pass mark (as a share of that Part), and no zero group in it.
+  const parts = X.exam.parts.map((p) => {
+    const ids = taken.filter((id) => partOf(byId[id].subject) === p.id);
+    const c = ids.filter(isRight).length;
+    const mark = past?.partPassMarks?.[p.id];
+    const markPct = mark != null ? mark / p.questions : null;
+    const zero = zeroGroups.some((g) => g.g.every((sid) => partOf(sid) === p.id));
+    const ok = ids.length && markPct != null ? c / ids.length >= markPct && !zero : null;
+    return { id: p.id, n: ids.length, c, markPct, zero, ok };
+  }).filter((p) => p.n);
+  const allParts = parts.length === X.exam.parts.length;
+  let headline, headCls = '';
+  if (!allParts) { headline = t('mock.headParts', { p: parts.map((p) => p.id).join('・') }); }
+  else if (zeroGroups.length) { headline = t('mock.headZero', { n: X.toNe(zeroGroups.length) }); headCls = 'warnbox'; }
+  else headline = pct >= targetPct ? t('mock.aboveTarget', { s: X.toNe(target.score), o: X.toNe(target.outOf) }) : t('mock.belowTarget', { s: X.toNe(target.score), o: X.toNe(target.outOf) });
   // Next steps: zero groups first, then lowest share, bigger exam groups first.
   const weight = (g) => g.g.reduce((n, id) => n + (allSubjects().find((s) => s.id === id)?.questions || 0), 0);
   const next = groups.filter((g) => g.n).sort((a, b) => (a.c / a.n) - (b.c / b.n) || weight(b) - weight(a)).slice(0, 3);
   const gName = (g) => g.g.map((id) => jaFg(X.term(id).ja)).join(' ＋ ');
   const timeUps = m.sessions.filter((s) => s.timeUp).length;
+  const pctTxt = (x) => X.toNe(Math.round(x * 100)) + '%';
   return `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
     <h1>${t('mock.resultTitle')}</h1>
     <p class="muted small">${t('mock.mode.' + m.mode)} · ${t(m.timing === 'extended' ? 'mock.extended' : 'mock.standard')}${timeUps ? ' · ' + t('mock.timeUp') : ''}</p>
     <section class="card score">
       <p class="bigscore">${X.toNe(right)}<span> / ${X.toNe(fullSet ? X.exam.format.totalQuestions : total)}</span></p>
       ${!fullSet ? `<p class="muted small">${t('mock.partialNote', { n: X.toNe(total), of: X.toNe(X.exam.format.totalQuestions), p: X.toNe(Math.round(pct * 100)) })}</p>` : ''}
-      <div class="parts-score">${parts.map((p) => `<div><b>${t('exam.part', { id: p.id })}</b><span>${X.toNe(p.c)}/${X.toNe(p.n)}</span></div>`).join('')}</div>
+      ${blank ? `<p class="small">${t('mock.blankNote', { n: X.toNe(blank) })}</p>` : ''}
+      ${total < 40 ? `<p class="small needs">${t('mock.fewNote', { n: X.toNe(total) })}</p>` : ''}
     </section>
-    <section class="card">
+    <section class="card ${headCls}" id="mockhead">
       <h2>${t('mock.target')}</h2>
-      <div class="meter"><i style="width:${Math.round(pct * 100)}%"></i><b style="left:${Math.round(targetPct * 100)}%"></b></div>
-      <p>${pct >= targetPct ? t('mock.aboveTarget', { s: X.toNe(target.score), o: X.toNe(target.outOf) }) : t('mock.belowTarget', { s: X.toNe(target.score), o: X.toNe(target.outOf) })}</p>
+      ${allParts ? `<div class="meter"><i style="width:${Math.round(pct * 100)}%"></i><b style="left:${Math.round(targetPct * 100)}%"></b></div>` : ''}
+      <p><b>${headline}</b></p>
       <p class="muted small">${t('mock.notPrediction', { m: X.toNe(past?.passMark ?? '?'), e: X.toNe(past?.exam ?? '?') })}</p>
+    </section>
+    <section class="card" id="mockparts">
+      <h2>${t('mock.partsTitle')}</h2>
+      <ul class="list">${parts.map((p) => `<li class="partrow ${p.ok === true ? 'okp' : p.ok === false ? 'nop' : ''}">
+        <span><b>${t('exam.part', { id: p.id })}</b> ${X.toNe(p.c)}/${X.toNe(p.n)} (${pctTxt(p.c / p.n)})</span>
+        <span class="small">${p.ok === null ? '' : p.zero ? t('mock.partZero') : p.ok ? t('mock.partAbove', { m: pctTxt(p.markPct), e: X.toNe(past.exam) }) : t('mock.partBelow', { m: pctTxt(p.markPct), e: X.toNe(past.exam) })}</span></li>`).join('')}</ul>
+      <p class="muted small">${t('mock.partNote')}</p>
     </section>
     <h2>${t('mock.groups')}</h2>
     <p class="muted small">${t('progress.mapHint')}</p>

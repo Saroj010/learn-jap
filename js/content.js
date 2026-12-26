@@ -24,12 +24,18 @@ const PUB_KEY = 'learnjap.public';
 async function publicContent() {
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem(PUB_KEY) || 'null'); } catch { /* ignore */ }
-  try {
-    const { fetchPublicContent } = await import('./cloud.js');
-    const fresh = await Promise.race([fetchPublicContent(), new Promise((r) => setTimeout(() => r(null), 3000))]);
-    if (fresh) { localStorage.setItem(PUB_KEY, JSON.stringify(fresh)); return fresh; }
-  } catch { /* offline */ }
-  return saved || { status: {}, items: [] };
+  const refresh = (async () => {
+    try {
+      const { fetchPublicContent } = await import('./cloud.js');
+      const fresh = await Promise.race([fetchPublicContent(), new Promise((r) => setTimeout(() => r(null), 3000))]);
+      if (fresh) { localStorage.setItem(PUB_KEY, JSON.stringify(fresh)); return fresh; }
+    } catch { /* offline */ }
+    return null;
+  })();
+  // With a saved copy, show it at once and update it in the background (used from
+  // the next screen load). Reviewers always wait for the newest copy.
+  if (saved && !PREVIEW) return saved;
+  return (await refresh) || saved || { status: {}, items: [] };
 }
 
 // Which list an item belongs in, by its type.

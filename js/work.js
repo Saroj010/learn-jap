@@ -85,7 +85,7 @@ export async function workHome() {
 export async function situationScreen(id) {
   const { situations } = await getWork();
   const s = situations.find((x) => x.id === id);
-  if (!s) return `<p class="card">${t('lesson.notFound')}</p><a class="btn" href="#/work">${t('lesson.back')}</a>`;
+  if (!s) return `<h1 class="h-small">${t('lesson.notFound')}</h1><a class="btn" href="#/work">${t('lesson.back')}</a>`;
   const c = curFor(id);
   if (!rec(id).status) store.setItemProgress(id, { status: 'seen' });
   const subj = X.term(s.subject);
@@ -198,7 +198,7 @@ function finishView(s, c) {
 export async function packScreen(id) {
   const { packs } = await getWork();
   const p = packs.find((x) => x.id === id);
-  if (!p) return `<p class="card">${t('lesson.notFound')}</p><a class="btn" href="#/work">${t('lesson.back')}</a>`;
+  if (!p) return `<h1 class="h-small">${t('lesson.notFound')}</h1><a class="btn" href="#/work">${t('lesson.back')}</a>`;
   if (!rec(id).status) store.setItemProgress(id, { status: 'seen' });
   return `${draftBanner(p)}
     <a class="back" href="#/work">‹ ${t('lesson.back')}</a>

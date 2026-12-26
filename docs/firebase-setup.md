@@ -21,7 +21,12 @@ Please double-check that `saroj010.github.io` is in **Authorized domains** (step
 
 Nobody can make themselves admin from the website: the rules refuse every write to `admins`.
 
-## Rules to paste (step 6)
+**Update for v0.11.0 (launch measures and feedback):** paste the rules below again (same way as step 6).
+They add two collections: `measures` (counts and dates only, one per signed-in learner) and `feedback`
+(the 3 questions after the 5th session). Until you paste them, the app works as before and the admin page
+says the rules need updating.
+
+## Rules to paste (step 6, updated for v0.11.0)
 
 ```
 rules_version = '2';
@@ -56,6 +61,23 @@ service cloud.firestore {
         && request.resource.data.qid is string && request.resource.data.qid.size() <= 100
         && request.resource.data.kind is string && request.resource.data.kind.size() <= 20
         && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+      allow read, delete: if isAdmin();
+    }
+
+    // Launch measures: counts and dates only (see js/measures.js). One document per signed-in learner.
+    match /measures/{uid} {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && only(['m', 'updatedAt'])
+        && request.resource.data.m is string && request.resource.data.m.size() < 4000;
+      allow read: if isAdmin();
+    }
+
+    // 3-question feedback after the 5th session. Anyone can send one; only the admin can read them.
+    match /feedback/{id} {
+      allow create: if only(['ease', 'helped', 'better', 'sessions', 'lang', 'createdAt', 'appVersion'])
+        && request.resource.data.ease is int && request.resource.data.ease >= 0 && request.resource.data.ease <= 5
+        && request.resource.data.helped is string && request.resource.data.helped.size() <= 20
+        && request.resource.data.better is string && request.resource.data.better.size() <= 500;
       allow read, delete: if isAdmin();
     }
 

@@ -9,6 +9,7 @@ await new Promise((r) => setTimeout(r, 800));
 const base = 'http://localhost:8125/';
 const b = await chromium.launch();
 const ctx = await b.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+await ctx.route(/firestore\.googleapis\.com/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' }));
 const p = await ctx.newPage();
 const errors = []; p.on('pageerror', (e) => errors.push(e.message + ' ' + (e.stack || '').split('\n')[1]));
 let fails = 0;
@@ -24,6 +25,8 @@ ok((await p.textContent('.start')).includes('सुरु गरौँ'), 'first
 await tap('.start');
 await p.waitForSelector('[data-act=setup]'); await p.screenshot({ path: 'shots/20-setup-exam.png' });
 await tap('[data-key=examNumber][data-value="40"]');
+ok(await p.locator('[data-key=partToggle]').count() === 3, 'setup asks which Parts are already passed');
+await tap('[data-key=partsNext]');
 await tap('[data-key=level][data-value="N3"]');
 await tap('[data-key=weeklyGoal][data-value="4"]');
 await p.screenshot({ path: 'shots/21-setup-minutes.png' });

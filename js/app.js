@@ -1,3 +1,4 @@
+import { initParts, passedParts, togglePart } from './parts.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { loadLang, t, pick, currentLang } from './i18n.js';
 import * as store from './storage.js';
@@ -7,6 +8,7 @@ import * as trainer from './trainer.js';
 import * as today from './today.js';
 import { initQuestion } from './question.js';
 import * as practice from './practice.js';
+import * as feedback from './feedback.js';
 import * as mock from './mock.js';
 import * as work from './work.js';
 import * as prog from './progress.js';
@@ -107,7 +109,28 @@ function weekCard() {
       </section>`;
 }
 
+// First visit: say who this is for and what a session looks like, with a free sample.
+function welcome() {
+  return `
+    <section class="home welcome-page">
+      <h1>${t('welcome.title')}</h1>
+      <p class="lead">${t('welcome.lead')}</p>
+      <ul class="ticks">${['welcome.w1', 'welcome.w2', 'welcome.w3'].map((k) => `<li>${t(k)}</li>`).join('')}</ul>
+      <section class="card">
+        <h2>${t('welcome.sessionTitle')}</h2>
+        <ol class="steps">${['welcome.s1', 'welcome.s2', 'welcome.s3', 'welcome.s4'].map((k) => `<li>${t(k)}</li>`).join('')}</ol>
+        <p class="muted small">${t('welcome.honest')}</p>
+      </section>
+      <a class="btn secondary" href="#/practice/run/sample" data-act="startpractice" data-fresh="1">${t('welcome.sample')}</a>
+      <p class="muted small center">${t('welcome.free')}</p>
+      <div class="spacer"></div>
+      ${startButton()}
+    </section>`;
+}
+
 function home() {
+  const S0 = store.getState();
+  if (today.needsSetup() && !S0.progress.studyDays.length && !S0.setup) return welcome();
   const e = myExam();
   let chip;
   if (!e.examDate) chip = t('home.chipNoDate', { n: toNe(e.number) });
@@ -179,7 +202,7 @@ async function lesson(id) {
   const { lessons } = await loadContent();
   const l = lessons.find((x) => x.id === id);
   const back = l?.track === 'work' ? '#/work' : '#/home';
-  if (!l) return `<p class="card">${t('lesson.notFound')}</p><a class="btn" href="#/home">${t('lesson.back')}</a>`;
+  if (!l) return `<h1 class="h-small">${t('lesson.notFound')}</h1><a class="btn" href="#/home">${t('lesson.back')}</a>`;
   const isDone = store.getItemProgress(l.id)?.status === 'done';
   if (!store.getItemProgress(l.id)) store.setItemProgress(l.id, { status: 'seen' });
   return `
@@ -237,6 +260,15 @@ function settings() {
       }).join('')}</div>
     </section>
     <section class="card">
+      <h2>${t('settings.parts')}</h2>
+      <p class="muted small">${t('settings.partsSub')}</p>
+      <div class="choices">${exam.parts.map((p) => {
+        const on = passedParts().includes(p.id);
+        return `<button class="choice${on ? ' on' : ''}" data-act="partToggle" data-part="${p.id}" aria-pressed="${on}">${t('exam.part', { id: p.id })}${on ? ' ✓' : ''}</button>`;
+      }).join('')}</div>
+      ${passedParts().length >= exam.parts.length - 1 ? `<p class="muted small">${t('settings.partsAllNote')}</p>` : ''}
+    </section>
+    <section class="card">
       <h2>${t('settings.goal')}</h2>
       <div class="choices">${[3, 4, 5, 6].map((n) => {
         const on = s.weeklyGoal === n;
@@ -279,9 +311,13 @@ const ROUTES = {
 };
 const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', group: 'progress', settings: 'settings', account: 'settings', privacy: 'settings', admin: 'settings' };
 
+// Home and settings show before the lessons and questions finish downloading.
+let contentReady = null;
+const NO_CONTENT = ['home', 'settings'];
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
   if (!ROUTES[screen]) screen = 'home';
+  if (!NO_CONTENT.includes(screen) || arg) await contentReady;
   if (screen === 'practice' && arg && arg !== 'run') { location.replace('#/practice/run/' + arg); return; }
   $app.innerHTML = screen === 'practice' && arg === 'run'
     ? await practice.runScreen(decodeURIComponent(arg2 || 'weak'))
@@ -321,7 +357,8 @@ document.body.addEventListener('keydown', (e) => {
 
 document.body.addEventListener('click', async (e) => {
   if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
-  if (e.target.closest('[data-act=startpractice]')) practice.resetRun();
+  const sp = e.target.closest('[data-act=startpractice]');
+  if (sp) practice.resetRun(!!sp.dataset.fresh, (sp.getAttribute('href') || '').split('/')[3] || null);
   const w = e.target.closest('[data-act=tapword]');
   if (w && $app.contains(w)) { await practice.onTapWord(w); render(); return; }
   const b = e.target.closest('button');
@@ -340,6 +377,10 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'rate') {
     if (b.closest('[data-ctx=today]')) today.onRate(b.dataset.r); else trainer.rate(b.dataset.r);
     render(); window.scrollTo(0, 0);
+  } else if (act?.startsWith('fb')) {
+    if (await feedback.onFeedback(b)) { await render(); document.getElementById('feedback')?.scrollIntoView({ block: 'nearest' }); }
+  } else if (act === 'partToggle') {
+    togglePart(b.dataset.part); render();
   } else if (act === 'setup') {
     await today.onSetup(b); render(); window.scrollTo(0, 0);
   } else if (act === 'startSession') {
@@ -446,8 +487,12 @@ if (navigator.serviceWorker) {
 
 (async function start() {
   applySettings();
+  // Start every download at once; on slow phone internet the waiting adds up.
+  const langP = loadLang(S().lang);
+  const contentP = Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
+  initParts(exam);
   today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
   practice.initPractice({ exam, term, toNe });
   mock.initMock({ exam, term, toNe });
@@ -456,10 +501,11 @@ if (navigator.serviceWorker) {
   account.initAccount({ toNe });
   cloud.onChange(() => { if (['account', 'admin'].includes($app.dataset.screen)) render(); });
   if (cloud.available() && cloud.wasSignedIn()) cloud.init();
-  const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
-  const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
-  initQuestion({ glossary, examWords, wordIdsByTerm, toNe });
-  await loadLang(S().lang);
+  contentReady = contentP.then(([examWords, content]) => {
+    const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
+    initQuestion({ glossary, examWords, wordIdsByTerm, toNe, groupOf: (subj) => exam.passRules.groups.findIndex((g) => g.includes(subj)) });
+  });
+  await langP;
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();
   updateOnline();

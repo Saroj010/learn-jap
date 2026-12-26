@@ -31,6 +31,19 @@ const smallTargets = () => p.evaluate(() => [...document.querySelectorAll('butto
 await p.goto(base);
 await p.waitForSelector('.home');
 await p.evaluate(() => navigator.serviceWorker.ready);
+await shot('00-welcome', true);
+// First visit: who it is for, what a session looks like, a free sample
+ok(await p.locator('.welcome-page').count() === 1, 'first visit shows the welcome page');
+ok((await text()).includes('नेपाली केयरगिभर'), 'welcome says who it is for, in Nepali');
+ok(await p.locator('.welcome-page .steps li').count() === 4, 'welcome shows what a 10-minute session looks like');
+ok(await p.locator('a[href="#/practice/run/sample"]').count() === 1, 'free sample with no sign-up');
+ok(await noOverflow(), 'welcome fits the phone width');
+await go('#/practice/run/sample'); await p.waitForTimeout(400);
+ok(await p.locator('.question').count() === 1 || (await text()).includes('३ प्रश्न'), 'sample opens without setup (questions show once reviewed)');
+await go('#/home');
+// From here on: a learner who has started setup sees the normal home
+await p.evaluate(() => { const k = 'learnjap.state.v1'; const s = JSON.parse(localStorage.getItem(k)); s.setup = { step: 'exam', check: { ids: [], answers: {} } }; localStorage.setItem(k, JSON.stringify(s)); });
+await p.reload(); await p.waitForSelector('.home .week');
 await shot('01-home');
 
 // Home

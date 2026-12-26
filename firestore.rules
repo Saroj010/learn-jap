@@ -33,6 +33,23 @@ service cloud.firestore {
       allow read, delete: if isAdmin();
     }
 
+    // Launch measures: counts and dates only (see js/measures.js). One document per signed-in learner.
+    match /measures/{uid} {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && only(['m', 'updatedAt'])
+        && request.resource.data.m is string && request.resource.data.m.size() < 4000;
+      allow read: if isAdmin();
+    }
+
+    // 3-question feedback after the 5th session. Anyone can send one; only the admin can read them.
+    match /feedback/{id} {
+      allow create: if only(['ease', 'helped', 'better', 'sessions', 'lang', 'createdAt', 'appVersion'])
+        && request.resource.data.ease is int && request.resource.data.ease >= 0 && request.resource.data.ease <= 5
+        && request.resource.data.helped is string && request.resource.data.helped.size() <= 20
+        && request.resource.data.better is string && request.resource.data.better.size() <= 500;
+      allow read, delete: if isAdmin();
+    }
+
     // Public content changes made on the admin page (status changes, added items). Everyone can read.
     match /public/{docId} {
       allow read: if true;

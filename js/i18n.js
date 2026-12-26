@@ -4,11 +4,11 @@ let lang = 'ne';
 
 export async function loadLang(code) {
   lang = code;
-  const [s, f] = await Promise.all([
-    fetch(`i18n/${code}.json`).then((r) => r.json()),
-    fetch('i18n/en.json').then((r) => r.json())
-  ]);
-  strings = s; fallback = f;
+  // English is only a fallback for a missing key (Nepali has them all), so it
+  // loads after the page is shown instead of slowing the first screen.
+  strings = await fetch(`i18n/${code}.json`).then((r) => r.json());
+  if (code === 'en') fallback = strings;
+  else setTimeout(() => fetch('i18n/en.json').then((r) => r.json()).then((f) => { fallback = f; }).catch(() => {}), 1500);
   document.documentElement.lang = code;
 }
 

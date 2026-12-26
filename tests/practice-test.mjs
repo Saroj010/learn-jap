@@ -8,6 +8,7 @@ await new Promise((r) => setTimeout(r, 800));
 const base = 'http://localhost:8126/';
 const b = await chromium.launch();
 const ctx = await b.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+await ctx.route(/firestore\.googleapis\.com/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' }));
 const p = await ctx.newPage();
 const errors = []; p.on('pageerror', (e) => errors.push(e.message + ' ' + (e.stack || '').split('\n')[1]));
 let fails = 0;

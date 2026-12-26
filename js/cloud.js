@@ -2,6 +2,7 @@
 // this: everything works on the phone without an account. The Firebase code is
 // loaded only when the learner opens the account page or has signed in before.
 import * as store from './storage.js';
+import { measuresOf } from './measures.js';
 import { firebaseConfig, EMULATOR, emulatorConfig } from './firebase-config.js';
 
 const CONFIG = EMULATOR ? emulatorConfig : firebaseConfig;
@@ -42,7 +43,11 @@ export function init() {
       });
     });
     return true;
-  })();
+  })().catch(() => {
+    // Usually: offline before the sign-in code was ever downloaded. Try again next time.
+    ready = null;
+    return false;
+  });
   return ready;
 }
 
@@ -79,7 +84,7 @@ export async function signOutNow() {
 // account copy (newer change wins per item; study days and answer counts are kept
 // from both) and saved back. Batched: at most one save every 2 minutes, plus when
 // the page is hidden or the phone comes back online.
-const SYNC_KEYS = ['settings', 'progress', 'milestones', 'setup', 'plan', 'mocks', 'group', 'updatedAt'];
+const SYNC_KEYS = ['settings', 'progress', 'milestones', 'setup', 'plan', 'mocks', 'group', 'feedback', 'updatedAt'];
 function syncable(s) { const o = { schema: s.schema }; for (const k of SYNC_KEYS) o[k] = s[k]; return o; }
 
 function statsOf(s) {
@@ -107,6 +112,9 @@ export async function syncNow() {
     const now = Date.now();
     await fb.setDoc(ref, { state: JSON.stringify(syncable(local)), updatedAt: now, schema: local.schema });
     await fb.setDoc(fb.doc(db, 'stats', user.uid), { q: statsOf(local), updatedAt: now });
+    // Launch measures and feedback need newer rules; until the owner pastes them these fail quietly.
+    fb.setDoc(fb.doc(db, 'measures', user.uid), { m: JSON.stringify(measuresOf(local, store.today())), updatedAt: now }).catch(() => {});
+    sendPendingFeedback().catch(() => {});
     lastSync = now; dirty = false;
     return true;
   } catch (e) {
@@ -135,6 +143,7 @@ export async function deleteAccount() {
   try {
     await fb.deleteDoc(fb.doc(db, 'users', user.uid));
     await fb.deleteDoc(fb.doc(db, 'stats', user.uid));
+    await fb.deleteDoc(fb.doc(db, 'measures', user.uid)).catch(() => {});
     await fb.deleteUser(user);
     return null;
   } catch (e) { return errCode(e); }
@@ -159,6 +168,22 @@ export async function sendReport(r) {
   } catch { return false; }
 }
 
+// ---------- Feedback (3 questions after the 5th session; no account needed) ----------
+export async function sendPendingFeedback() {
+  const f = store.getState().feedback;
+  if (!CONFIG || !navigator.onLine || !f || !f.answeredAt || f.sent) return false;
+  try {
+    await init();
+    await fb.addDoc(fb.collection(db, 'feedback'), {
+      ease: Number(f.ease) || 0, helped: String(f.helped || '').slice(0, 20), better: String(f.better || '').slice(0, 500),
+      sessions: Number(f.sessions) || 0, lang: String(store.getState().settings.lang || '').slice(0, 5),
+      createdAt: Date.now(), appVersion: String(window.APP_VERSION || '')
+    });
+    store.setPart('feedback', { ...store.getState().feedback, sent: true });
+    return true;
+  } catch { return false; }
+}
+
 // ---------- Admin (the rules allow this only for admins) ----------
 export async function adminData() {
   const [reports, stats, pub] = await Promise.all([
@@ -166,7 +191,15 @@ export async function adminData() {
     fb.getDocs(fb.collection(db, 'stats')),
     fb.getDoc(fb.doc(db, 'public', 'content'))
   ]);
+  // Newer collections: if the rules are not updated yet, show the rest of the page anyway.
+  const safe = (pr) => pr.then((x) => x.docs.map((d) => ({ id: d.id, ...d.data() }))).catch(() => null);
+  const [measures, feedback] = await Promise.all([
+    safe(fb.getDocs(fb.collection(db, 'measures'))),
+    safe(fb.getDocs(fb.query(fb.collection(db, 'feedback'), fb.orderBy('createdAt', 'desc'), fb.limit(200))))
+  ]);
   return {
+    measures: measures && measures.map((d) => { try { return JSON.parse(d.m); } catch { return null; } }).filter(Boolean),
+    feedback,
     reports: reports.docs.map((d) => ({ id: d.id, ...d.data() })),
     stats: stats.docs.map((d) => d.data().q || {}),
     content: pub.exists() ? pub.data() : { status: {}, items: [] }
