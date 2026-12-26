@@ -46,6 +46,10 @@ const moving = async () => {
   ok(await p.locator('.falling').count() === 0 && await p.locator('.sky img').isVisible(), 'motion off: no petals, the still branches stay');
   await p.locator('[data-set=motion][data-value=on]').click(); await p.waitForTimeout(1200);
   ok(await shown(p) > 0, 'and back on again');
+  const drawn = () => p.evaluate(() => { const im = document.querySelector('.sky img'); return im.complete && im.naturalWidth ? im.getAttribute('src') : ''; });
+  await p.evaluate(() => { document.documentElement.dataset.theme = 'dark'; }); await p.waitForTimeout(500); const night = await drawn();
+  await p.evaluate(() => { document.documentElement.dataset.theme = 'light'; }); await p.waitForTimeout(500);
+  ok(night === 'img/sakura-night.webp' && await drawn() === 'img/sakura.webp', 'the branches have a day and a night picture');
   await go(p, '#/mock'); await p.waitForSelector('[data-mode=C]'); await p.locator('[data-mode=C]').click(); await p.waitForSelector('.mockbar'); await p.waitForTimeout(3500);
   ok(await shown(p) === 0 && await frames(p) < 5, 'mock exam: everything still');
   await ctx.close();
@@ -105,24 +109,41 @@ const contrast = async (theme) => {
   ok(worst >= 4.5, `${theme}: small text on the paper or a petal at least 4.5:1 (${worst.toFixed(2)})`);
   await ctx.close();
 };
-// The branches end before every text that has no card of its own, on every page and size
+// Every text that has no card of its own stays easy to read where the branches are: 4.5:1, or 3:1 for large text,
+// against the darkest and the lightest point of the picture behind it. On every page, size and theme.
 const beside = async (name, opts, set = {}) => {
-  const { ctx, p } = await open('#/home', opts, set);
-  const wrong = [];
+  const { ctx, p } = await open('#/home', opts, { motion: 'off', ...set });
+  const wrong = []; let least = 99;
   for (const h of ['#/home', '#/learn', '#/practice', '#/work', '#/progress', '#/settings', '#/mock']) {
     await go(p, h); await p.waitForTimeout(900);
-    const bad = await p.evaluate(() => {
-      const sky = document.querySelector('.sky'), at = parseFloat(sky.style.maskImage.match(/transparent ([\d.]+)px/)?.[1] ?? sky.querySelector('img').getBoundingClientRect().left);
-      const foot = sky.querySelector('img').getBoundingClientRect().bottom, range = document.createRange();
+    const texts = await p.evaluate(() => {
+      const range = document.createRange();
       const solid = (e) => { for (; e && e.id !== 'app'; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (c !== 'transparent' && !/, 0(\.\d+)?\)$/.test(c)) return true; } return false; };
-      const hit = [...document.querySelectorAll('.brand, #app *')].filter((e) => [...e.childNodes].some((c) => c.nodeType === 3 && c.data.trim()) && !solid(e))
-        .filter((e) => { range.selectNodeContents(e); const q = range.getBoundingClientRect(); return q.width && q.top < foot - 12 && q.right > at + 1; }).map((e) => e.textContent.slice(0, 20));
-      if (document.documentElement.scrollWidth > innerWidth) hit.push('sideways scrolling');
-      return hit;
+      return [...document.querySelectorAll('.brand, #app *')].filter((e) => [...e.childNodes].some((c) => c.nodeType === 3 && c.data.trim()) && !solid(e)).map((e) => {
+        range.selectNodeContents(e); const q = range.getBoundingClientRect(), c = getComputedStyle(e), size = parseFloat(c.fontSize);
+        return { box: [q.left, q.top, q.right, q.bottom], colour: c.color.match(/[\d.]+/g).slice(0, 3).map(Number), need: size >= 24 || (size >= 18.7 && +c.fontWeight >= 700) ? 3 : 4.5, name: e.textContent.trim().slice(0, 20) };
+      }).filter((t) => t.box[2] > t.box[0] && t.box[1] < document.querySelector('.sky').getBoundingClientRect().bottom && t.box[3] < innerHeight);
     });
-    if (bad.length) wrong.push(h, ...bad);
+    const hide = await p.addStyleTag({ content: 'body > *:not(.sky):not(.paper) { visibility: hidden !important } body > *:not(.sky):not(.paper) * { visibility: hidden !important }' });
+    const png = (await p.screenshot()).toString('base64');
+    await hide.evaluate((e) => e.remove());
+    const bad = await p.evaluate(async ([src, list]) => {
+      const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+      const lum = (c) => 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]);
+      const ratio = (a, c) => (Math.max(a, c) + 0.05) / (Math.min(a, c) + 0.05);
+      const img = new Image(); img.src = 'data:image/png;base64,' + src; await img.decode();
+      const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const g = c.getContext('2d'); g.drawImage(img, 0, 0);
+      return list.map((t) => {
+        const [x, y, r, b] = t.box.map(Math.round), d = g.getImageData(Math.max(0, x), Math.max(0, y), Math.max(1, r - x), Math.max(1, b - y)).data;
+        let low = 1, high = 0; for (let i = 0; i < d.length; i += 4) if (d[i + 3]) { const v = lum([d[i], d[i + 1], d[i + 2]]); if (v < low) low = v; if (v > high) high = v; }
+        const v = lum(t.colour); return { name: t.name, spare: Math.min(ratio(v, low), ratio(v, high)) / t.need };
+      });
+    }, [png, texts]);
+    if (!texts.length) wrong.push(h, 'no text found');
+    bad.forEach((t) => { least = Math.min(least, t.spare); if (t.spare < 1) wrong.push(h, t.name, (t.spare * 4.5).toFixed(2)); });
+    if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth)) wrong.push(h, 'sideways scrolling');
   }
-  ok(!wrong.length, `${name}: the branches never touch text ${wrong.join(' | ')}`);
+  ok(!wrong.length, `${name}: text beside and on the branches is easy to read (tightest is ${least.toFixed(2)} times the limit) ${wrong.join(' | ')}`);
   await ctx.close();
 };
 const offline = async () => {
@@ -132,8 +153,8 @@ const offline = async () => {
 const small = { viewport: { width: 360, height: 640 } };
 await Promise.all([moving(), resting(), (async () => {
   await still();
-  await Promise.all([beside('phone', {}), beside('small phone', small), beside('largest text', small, { textSize: 'xl' })]);
-  await Promise.all([beside('computer', COMPUTER), beside('tablet', { viewport: { width: 768, height: 1024 } }), offline(), contrast('light'), contrast('dark')]);
+  await Promise.all([beside('phone', {}), beside('phone, dark', {}, { theme: 'dark' }), beside('small phone', small), beside('small phone, dark', small, { theme: 'dark' }), beside('largest text', small, { textSize: 'xl' })]);
+  await Promise.all([beside('computer', COMPUTER), beside('computer, dark', COMPUTER, { theme: 'dark' }), beside('tablet', { viewport: { width: 768, height: 1024 } }), offline(), contrast('light'), contrast('dark')]);
 })()]);
 await cursor();
 ok(errors.length === 0, 'no page errors ' + errors.join(' | '));

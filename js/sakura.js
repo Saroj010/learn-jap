@@ -1,5 +1,5 @@
 // The blossom branches in the corner of every page, and the petals and leaves that drift from them.
-// The branches (img/sakura.webp) are cut from the owner's cherry tree video by tools/sakura/cut.py.
+// The branches (img/sakura.webp, and sakura-night.webp for the dark theme) are cut from the owner's cherry tree video by tools/sakura/cut.py.
 //   draw()       still picture, for everyone, also with motion off
 //   start(gsap)  petals and leaves that move away from the cursor or finger; swaying branches
 //   show(...)    called after each screen: how large the branches are, and whether all must keep still
@@ -16,6 +16,8 @@ export function draw() {
   app = document.getElementById('app');
   sky = document.createElement('div'); sky.className = 'sky'; sky.setAttribute('aria-hidden', 'true');
   document.querySelector('.paper').after(sky);
+  new MutationObserver(() => { if (sky.firstChild) hang(); }).observe(document.documentElement, { attributeFilter: ['data-theme'] }); // day or night picture
+  if (window.ResizeObserver) new ResizeObserver(() => { if (sky.firstChild) settle(); }).observe(app); // a list was opened, text moved
   let width = innerWidth, height = innerHeight;
   addEventListener('resize', () => {
     // Ignore the small height changes from a phone's sliding address bar.
@@ -27,38 +29,61 @@ export function draw() {
 // ---------- The branches ----------
 
 // They reach in from the top right corner and scroll away with the page, so the rest stays empty.
-// Beside long text they are smaller and sit further out, and they fade before they reach it.
+// On a computer they fade out beside the text. On a phone they are wider than the screen, and thin out
+// to a breath of colour around each text.
 const SHAPE = 840 / 1170; // height of the picture for each px of width
-const FADE = 70;
+const FADE = 120;
+const BREATH = 0.08;      // what is left of the branches behind text on a phone
 
 function hang() {
-  const largest = isWide() ? Math.min(760, innerWidth * 0.5) : Math.min(430, innerWidth * 0.95);
-  let w = 0, end = 0;
-  for (const size of [1, 0.85, 0.7, 0.58, 0.48, 0.4]) {
-    w = largest * size;
+  const wide = isWide(), src = document.documentElement.dataset.theme === 'dark' ? 'img/sakura-night.webp' : 'img/sakura.webp';
+  let w = wide ? 0 : Math.min(860, innerWidth * 1.5), end = 0;
+  if (wide) for (const size of [1, 0.85, 0.7, 0.58, 0.48, 0.4]) {
+    w = Math.min(760, innerWidth * 0.5) * size;
     end = Math.max(0, ...boxes.filter((q) => q[1] < w * SHAPE).map((q) => q[2]));
     if (innerWidth - end > w * 0.46) break;
   }
-  const over = Math.max(0, end - (innerWidth - w)), out = Math.min(w * 0.55, Math.max(0, over - FADE * 0.35));
-  const key = [n(w), n(end), innerWidth].join();
+  const h = w * SHAPE + 20, close = boxes.filter((q) => q[1] < h && q[2] > innerWidth - w);
+  const key = [n(w), innerWidth, src, ...(wide ? [n(end)] : close.flat().map(Math.round))].join();
   if (sky.dataset.key === key) return;
   sky.dataset.key = key;
   let im = sky.querySelector('img');
   if (!im) {
     const sway = document.createElement('span'); // this part moves
-    im = new Image(); im.alt = ''; im.decoding = 'async'; im.src = 'img/sakura.webp';
+    im = new Image(); im.alt = ''; im.decoding = 'async';
     im.onload = () => sky.classList.add('ready');
     sway.append(im); sky.append(sway);
   }
+  const over = Math.max(0, end - (innerWidth - w)), out = Math.min(w * 0.16, Math.max(0, over - FADE * 0.35));
+  if (im.getAttribute('src') !== src) im.src = src;
   im.style.width = `${n(w)}px`; im.style.height = `${n(w * SHAPE)}px`;
   im.parentElement.style.right = `${n(-8 - out)}px`;
-  sky.style.height = `${n(w * SHAPE + 20)}px`;
-  sky.style.webkitMaskImage = sky.style.maskImage = over ? `linear-gradient(90deg, transparent ${n(end)}px, #000 ${n(end + FADE)}px)` : 'none';
+  sky.style.height = `${n(h)}px`;
+  sky.style.webkitMaskImage = sky.style.maskImage = !wide ? clearing(close, h) : over ? `linear-gradient(90deg, transparent ${n(end)}px, #000 ${n(end + FADE)}px)` : 'none';
+  sky.style.webkitMaskSize = sky.style.maskSize = '100% 100%';
+}
+
+// A small soft mask. On each line it opens to the right of the text there, and the edge swings gently
+// from one text to the next, so no text leaves a box-shaped hole.
+function clearing(texts, h) {
+  const c = document.createElement('canvas'), k = 0.25, RIM = 80;
+  c.width = Math.ceil(innerWidth * k); c.height = Math.ceil(h * k);
+  const g = c.getContext('2d'), px = g.createImageData(c.width, c.height);
+  for (let y = 0, i = 3; y < c.height; y++) {
+    const row = (y + 0.5) / k;
+    const edge = Math.max(-RIM, ...texts.map((q) => { const away = Math.max(0, q[1] - row, row - q[3]); return q[2] - away * away / (away + 40) * 1.5; }));
+    for (let x = 0; x < c.width; x++, i += 4) {
+      const d = Math.max(0, Math.min(1, ((x + 0.5) / k - edge) / RIM));
+      px.data[i] = 255 * (BREATH + (1 - BREATH) * d * d * (3 - 2 * d));
+    }
+  }
+  g.putImageData(px, 0, 0);
+  return `url(${c.toDataURL()})`;
 }
 
 // ---------- Text always comes first ----------
 
-// Text that has no card of its own. The branches end before it, and petals turn pale as they pass
+// Text that has no card of its own. The branches fade before it, and petals turn pale as they pass
 // behind it, so small text keeps a contrast of 4.5:1.
 let texts = [];
 let boxes = []; // these texts as rectangles on the page: left, top, right, bottom
