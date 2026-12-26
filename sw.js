@@ -5,7 +5,7 @@ const SHELL = [
   './',
   'index.html',
   'css/app.css',
-  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/picker.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'js/welcome.js', 'js/motion.js', 'js/paper.js', 'js/sakura.js', 'img/petals.webp', 'img/sakura-phone.webp', 'img/sakura-far.webp', 'img/sakura-branch.webp', 'js/icons.js', 'vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'data/exam-words.json',
+  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/picker.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'js/welcome.js', 'js/motion.js', 'js/paper.js', 'js/sakura.js', 'img/petals.webp', 'img/sakura.webp', 'js/icons.js', 'vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'data/exam-words.json',
   'i18n/ne.json', 'i18n/en.json',
   'data/exam-settings.json', 'data/glossary.json', 'data/content/index.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'

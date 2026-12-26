@@ -1,27 +1,31 @@
-// Makes the pictures in img/ (sakura trees, a branch, and the falling petals and leaves): node tools/sakura/make.mjs
+// Paints img/petals.webp, the falling petals and leaves: node tools/sakura/make.mjs
+// The blossom branches come from a video still instead: see cut.py.
 import { chromium } from 'playwright';
-import { readFileSync, writeFileSync, mkdirSync } from 'fs';
-// root: where the wood starts. stem: how far it grows before it splits.
-// clouds: the parts of the crown, each [middle x, middle y, half width, half height].
-// shrink: painted large, saved small, for the trees in the distance.
-const TREES = {
-  'sakura-phone': { width: 600, height: 1180, seed: 21, root: [470, 1162], heading: -1.6, stem: 520, thick: 56, blossoms: 1500, size: 16, quality: 0.66,
-    clouds: [[230, 200, 140, 85], [390, 110, 150, 85], [530, 210, 110, 110], [340, 300, 130, 75], [170, 340, 110, 65], [500, 390, 110, 80], [270, 450, 130, 60]] },
-  'sakura-wide': { width: 1060, height: 1340, seed: 33, root: [560, 1320], heading: -1.54, stem: 490, thick: 78, blossoms: 3000, size: 18, quality: 0.66,
-    clouds: [[300, 330, 190, 120], [540, 190, 220, 130], [800, 310, 190, 125], [560, 420, 200, 100], [190, 540, 150, 80], [900, 540, 130, 85], [400, 640, 160, 70], [730, 660, 160, 75]] },
-  'sakura-far': { width: 1000, height: 1000, seed: 12, root: [510, 985], heading: -1.6, stem: 300, thick: 74, blossoms: 2600, size: 20, quality: 0.7, shrink: 0.44,
-    clouds: [[270, 320, 190, 120], [510, 190, 220, 130], [750, 330, 180, 125], [500, 430, 210, 100], [190, 540, 130, 80], [820, 560, 130, 80]] },
-  'sakura-branch': { width: 560, height: 270, seed: 5, tree: false, root: [575, 34], heading: 3.02, stem: 150, thick: 21, blossoms: 420, size: 17, quality: 0.72,
-    clouds: [[380, 70, 80, 42], [250, 62, 95, 40], [120, 70, 72, 36], [300, 128, 70, 40], [170, 120, 55, 30], [430, 135, 48, 46], [330, 190, 32, 30]] }
-};
-const js = readFileSync(new URL('./paint.js', import.meta.url), 'utf8').replace(/export function (\w+)/g, 'window.$1 = function');
-const b = await chromium.launch(); const p = await b.newPage(); await p.addScriptTag({ content: js });
-mkdirSync('img', { recursive: true });
-const save = (name, url) => { const bytes = Buffer.from(url.split(',')[1], 'base64'); writeFileSync(`img/${name}.webp`, bytes); console.log(name, Math.round(bytes.length / 1024) + ' KB'); };
-for (const [name, t] of Object.entries(TREES)) save(name, await p.evaluate((o) => {
-  let c = window.paint(o);
-  if (o.shrink) { const d = document.createElement('canvas'); d.width = c.width * o.shrink; d.height = c.height * o.shrink; const g = d.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(c, 0, 0, d.width, d.height); c = d; }
-  return c.toDataURL('image/webp', o.quality);
-}, t));
-save('petals', await p.evaluate(() => window.paintPetals(56).toDataURL('image/webp', 0.85)));
+import { writeFileSync } from 'fs';
+// Eight squares of S px: six petals, then a green and a brown leaf
+function paintPetals(S) {
+  const c = document.createElement('canvas'); c.width = S * 8; c.height = S; const g = c.getContext('2d');
+  for (let i = 0; i < 8; i++) {
+    g.save(); g.translate(S * (i + 0.5), S / 2);
+    if (i < 6) {
+      g.rotate(i * 1.1); g.scale(1, [1, 0.8, 0.62, 0.95, 0.5, 0.72][i]); const R = S * 0.8; g.translate(0, R * 0.52);
+      const f = g.createLinearGradient(-R * 0.2, 0, R * 0.2, -R); (i % 2 ? ['#cf5a83', '#e88aa8', '#f7bccd', '#ee9bb5'] : ['#dd7596', '#f0a5bb', '#fcdce5', '#f3b3c6']).forEach((q, k) => f.addColorStop([0, 0.3, 0.75, 1][k], q));
+      g.shadowColor = 'rgba(150,70,100,.4)'; g.shadowBlur = S * 0.05; g.shadowOffsetY = S * 0.02; g.fillStyle = f;
+      g.fill(new Path2D(`M0 0C${-R * 0.5} ${-R * 0.2} ${-R * 0.5} ${-R * 0.82} ${-R * 0.13} ${-R}L0 ${-R * 0.87}L${R * 0.13} ${-R}C${R * 0.44} ${-R * 0.8} ${R * 0.42} ${-R * 0.2} 0 0Z`)); g.shadowColor = 'transparent';
+      g.strokeStyle = 'rgba(214,120,150,.28)'; g.lineWidth = S * 0.014; for (const v of [-0.17, 0, 0.17]) { g.beginPath(); g.moveTo(0, -R * 0.08); g.quadraticCurveTo(v * R * 1.3, -R * 0.5, v * R * 1.3, -R * 0.8); g.stroke(); }
+    } else {
+      const L = S * 0.92; g.rotate(-0.6); g.translate(-L / 2, 0); if (i === 7) g.scale(1, 0.62);
+      const f = g.createLinearGradient(0, -L * 0.25, 0, L * 0.25); (i === 6 ? ['#b9cc7c', '#93ab5c', '#6f8a48'] : ['#d3a878', '#b98a5c', '#8f6a48']).forEach((q, k) => f.addColorStop(k / 2, q));
+      g.fillStyle = f; g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(L * 0.25, -L * 0.32, L * 0.7, -L * 0.26, L, 0); g.bezierCurveTo(L * 0.7, L * 0.24, L * 0.25, L * 0.3, 0, 0); g.fill();
+      g.strokeStyle = 'rgba(70,64,34,.55)'; g.lineWidth = S * 0.022; g.beginPath(); g.moveTo(-S * 0.03, 0); g.lineTo(L * 0.95, 0); g.stroke();
+      g.lineWidth = S * 0.012; for (let k = 1; k < 6; k++) for (const v of [-1, 1]) { g.beginPath(); g.moveTo(L * k * 0.145, 0); g.quadraticCurveTo(L * (k * 0.145 + 0.08), v * L * 0.06, L * (k * 0.145 + 0.12), v * L * 0.14 * Math.sin((k / 6) * 3)); g.stroke(); }
+    }
+    g.restore();
+  }
+  return c;
+}
+const b = await chromium.launch(); const p = await b.newPage();
+const url = await p.evaluate(`(${paintPetals})(56).toDataURL('image/webp', 0.85)`);
+const bytes = Buffer.from(url.split(',')[1], 'base64');
+writeFileSync('img/petals.webp', bytes); console.log(Math.round(bytes.length / 1024) + ' KB');
 await b.close();

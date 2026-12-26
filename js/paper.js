@@ -62,10 +62,6 @@ export function stop() {
 // During a mock exam the paper stays still.
 export function rest(on) { quiet = on; if (on && off) clear(); }
 
-// Where text stands on the distant trees (js/sakura.js), no square lights up behind it as well.
-let floor = Infinity;
-export function keepClear(y) { floor = y; }
-
 function clear() {
   cancelAnimationFrame(frame); frame = 0;
   cells.clear(); rings = [];
@@ -88,7 +84,6 @@ const shift = () => scrollY * DRIFT;
 const LEFT = -CELL / 2;
 const cellAt = (x, y) => [Math.floor((x - LEFT) / CELL), Math.floor((y + shift()) / CELL)];
 function light(c, r, level) {
-  if ((r + 1) * CELL - shift() > floor) return;
   const k = `${c},${r}`;
   if (level > (cells.get(k) || 0)) cells.set(k, level);
 }
