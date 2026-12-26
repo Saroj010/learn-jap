@@ -20,7 +20,7 @@ import { initWelcome, welcomeHtml, nextWord } from './welcome.js';
 const $app = document.getElementById('app');
 let exam = null;
 let glossary = null;
-let scene = null;  // js/scene.js, the Japanese landscape and falling petals
+let scene = null;  // js/sakura.js, the trees and the falling petals
 let paper = null;  // js/paper.js, the background that answers touch and scrolling
 let motion = null; // js/motion.js once it has loaded; the site works the same without it
 
@@ -37,7 +37,7 @@ function applySettings() {
   root.dataset.motion = s.motion;
   const dark = s.theme === 'dark' || (s.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   root.dataset.theme = dark ? 'dark' : 'light';
-  document.querySelector('meta[name=theme-color]').content = dark ? '#1c1d1f' : '#f7f1e8';
+  document.querySelector('meta[name=theme-color]').content = dark ? '#1d151a' : '#fdf1f4';
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applySettings);
 
@@ -369,20 +369,19 @@ const inExam = () => location.hash.startsWith('#/mock/run'); // nothing moves du
 calm.addEventListener?.('change', () => { if (calm.matches) stopMotion(); else startMotion(); });
 function stopMotion() { motion?.stop(); paper?.stop(); scene?.stop(); }
 
-// The landscape is a still picture for everyone; only its movement needs GSAP. It is drawn when the
+// The trees are a still picture for everyone; only its movement needs GSAP. It is drawn when the
 // lessons are ready, so it never slows the start.
-let sceneAt = null;
-function showScene() { scene?.show($app, inExam(), sceneAt !== location.hash); sceneAt = location.hash; }
+function showScene() { scene?.show($app, inExam()); }
 async function startScene() {
   await contentReady;
   await new Promise((r) => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 2000 }) : setTimeout(r, 300)));
-  try { const m = await import('./scene.js'); m.draw(); scene = m; showScene(); } catch (e) { console.warn('[scene]', e); }
+  try { const m = await import('./sakura.js'); m.draw(); scene = m; showScene(); } catch (e) { console.warn('[sakura]', e); }
 }
 
 // Fetched last, when the page and the lessons are ready, so it never slows the start.
 // On very slow internet or data saver, wait until the offline copy has it.
 let sceneReady = null;
-function moveScene() { if (!motionAllowed()) return; scene?.start(window.gsap); sceneAt = null; showScene(); }
+function moveScene() { if (!motionAllowed()) return; scene?.start(window.gsap); showScene(); }
 let motionLoading = false;
 async function startMotion() {
   if (motionLoading || !motionAllowed()) return;

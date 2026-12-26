@@ -62,7 +62,7 @@ export function stop() {
 // During a mock exam the paper stays still.
 export function rest(on) { quiet = on; if (on && off) clear(); }
 
-// Where text stands on the landscape (js/scene.js), no square lights up behind it as well.
+// Where text stands on the distant trees (js/sakura.js), no square lights up behind it as well.
 let floor = Infinity;
 export function keepClear(y) { floor = y; }
 

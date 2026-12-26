@@ -1,7 +1,7 @@
 // Paints the sakura tree of the home screen. Run by tools/sakura/make.mjs, not part of the website.
 // The tree grows from a seed: a trunk that splits again and again, balls of blossom along the thin
 // branches, young leaves between them. Light comes from the upper left, as in the landscape.
-export function paint({ width: W, height: H, seed, trunkX, forkY, lean, thick, clouds, blossoms, size }) {
+export function paint({ width: W, height: H, seed, root, heading = -Math.PI / 2, stem, thick, clouds, blossoms, size, tree = true }) {
   let a = seed | 0;
   const rnd = () => { a = (a + 0x6d2b79f5) | 0; let x = Math.imul(a ^ (a >>> 15), 1 | a); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
   const r = (lo, hi) => lo + rnd() * (hi - lo);
@@ -50,12 +50,12 @@ export function paint({ width: W, height: H, seed, trunkX, forkY, lean, thick, c
   const inCloud = ([cx, cy, rx, ry]) => { const t = r(0, 6.28), d = Math.sqrt(rnd()); return [cx + Math.cos(t) * d * rx, cy + Math.sin(t) * d * ry]; };
   const area = clouds.reduce((sum, c) => sum + c[2] * c[3], 0);
   const pick = () => { let q = rnd() * area; for (const c of clouds) { q -= c[2] * c[3]; if (q <= 0) return c; } return clouds.at(-1); };
-  const base = H * 0.985, STEP = 9;
+  const STEP = 9;
   let wants = Array.from({ length: Math.round(area / 95) }, () => inCloud(pick()));
-  const nodes = [{ x: trunkX, y: base, up: null, ang: -Math.PI / 2, kids: 0 }];
+  const nodes = [{ x: root[0], y: root[1], up: null, ang: heading, kids: 0 }];
   const add = (from, ang) => { const n = { x: from.x + Math.cos(ang) * STEP, y: from.y + Math.sin(ang) * STEP, up: from, ang, kids: 0 }; from.kids++; nodes.push(n); return n; };
-  let tip = nodes[0], bend = lean;
-  while (tip.y > forkY) { bend += r(-0.05, 0.05) - (bend - lean) * 0.12; tip = add(tip, -Math.PI / 2 + bend + Math.sin((base - tip.y) / 95) * 0.17); }
+  let tip = nodes[0], bend = 0;
+  for (let gone = 0; gone < stem; gone += STEP) { bend += r(-0.05, 0.05) - bend * 0.12; tip = add(tip, heading + bend + Math.sin(gone / 95) * (tree ? 0.17 : 0.1)); }
   const trunk = nodes.length;
   for (let round = 0; round < 260 && wants.length; round++) {
     const pull = new Map(), first = Math.max(0, trunk - 6);
@@ -75,7 +75,7 @@ export function paint({ width: W, height: H, seed, trunkX, forkY, lean, thick, c
   nodes.forEach((n) => { n.sum = 0; });
   for (let i = nodes.length - 1; i > 0; i--) { const n = nodes[i]; if (!n.sum) n.sum = 1; nodes[i].up.sum += n.sum; }
   const thin = size * 0.16, power = Math.log(thick / thin) / Math.log(nodes[0].sum);
-  nodes.forEach((n, i) => { n.w = thin * Math.pow(n.sum, power); if (i < trunk) n.w *= 1.22 - 0.22 * (i / trunk) + 0.75 * Math.exp(-i * 0.2); });
+  nodes.forEach((n, i) => { n.w = thin * Math.pow(n.sum, power); if (tree && i < trunk) n.w *= 1.22 - 0.22 * (i / trunk) + 0.75 * Math.exp(-i * 0.2); });
 
   const LIGHT = [-0.62, -0.78], shade = (v) => { const q = Math.max(0, Math.min(1, v)); return `rgb(${[[44, 32, 33], [172, 150, 140]].reduce((d, l) => d.map((e, i) => Math.round(e + (l[i] - e) * q))).join()})`; };
   function wood(n) {
@@ -85,7 +85,7 @@ export function paint({ width: W, height: H, seed, trunkX, forkY, lean, thick, c
     f.addColorStop(0, shade(0.26 - k * 0.42)); f.addColorStop(0.5 + k * 0.2, shade(0.46)); f.addColorStop(1, shade(0.26 + k * 0.42));
     g.fillStyle = f; g.beginPath(); const ox = Math.cos(t) * 3, oy = Math.sin(t) * 3; // a little overlap, so no line shows between two pieces
     g.moveTo(x0 - nx * A - ox, y0 - ny * A - oy); g.lineTo(x1 - nx * B + ox, y1 - ny * B + oy); g.lineTo(x1 + nx * B + ox, y1 + ny * B + oy); g.lineTo(x0 + nx * A - ox, y0 + ny * A - oy); g.fill();
-    if (y1 < base - 90) { g.beginPath(); g.arc(x1, y1, B * 0.985, 0, 7); g.fill(); } // hides the joints
+    if (!tree || y1 < root[1] - 90) { g.beginPath(); g.arc(x1, y1, B * 0.985, 0, 7); g.fill(); } // hides the joints
   }
   // Bark: short lines around the trunk and long cracks along it, as old cherry trees have
   function bark(n) {
@@ -126,9 +126,9 @@ export function paint({ width: W, height: H, seed, trunkX, forkY, lean, thick, c
   near.forEach(ball);
 
   // Petals on the ground around the foot of the trunk
-  for (let i = 0; i < 150; i++) {
-    const d = (rnd() + rnd() + rnd() - 1.5) * W * 0.5, y = base + r(-0.4, 1) * H * 0.012, tone = r(0.4, 1);
-    g.fillStyle = `rgba(${215 + 38 * tone},${150 + 66 * tone},${172 + 52 * tone},.95)`; g.beginPath(); g.ellipse(trunkX + d, y, size * r(0.16, 0.34), size * r(0.07, 0.15), r(-0.6, 0.6), 0, 7); g.fill();
+  if (tree) for (let i = 0; i < 150; i++) {
+    const d = (rnd() + rnd() + rnd() - 1.5) * W * 0.5, y = root[1] + r(-0.4, 1) * H * 0.012, tone = r(0.4, 1);
+    g.fillStyle = `rgba(${215 + 38 * tone},${150 + 66 * tone},${172 + 52 * tone},.95)`; g.beginPath(); g.ellipse(root[0] + d, y, size * r(0.16, 0.34), size * r(0.07, 0.15), r(-0.6, 0.6), 0, 7); g.fill();
   }
   return out;
 }
@@ -140,7 +140,7 @@ export function paintPetals(S) {
     g.save(); g.translate(S * (i + 0.5), S / 2);
     if (i < 6) {
       g.rotate(i * 1.1); g.scale(1, [1, 0.8, 0.62, 0.95, 0.5, 0.72][i]); const R = S * 0.8; g.translate(0, R * 0.52);
-      const f = g.createLinearGradient(-R * 0.2, 0, R * 0.2, -R); f.addColorStop(0, '#e795ae'); f.addColorStop(0.3, '#f7c6d4'); f.addColorStop(0.75, '#fdeaf0'); f.addColorStop(1, '#f9d3de');
+      const f = g.createLinearGradient(-R * 0.2, 0, R * 0.2, -R); (i % 2 ? ['#cf5a83', '#e88aa8', '#f7bccd', '#ee9bb5'] : ['#dd7596', '#f0a5bb', '#fcdce5', '#f3b3c6']).forEach((q, k) => f.addColorStop([0, 0.3, 0.75, 1][k], q));
       g.shadowColor = 'rgba(150,70,100,.4)'; g.shadowBlur = S * 0.05; g.shadowOffsetY = S * 0.02; g.fillStyle = f;
       g.fill(new Path2D(`M0 0C${-R * 0.5} ${-R * 0.2} ${-R * 0.5} ${-R * 0.82} ${-R * 0.13} ${-R}L0 ${-R * 0.87}L${R * 0.13} ${-R}C${R * 0.44} ${-R * 0.8} ${R * 0.42} ${-R * 0.2} 0 0Z`)); g.shadowColor = 'transparent';
       g.strokeStyle = 'rgba(214,120,150,.28)'; g.lineWidth = S * 0.014; for (const v of [-0.17, 0, 0.17]) { g.beginPath(); g.moveTo(0, -R * 0.08); g.quadraticCurveTo(v * R * 1.3, -R * 0.5, v * R * 1.3, -R * 0.8); g.stroke(); }
