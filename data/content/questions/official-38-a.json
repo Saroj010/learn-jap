@@ -1,0 +1,3306 @@
+[
+  {
+    "id": "official-38-001",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 1,
+    "subject": "songen",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題1（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[社会|しゃかい][福祉|ふくし]の[理念|りねん]を[発展|はってん]させた[人物|じんぶつ]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "バンク-ミケルセン（Bank-Mikkelsen, N.）は，「ソーシャルロール・バロリゼーション（Social Role Valorization）」を[提唱|ていしょう]した。",
+      "ニィリエ（Nirje, B.）は，「ノーマライゼーション（normalization）の8つの[原理|げんり]」を[提唱|ていしょう]した。",
+      "ヴォルフェンスベルガー（Wolfensberger, W.）は，「エーデル[改革|かいかく]」を[提唱|ていしょう]した。",
+      "リッチモンド（Richmond, M.）は，「ケースワークの7[原則|げんそく]」を[提唱|ていしょう]した。",
+      "エリクソン（Erikson, E.）は，「[自立|じりつ][生活|せいかつ][運動|うんどう|h]の[理念|りねん]」を[提唱|ていしょう]した。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "ニィリエ ले सामान्य जीवनका 8 सिद्धान्त बनाए। नाम र काम जोडी बनाएर सम्झनुहोस्।",
+      "en": "Nirje set out the eight principles of normalization. Learn each name together with its idea."
+    },
+    "optionNotes": [
+      {
+        "ne": "バンク-ミケルセン ले ノーマライゼーション को सोच सुरु गरे; यो शब्द ヴォルフェンスベルガー को हो।",
+        "en": "Bank-Mikkelsen started normalization; this term is Wolfensberger's."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "ヴォルフェンスベルガー को हो ソーシャルロール・バロリゼーション। エーデル改革 स्विडेनको सुधार हो।",
+        "en": "His idea is Social Role Valorization. The Ädel reform was a Swedish policy."
+      },
+      {
+        "ne": "ケースワークの7原則 バイステック को हो।",
+        "en": "The seven casework principles are Biestek's."
+      },
+      {
+        "ne": "エリクソン ले विकासका चरण बताए।",
+        "en": "Erikson described stages of development."
+      }
+    ],
+    "keyPhrase": "ニィリエ＝ノーマライゼーションの8つの[原理|げんり]"
+  },
+  {
+    "id": "official-38-002",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 2,
+    "subject": "songen",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題2（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（62[歳|さい]，[男性|だんせい]，[要|よう][介護|かいご]2）は，2[年|ねん][前|まえ]に[筋萎縮性側索硬化症|きんいしゅくせいそくさくこうかしょう]（amyotrophic lateral sclerosis：ＡＬＳ）と[診断|しんだん|h]された。[妻|つま]と[自宅|じたく]で[過|す]ごしたいと[希望|きぼう]し，[訪問|ほうもん][介護|かいご]（ホームヘルプサービス）と[訪問|ほうもん][看護|かんご]を[利用|りよう]している。[最近|さいきん]，[症状|しょうじょう]が[進行|しんこう]し，サービス[担当|たんとう][者|しゃ][会議|かいぎ]で，Ａさんは，「[人工|じんこう][呼吸|こきゅう][器|き]はつけないで，[最期|さいご]まで[自宅|じたく]で[生活|せいかつ]したい」と[言|い]った。　[会議|かいぎ]のあと，[妻|つま]は[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）に，「[夫|おっと]にはなかなか[言|い]えないのですが，[一|いち][日|にち]でも[長|なが]く[一緒|いっしょ]にいたいので，[私|わたし]は[人工|じんこう][呼吸|こきゅう][器|き]をつけてほしいと[思|おも]っています」と[気持|きも]ちを[伝|つた]えた。　[次|つぎ]のうち，Ａさんの[妻|つま]に[対|たい]する[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）の[提案|ていあん]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「[会議|かいぎ]で[話|はな]されていたＡさんの[意思|いし|h]が[大切|たいせつ]なので，[尊重|そんちょう]しませんか」",
+      "「[私|わたし]にはわからないので，[医師|いし]に[決|き]めてもらってはどうですか」",
+      "「Ａさんに[人工|じんこう][呼吸|こきゅう][器|き]をつけてもらったほうがいいですよね」",
+      "「Ａさんとお[互|たが]いの[気持|きも]ちを[話|はな]し[合|あ]う[時間|じかん]をつくりませんか」",
+      "「[病院|びょういん]や[施設|しせつ|h]の[情報|じょうほう]がほしいと[介護|かいご][支援|しえん|h][専門|せんもん][員|いん]に[伝|つた]えてはどうですか」"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "श्रीमान् र श्रीमतीको चाहना फरक छ। कसैको पक्ष नलिई, दुवैले मन खोलेर कुरा गर्ने समय बनाउनु राम्रो।",
+      "en": "Husband and wife want different things. Take no side; help them make time to talk openly."
+    },
+    "optionNotes": [
+      {
+        "ne": "श्रीमतीको भावना नसुनी श्रीमान्‌को कुरा मात्र मान्न भन्नु हो।",
+        "en": "This pushes his wish without hearing her feelings."
+      },
+      {
+        "ne": "जीवनको निर्णय डाक्टरलाई छोड्नु हुँदैन।",
+        "en": "The decision should not be handed to the doctor."
+      },
+      {
+        "ne": "व्यक्तिको इच्छा विपरीत दबाब हुन्छ।",
+        "en": "This pushes against his own wish."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "जानकारी होइन, अहिले दुईबीचको कुराकानी चाहिएको छ।",
+        "en": "What is needed now is talking together, not information."
+      }
+    ],
+    "keyPhrase": "お[互|たが]いの[気持|きも]ちを[話|はな]し[合|あ]う"
+  },
+  {
+    "id": "official-38-003",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 3,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題3（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[介護|かいご][施設|しせつ|h]における[介護|かいご]ロボットに[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[導入|どうにゅう]した[施設|しせつ|h]は，[人員|じんいん][配置|はいち][基準|きじゅん]が[撤廃|てっぱい]される。",
+      "[使用|しよう][方法|ほうほう]は，[職員|しょくいん][個人|こじん]の[判断|はんだん]で[行|おこな]う。",
+      "[導入|どうにゅう]することによって，[利用|りよう][者|しゃ]の[自立|じりつ][支援|しえん|h]や[生活|せいかつ]の[質|しつ]の[向上|こうじょう|h]が[期待|きたい]される。",
+      "[導入|どうにゅう]の[目的|もくてき]は，[職員|しょくいん]と[利用|りよう][者|しゃ]とのかかわりを[最小|さいしょう][限|げん]に[抑|おさ|h]えることである。",
+      "[導入|どうにゅう]によって，[職員|しょくいん]の[巡回|じゅんかい]は[不要|ふよう]になる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "रोबोटको उद्देश्य प्रयोगकर्ताको आत्मनिर्भरता र जीवनस्तर बढाउनु र कर्मचारीको भार घटाउनु हो।",
+      "en": "Care robots aim to support independence and quality of life, and to lighten staff workload."
+    },
+    "optionNotes": [
+      {
+        "ne": "कर्मचारी सङ्ख्याको नियम हट्दैन।",
+        "en": "Staffing standards are not abolished."
+      },
+      {
+        "ne": "तालिम र संस्थाको नियमअनुसार चलाइन्छ।",
+        "en": "Use follows training and shared rules."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "मानिससँगको सम्बन्ध घटाउने उद्देश्य होइन।",
+        "en": "The aim is not to reduce human contact."
+      },
+      {
+        "ne": "रोबोट भए पनि कर्मचारी घुमेर हेर्नुपर्छ।",
+        "en": "Staff rounds are still needed."
+      }
+    ],
+    "keyPhrase": "[自立|じりつ][支援|しえん|h]と[生活|せいかつ]の[質|しつ]の[向上|こうじょう|h]"
+  },
+  {
+    "id": "official-38-004",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 4,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題4（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[指定避難所|していひなんじょ]での[要|よう][配慮|はいりょ|h][者|しゃ]に[対|たい]する[生活|せいかつ][支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[避難所内|ひなんじょない]の[情報|じょうほう][提供|ていきょう]には，[音声|おんせい]やピクトグラム（pictogram）も[取|と]り[入|い]れる。",
+      "[避難所内|ひなんじょない]では，[二|に][次|じ][避難|ひなん]に[備|そな]えて[土足|どそく]で[過|す]ごしてもらう。",
+      "[食事|しょくじ]は，[被災|ひさい][者|しゃ]の[平等|びょうどう][性|せい]，[公平|こうへい][性|せい]の[観点|かんてん]から[同|おな]じものを[提供|ていきょう]する。",
+      "トイレは，[感染|かんせん|h][予防|よぼう|h]のために[和式|わしき][便器|べんき]が[望|のぞ]ましい。",
+      "[生活|せいかつ][範囲|はんい]は，[区画|くかく]されたスペースに[限定|げんてい]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "विपद्‌मा सुन्न, देख्न वा जापानी बुझ्न गाह्रो हुनेका लागि आवाज र चित्र दुवैले जानकारी दिनुपर्छ।",
+      "en": "In a shelter, give information in sound and pictures, so everyone can understand."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "भित्र जुत्ता लगाउँदा फोहोर र रोग फैलिन्छ।",
+        "en": "Shoes indoors bring in dirt and infection."
+      },
+      {
+        "ne": "एलर्जी वा निल्न गाह्रो हुनेलाई फरक खाना चाहिन्छ।",
+        "en": "People with allergies or swallowing problems need different food."
+      },
+      {
+        "ne": "भुइँमा बस्ने शौचालय गाह्रो हुन्छ; कमोड राम्रो।",
+        "en": "Squat toilets are hard to use; Western style is better."
+      },
+      {
+        "ne": "नचल्दा शरीर कमजोर हुन्छ।",
+        "en": "Limited movement weakens the body."
+      }
+    ],
+    "keyPhrase": "[音声|おんせい]やピクトグラムも[取|と]り[入|い]れる"
+  },
+  {
+    "id": "official-38-005",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 5,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題5（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "ユニバーサルデザイン（universal design）の7[原則|げんそく]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[安全|あんぜん]で[使|つか]いやすいデザインにする。",
+      "[要|よう][介護|かいご][高齢|こうれい][者|しゃ]を[対象|たいしょう|h]とする。",
+      "[個別|こべつ][対応|たいおう]より[標準|ひょうじゅん|h][化|か]を[優先|ゆうせん]する。",
+      "[介護|かいご][福祉|ふくし][職|しょく]にとって[操作|そうさ]しやすいことを[優先|ゆうせん]する。",
+      "デザインの[美|うつく]しさを[優先|ゆうせん]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "ユニバーサルデザイン सबैले सजिलै र सुरक्षित प्रयोग गर्न सक्ने बनावट हो।",
+      "en": "Universal design means safe, easy use for everyone."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "वृद्ध मात्र होइन, सबैका लागि हो।",
+        "en": "It is for everyone, not only older people."
+      },
+      {
+        "ne": "विभिन्न मानिसले लचिलो रूपमा प्रयोग गर्न सक्नुपर्छ।",
+        "en": "It should be flexible for different people."
+      },
+      {
+        "ne": "कर्मचारी मात्र होइन, सबै प्रयोगकर्ता हेरिन्छ।",
+        "en": "It considers all users, not just staff."
+      },
+      {
+        "ne": "सुन्दरता 7 सिद्धान्तमा पर्दैन।",
+        "en": "Beauty is not one of the seven principles."
+      }
+    ],
+    "keyPhrase": "[誰|だれ]にでも[安全|あんぜん]で[使|つか]いやすい"
+  },
+  {
+    "id": "official-38-006",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 6,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題6（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（51[歳|さい]，[男性|だんせい]，[障害|しょうがい|h][支援|しえん|h][区分|くぶん]5）は，[知的|ちてき|h][障害|しょうがい|h]がある。[共同|きょうどう][生活|せいかつ][援助|えんじょ]（グループホーム）で[生活|せいかつ]をしている。[日中|にっちゅう]は，[生活|せいかつ][介護|かいご]を[利用|りよう]して[軽|けい][作業|さぎょう]を[行|おこな]っている。Ａさんは，タオルに[強|つよ]いこだわりを[持|も]っていて，なじみの[店|みせ]で[自分|じぶん]が[選|えら]んだタオルしか[使用|しよう]しない。これまでタオルは，[両親|りょうしん]と[買|か]いに[行|い]っていたが，[両親|りょうしん]が[高齢|こうれい]になり[行|い]けなくなった。Ａさんの[両親|りょうしん]から，サービス[管理|かんり][責任|せきにん][者|しゃ]に，「[強|つよ]いこだわりがあるので，いつも[行|い]く[店|みせ]で[本人|ほんにん]にタオルを[選|えら]ばせてほしい。[何|なに]か[良|よ]いサービスはありませんか」と[相談|そうだん]があった。　[次|つぎ]の[記述|きじゅつ]のうち，サービス[管理|かんり][責任|せきにん][者|しゃ]の[助言|じょげん]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[店|みせ]までの[移動|いどう]に[不安|ふあん]があるため，[同行|どうこう][援護|えんご|h]を[勧|すす|h]める。",
+      "[身体|しんたい][機能|きのう]の[維持|いじ]・[向上|こうじょう|h]のために，[自立|じりつ][訓練|くんれん|h]（[機能|きのう][訓練|くんれん|h]）を[勧|すす|h]める。",
+      "[一人|ひとり]で[外出|がいしゅつ]できるように，[自発|じはつ][的|てき][活動|かつどう][支援|しえん|h]を[勧|すす|h]める。",
+      "[自立|じりつ]した[日常|にちじょう][生活|せいかつ]が[送|おく]れるように，[自立|じりつ][生活|せいかつ][援助|えんじょ]を[勧|すす|h]める。",
+      "[本人|ほんにん]が[買物|かいもの]に[行|い]けるように，[行動|こうどう][援護|えんご|h]を[勧|すす|h]める。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "行動援護 बौद्धिक वा मानसिक अपाङ्गताले गर्दा बाहिर जाँदा खतरा हुने व्यक्तिलाई साथ दिने सेवा हो।",
+      "en": "行動援護 supports people with intellectual or mental disabilities who face danger when going out."
+    },
+    "optionNotes": [
+      {
+        "ne": "同行援護 दृष्टि अपाङ्गताका लागि हो।",
+        "en": "同行援護 is for visual impairment."
+      },
+      {
+        "ne": "शरीर चलाउन समस्या छैन।",
+        "en": "He has no physical problem."
+      },
+      {
+        "ne": "यो अपाङ्गता भएका व्यक्ति र परिवारका आफ्नै गतिविधिलाई सघाउने काम हो।",
+        "en": "This supports activities run by disabled people and families themselves."
+      },
+      {
+        "ne": "यो एक्लै बस्ने व्यक्तिलाई घरमा भेट्ने सेवा हो।",
+        "en": "This visits people who live on their own."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[行動|こうどう][援護|えんご|h]＝[外出|がいしゅつ][時|じ]の[危険|きけん]を[避|さ]ける[支援|しえん|h]"
+  },
+  {
+    "id": "official-38-007",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 7,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題7（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][保険|ほけん][制度|せいど]における[一人|ひとり][暮|ぐ]らしの[要|よう][支援|しえん|h][者|しゃ]を[支|ささ]えるサービスの[内容|ないよう]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[夜間|やかん]を[安心|あんしん]して[過|す]ごすために，[夜間|やかん][対応|たいおう][型|がた][訪問|ほうもん][介護|かいご]を[利用|りよう]する。",
+      "[自宅|じたく]で[安全|あんぜん]に[移動|いどう]するために，[介護|かいご][予防|よぼう|h][住宅|じゅうたく][改修|かいしゅう|h]を[利用|りよう]する。",
+      "[趣味|しゅみ]のカラオケに[行|い]くために，[小|しょう][規模|きぼ][多|た][機能|きのう][型|がた][居宅|きょたく|h][介護|かいご]を[利用|りよう]する。",
+      "[身元|みもと][保証|ほしょう]や[死後|しご]の[財産|ざいさん|h][処分|しょぶん]のために，[高齢|こうれい][者|しゃ][等|とう][終身|しゅうしん]サポート[事業|じぎょう]を[利用|りよう]する。",
+      "[金銭|きんせん][管理|かんり]のために，[日常|にちじょう][生活|せいかつ][自立|じりつ][支援|しえん|h][事業|じぎょう]を[利用|りよう]する。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "介護予防住宅改修 要支援 भएका व्यक्तिले पनि प्रयोग गर्न मिल्छ, र यो हेरचाह बीमाको सेवा हो।",
+      "en": "People at support level can use home modification, and it is an insurance service."
+    },
+    "optionNotes": [
+      {
+        "ne": "夜間対応型訪問介護 要介護 भएका व्यक्तिका लागि हो।",
+        "en": "Night home care is only for people certified as needing care."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "सोखका लागि मात्र प्रयोग गर्ने सेवा होइन; नाममा पनि 介護予防 छैन।",
+        "en": "It is not for hobby outings, and the support-level version has another name."
+      },
+      {
+        "ne": "यो निजी सेवा हो, हेरचाह बीमाको होइन।",
+        "en": "This is a private service, not care insurance."
+      },
+      {
+        "ne": "यो 社会福祉協議会 को सेवा हो, हेरचाह बीमाको होइन।",
+        "en": "This is run by social welfare councils, not care insurance."
+      }
+    ],
+    "keyPhrase": "[介護|かいご][予防|よぼう|h][住宅|じゅうたく][改修|かいしゅう|h]"
+  },
+  {
+    "id": "official-38-008",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 8,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題8（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（91[歳|さい]，[女性|じょせい]，[要|よう][支援|しえん|h]2）は，[長年|ながねん][診療|しんりょう][所|じょ]の[医師|いし]として[地域|ちいき][医療|いりょう]に[貢献|こうけん]してきた。[婚姻|こんいん][歴|れき]はなく，[診療|しんりょう][所|じょ][敷地|しきち][内|ない]の[自宅|じたく]で3[匹|びき]の[猫|ねこ]と[暮|く]らしている。85[歳|さい]で[医師|いし]を[引退|いんたい]した[後|あと]も，[近隣|きんりん]にはＡさんを[慕|した]う[地域|ちいき][住民|じゅうみん]が[多|おお]く，[定期|ていき][的|てき]に，「[先生|せんせい]，[元気|げんき]にしてますか」とＡさんの[自宅|じたく]を[訪|たず]ねている。　Ａさんは[昨年|さくねん]から[歩行|ほこう]の[不安|ふあん]を[訴|うった]え，[現在|げんざい]は[地域|ちいき][住民|じゅうみん]の[見|み][守|まも]りのほか，[訪問|ほうもん][型|がた]サービスを[週|しゅう]2[回|かい][利用|りよう]している。[人|ひと]の[世話|せわ]になることに[慣|な]れていない[様子|ようす]もあるが，[最期|さいご]まで[自宅|じたく]で[暮|く]らすことを[望|のぞ]んでいる。　[次|つぎ]の[記述|きじゅつ]のうち，Ａさんの[生活|せいかつ][史|し]を[尊重|そんちょう]した[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）の[声|こえ]かけとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「3[匹|びき]の[猫|ねこ]は，[今後|こんご]は[地域|ちいき]の[皆|みな]さんに[預|あず]けましょう」",
+      "「[近所|きんじょ]の[方|かた]の[力|ちから]も[借|か]りて，この[地域|ちいき]で[暮|く]らしていけるように[考|かんが]えていきましょう」",
+      "「[介護|かいご]を[受|う]けることにも，[今後|こんご]は[慣|な]れてください」",
+      "「[医師|いし]であったことは[忘|わす]れて，[私|わたし]たちを[頼|たよ]ってください」",
+      "「[一人|ひとり][暮|ぐ]らしで[自宅|じたく]で[最期|さいご]を[迎|むか]えるのは，[不安|ふあん]がありますよね」"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "उहाँको जीवन, सम्मान र छिमेकीसँगको सम्बन्ध जोगाउँदै, यहीँ बस्न सघाउने वाक्य हो।",
+      "en": "It respects her life story and neighbours, and helps her stay in her home."
+    },
+    "optionNotes": [
+      {
+        "ne": "बिरालो परिवार जस्तै हुन्; खोस्नु हुँदैन।",
+        "en": "The cats are like family."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "\"बानी पार्नुहोस्\" भन्दा भावना बुझिँदैन।",
+        "en": "\"Get used to it\" ignores her feelings."
+      },
+      {
+        "ne": "डाक्टर भएको इतिहास उहाँको गर्व हो।",
+        "en": "Being a doctor is part of who she is."
+      },
+      {
+        "ne": "इच्छा भएको कुरामा डर थप्नु हुँदैन।",
+        "en": "Do not add fear to her wish."
+      }
+    ],
+    "keyPhrase": "この[地域|ちいき]で[暮|く]らしていけるように"
+  },
+  {
+    "id": "official-38-009",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 9,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題9（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][老人|ろうじん][保健|ほけん][施設|しせつ|h]における[在宅|ざいたく][復帰|ふっき]に[向|む]けたカンファレンスで，[介護|かいご][福祉|ふくし][士|し]が[連携|れんけい]する[職種|しょくしゅ]の[役割|やくわり]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[歯科|しか][衛生|えいせい][士|し]が，[義歯|ぎし|h]を[作成|さくせい]する。",
+      "[看護|かんご][師|し]が，[車|くるま]いすを[貸与|たいよ]する。",
+      "[介護|かいご][支援|しえん|h][専門|せんもん][員|いん]（ケアマネジャー）が，[訪問|ほうもん][介護|かいご][計画|けいかく]を[作成|さくせい]する。",
+      "[福祉|ふくし][用|よう][具|ぐ][専門|せんもん][相談|そうだん][員|いん]が，[下肢|かし]の[機能|きのう][訓練|くんれん|h]をする。",
+      "[作業|さぎょう][療法|りょうほう][士|し]が，[自宅|じたく]の[玄関|げんかん]の[段差|だんさ]を[確認|かくにん]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "作業療法士 ले घरको दैनिक जीवन हेर्छन्, त्यसैले ढोकाको खुट्किलो जाँच्नु उनको काम हो।",
+      "en": "Occupational therapists look at daily life at home, such as the step at the entrance."
+    },
+    "optionNotes": [
+      {
+        "ne": "कृत्रिम दाँत दन्त चिकित्सक र 歯科技工士 ले बनाउँछन्।",
+        "en": "Dentures are made by dentists and dental technicians."
+      },
+      {
+        "ne": "ह्वीलचेयर भाडामा दिने काम 福祉用具 पसलको हो।",
+        "en": "Wheelchairs are rented by welfare equipment providers."
+      },
+      {
+        "ne": "訪問介護計画 サービス提供責任者 ले बनाउँछ।",
+        "en": "The home care plan is made by the service manager."
+      },
+      {
+        "ne": "खुट्टाको तालिम 理学療法士 को काम हो।",
+        "en": "Leg training is the physiotherapist's work."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[作業|さぎょう][療法士|りょうほうし|h]＝[生活|せいかつ][動作|どうさ]と[住|じゅう][環境|かんきょう]"
+  },
+  {
+    "id": "official-38-010",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 10,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題10（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]におけるリスクマネジメントとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[安全|あんぜん][対策|たいさく][担当|たんとう][者|しゃ]を[置|お]き，[事故|じこ][発生|はっせい][予防|よぼう|h]のための[委員|いいん][会|かい]を[定期|ていき][的|てき]に[開催|かいさい]する。",
+      "[家族|かぞく]からの[苦情|くじょう]は，[介護|かいご][福祉|ふくし][職|しょく]が，その[場|ば]で[解決|かいけつ]する。",
+      "[利用|りよう][者|しゃ]の[私物|しぶつ]を[壊|こわ]したときは，[介護|かいご][福祉|ふくし][職|しょく]の[自己|じこ][判断|はんだん]で[弁償|べんしょう]する。",
+      "[入浴|にゅうよく][介助|かいじょ][時|じ]のインシデントの[報告|ほうこく]は，[職員|しょくいん][間|かん]の[口頭|こうとう]による[伝達|でんたつ]に[統一|とういつ]する。",
+      "[事故|じこ][防止|ぼうし]のため，[地域|ちいき]のお[祭|まつ]りへの[参加|さんか]は[控|ひか]える。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "जोखिम व्यवस्थापन संस्था मिलेर गर्ने काम हो: जिम्मेवार व्यक्ति र नियमित बैठक।",
+      "en": "Risk management is done by the whole organisation, with a person in charge and regular meetings."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "एक्लै होइन, संस्थाले मिलेर समाधान गर्छ।",
+        "en": "Complaints are handled by the organisation, not one person."
+      },
+      {
+        "ne": "आफैँ पैसा तिर्ने होइन, माथि खबर गर्ने।",
+        "en": "Report it; do not pay on your own judgement."
+      },
+      {
+        "ne": "मुखले मात्र होइन, लेखेर राख्नुपर्छ।",
+        "en": "Reports must be written, not only spoken."
+      },
+      {
+        "ne": "डरले समाजमा जान रोक्नु जीवन साँघुरो बनाउनु हो।",
+        "en": "Stopping outings makes life smaller."
+      }
+    ],
+    "keyPhrase": "[事故|じこ][発生|はっせい][予防|よぼう|h]のための[委員|いいん][会|かい]"
+  },
+  {
+    "id": "official-38-011",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 11,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題11（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][現場|げんば]におけるレジオネラ[菌|きん]の[感染|かんせん|h][対策|たいさく]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[感染|かんせん|h][者|しゃ]の[衣類|いるい]は，[熱湯|ねっとう]で[煮沸|しゃふつ][消毒|しょうどく]する。",
+      "[提供|ていきょう]する[食品|しょくひん]は，[加熱|かねつ][調理|ちょうり]を[徹底|てってい]する。",
+      "[循環|じゅんかん][式|しき][浴槽|よくそう]は，[塩素|えんそ][系|けい][薬剤|やくざい]を[使用|しよう]して[消毒|しょうどく]する。",
+      "ドアノブは，[次亜|じあ][塩素|えんそ][酸|さん]ナトリウム[液|えき]で[消毒|しょうどく]する。",
+      "[家庭|かてい][用|よう][加湿|かしつ][器|き]のタンクの[水|みず]は，[常|つね]に[貯|た]めておく。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "レジオネラ菌 पानीको मसिनो थोपाबाट फोक्सोमा जान्छ। नुहाउने पानीलाई क्लोरिनले कीटाणुरहित गर्नुहोस्।",
+      "en": "Legionella enters the lungs through water mist. Disinfect circulating baths with chlorine."
+    },
+    "optionNotes": [
+      {
+        "ne": "लुगाबाट सर्ने रोग होइन।",
+        "en": "It does not spread by clothes."
+      },
+      {
+        "ne": "खानाबाट सर्ने रोग होइन।",
+        "en": "It does not spread by food."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "ढोकाको ह्यान्डलबाट सर्ने रोग होइन।",
+        "en": "It does not spread by door handles."
+      },
+      {
+        "ne": "जम्मा भएको पानीमा कीटाणु बढ्छ; हरेक दिन फेर्नुहोस्।",
+        "en": "Germs grow in standing water; change it daily."
+      }
+    ],
+    "keyPhrase": "[循環|じゅんかん][式|しき][浴槽|よくそう]は[塩素|えんそ][系|けい][薬剤|やくざい]で[消毒|しょうどく]する"
+  },
+  {
+    "id": "official-38-012",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 12,
+    "subject": "kihon",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題12（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[介護|かいご][福祉|ふくし][職|しょく]が[受|う]けるストレスチェック[制度|せいど]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "3[年|ねん]に1[回|かい]の[実施|じっし]が[義務|ぎむ]づけられている。",
+      "[労働|ろうどう][者|しゃ][数|すう]が[常時|じょうじ]100[名|めい]の[事業|じぎょう][場|じょう]は[受検|じゅけん]が[免除|めんじょ]される。",
+      "[結果|けっか]は[労務|ろうむ][管理|かんり]を[行|おこな]う[介護|かいご][主任|しゅにん|h]へ[提供|ていきょう]され，[面接|めんせつ][指導|しどう]に[活用|かつよう]する。",
+      "[心理|しんり][的|てき]な[負担|ふたん|h]の[程度|ていど]を[把握|はあく]するためのものである。",
+      "[高|こう]ストレスと[判定|はんてい]された[場合|ばあい]は，[産業|さんぎょう][医|い]による[治療|ちりょう]が[必須|ひっす]である。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "ストレスチェック ले कामदारको मानसिक भार कति छ हेर्छ, ताकि समस्या अघि नै थाहा होस्।",
+      "en": "The stress check measures mental burden so problems are noticed early."
+    },
+    "optionNotes": [
+      {
+        "ne": "1 वर्षमा एक पटक गर्नुपर्छ।",
+        "en": "It is done once a year."
+      },
+      {
+        "ne": "ठूलो कार्यस्थलमा झन् अनिवार्य हुन्छ।",
+        "en": "Larger workplaces are required to do it."
+      },
+      {
+        "ne": "व्यक्तिको सहमतिबिना नतिजा कार्यालयलाई दिइँदैन।",
+        "en": "Results are not given to the employer without consent."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "डाक्टरसँग कुरा गर्न सकिन्छ, तर उपचार अनिवार्य होइन।",
+        "en": "An interview is possible, but treatment is not compulsory."
+      }
+    ],
+    "keyPhrase": "[心理|しんり][的|てき]な[負担|ふたん|h]の[程度|ていど]を[把握|はあく]する"
+  },
+  {
+    "id": "official-38-013",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 13,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題13（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[民法|みんぽう]の[親族|しんぞく]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "[三|さん][親等|しんとう][内|ない]の[血族|けつぞく]を[家族|かぞく]と[規定|きてい]している。",
+      "[六|ろく][親等|しんとう][内|ない]の[姻族|いんぞく]を[親族|しんぞく]と[規定|きてい]している。",
+      "いとこは[互|たが]いに[扶養|ふよう]する[義務|ぎむ]があると[規定|きてい]している。",
+      "[同居|どうきょ]する[親族|しんぞく]は[互|たが]いに[扶|たす|h]け[合|あ]わなければならないと[規定|きてい]している。",
+      "[養子|ようし]と[養親|ようしん]の[間|あいだ]には，[親族|しんぞく][関係|かんけい]は[生|しょう]じない。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "民法 को धारा 730 अनुसार सँगै बस्ने नातेदारले एकअर्कालाई सघाउनुपर्छ।",
+      "en": "Under Article 730 of the Civil Code, relatives living together must help each other."
+    },
+    "optionNotes": [
+      {
+        "ne": "民法 मा \"परिवार (家族)\" को यस्तो परिभाषा छैन।",
+        "en": "The Civil Code does not define \"family\" this way."
+      },
+      {
+        "ne": "姻族 (विवाहबाट) 3 तहसम्म मात्र नातेदार हुन्छ।",
+        "en": "Relatives by marriage count up to the third degree."
+      },
+      {
+        "ne": "पालनपोषणको कर्तव्य मुख्यतः सीधा नाता र दाजुभाइ–दिदीबहिनीमा हुन्छ।",
+        "en": "The duty of support mainly covers direct family and siblings."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "धर्मपुत्र र अभिभावकबीच नाता बन्छ।",
+        "en": "Adoption does create kinship."
+      }
+    ],
+    "keyPhrase": "[同居|どうきょ]する[親族|しんぞく]は[互|たが]いに[扶|たす]け[合|あ]う"
+  },
+  {
+    "id": "official-38-014",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 14,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題14（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，「[令和|れいわ]4（2022）[年|ねん][国民|こくみん][生活|せいかつ][基礎|きそ][調査|ちょうさ]」（[厚生|こうせい][労働|ろうどう][省|しょう]）における，[高齢|こうれい][者|しゃ]に[関|かん]する[調査|ちょうさ][結果|けっか]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "65[歳|さい][以上|いじょう]の[者|もの]のいる[世帯|せたい]の[世帯|せたい][構造|こうぞう]で[最|もっと]も[多|おお]いのは，[親|おや]と[未婚|みこん]の[子|こ]のみの[世帯|せたい]である。",
+      "[高齢|こうれい][者|しゃ][世帯|せたい]は5[割|わり][以上|いじょう]を[占|し|h]めている。",
+      "[要|よう][介護|かいご][者|しゃ][等|とう]と[同居|どうきょ]の[主|おも]な[介護|かいご][者|しゃ]の[年齢|ねんれい]の[組合|くみあわ]せでは，65[歳|さい][以上|いじょう][同士|どうし]が[約|やく]6[割|わり]を[占|し|h]めている。",
+      "[介護|かいご]が[必要|ひつよう]となった[理由|りゆう]の[第|だい]1[位|い]は，[骨折|こっせつ]・[転倒|てんとう|h]である。",
+      "1[世帯|せたい][当|あ]たりの[平均|へいきん][所得|しょとく][金額|きんがく]では，[高齢|こうれい][者|しゃ][世帯|せたい]では600[万円|まんえん]を[超|こ]えている。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "हेरचाह गर्ने र गरिने दुवै 65 वर्षमाथि हुनु (老老介護) करिब 60% छ।",
+      "en": "In about 60% of cases, both the carer and the person cared for are 65 or over."
+    },
+    "optionNotes": [
+      {
+        "ne": "सबैभन्दा धेरै दम्पती मात्र र एक्लो परिवार हुन्।",
+        "en": "Couples only and single households are most common."
+      },
+      {
+        "ne": "वृद्ध परिवार आधाभन्दा कम छ।",
+        "en": "Older households are less than half."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पहिलो कारण डिमेन्सिया हो।",
+        "en": "The top reason is dementia."
+      },
+      {
+        "ne": "वृद्ध परिवारको औसत आम्दानी यति धेरै छैन।",
+        "en": "Average income of older households is much lower."
+      }
+    ],
+    "keyPhrase": "[老老|ろうろう][介護|かいご]が[約|やく]6[割|わり]"
+  },
+  {
+    "id": "official-38-015",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 15,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題15（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（78[歳|さい]，[女性|じょせい]）は，[一人|ひとり][暮|ぐ]らしである。[家事|かじ]や[買物|かいもの]は，[時間|じかん]はかかるが，できるだけ[自分|じぶん]で[取|と]り[組|く]んでいる。[近|ちか]くに[頼|たよ]れる[親族|しんぞく]がいないため，[緊急|きんきゅう][時|じ]にすぐに[通報|つうほう|h]できる[公共|こうきょう]サービスを[利用|りよう]している。Ａさんは，[定期|ていき][的|てき]に[市|し]の[窓口|まどぐち]や[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターに[今後|こんご]の[生活|せいかつ][支援|しえん|h]について[相談|そうだん]している。[近所|きんじょ]には，[毎日|まいにち][散歩|さんぽ]を[一緒|いっしょ]にしている[友人|ゆうじん]グループがいて，[散歩|さんぽ]に[来|こ]ない[仲間|なかま]がいると[訪問|ほうもん]して[声|こえ]をかけあっている。　[次|つぎ]のうち，Ａさんの[生活|せいかつ]を[支|ささ]える[自助|じじょ]に[該当|がいとう]するものとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "Ａさんが[身辺|しんぺん]のことを，[時間|じかん]をかけてもやること",
+      "[緊急|きんきゅう][時|じ]にすぐに[通報|つうほう|h]できる[公共|こうきょう]サービスを[利用|りよう]していること",
+      "[市|し]の[窓口|まどぐち]の[職員|しょくいん]が[相談|そうだん]に[応|おう]じること",
+      "[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターの[職員|しょくいん]が[相談|そうだん]に[応|おう]じること",
+      "[散歩|さんぽ][仲間|なかま]が[声|こえ]をかけあっていること"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "自助 = आफैँले गर्ने। 互助 = छिमेकी–साथी। 共助 = बीमा। 公助 = सरकार।",
+      "en": "自助 is self-help, 互助 neighbours helping, 共助 insurance, 公助 public help."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "सार्वजनिक सेवा 公助 हो।",
+        "en": "A public service is 公助."
+      },
+      {
+        "ne": "नगरको काम 公助 हो।",
+        "en": "City staff are 公助."
+      },
+      {
+        "ne": "केन्द्रको कर्मचारीको सहयोग आफैँले गर्ने काम होइन।",
+        "en": "Help from centre staff is not self-help."
+      },
+      {
+        "ne": "साथीहरूको सहयोग 互助 हो।",
+        "en": "Friends helping each other is 互助."
+      }
+    ],
+    "keyPhrase": "[自助|じじょ]・[互助|ごじょ]・[共助|きょうじょ]・[公助|こうじょ]"
+  },
+  {
+    "id": "official-38-016",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 16,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題16（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[介護|かいご][保険|ほけん][制度|せいど]における[介護|かいご]サービス[利用|りよう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "65[歳|さい][未満|みまん]の[者|もの]は，[保険|ほけん][給付|きゅうふ|h]の[対象|たいしょう|h][外|がい]である。",
+      "[保険|ほけん][給付|きゅうふ|h]には，[支給|しきゅう][限度|げんど][額|がく]がある。",
+      "[要|よう][介護|かいご][認定|にんてい|h]の[有効|ゆうこう][期限|きげん]は，[原則|げんそく]として3か[月|げつ]である。",
+      "[保険|ほけん][給付|きゅうふ|h]による[福祉|ふくし][用|よう][具|ぐ]の[貸与|たいよ]は，[要|よう][介護|かいご]3[以上|いじょう]の[者|もの]が[対象|たいしょう|h]である。",
+      "[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターに[相談|そうだん]する[前|まえ]に，[要|よう][介護|かいご][認定|にんてい|h]を[受|う]ける[必要|ひつよう]がある。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "घरमा पाइने सेवामा तहअनुसार महिनाको सीमा (支給限度額) हुन्छ। बढी भए आफैँले तिर्नुपर्छ।",
+      "en": "Home services have a monthly limit by care level. Beyond it, the person pays in full."
+    },
+    "optionNotes": [
+      {
+        "ne": "40–64 वर्षका व्यक्ति पनि 特定疾病 भए पाउँछन्।",
+        "en": "People aged 40 to 64 can use it with a specified disease."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "नयाँ मूल्याङ्कन सामान्यतया 6 महिना मान्य हुन्छ।",
+        "en": "A new certification is normally valid for 6 months."
+      },
+      {
+        "ne": "सामानअनुसार हल्का तहले पनि भाडामा लिन मिल्छ।",
+        "en": "Some items can be rented at lighter levels too."
+      },
+      {
+        "ne": "मूल्याङ्कनअघि पनि सल्लाह लिन मिल्छ।",
+        "en": "You can ask for advice before certification."
+      }
+    ],
+    "keyPhrase": "[支給|しきゅう][限度|げんど][額|がく]がある"
+  },
+  {
+    "id": "official-38-017",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 17,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題17（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[障害|しょうがい|h][者|しゃ][福祉|ふくし]の[歴史|れきし][的|てき][展開|てんかい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。　（[注|ちゅう]）「[精神|せいしん][薄弱|はくじゃく][者|しゃ][福祉|ふくし][法|ほう]」とは，[現在|げんざい]の[知的|ちてき|h][障害|しょうがい|h][者|しゃ][福祉|ふくし][法|ほう]のことである。",
+    "options": [
+      "[国際|こくさい][連合|れんごう]の[障害|しょうがい|h][者|しゃ]の[権利|けんり|h]に[関|かん]する[条約|じょうやく]の[影響|えいきょう]を[受|う]け，[障害|しょうがい|h][者|しゃ][基本|きほん][法|ほう]に「[社会|しゃかい][的|てき][障壁|しょうへき]の[除去|じょきょ]」が[規定|きてい]された。",
+      "[第二次世界大戦後|だいにじせかいたいせんご]5[年|ねん][以内|いない]に，[優生|ゆうせい][保護|ほご][法|ほう]が[廃止|はいし]された。",
+      "「[精神|せいしん][薄弱|はくじゃく][者|しゃ][福祉|ふくし][法|ほう]」の[制定|せいてい]によって，[知的|ちてき|h][障害|しょうがい|h][者|しゃ]の[入所|にゅうしょ][施設|しせつ|h]からの[地域|ちいき][移行|いこう]が[推進|すいしん]された。",
+      "[社会|しゃかい][福祉|ふくし][基礎|きそ][構造|こうぞう][改革|かいかく]によって，[高齢|こうれい][者|しゃ]より[先|さき]に[障害|しょうがい|h][者|しゃ]の[福祉|ふくし][制度|せいど]が[利用|りよう][契約|けいやく|h][制度|せいど]となった。",
+      "[身体|しんたい][障害|しょうがい|h]，[知的|ちてき|h][障害|しょうがい|h]，[精神|せいしん][障害|しょうがい|h]のうち，[福祉|ふくし]に[関|かん]する[法律|ほうりつ]の[制定|せいてい]が[最|もっと]も[早|はや]かったのは[知的|ちてき|h][障害|しょうがい|h]である。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "संयुक्त राष्ट्रसङ्घको महासन्धिको असरले 2011 मा 障害者基本法 मा सामाजिक बाधा हटाउने कुरा थपियो।",
+      "en": "Influenced by the UN convention, removing social barriers was added to the Basic Act in 2011."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "優生保護法 1996 सम्म थियो।",
+        "en": "The Eugenic Protection Act lasted until 1996."
+      },
+      {
+        "ne": "त्यो ऐनले संस्था (施設) बढायो, समुदायमा सार्ने काम पछि भयो।",
+        "en": "That law expanded institutions; moving to the community came later."
+      },
+      {
+        "ne": "वृद्धको हेरचाह बीमा (2000) पहिले, अपाङ्गता सेवा पछि करारमा गयो।",
+        "en": "Elder care moved to contracts first, in 2000."
+      },
+      {
+        "ne": "शारीरिक अपाङ्गताको ऐन (1949) सबैभन्दा पहिलो हो।",
+        "en": "The law on physical disability (1949) came first."
+      }
+    ],
+    "keyPhrase": "[社会|しゃかい][的|てき][障壁|しょうへき]の[除去|じょきょ]"
+  },
+  {
+    "id": "official-38-018",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 18,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題18（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[障害|しょうがい|h][者|しゃ][福祉|ふくし]に[関係|かんけい]する[機関|きかん]やシステムとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[地域|ちいき][活動|かつどう][支援|しえん|h]センターは，[補装|ほそう][具|ぐ]の[判定|はんてい]を[行|おこな]う。",
+      "[基幹|きかん][相談|そうだん][支援|しえん|h]センターには，[介護|かいご][福祉|ふくし][士|し]の[配置|はいち]が[義務|ぎむ]となっている。",
+      "[都道府県|とどうふけん]は，[身体障害者更生相談所|しんたいしょうがいしゃこうせいそうだんじょ]を[設置|せっち]しなければならない。",
+      "[都道府県|とどうふけん]は，[障害|しょうがい|h][支援|しえん|h][区分|くぶん]の[認定|にんてい|h]を[行|おこな]う。",
+      "[利用|りよう][者|しゃ][負担|ふたん|h]の[額|がく]は，[市町村|しちょうそん][障害|しょうがい|h][福祉|ふくし][計画|けいかく]によって[決|き]められる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "प्रिफेक्चरले 身体障害者更生相談所 राख्नैपर्छ। यसले सहायक सामग्री आदिको जाँच गर्छ।",
+      "en": "Prefectures must set up this centre. It assesses assistive devices and more."
+    },
+    "optionNotes": [
+      {
+        "ne": "सामग्रीको जाँच 身体障害者更生相談所 ले गर्छ।",
+        "en": "Devices are assessed by the 更生相談所."
+      },
+      {
+        "ne": "介護福祉士 राख्नैपर्ने नियम छैन।",
+        "en": "There is no such rule for care workers."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "障害支援区分 नगरपालिकाले तोक्छ।",
+        "en": "The municipality certifies the support category."
+      },
+      {
+        "ne": "तिर्ने रकम आम्दानीअनुसार ऐनले तोक्छ, योजनाले होइन।",
+        "en": "The user's share depends on income under the law, not on the plan."
+      }
+    ],
+    "keyPhrase": "[都道府県|とどうふけん|h]は[身体|しんたい][障害|しょうがい|h][者|しゃ][更生|こうせい][相談|そうだん][所|しょ]を[設置|せっち]する"
+  },
+  {
+    "id": "official-38-019",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 19,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題19（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[障害|しょうがい|h][者|しゃ][虐待|ぎゃくたい|h][防止|ぼうし]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[養護|ようご][者|しゃ]による[虐待|ぎゃくたい|h]が[疑|うたが]われる[障害|しょうがい|h][者|しゃ]を[発見|はっけん]した[場合|ばあい]，[都道府県|とどうふけん]へ[通報|つうほう|h]する[義務|ぎむ]がある。",
+      "[著|いちじる]しく[拒絶|きょぜつ][的|てき]な[対応|たいおう]は[身体|しんたい][的|てき][虐待|ぎゃくたい|h]に[当|あ]てはまる。",
+      "[使用|しよう][者|しゃ]による[障害|しょうがい|h][者|しゃ][虐待|ぎゃくたい|h]は[含|ふく]まれない。",
+      "[行政|ぎょうせい][職員|しょくいん]が[障害|しょうがい|h][者|しゃ][福祉|ふくし][施設|しせつ|h][等|とう]に，[立|た]ち[入|い]り[調査|ちょうさ]を[行|おこな]うことは[許|ゆる]されていない。",
+      "[虐待|ぎゃくたい|h]を[発見|はっけん]した[障害|しょうがい|h][者|しゃ][福祉|ふくし][施設|しせつ|h][従事|じゅうじ][者|しゃ]が[通報|つうほう|h]した[場合|ばあい]，[業務|ぎょうむ][上|じょう]の[守秘|しゅひ][義務|ぎむ][違反|いはん]にはならない。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "दुर्व्यवहार खबर गर्दा गोपनीयता उल्लङ्घन हुँदैन। खबर गर्नु कर्तव्य हो।",
+      "en": "Reporting abuse does not break confidentiality. Reporting is a duty."
+    },
+    "optionNotes": [
+      {
+        "ne": "घरमा हेर्ने व्यक्तिको दुर्व्यवहार 市町村 मा खबर गरिन्छ।",
+        "en": "Abuse by a family carer is reported to the municipality."
+      },
+      {
+        "ne": "इन्कार गर्ने कठोर व्यवहार मानसिक दुर्व्यवहार हो।",
+        "en": "Strong rejection is psychological abuse."
+      },
+      {
+        "ne": "रोजगारदाताको दुर्व्यवहार पनि पर्छ।",
+        "en": "Abuse by employers is included."
+      },
+      {
+        "ne": "सरकारी कर्मचारीले जाँच गर्न मिल्छ।",
+        "en": "Officials may inspect."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[通報|つうほう|h]は[守秘|しゅひ][義務|ぎむ][違反|いはん]にならない"
+  },
+  {
+    "id": "official-38-020",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 20,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題20（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（82[歳|さい]，[女性|じょせい]，[要|よう][介護|かいご]1）は，[自宅|じたく]で[一人|ひとり][暮|ぐ]らしをしている。[外出|がいしゅつ][機会|きかい]が[少|すく]ないＡさんを[心配|しんぱい]して，[民生|みんせい][委員|いいん]が[定期|ていき][的|てき]に[見|み][守|まも]りを[行|おこな]っている。ある[日|ひ]，[民生|みんせい][委員|いいん]から[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターに，「Ａさんのように，[家|いえ]に[閉|と]じこもりがちな[要|よう][介護|かいご][者|しゃ]が[増|ふ]えている。[民生|みんせい][委員|いいん]だけでは[十分|じゅうぶん]な[見|み][守|まも]りができない」と[相談|そうだん]があった。　[次|つぎ]の[記述|きじゅつ]のうち，[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターの[職員|しょくいん]の[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[高齢|こうれい][者|しゃ][本人|ほんにん]による[相談|そうだん]が[原則|げんそく]のため，Ａさん[自身|じしん]が[相談|そうだん]に[来|く]るように[促|うなが]す。",
+      "[介護|かいご]サービスを[利用|りよう]するため，Ａさんのケアプランを[作成|さくせい]する。",
+      "フォーマルな[社会|しゃかい][資源|しげん]の[活用|かつよう]を[優先|ゆうせん]し，[民生|みんせい][委員|いいん]のかかわりを[制限|せいげん]する。",
+      "[地域|ちいき]ケア[会議|かいぎ]において，[関係|かんけい][者|しゃ]と[地域|ちいき][課題|かだい|h]について[話|はな]し[合|あ]う。",
+      "[要|よう][介護|かいご][者|しゃ]の[実態|じったい]を[把握|はあく]するために，[介護|かいご][保険|ほけん][審査|しんさ][会|かい]を[設置|せっち]する。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "एक जनाको समस्या होइन, धेरैको समस्या भएकाले 地域ケア会議 मा सबै मिलेर छलफल गर्ने।",
+      "en": "This is a shared local problem, so discuss it together at a community care meeting."
+    },
+    "optionNotes": [
+      {
+        "ne": "परिवार वा छिमेकीले पनि सल्लाह माग्न सक्छन्।",
+        "en": "Others may also ask for advice."
+      },
+      {
+        "ne": "要介護1 को योजना 居宅介護支援事業所 को केयर म्यानेजरले बनाउँछ।",
+        "en": "For care level 1, a home-care-support care manager makes the plan."
+      },
+      {
+        "ne": "民生委員 को काम बहुमूल्य छ, रोक्नु हुँदैन।",
+        "en": "The volunteer's role is valuable and should not be limited."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "介護保険審査会 उजुरी हेर्ने प्रिफेक्चरको निकाय हो।",
+        "en": "This board handles appeals and belongs to the prefecture."
+      }
+    ],
+    "keyPhrase": "[地域|ちいき]ケア[会議|かいぎ]で[地域|ちいき][課題|かだい|h]を[話|はな]し[合|あ]う"
+  },
+  {
+    "id": "official-38-021",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 21,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題21（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[法定|ほうてい][後見|こうけん][制度|せいど]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "65[歳|さい][未満|みまん]の[者|もの]は[利用|りよう]することができない。",
+      "[判断|はんだん][能力|のうりょく]が[十分|じゅうぶん]ある[者|もの]には，[後見|こうけん][人|にん]をつけることができない。",
+      "[市町村長|しちょうそんちょう]は，[後見|こうけん][開始|かいし]の[審判|しんぱん]を[請求|せいきゅう]することができない。",
+      "[法人|ほうじん]を[後見|こうけん][人|にん]に[選任|せんにん]することはできない。",
+      "[後見|こうけん][人|にん]は[財産|ざいさん|h][管理|かんり]を[行|おこな]うことはできない。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "法定後見 निर्णय क्षमता घटेको व्यक्तिका लागि हो। क्षमता भएको बेला 任意後見 मा अघि नै सम्झौता गर्न सकिन्छ।",
+      "en": "Statutory guardianship is for people whose judgement has declined. While able, one can use a voluntary contract."
+    },
+    "optionNotes": [
+      {
+        "ne": "उमेरको सीमा छैन।",
+        "en": "There is no age limit."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "नातेदार नभए 市町村長 ले निवेदन दिन सक्छ।",
+        "en": "The mayor can apply, for example when there is no family."
+      },
+      {
+        "ne": "संस्था पनि 後見人 हुन सक्छ।",
+        "en": "An organisation can be a guardian."
+      },
+      {
+        "ne": "सम्पत्ति व्यवस्थापन नै मुख्य काम हो।",
+        "en": "Managing property is a main task."
+      }
+    ],
+    "keyPhrase": "[判断|はんだん][能力|のうりょく]が[十分|じゅうぶん]な[人|ひと]は[対象|たいしょう|h][外|がい]"
+  },
+  {
+    "id": "official-38-022",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 22,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題22（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[有料|ゆうりょう][老人|ろうじん]ホームに[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[入居|にゅうきょ]する[高齢|こうれい][者|しゃ]に，[介護|かいご]，[食事|しょくじ]の[提供|ていきょう]，[家事|かじ]，[健康|けんこう][管理|かんり]のうち1つ[以上|いじょう]のサービスを[提供|ていきょう]する。",
+      "[状況|じょうきょう][把握|はあく]サービスと[生活|せいかつ][相談|そうだん]サービスの[提供|ていきょう]が[義務|ぎむ]づけられている。",
+      "[自立|じりつ]した[高齢|こうれい][者|しゃ]は，[入居|にゅうきょ]の[対象|たいしょう|h][外|がい]である。",
+      "[共生|きょうせい|h][型|がた]サービスとして，[指定|してい]を[受|う]けることができる。",
+      "[介護|かいご][保険|ほけん][制度|せいど]の[指定|してい][対象|たいしょう|h][外|がい]である。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "有料老人ホーム भनेको हेरचाह, खाना, घरको काम, स्वास्थ्यमध्ये कम्तीमा एक सेवा दिने ठाउँ हो।",
+      "en": "A fee-based home provides at least one of care, meals, housework or health management."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो サービス付き高齢者向け住宅 को नियम हो।",
+        "en": "This rule is for serviced housing for older people."
+      },
+      {
+        "ne": "स्वस्थ वृद्ध पनि बस्न मिल्ने प्रकार छ।",
+        "en": "Some types accept independent people."
+      },
+      {
+        "ne": "共生型サービス मा यो प्रकार पर्दैन।",
+        "en": "It is not a type covered by 共生型 services."
+      },
+      {
+        "ne": "特定施設 भनेर तोकिन सक्छ।",
+        "en": "It can be designated as a \"specified facility\"."
+      }
+    ],
+    "keyPhrase": "1つ[以上|いじょう]のサービスを[提供|ていきょう]する"
+  },
+  {
+    "id": "official-38-023",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 23,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題23（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[生活|せいかつ][困窮|こんきゅう][者|しゃ][自立|じりつ][支援|しえん|h][法|ほう]に[関|かん]する[記述|きじゅつ]のうち，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[障害|しょうがい|h][者|しゃ]は[対象|たいしょう|h]から[除外|じょがい]されている。",
+      "[生活|せいかつ][困窮|こんきゅう][者|しゃ][自立|じりつ][相談|そうだん][支援|しえん|h][事業|じぎょう]は，[社会|しゃかい][福祉|ふくし][法人|ほうじん]へ[委託|いたく]できない。",
+      "[生活|せいかつ][困窮|こんきゅう][者|しゃ][自立|じりつ][相談|そうだん][支援|しえん|h][事業|じぎょう]は，[市|し]にとって[任意|にんい][事業|じぎょう]である。",
+      "[生活|せいかつ][困窮|こんきゅう][者|しゃ][住居|じゅうきょ][確保|かくほ][給付|きゅうふ|h][金|きん]の[支給|しきゅう]は，[市|し]にとって[必須|ひっす][事業|じぎょう]である。",
+      "[都道府県|とどうふけん]の[責務|せきむ]は[規定|きてい]されていない。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "घर भाडा सहयोग (住居確保給付金) र सल्लाह सेवा नगरले दिनैपर्छ।",
+      "en": "Housing benefit and the advice service are both compulsory for cities."
+    },
+    "optionNotes": [
+      {
+        "ne": "अपाङ्गता भएका व्यक्ति पनि पर्छन्।",
+        "en": "People with disabilities are included."
+      },
+      {
+        "ne": "社会福祉法人 लाई जिम्मा दिन मिल्छ।",
+        "en": "It can be contracted out."
+      },
+      {
+        "ne": "सल्लाह सेवा अनिवार्य हो।",
+        "en": "The advice service is compulsory."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "प्रिफेक्चरको जिम्मेवारी पनि लेखिएको छ।",
+        "en": "The prefecture's duties are also set out."
+      }
+    ],
+    "keyPhrase": "[住居|じゅうきょ][確保|かくほ][給付|きゅうふ|h][金|きん]は[必須|ひっす][事業|じぎょう]"
+  },
+  {
+    "id": "official-38-024",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 24,
+    "subject": "shakai",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題24（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[生活|せいかつ][保護|ほご][制度|せいど]における[補足|ほそく][性|せい]の[原理|げんり]として，[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[申請|しんせい]に[基|もと]づいて[保護|ほご]を[行|おこな]う。",
+      "[国|くに]の[定|さだ]める[基準|きじゅん]によって[測定|そくてい]された[需要|じゅよう]をもとに[保護|ほご]を[行|おこな]う。",
+      "[個人|こじん]の[必要|ひつよう]に[応|おう]じてできるだけ[早|はや]く[保護|ほご]を[行|おこな]う。",
+      "[資産|しさん]・[能力|のうりょく]を[活用|かつよう]した[上|うえ]で[保護|ほご]を[行|おこな]う。",
+      "[世帯|せたい]を[単位|たんい]として[保護|ほご]を[行|おこな]う。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "पहिला आफ्नो सम्पत्ति, क्षमता र अरू सहयोग प्रयोग गर्ने, नपुगेको भाग मात्र सरकारले दिने: 補足性の原理।",
+      "en": "First use your own assets, abilities and other support; public assistance fills the gap."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 申請保護の原則 हो।",
+        "en": "This is the principle of application."
+      },
+      {
+        "ne": "यो 基準及び程度の原則 हो।",
+        "en": "This is the principle of standards."
+      },
+      {
+        "ne": "यो 必要即応の原則 हो।",
+        "en": "This is the principle of meeting need."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो 世帯単位の原則 हो।",
+        "en": "This is the principle of the household unit."
+      }
+    ],
+    "keyPhrase": "[補足|ほそく][性|せい]＝[資産|しさん]・[能力|のうりょく]を[活用|かつよう]した[上|うえ]で"
+  },
+  {
+    "id": "official-38-025",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 25,
+    "subject": "ningenkankei",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題25（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[新人|しんじん][職員|しょくいん]のＡさん（20[歳|さい]）は，[子|こ]どもの[頃|ころ]からの[夢|ゆめ|h]だった[介護|かいご][福祉|ふくし][職|しょく]になり，がんばって[働|はたら]いていた。ただ，[介護|かいご]の[技術|ぎじゅつ]をもっと[学|まな]ぶ[必要|ひつよう]があるといつも[感|かん]じていた。ある[日|ひ]，[利用|りよう][者|しゃ]Ｂさんに，「Ａさんじゃダメだ，[別|べつ]の[人|ひと]を[呼|よ]んで」と[言|い]われて，ショックを[受|う]けた。[悩|なや]むうちに[利用|りよう][者|しゃ]とかかわりたくないと[感|かん]じるようになり，[眠|ねむ]れなくなってしまった。　[次|つぎ]の[記述|きじゅつ]のうち，このような[状況|じょうきょう]にあるＡさんが，ストレスを[取|と]り[除|のぞ]くためにまず[行|おこな]うべき[対処|たいしょ][方法|ほうほう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "つらさから[逃|に]げず，[学|まな]びが[足|た]りないことを[自覚|じかく]する。",
+      "[介護|かいご]の[技術|ぎじゅつ]がうまくなるために，[全力|ぜんりょく]で[取|と]り[組|く]む。",
+      "[眠|ねむ]れるように，[毎晩|まいばん][飲酒|いんしゅ]する。",
+      "[上司|じょうし]や[同僚|どうりょう]などに[悩|なや]みを[話|はな]して，[助言|じょげん]を[受|う]ける。",
+      "[介護|かいご][福祉|ふくし][職|しょく]には[向|む]かないと[判断|はんだん]して，[転職|てんしょく]する。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "तनावमा पहिलो कदम: एक्लै नबसी विश्वासिलो व्यक्तिलाई भन्नु। चाहिए डाक्टरकहाँ जानु।",
+      "en": "The first step with stress is to talk to someone you trust. See a doctor if needed."
+    },
+    "optionNotes": [
+      {
+        "ne": "आफूलाई दोष दिँदा तनाव बढ्छ।",
+        "en": "Blaming yourself adds stress."
+      },
+      {
+        "ne": "थाकेको बेला झन् धेरै प्रयास गर्दा टुट्न सकिन्छ।",
+        "en": "Trying harder when exhausted can make it worse."
+      },
+      {
+        "ne": "रक्सीले निद्रा बिगार्छ।",
+        "en": "Alcohol harms sleep."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "थाकेको बेला ठूलो निर्णय नगर्नुहोस्।",
+        "en": "Do not make big decisions when exhausted."
+      }
+    ],
+    "keyPhrase": "[上司|じょうし]や[同僚|どうりょう]に[悩|なや]みを[話|はな]す"
+  },
+  {
+    "id": "official-38-026",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 26,
+    "subject": "ningenkankei",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題26（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさんは[有料|ゆうりょう][老人|ろうじん]ホームに[入所|にゅうしょ]したばかりである。ある[日|ひ]，[廊下|ろうか|h]を[行|い]ったり[来|き]たりしているＡさんに，Ｂ[介護|かいご][福祉|ふくし][職|しょく]が[声|こえ]をかけた。Ａさんは，「[私|わたし]の[部屋|へや]はどこですか」と[困|こま]った[様子|ようす]で[答|こた]えた。Ｂ[介護|かいご][福祉|ふくし][職|しょく]が，「ここから2つ[隣|となり]の[部屋|へや]です」と[伝|つた]えると，Ａさんは，「どこですか」と[不安|ふあん]そうな[表情|ひょうじょう]で[聞|き]いた。Ｂ[介護|かいご][福祉|ふくし][職|しょく]は[非|ひ][言語|げんご|h][的|てき]コミュニケーションを[用|もち]いて[伝|つた]えることにした。　[次|つぎ]の[記述|きじゅつ]のうち，Ｂ[介護|かいご][福祉|ふくし][職|しょく]が[用|もち]いた[非|ひ][言語|げんご|h][的|てき]コミュニケーションとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ゆっくり[話|はな]した。",
+      "[大|おお]きな[声|こえ]で[伝|つた]えた。",
+      "Ａさんの[部屋|へや]の[番号|ばんごう]を[紙|かみ]に[書|か]いて[渡|わた]した。",
+      "Ａさんに[近|ちか]づいた。",
+      "Ａさんの[部屋|へや]のドアを[指差|ゆびさ]した。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "औँलाले देखाउनु शब्द बिनाको (非言語的) सञ्चार हो, र सोधेको कुराको जवाफ पनि दिन्छ।",
+      "en": "Pointing is non-verbal and also answers the question."
+    },
+    "optionNotes": [
+      {
+        "ne": "बोल्ने गति शब्दसँगै आउने 準言語 हो।",
+        "en": "Speed of speech is paralanguage."
+      },
+      {
+        "ne": "आवाजको ठूलोपन पनि 準言語 हो।",
+        "en": "Loudness is also paralanguage."
+      },
+      {
+        "ne": "लेखेको अक्षर भाषा नै हो (言語)।",
+        "en": "Writing is verbal communication."
+      },
+      {
+        "ne": "नजिक जानु शब्दबिनाको हो, तर कोठा कहाँ छ बुझाउँदैन।",
+        "en": "Moving closer is non-verbal but does not show where the room is."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[非|ひ][言語|げんご|h][的|てき]コミュニケーション"
+  },
+  {
+    "id": "official-38-027",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 27,
+    "subject": "ningenkankei",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題27（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[介護|かいご][福祉|ふくし][施設|しせつ|h]におけるコンプライアンスの[意味|いみ]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[法令|ほうれい]を[遵守|じゅんしゅ]すること",
+      "[給与|きゅうよ]を[引|ひ]き[上|あ]げること",
+      "[連携|れんけい]を[促進|そくしん]すること",
+      "[介護|かいご][技術|ぎじゅつ]の[向上|こうじょう|h]に[努|つと]めること",
+      "[管理|かんり][体制|たいせい]を[強化|きょうか]すること"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "コンプライアンス भनेको कानुन र नियम पालना गर्नु हो।",
+      "en": "Compliance means following laws and rules."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "तलब बढाउनु यसको अर्थ होइन।",
+        "en": "It does not mean raising pay."
+      },
+      {
+        "ne": "सहकार्य यसको अर्थ होइन।",
+        "en": "It does not mean teamwork."
+      },
+      {
+        "ne": "सीप बढाउनु यसको अर्थ होइन।",
+        "en": "It does not mean improving skills."
+      },
+      {
+        "ne": "व्यवस्थापन कडा गर्नु यसको अर्थ होइन।",
+        "en": "It does not mean stronger control."
+      }
+    ],
+    "keyPhrase": "コンプライアンス＝[法令|ほうれい][遵守|じゅんしゅ]"
+  },
+  {
+    "id": "official-38-028",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 28,
+    "subject": "ningenkankei",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題28（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[入社|にゅうしゃ]して3か[月|げつ]のＡ[介護|かいご][福祉|ふくし][職|しょく]は，[初|はじ]めて[夜勤|やきん]を[経験|けいけん]したとき，[排泄|はいせつ|h]チェック[表|ひょう]の[記入|きにゅう]でミスをしてしまった。[起床|きしょう][介助|かいじょ]で[忙|いそが]しい[時間|じかん]に[記入|きにゅう]したために，[記載|きさい][箇所|かしょ]を[間違|まちが]えてしまった。Ａ[介護|かいご][福祉|ふくし][職|しょく]は[自身|じしん]のミスを[受|う]け[入|い]れられず，[落|お]ち[込|こ]んでいる。　[次|つぎ]の[記述|きじゅつ]のうち，Ａ[介護|かいご][福祉|ふくし][職|しょく]に[対|たい]する[支持|しじ][的|てき]スーパービジョンとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[同僚|どうりょう]と[一緒|いっしょ]に[排泄|はいせつ|h]チェック[表|ひょう]を[確認|かくにん]する。",
+      "[施設|しせつ|h][長|ちょう]から[再発|さいはつ][防止|ぼうし]に[向|む]けた[対応|たいおう]を[指示|しじ]する。",
+      "[上司|じょうし]がＡ[介護|かいご][福祉|ふくし][職|しょく]の[気持|きも]ちの[理解|りかい]に[努|つと]めつつ，[状況|じょうきょう]を[確認|かくにん]する。",
+      "[看護|かんご][師|し]が[利用|りよう][者|しゃ]のその[後|ご]の[状況|じょうきょう]を[確認|かくにん]する。",
+      "[業務|ぎょうむ]マニュアルを[見|み][直|なお]して，[上司|じょうし]が[必要|ひつよう]な[修正|しゅうせい]を[行|おこな]う。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "支持的 スーパービジョン ले मनलाई साथ दिन्छ: भावना बुझ्दै अवस्था हेर्ने।",
+      "en": "Supportive supervision cares for feelings while checking what happened."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो सीप सिकाउने 教育的 भागतिर पर्छ।",
+        "en": "This is closer to the educational function."
+      },
+      {
+        "ne": "यो 管理的 भाग हो।",
+        "en": "This is the administrative function."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो प्रयोगकर्ताको जाँच हो, कर्मचारीलाई साथ होइन।",
+        "en": "This checks the resident, not support for the worker."
+      },
+      {
+        "ne": "यो 管理的 भाग हो।",
+        "en": "This is the administrative function."
+      }
+    ],
+    "keyPhrase": "[支持|しじ|h][的|てき]＝[気持|きも]ちを[支|ささ]える"
+  },
+  {
+    "id": "official-38-029",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 29,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題29（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[利用|りよう][者|しゃ]とのコミュニケーション[場面|ばめん]で，[介護|かいご][福祉|ふくし][職|しょく]が[行|おこな]う[自己|じこ][開示|かいじ]の[目的|もくてき]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自己|じこ]の[潜在|せんざい][意識|いしき]を[活用|かつよう]するため",
+      "[利用|りよう][者|しゃ]との[信頼|しんらい|h][関係|かんけい]を[評価|ひょうか]するため",
+      "[利用|りよう][者|しゃ]に[自分|じぶん][自身|じしん]の[情報|じょうほう]を[知|し]らせるため",
+      "[利用|りよう][者|しゃ]との[信頼|しんらい|h][関係|かんけい]を[形成|けいせい]するため",
+      "[自己|じこ]を[深|ふか]く[分析|ぶんせき]し，[客観|きゃっかん][的|てき]に[理解|りかい]するため"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "आफ्नो बारेमा अलिकति बताउँदा विश्वास बन्छ। उद्देश्य सम्बन्ध हो, आफ्नो कुरा गर्नु होइन।",
+      "en": "Sharing a little about yourself builds trust. The aim is the relationship."
+    },
+    "optionNotes": [
+      {
+        "ne": "अवचेतन मन प्रयोग गर्नु होइन।",
+        "en": "It is not about the subconscious."
+      },
+      {
+        "ne": "सम्बन्धलाई नाप्ने होइन, बनाउने हो।",
+        "en": "It builds trust, it does not measure it."
+      },
+      {
+        "ne": "जानकारी दिनु उपाय मात्र हो, उद्देश्य होइन।",
+        "en": "Giving information is the means, not the aim."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "आफूलाई बुझ्नु 自己覚知 हो।",
+        "en": "Understanding yourself is self-awareness."
+      }
+    ],
+    "keyPhrase": "[自己|じこ][開示|かいじ]で[信頼|しんらい|h][関係|かんけい]を[形成|けいせい]する"
+  },
+  {
+    "id": "official-38-030",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 30,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題30（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａ[介護|かいご][福祉|ふくし][職|しょく]は，[認知|にんち][症|しょう]（dementia）のあるＢさん（80[歳|さい]，[女性|じょせい]）と[会話|かいわ]をしている。Ｂさんは，「[私|わたし]は[小|ちい]さい[頃|ころ][毎年|まいとし]お[祭|まつ]りに[行|い]くことが[楽|たの]しみでね」「なんだか[最近|さいきん]ひざが[痛|いた]いような[気|き]がしてね」「[今|いま]から[何|なに]をしようかしらね」と，[次々|つぎつぎ]に[話|はな]している。Ａ[介護|かいご][福祉|ふくし][職|しょく]は，Ｂさんが[混乱|こんらん]しないように，「Ｂさん，[子|こ]どもの[頃|ころ]の[思|おも]い[出|で]や[体調|たいちょう]のことをお[話|はな]しくださっているのですね」と[返答|へんとう]した。　[次|つぎ]のうち，Ａ[介護|かいご][福祉|ふくし][職|しょく]が[行|おこな]ったコミュニケーション[技術|ぎじゅつ]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[要約|ようやく]",
+      "[承認|しょうにん|h]",
+      "[賞賛|しょうさん]",
+      "[共感|きょうかん]",
+      "[同意|どうい|h]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "छरिएका कुरालाई छोटोमा मिलाएर फर्काउनु 要約 हो।",
+      "en": "Gathering scattered talk into a short summary is summarising."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "承認 व्यक्तिलाई स्वीकार्नु हो।",
+        "en": "This is recognising the person."
+      },
+      {
+        "ne": "賞賛 तारिफ गर्नु हो।",
+        "en": "This is praising."
+      },
+      {
+        "ne": "共感 भावना बुझेको देखाउनु हो।",
+        "en": "This is showing you share the feeling."
+      },
+      {
+        "ne": "同意 विचारमा सहमत हुनु हो।",
+        "en": "This is agreeing with an opinion."
+      }
+    ],
+    "keyPhrase": "[話|はなし]をまとめて[返|かえ]す＝[要約|ようやく]"
+  },
+  {
+    "id": "official-38-031",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 31,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題31（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[利用|りよう][者|しゃ]の[家族|かぞく]との[関係|かんけい]づくりにおける[介護|かいご][福祉|ふくし][職|しょく]の[基本|きほん][姿勢|しせい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "お[互|たが]いの[緊張|きんちょう]が[解|と]けるまでじっと[待|ま]つ。",
+      "[介護|かいご][福祉|ふくし][職|しょく]のペースで[話|はなし]を[進|すす]める。",
+      "[利用|りよう][者|しゃ]の[意向|いこう]よりも[家族|かぞく]の[意向|いこう]を[優先|ゆうせん]する。",
+      "[家族|かぞく]への[連絡|れんらく]は[最小|さいしょう][限|げん]にする。",
+      "[利用|りよう][者|しゃ][支援|しえん|h]で[協働|きょうどう]するパートナーとして[接|せっ]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "परिवारलाई सँगै काम गर्ने साथी (パートナー) मानेर व्यवहार गर्नुहोस्।",
+      "en": "Treat the family as partners in supporting the person."
+    },
+    "optionNotes": [
+      {
+        "ne": "पर्खेर मात्र होइन, आफैँ बोलेर नजिक हुने।",
+        "en": "Do not just wait; start the contact."
+      },
+      {
+        "ne": "परिवारको गतिमा मिलाउने।",
+        "en": "Follow the family's pace."
+      },
+      {
+        "ne": "प्रयोगकर्ताको इच्छा पहिले आउँछ।",
+        "en": "The resident's wishes come first."
+      },
+      {
+        "ne": "नियमित खबर गर्दा विश्वास बढ्छ।",
+        "en": "Regular contact builds trust."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[協働|きょうどう]するパートナー"
+  },
+  {
+    "id": "official-38-032",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 32,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題32（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（80[歳|さい]，[女性|じょせい]，[要|よう][介護|かいご]3）は[中途|ちゅうと][障害|しょうがい|h]の[全盲|ぜんもう]である。[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]に[入所|にゅうしょ]している。[最近|さいきん]，[食堂|しょくどう]の[席|せき]の[入|い]れ[替|か]えがあった。Ａさんは[同|おな]じテーブルの[利用|りよう][者|しゃ][同士|どうし]の[会話|かいわ]を，[自分|じぶん]に[向|む]けて[話|はな]しかけられていると[思|おも]って，[応答|おうとう]した。しかし，[誰|だれ]からも[反応|はんのう]はなく，Ａさんは[下|した]を[向|む]いてしまった。その[様子|ようす]を[見|み]たＢ[介護|かいご][福祉|ふくし][職|しょく]は，Ａさんの[状況|じょうきょう]に[対応|たいおう]するために，[同|おな]じテーブルの[利用|りよう][者|しゃ]にＡさんの[事情|じじょう]を[話|はな]し，[協力|きょうりょく]を[求|もと]めた。　[次|つぎ]の[記述|きじゅつ]のうち，Ｂ[介護|かいご][福祉|ふくし][職|しょく]が[同|おな]じテーブルの[利用|りよう][者|しゃ]に[協力|きょうりょく]を[依頼|いらい]した[内容|ないよう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "Ａさんは[疲|つか]れているので，[部屋|へや]で[休|やす]むように[伝|つた]えてほしい。",
+      "Ａさんは[不安|ふあん]なので，そっと[手|て]を[握|にぎ|h]ってほしい。",
+      "Ａさんにもわかるように，[話|はな]す[相手|あいて]の[名前|なまえ]を[呼|よ]んでから[話|はな]しかけてほしい。",
+      "Ａさんが[混乱|こんらん]するので，[食堂|しょくどう]での[会話|かいわ]は[控|ひか]えてほしい。",
+      "Ａさんは[施設|しせつ|h]の[予定|よてい]がわからないので，これから[食事|しょくじ]だと[教|おし]えてほしい。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "नदेख्ने व्यक्तिलाई कसलाई बोलेको थाहा हुँदैन। पहिला नाम बोलाउनुहोस्।",
+      "en": "A person who cannot see does not know who is being spoken to. Say the name first."
+    },
+    "optionNotes": [
+      {
+        "ne": "थाकेको होइन; कोठामा पठाउँदा एक्लो हुन्छ।",
+        "en": "She is not tired; sending her away isolates her."
+      },
+      {
+        "ne": "अचानक हात समात्दा तर्सिन्छ।",
+        "en": "A sudden touch may startle her."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "कुराकानी रोक्दा सबैको रमाइलो हराउँछ।",
+        "en": "Stopping talk takes away everyone's pleasure."
+      },
+      {
+        "ne": "समस्या योजना नजान्नु होइन।",
+        "en": "The problem is not about the schedule."
+      }
+    ],
+    "keyPhrase": "[名前|なまえ]を[呼|よ]んでから[話|はな]しかける"
+  },
+  {
+    "id": "official-38-033",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 33,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題33（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（72[歳|さい]，[男性|だんせい]）は[記憶|きおく][障害|しょうがい|h]があり，[介護|かいご][施設|しせつ|h]に[入居|にゅうきょ]している。ある[日|ひ]，[介護|かいご][福祉|ふくし][職|しょく]にＡさんが，「あの，ちょっとお[願|ねが]いがあるんです。ええとね，[実|じつ]は，お[昼|ひる]ご[飯|はん]をほとんど[残|のこ]しちゃいました…。それでね…，あ，あれかな，[調理|ちょうり][師|し]さんはがっかりしたかな，[私|わたし]はずっと[食堂|しょくどう]をやっていたんですよ。[店|みせ]はけっこう[繁盛|はんじょう]していたけど[閉|し]めることになってね。あ，ええと[何|なん]の[話|はなし]だったかな…」と[話|はな]しかけてきた。　[次|つぎ]のうち，このときのＡさんの[発言|はつげん]を[促|うなが]すための[介護|かいご][福祉|ふくし][職|しょく]の[応答|おうとう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「Ａさんは，お[店|みせ]を[閉|し]めたくなかったのですね」",
+      "「Ａさんは，どんな[料理|りょうり]が[得意|とくい]だったのですか」",
+      "「[調理|ちょうり][師|し]さんのことは[気|き]にしなくていいですよ」",
+      "「どこかからだの[具合|ぐあい]が[悪|わる]いのではないですか」",
+      "「[何|なに]かお[願|ねが]いがあるのではありませんか」"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "उहाँले सुरुमा \"अनुरोध छ\" भन्नुभएको थियो। कुरा हराउँदा त्यहीँ फर्काइदिने।",
+      "en": "He began by saying he had a request. Gently bring him back to it."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो अनुमान हो, मूल कुराबाट टाढा जान्छ।",
+        "en": "This is a guess and moves away from the point."
+      },
+      {
+        "ne": "कुरा अर्कोतिर जान्छ।",
+        "en": "This takes the talk elsewhere."
+      },
+      {
+        "ne": "उहाँको अनुरोध अझै सुनिएको छैन।",
+        "en": "His request is still not heard."
+      },
+      {
+        "ne": "बिरामी भन्ने कुरा आएको छैन।",
+        "en": "He did not say he was ill."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "お[願|ねが]いがあるのではありませんか"
+  },
+  {
+    "id": "official-38-034",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 34,
+    "subject": "commu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題34（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[客観|きゃっかん][的|てき][事実|じじつ]に[該当|がいとう]するものとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用|りよう][者|しゃ]Ａは，[楽|たの]しかったはずだ。",
+      "[利用|りよう][者|しゃ]Ａは，[朝食|ちょうしょく]のパンを[残|のこ]した。",
+      "[利用|りよう][者|しゃ]Ａは，[何|なに]か[言|い]いたそうだった。",
+      "[利用|りよう][者|しゃ]Ａは，[不安|ふあん]だったと[思|おも]う。",
+      "[利用|りよう][者|しゃ]Ａは，[退屈|たいくつ]そうにしていた。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "देखेको कुरा मात्र 客観的事実 हो: \"रोटी छोड्नुभयो\"।",
+      "en": "Only what was seen is an objective fact: he left the bread."
+    },
+    "optionNotes": [
+      {
+        "ne": "\"はずだ\" अनुमान हो।",
+        "en": "\"Must have been\" is a guess."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "\"そうだった\" जस्तो देखियो भन्ने छाप हो।",
+        "en": "\"Seemed to\" is an impression."
+      },
+      {
+        "ne": "\"と思う\" आफ्नो विचार हो।",
+        "en": "\"I think\" is an opinion."
+      },
+      {
+        "ne": "\"そうに\" पनि छाप हो।",
+        "en": "\"Looked bored\" is an impression."
+      }
+    ],
+    "keyPhrase": "[見|み]たことだけが[客観|きゃっかん][的|てき][事実|じじつ]"
+  },
+  {
+    "id": "official-38-035",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 35,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題35（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][福祉|ふくし][職|しょく]が[行|おこな]う[利用|りよう][者|しゃ]の[生活|せいかつ][支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用|りよう][者|しゃ]ができないことを[代|か]わりに[行|おこな]うことに[重点|じゅうてん]を[置|お]く。",
+      "[利用|りよう][者|しゃ]の[全体|ぜんたい][像|ぞう]をとらえて[支援|しえん|h]する。",
+      "[利用|りよう][者|しゃ]がすべてを[自分|じぶん][一人|ひとり]でできるようにする。",
+      "[利用|りよう][者|しゃ]の[生活|せいかつ]の[効率|こうりつ|h][化|か]を[図|はか]ることを[目標|もくひょう|h]にする。",
+      "[利用|りよう][者|しゃ]に[同情|どうじょう]する[気持|きも]ちで[寄|よ]り[添|そ]う。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "शरीर मात्र होइन, जीवन, इच्छा र वातावरण सबै (全体像) हेरेर सहयोग गर्ने।",
+      "en": "Look at the whole person: body, life, wishes and surroundings."
+    },
+    "optionNotes": [
+      {
+        "ne": "नसक्ने मात्र होइन, सक्ने कुरा पनि प्रयोग गर्ने।",
+        "en": "Use what the person can do as well."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "सबै एक्लै गर्नु लक्ष्य होइन।",
+        "en": "Doing everything alone is not the goal."
+      },
+      {
+        "ne": "छिटो सक्नु लक्ष्य होइन।",
+        "en": "Efficiency is not the goal."
+      },
+      {
+        "ne": "दया होइन, बुझाइ (共感) चाहिन्छ।",
+        "en": "Empathy is needed, not pity."
+      }
+    ],
+    "keyPhrase": "[全体|ぜんたい][像|ぞう]をとらえる"
+  },
+  {
+    "id": "official-38-036",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 36,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題36（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]における，[快適|かいてき]な[室内|しつない][環境|かんきょう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[風|かぜ]の[通|とお]り[道|みち]をつくって，[換気|かんき]を[行|おこな]う。",
+      "[手|て]すりは，[壁紙|かべがみ]と[同|おな]じ[色|いろ]を[使|つか]う。",
+      "ベッドライトの[光源|こうげん]は，[利用|りよう][者|しゃ]の[目|め]に[直接|ちょくせつ]あたるように[調整|ちょうせい]する。",
+      "カビの[発生|はっせい]を[予防|よぼう|h]するために，[湿度|しつど]は[高|たか]く[保|たも]つ。",
+      "[靴音|くつおと]を[小|ちい]さくするために，[硬|かた]い[床材|ゆかざい]にする。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "हावा भित्र आउने र बाहिर जाने बाटो बनाउँदा कोठाको हावा फेरिन्छ।",
+      "en": "Opening a path for air to enter and leave changes the air in a room."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "ह्यान्डरेल देखिने फरक रङ राम्रो।",
+        "en": "Handrails should stand out in colour."
+      },
+      {
+        "ne": "आँखामा सीधा बत्ती चम्किन्छ।",
+        "en": "Direct light dazzles."
+      },
+      {
+        "ne": "ओसले ढुसी बढ्छ।",
+        "en": "Damp makes mould grow."
+      },
+      {
+        "ne": "साह्रो भुइँमा आवाज र चोट बढ्छ।",
+        "en": "Hard floors are louder and cause more injury."
+      }
+    ],
+    "keyPhrase": "[風|かぜ]の[通|とお]り[道|みち]をつくる"
+  },
+  {
+    "id": "official-38-037",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 37,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題37（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "パーキンソン[病|びょう]（Parkinson disease）の[人|ひと]の[住|す]まいに[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[玄関|げんかん]の[段差|だんさ]には，スロープを[設置|せっち]する。",
+      "[廊下|ろうか|h]の[床|ゆか]には，[歩幅|ほはば]に[合|あ]わせて[目印|めじるし]をつける。",
+      "リビングの[床|ゆか]には，[大|おお]きさの[違|ちが]うカーペットを[重|かさ]ねて[敷|し]く。",
+      "[移動|いどう][空間|くうかん]が[狭|せま]くなるように，[家具|かぐ]を[配置|はいち]する。",
+      "リビングは1[階|かい]，[浴室|よくしつ|h]は2[階|かい]にして，[階段|かいだん]で[行|い]き[来|き]する。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "パーキンソン病 मा खुट्टा अड्किन्छ। भुइँको चिन्ह हेरेर पाइला चाल्न सजिलो हुन्छ।",
+      "en": "In Parkinson's disease the feet may freeze. Marks on the floor help each step."
+    },
+    "optionNotes": [
+      {
+        "ne": "भिरालोमा गति रोक्न गाह्रो हुन्छ।",
+        "en": "It is hard to stop on a slope."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "कार्पेटमा खुट्टा अल्झिन्छ।",
+        "en": "Feet catch on carpets."
+      },
+      {
+        "ne": "साँघुरो ठाउँमा खुट्टा अड्किन्छ।",
+        "en": "Narrow spaces cause freezing."
+      },
+      {
+        "ne": "भर्‍याङ धेरै चढ्नु खतरनाक हुन्छ।",
+        "en": "Using stairs often is dangerous."
+      }
+    ],
+    "keyPhrase": "[歩幅|ほはば]に[合|あ]わせて[目印|めじるし]をつける"
+  },
+  {
+    "id": "official-38-038",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 38,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題38（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[歩行|ほこう]が[不|ふ][安定|あんてい]になり，[移動|いどう]の[意欲|いよく]が[低下|ていか]している[利用|りよう][者|しゃ]に[対|たい]する[介護|かいご]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[福祉|ふくし][用|よう][具|ぐ]の[使用|しよう]は[避|さ]けて，[自力|じりき]での[歩行|ほこう]を[目指|めざ]すように[促|うなが]す。",
+      "[移動|いどう]の[目的|もくてき]を[伝|つた]えるよりも，[歩行|ほこう][機能|きのう]の[改善|かいぜん]を[優先|ゆうせん]する。",
+      "[成功|せいこう][体験|たいけん]を[積|つ]み[重|かさ]ねることができるように，[達成|たっせい|h][可能|かのう]な[歩行|ほこう]の[目標|もくひょう|h][距離|きょり]を[設定|せってい]する。",
+      "[歩行|ほこう]の[不|ふ][安定|あんてい]さに[合|あ]わせて，[移動|いどう][範囲|はんい]を[縮小|しゅくしょう]する。",
+      "[本人|ほんにん]が[希望|きぼう]しなくても，[介護|かいご][福祉|ふくし][職|しょく]の[判断|はんだん]で[毎日|まいにち][歩|ある]くことを[目標|もくひょう|h]にする。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "सानो सफलता थुप्रिँदा \"फेरि हिँड्न मन लाग्छ\"। पुग्न सकिने दूरी राख्नुहोस्।",
+      "en": "Small successes bring back motivation. Set a distance the person can reach."
+    },
+    "optionNotes": [
+      {
+        "ne": "सहायक सामग्रीले सुरक्षित हिँड्न सघाउँछ।",
+        "en": "Equipment helps safe walking."
+      },
+      {
+        "ne": "कहाँ जाने भन्ने उद्देश्यले मन बढाउँछ।",
+        "en": "A purpose raises motivation."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "क्षेत्र घटाउँदा झन् कमजोर हुन्छ।",
+        "en": "Reducing range makes the person weaker."
+      },
+      {
+        "ne": "इच्छा विपरीत लक्ष्य राख्नु हुँदैन।",
+        "en": "Do not set goals against their wishes."
+      }
+    ],
+    "keyPhrase": "[達成|たっせい|h][可能|かのう]な[目標|もくひょう|h]を[設定|せってい]する"
+  },
+  {
+    "id": "official-38-039",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 39,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題39（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[右片麻痺|みぎかたまひ|h]のある[利用|りよう][者|しゃ]に[対|たい]する，[仰臥|ぎょうが|h][位|い|h]（[背臥位|はいがい|h]）から[車|くるま]いすへの[移乗|いじょう|h]の[介護|かいご]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用|りよう][者|しゃ]に[右側臥位|みぎそくがい|h]になって[起|お]き[上|あ]がるように[促|うなが]す。",
+      "[端座|たんざ][位|い]になった[利用|りよう][者|しゃ]の[左側|ひだりがわ]に[立|た]つ。",
+      "[端座|たんざ][位|い]になった[利用|りよう][者|しゃ]の[右側|みぎがわ]に，[車|くるま]いすを[置|お]く。",
+      "[車|くるま]いすのフットサポートは[下|さ]げておく。",
+      "[移乗|いじょう|h]するときは，[利用|りよう][者|しゃ]に[前傾|ぜんけい][姿勢|しせい]をとるように[促|うなが]す。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "अगाडि झुक्दा तौल खुट्टामा सर्छ र उठ्न सजिलो हुन्छ।",
+      "en": "Leaning forward moves weight onto the feet, so standing is easier."
+    },
+    "optionNotes": [
+      {
+        "ne": "लकवा नभएको बायाँ पट्टि तल पारेर उठ्ने।",
+        "en": "Get up over the good (left) side."
+      },
+      {
+        "ne": "लकवा भएको दायाँ पट्टि उभिने।",
+        "en": "Stand on the affected (right) side."
+      },
+      {
+        "ne": "ह्वीलचेयर राम्रो (बायाँ) पट्टि राख्ने।",
+        "en": "Put the wheelchair on the good (left) side."
+      },
+      {
+        "ne": "फुटरेस्ट उठाउनुपर्छ, नत्र खुट्टा ठोक्किन्छ।",
+        "en": "Raise the footrests or the feet will hit them."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[前傾|ぜんけい][姿勢|しせい|h]で[立|た]ち[上|あ]がる"
+  },
+  {
+    "id": "official-38-040",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 40,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題40（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[視覚|しかく][障害|しょうがい|h][者|しゃ]の[歩行|ほこう][時|じ]の[誘導|ゆうどう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[介護|かいご][福祉|ふくし][職|しょく]は，[利用|りよう][者|しゃ]の[半歩|はんぽ][後|うし]ろで[背中|せなか]を[支|ささ]えながら[歩|ある]く。",
+      "[介護|かいご][福祉|ふくし][職|しょく]は，[白杖|はくじょう|h]に[触|ふ]れながら[歩|ある]く。",
+      "[狭|せま]い[通路|つうろ]では，[介護|かいご][福祉|ふくし][職|しょく]は[利用|りよう][者|しゃ]の[後|うし]ろを[歩|ある]く。",
+      "[階段|かいだん][利用|りよう][時|じ]は，[介護|かいご][福祉|ふくし][職|しょく]は[階段|かいだん]の[前|まえ]で[声|こえ]かけして[止|と]まる。",
+      "[介護|かいご][福祉|ふくし][職|しょく]は，[利用|りよう][者|しゃ]が[握|にぎ|h]っている[上肢|じょうし]を[振|ふ]って[歩|ある]く。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "भर्‍याङअघि रोकिएर \"अब माथि जाने भर्‍याङ\" भनी भन्नुहोस्।",
+      "en": "Stop before stairs and say, for example, \"stairs going up\"."
+    },
+    "optionNotes": [
+      {
+        "ne": "केयरवर्कर आधा पाइला अगाडि हिँड्ने।",
+        "en": "The care worker walks half a step ahead."
+      },
+      {
+        "ne": "सेतो छडी छुनु हुँदैन।",
+        "en": "Do not touch the white cane."
+      },
+      {
+        "ne": "साँघुरोमा केयरवर्कर अगाडि जाने।",
+        "en": "In narrow places, the care worker goes first."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पाखुरा हल्लाउँदा अस्थिर हुन्छ।",
+        "en": "Swinging the arm makes them unsteady."
+      }
+    ],
+    "keyPhrase": "[階段|かいだん]の[前|まえ]で[止|と]まって[声|こえ]をかける"
+  },
+  {
+    "id": "official-38-041",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 41,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題41（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[身|み]じたくの[目的|もくてき]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[国際|こくさい][生活|せいかつ][機能|きのう][分類|ぶんるい]（ＩＣＦ）における「[心身|しんしん][機能|きのう]・[身体|しんたい][構造|こうぞう]」の[観点|かんてん]が[考|かんが]えられるものとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[体温|たいおん]を[調整|ちょうせい]する。",
+      "[身体|しんたい]を[清潔|せいけつ]に[保|たも]つ。",
+      "セルフケアを[行|おこな]う。",
+      "[自分|じぶん]を[表現|ひょうげん]する。",
+      "[周囲|しゅうい]との[人間|にんげん][関係|かんけい]を[調整|ちょうせい]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "शरीरको तापक्रम मिलाउनु शरीरको काम (心身機能) हो।",
+      "en": "Controlling body temperature is a body function."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "सफा राख्ने काम 活動 हो।",
+        "en": "Keeping clean is an activity."
+      },
+      {
+        "ne": "आफ्नो हेरचाह 活動 हो।",
+        "en": "Self-care is an activity."
+      },
+      {
+        "ne": "आफूलाई देखाउनु 参加 वा व्यक्तिगत पक्षसँग सम्बन्धित छ।",
+        "en": "Self-expression relates to participation or personal factors."
+      },
+      {
+        "ne": "मानिससँगको सम्बन्ध 参加 तिर पर्छ।",
+        "en": "Relationships relate to participation."
+      }
+    ],
+    "keyPhrase": "[体温|たいおん]の[調整|ちょうせい]は[心身|しんしん][機能|きのう]"
+  },
+  {
+    "id": "official-38-042",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 42,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題42（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご]が[必要|ひつよう]な[利用|りよう][者|しゃ]への[口腔|こうくう|h]ケアとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[仰臥|ぎょうが|h][位|い|h]（[背臥位|はいがい|h]）で[行|おこな]う。",
+      "[歯垢|しこう|h]を[除去|じょきょ]するためにうがいをしてもらう。",
+      "[歯|は]ブラシで[歯|は]を1，2[本|ほん]ずつ[磨|みが]く。",
+      "スポンジブラシは[乾|かわ]いた[状態|じょうたい]で[使用|しよう]する。",
+      "[部分床義歯|ぶぶんしょうぎし]（[局部床義歯|きょくぶしょうぎし]）はつけたまま[行|おこな]う。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "एक–दुई दाँत गरी बिस्तारै ब्रस गर्दा फोहोर राम्ररी निस्कन्छ।",
+      "en": "Brushing one or two teeth at a time removes plaque well."
+    },
+    "optionNotes": [
+      {
+        "ne": "उत्तानो सुत्दा पानी श्वासनलीमा जान सक्छ।",
+        "en": "Lying flat risks aspiration."
+      },
+      {
+        "ne": "कुल्लाले मात्र 歯垢 जाँदैन; ब्रस चाहिन्छ।",
+        "en": "Rinsing alone does not remove plaque."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "स्पन्ज भिजाएर निचोरेर प्रयोग गर्ने।",
+        "en": "Wet and squeeze the sponge brush first."
+      },
+      {
+        "ne": "दाँत झिकेर सफा गर्ने।",
+        "en": "Take the partial denture out first."
+      }
+    ],
+    "keyPhrase": "1，2[本|ぽん]ずつ[磨|みが]く"
+  },
+  {
+    "id": "official-38-043",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 43,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題43（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[右片麻痺|みぎかたまひ|h]の[利用|りよう][者|しゃ]が[前開|まえびら]きの[上着|うわぎ]を[着脱|ちゃくだつ|h]するときに[介護|かいご][福祉|ふくし][職|しょく]が[行|おこな]う[説明|せつめい]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「[脱|ぬ]ぐときは，[左肩|ひだりかた]の[衣服|いふく]を[下|さ]げてから，[右側|みぎがわ]の[袖|そで|h]から[腕|うで]を[抜|ぬ]きましょう」",
+      "「[脱|ぬ]ぐときは，[右肩|みぎかた]の[衣服|いふく]を[下|さ]げてから，[右側|みぎがわ]の[袖|そで|h]から[腕|うで]を[抜|ぬ]きましょう」",
+      "「[襟元|えりもと]を[手前|てまえ]にして，[腿|もも|h]の[上|うえ]に[置|お]きましょう」",
+      "「[着|き]るときは，[右袖|みぎそで]を[肘|ひじ]まで[通|とお]してから，[左袖|ひだりそで]を[通|とお]しましょう」",
+      "「[着|き]るときは，[右袖|みぎそで]を[肩|かた]まで[通|とお]してから，[左袖|ひだりそで]を[通|とお]しましょう」"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "लगाउँदा लकवा पट्टि (दायाँ) पहिला। काँधसम्म हालेपछि बायाँ हाल्दा सजिलो हुन्छ।",
+      "en": "Dress the affected right side first, up to the shoulder, then the left."
+    },
+    "optionNotes": [
+      {
+        "ne": "फुकाल्दा राम्रो (बायाँ) पट्टिबाट निकाल्ने।",
+        "en": "Undress from the good (left) side."
+      },
+      {
+        "ne": "दायाँबाट निकाल्दा लकवा भएको हात दुख्न सक्छ।",
+        "en": "Starting from the right may hurt the affected arm."
+      },
+      {
+        "ne": "घाँटी भागलाई घुँडातिर, उल्टो नहुने गरी राख्नुपर्छ।",
+        "en": "The garment should be placed so it can be put on correctly, with the collar away from the person."
+      },
+      {
+        "ne": "कुहिनोसम्म मात्र हाल्दा बायाँ हाल्न लुगा पुग्दैन।",
+        "en": "Only to the elbow leaves too little cloth for the left arm."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[着|き]るときは[患側|かんそく]から、[肩|かた]まで[通|とお]す"
+  },
+  {
+    "id": "official-38-044",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 44,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題44（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]における[食事|しょくじ]に[関|かん]する[支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[食堂|しょくどう]の[換気|かんき]は，[不要|ふよう]である。",
+      "[食事|しょくじ][中|ちゅう]は，[会話|かいわ]を[控|ひか]えるようにする。",
+      "[食事|しょくじ]が[楽|たの]しくなるような[雰囲気|ふんいき]をつくる。",
+      "[食|た]べ[終|お]わった[利用|りよう][者|しゃ]の[食器|しょっき]は，すぐに[下膳|げぜん]する。",
+      "[照明|しょうめい]は，[明|あか]るさを25ルクス（lx）[以下|いか]にする。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "रमाइलो वातावरणले भोक र खुसी बढाउँछ।",
+      "en": "A pleasant mood increases appetite and enjoyment."
+    },
+    "optionNotes": [
+      {
+        "ne": "हावा फेर्नुपर्छ।",
+        "en": "Ventilation is needed."
+      },
+      {
+        "ne": "कुराकानी खानाको रमाइलो हो।",
+        "en": "Talking is part of the pleasure of eating."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "हतार गर्नुपर्ने जस्तो लाग्छ।",
+        "en": "It makes others feel rushed."
+      },
+      {
+        "ne": "धेरै अँध्यारो हुन्छ; खाना देखिँदैन।",
+        "en": "That is too dark to see the food."
+      }
+    ],
+    "keyPhrase": "[楽|たの]しい[雰囲気|ふんいき]をつくる"
+  },
+  {
+    "id": "official-38-045",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 45,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題45（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[椅子|いす]に[座|すわ]って[食事|しょくじ]をするときに，[利用|りよう][者|しゃ]が[食事|しょくじ]をしやすい[姿勢|しせい]を[確保|かくほ]するための[介護|かいご]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[足底|そくてい]を[床|ゆか]につけてもらう。",
+      "テーブルと[身体|しんたい]の[間|あいだ]は30 cm[離|はな]してもらう。",
+      "[椅子|いす]に[浅|あさ]く[座|すわ]ってもらう。",
+      "[体幹|たいかん]を[後方|こうほう]に[傾|かたむ]けてもらう。",
+      "[顎|あご]を[上|あ]げてもらう。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "पैताला भुइँमा टेक्दा शरीर स्थिर हुन्छ र निल्न सजिलो हुन्छ।",
+      "en": "Feet flat on the floor steady the body and help swallowing."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "30 सेमी धेरै टाढा हुन्छ।",
+        "en": "30 cm is too far."
+      },
+      {
+        "ne": "गहिरो गरी बस्नुपर्छ।",
+        "en": "Sit deep in the chair."
+      },
+      {
+        "ne": "अलि अगाडि झुक्ने राम्रो।",
+        "en": "Leaning slightly forward is better."
+      },
+      {
+        "ne": "चिउँडो अलि तल राख्ने।",
+        "en": "Keep the chin slightly down."
+      }
+    ],
+    "keyPhrase": "[足底|そくてい]を[床|ゆか]につける"
+  },
+  {
+    "id": "official-38-046",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 46,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題46（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[咀嚼|そしゃく|h][機能|きのう|h]が[低下|ていか]した[利用|りよう][者|しゃ]の[食事|しょくじ][介護|かいご]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[大|おお]きめのスプーンで[吸|す]い[込|こ]むように[食|た]べてもらう。",
+      "[一口|ひとくち][量|りょう]は，ティースプーンに[軽|かる]く[一杯|いっぱい]を[目安|めやす]にする。",
+      "[食|た]べる[順番|じゅんばん]は，[介護|かいご][福祉|ふくし][職|しょく]の[判断|はんだん]で[行|おこな]う。",
+      "スプーンは，[舌|した|h]の[奥|おく]にのせるように[入|い]れる。",
+      "[咀嚼|そしゃく|h]が[始|はじ]まったら，すぐに[次|つぎ]の[食|た]べ[物|もの]を[口|くち]に[入|い]れる。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "चिया चम्चामा थोरै (हल्का एक चम्चा) दिँदा निल्न सुरक्षित हुन्छ।",
+      "en": "A light teaspoonful is a safe amount to swallow."
+    },
+    "optionNotes": [
+      {
+        "ne": "ठूलो चम्चाले धेरै पस्छ र अड्किन सक्छ।",
+        "en": "A large spoon gives too much and may choke."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "क्रम व्यक्तिले रोज्ने।",
+        "en": "The person chooses the order."
+      },
+      {
+        "ne": "भित्रसम्म हाल्दा वाक्क लाग्छ; जिब्रोको बीचमा राख्ने।",
+        "en": "Too far back causes gagging; place it mid-tongue."
+      },
+      {
+        "ne": "निलेको हेरेर मात्र अर्को दिने।",
+        "en": "Give the next bite only after swallowing."
+      }
+    ],
+    "keyPhrase": "[一口|ひとくち][量|りょう]はティースプーン[一|いち][杯|ばい]"
+  },
+  {
+    "id": "official-38-047",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 47,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題47（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（80[歳|さい]，[女性|じょせい]，[要|よう][介護|かいご]3）は，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]で[生活|せいかつ]している。[食事|しょくじ]は[見|み][守|まも]りのもとでほぼ[自力|じりき]で[摂取|せっしゅ|h]しているが，[嚥下|えんげ|h][機能|きのう|h]は[低下|ていか]してきている。[医師|いし]からは，[食事|しょくじ][摂取|せっしゅ|h]に[配慮|はいりょ|h]するように[指導|しどう]されている。ある[日|ひ]の[昼食|ちゅうしょく][中|ちゅう]，Ａさんは[食事|しょくじ]を1/3ほど[食|た]べたところで[箸|はし]を[止|と]め，[表情|ひょうじょう]がこわばり，[呼吸|こきゅう]もやや[浅|あさ]くなった。　[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][福祉|ふくし][職|しょく]が[医療|いりょう][職|しょく]に[報告|ほうこく]すると[同時|どうじ]に，[最初|さいしょ]に[行|おこな]う[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[血圧|けつあつ]を[測定|そくてい]する。",
+      "[口腔|こうくう|h]の[状況|じょうきょう]を[観察|かんさつ]する。",
+      "[口|くち]すぼめ[呼吸|こきゅう]を[促|うなが]す。",
+      "その[場|ば]で[仰臥|ぎょうが|h][位|い|h]（[背臥位|はいがい|h]）になってもらう。",
+      "すぐに[薬|くすり]を[服用|ふくよう]してもらう。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "खाँदाखाँदै अनुहार फेरिनु र सास छोटो हुनु अड्किएको सङ्केत हो। पहिला मुखभित्र हेर्ने।",
+      "en": "A changed face and shallow breath during a meal suggest choking. Look in the mouth first."
+    },
+    "optionNotes": [
+      {
+        "ne": "रक्तचाप नाप्दा समय जान्छ।",
+        "en": "Measuring blood pressure loses time."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो 慢性閉塞性肺疾患 आदिमा सास फेर्ने तरिका हो।",
+        "en": "Pursed-lip breathing is for conditions like COPD."
+      },
+      {
+        "ne": "सुताउँदा झन् भित्र जान सक्छ।",
+        "en": "Lying flat may push it deeper."
+      },
+      {
+        "ne": "औषधि निल्न खोज्दा झन् अड्किन्छ।",
+        "en": "Taking medicine could block it more."
+      }
+    ],
+    "keyPhrase": "まず[口腔|こうくう|h]の[状況|じょうきょう]を[観察|かんさつ]する"
+  },
+  {
+    "id": "official-38-048",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 48,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題48（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "ベッド[上|じょう]で[行|おこな]う[陰部|いんぶ|h][洗浄|せんじょう|h]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[滅菌|めっきん][手袋|てぶくろ]を[使用|しよう]して[行|おこな]う。",
+      "[上|じょう][半身|はんしん]はベッドの[手前|てまえ][端|はし]に[移動|いどう]する。",
+      "バスタオルで[両|りょう][下肢|かし]を[包|つつ]む。",
+      "[洗浄|せんじょう|h]する[時|とき]は，43℃のお[湯|ゆ]を[用|もち]いる。",
+      "[終了|しゅうりょう][後|ご]は，[蒸|む]しタオルで[水分|すいぶん]を[拭|ふ]き[取|と]る。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "खुट्टालाई टावलले बेर्दा न्यानो हुन्छ र लाज कम हुन्छ।",
+      "en": "Wrapping the legs keeps them warm and protects privacy."
+    },
+    "optionNotes": [
+      {
+        "ne": "साधारण (डिस्पोजेबल) पन्जा पुग्छ।",
+        "en": "Ordinary disposable gloves are enough."
+      },
+      {
+        "ne": "माथिल्लो शरीर किनारामा सार्दा खस्ने खतरा हुन्छ।",
+        "en": "Moving the upper body to the edge risks a fall."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "43 डिग्री तातो हुन्छ; मनतातो (करिब 38) राम्रो।",
+        "en": "43°C is too hot; lukewarm is better."
+      },
+      {
+        "ne": "सुक्खा टावलले थिचेर पुछ्ने।",
+        "en": "Pat dry with a dry towel."
+      }
+    ],
+    "keyPhrase": "バスタオルで[両|りょう][下肢|かし]を[包|つつ]む"
+  },
+  {
+    "id": "official-38-050",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 50,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題50（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（55[歳|さい]，[男性|だんせい]，[会社|かいしゃ][員|いん]）は，20[歳|さい]のときに[交通|こうつう][事故|じこ]で[第|だい]5[頚髄|けいずい|h]（C5）を[損傷|そんしょう|h]した。[現在|げんざい]，[電動車|でんどうくるま]いすを[利用|りよう]し，[自宅|じたく]で[自立|じりつ]した[生活|せいかつ]を[送|おく]っている。[身体|しんたい][状況|じょうきょう]は[安定|あんてい]しているが，ときどき[仙骨|せんこつ|h][部|ぶ]に[褥瘡|じょくそう|h]ができることがある。[入浴|にゅうよく]は，[居宅|きょたく|h][介護|かいご]（ホームヘルプサービス）を[利用|りよう]していて，[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）が[福祉|ふくし][用|よう][具|ぐ]を[用|もち]いて[入浴|にゅうよく][介護|かいご]をしている。　[次|つぎ]のうち，Ａさんが[入浴|にゅうよく][時|じ]に[使用|しよう]している[福祉|ふくし][用|よう][具|ぐ]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[移乗|いじょう|h][台|だい]",
+      "バスボード",
+      "[入浴|にゅうよく][用|よう]リフト",
+      "[浴槽|よくそう][用|よう][手|て]すり",
+      "[滑|すべ]り[止|ど]めマット"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "第5頚髄 मा चोट लाग्दा हात–खुट्टा दुवै कमजोर हुन्छ, आफैँ सर्न गाह्रो; त्यसैले लिफ्ट।",
+      "en": "Injury at C5 weakens arms and legs, so a lift is needed for bathing."
+    },
+    "optionNotes": [
+      {
+        "ne": "移乗台 मा बसेर आफैँ सर्नुपर्छ।",
+        "en": "A transfer bench needs the person to move themselves."
+      },
+      {
+        "ne": "バスボード पनि बसेर सर्ने बल चाहिन्छ।",
+        "en": "A bath board also needs sitting balance."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "ह्यान्डरेल समात्ने बल चाहिन्छ।",
+        "en": "A handrail needs grip strength."
+      },
+      {
+        "ne": "म्याट उभिने वा हिँड्ने व्यक्तिका लागि हो।",
+        "en": "A mat helps people who can stand."
+      }
+    ],
+    "keyPhrase": "[入浴|にゅうよく][用|よう]リフト"
+  },
+  {
+    "id": "official-38-051",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 51,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題51（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（85[歳|さい]，[男性|だんせい]，[要|よう][介護|かいご]3）は，アルツハイマー[型|がた][認知|にんち][症|しょう]（dementia of the Alzheimer’s type）と[診断|しんだん|h]され，[認知|にんち][症|しょう][対応|たいおう][型|がた][共同|きょうどう][生活|せいかつ][介護|かいご]（[認知|にんち][症|しょう][高齢|こうれい][者|しゃ]グループホーム）で[生活|せいかつ]をしている。[入所|にゅうしょ][時|じ]，Ａさんは，[尿意|にょうい]や[便意|べんい|h]はあり，[自分|じぶん]でトイレに[行|い]って[排泄|はいせつ|h]できていた。[最近|さいきん]，[認知|にんち][機能|きのう]の[低下|ていか]によって，トイレ[以外|いがい]の[場所|ばしょ]で[排泄|はいせつ|h]するようになった。　[次|つぎ]の[記述|きじゅつ]のうち，Ａさんの[状態|じょうたい]に[合|あ]わせた[介護|かいご][福祉|ふくし][職|しょく]の[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[骨盤底筋訓練|こつばんていきんくんれん]を[行|おこな]う。",
+      "[紙|かみ]おむつを[使用|しよう]する。",
+      "[一|いち][日|にち]の[水分|すいぶん][摂取|せっしゅ|h][量|りょう]を[減|へ]らす。",
+      "ほかの[利用|りよう][者|しゃ]と[同|おな]じ[時間|じかん]にトイレへ[誘導|ゆうどう]する。",
+      "トイレの[出入口|でいりぐち]に「トイレ」と[書|か]いた[紙|かみ]を[貼|は]る。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "ठाउँ नचिनेर बाहिर गर्नुभएको हो। अक्षर राख्दा शौचालय चिन्न सजिलो हुन्छ।",
+      "en": "He cannot recognise the place. A sign helps him find the toilet."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 腹圧性尿失禁 का लागि व्यायाम हो।",
+        "en": "This exercise is for stress incontinence."
+      },
+      {
+        "ne": "महसुस हुन्छ, त्यसैले डायपर पहिला होइन।",
+        "en": "He still feels the need, so pads are not the first step."
+      },
+      {
+        "ne": "पानी घटाउँदा शरीरमा पानीको कमी हुन्छ।",
+        "en": "Cutting fluids causes dehydration."
+      },
+      {
+        "ne": "उहाँको आफ्नै समयमा लैजाने।",
+        "en": "Follow his own timing."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "「トイレ」と[書|か]いた[紙|かみ]を[貼|は]る"
+  },
+  {
+    "id": "official-38-052",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 52,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題52（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[下痢|げり]をしている[利用|りよう][者|しゃ]の[水分|すいぶん][補給|ほきゅう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[白湯|さゆ]",
+      "[牛乳|ぎゅうにゅう]",
+      "[炭酸|たんさん][水|すい]",
+      "コーヒー",
+      "[冷水|れいすい]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "मनतातो उमालेको पानी (白湯) ले पेटलाई असर गर्दैन।",
+      "en": "Warm plain water is gentle on the bowels."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "दूधले पखाला बढाउन सक्छ।",
+        "en": "Milk can make diarrhoea worse."
+      },
+      {
+        "ne": "ग्यासले पेटलाई उत्तेजित गर्छ।",
+        "en": "Fizz irritates the bowels."
+      },
+      {
+        "ne": "क्याफिनले उत्तेजित गर्छ।",
+        "en": "Caffeine irritates."
+      },
+      {
+        "ne": "चिसोले पेट चलाउँछ।",
+        "en": "Cold drinks stimulate the bowels."
+      }
+    ],
+    "keyPhrase": "[下痢|げり]のときは[白湯|さゆ]"
+  },
+  {
+    "id": "official-38-053",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 53,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題53（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（83[歳|さい]，[男性|だんせい]，[要|よう][介護|かいご]1）は，[一人|ひとり][暮|ぐ]らしで，[少額|しょうがく]の[年金|ねんきん]で[生活|せいかつ]している。Ａさんは[軽度|けいど|h]の[認知|にんち][症|しょう]（dementia）と[診断|しんだん|h]を[受|う]けている。[近所|きんじょ]には[親|した]しくしている[人|ひと]が[複数|ふくすう][人|にん]いる。ある[日|ひ]，[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）が[訪問|ほうもん]すると，[近所|きんじょ]のスーパーで[購入|こうにゅう]した[未|み][開封|かいふう]の[健康|けんこう][食品|しょくひん]が[山積|やまづ]みになっていた。Ａさんが[財布|さいふ]を[持|も]ってきて，「[買|か]いたいものがたくさんあるが，お[金|かね]が[足|た]りない。どうしたらよいか」と[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）に[相談|そうだん]した。　このときの[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）の[対応|たいおう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「お[金|かね]は[足|た]りているから[安心|あんしん]して[大丈夫|だいじょうぶ]ですよ」と[伝|つた]える。",
+      "[近所|きんじょ]の[親|した]しい[人|ひと]に，[財布|さいふ]を[預|あず]かってもらえるか，[聞|き]いてみる。",
+      "[鍵|かぎ][付|つ]きの[引|ひ]き[出|だ]しに[財布|さいふ]を[入|い]れ，[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）が[鍵|かぎ]を[管理|かんり]する。",
+      "「お[金|かね]の[使|つか]い[方|かた]について，[一緒|いっしょ]に[考|かんが]えてみませんか」と[提案|ていあん]する。",
+      "[健康|けんこう][食品|しょくひん]のクーリング・オフを[勧|すす|h]める。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "उहाँको निर्णय सम्मान गर्दै, सँगै सोच्न प्रस्ताव गर्ने।",
+      "en": "Respect his decisions and offer to think about it together."
+    },
+    "optionNotes": [
+      {
+        "ne": "साँचो नभएको ढाडस हो।",
+        "en": "This is false comfort."
+      },
+      {
+        "ne": "पर्स अरूलाई दिनु जोखिम हो।",
+        "en": "Giving his wallet to others is risky."
+      },
+      {
+        "ne": "केयरवर्करले पैसा राख्न मिल्दैन।",
+        "en": "A care worker must not control his money."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पसलमा आफैँ किनेको सामानमा क्रुलिङ–अफ लाग्दैन।",
+        "en": "Cooling-off does not apply to shop purchases."
+      }
+    ],
+    "keyPhrase": "[一緒|いっしょ]に[考|かんが]えてみませんか"
+  },
+  {
+    "id": "official-38-054",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 54,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題54（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[繊維|せんい]や[衣類|いるい]の[性質|せいしつ]と[洗濯|せんたく][方法|ほうほう]に[関|かん]する[次|つぎ]の[記述|きじゅつ]のうち，[正|ただ]しいものを1つ[選|えら]びなさい。",
+    "options": [
+      "[綿|めん]の[柄物|がらもの]シャツには[酸素|さんそ][系|けい][漂白|ひょうはく][剤|ざい]を[使|つか]う。",
+      "ナイロンのレインウエアは[脱水|だっすい|h][時間|じかん]を[長|なが]くする。",
+      "ウールのニットセーターは[乾燥|かんそう][機|き]を[使|つか]う。",
+      "レーヨンのパジャマはすすぎ[時間|じかん]を[長|なが]くする。",
+      "[絹|きぬ]のブラウスには[弱|じゃく]アルカリ[性|せい][洗剤|せんざい]を[使|つか]う。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "रङ्गीन कपासमा 酸素系 ब्लिच रङ नउड्ने हुन्छ।",
+      "en": "Oxygen bleach is safe for coloured cotton."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "नाइलन छिटो सुक्छ; लामो समय निचोर्दा चाउरी पर्छ।",
+        "en": "Nylon dries fast; long spinning wrinkles it."
+      },
+      {
+        "ne": "ऊन ड्रायरमा खुम्चिन्छ।",
+        "en": "Wool shrinks in a dryer."
+      },
+      {
+        "ne": "レーヨン पानीमा कमजोर हुन्छ; छोटो धुने।",
+        "en": "Rayon is weak in water; keep it short."
+      },
+      {
+        "ne": "रेसममा 中性洗剤 प्रयोग गर्ने।",
+        "en": "Use neutral detergent on silk."
+      }
+    ],
+    "keyPhrase": "[綿|めん]の[柄物|がらもの]には[酸素|さんそ][系|けい][漂白|ひょうはく][剤|ざい]"
+  },
+  {
+    "id": "official-38-055",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 55,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題55（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（82[歳|さい]，[女性|じょせい]，[要|よう][介護|かいご]1）は，[訪問|ほうもん][介護|かいご]（ホームヘルプサービス）を[週|しゅう]1[回|かい][利用|りよう]し，[生活|せいかつ][援助|えんじょ]を[受|う]けながら，[自宅|じたく]で[一人|ひとり][暮|ぐ]らしをしている。[調理|ちょうり]はＡさん[本人|ほんにん]が[行|おこな]うなど，できることは[自分|じぶん]で[行|おこな]いたいと[思|おも]っている。ある[日|ひ]，[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）はＡさんから[買物|かいもの]リストを[渡|わた]されて，[近|ちか]くのスーパーで[食材|しょくざい]を[購入|こうにゅう]してきた。　[次|つぎ]の[記述|きじゅつ]のうち，Ａさんへの[生活|せいかつ][援助|えんじょ]における[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）の[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[依頼|いらい]された[食材|しょくざい]が[安|やす]かったので，リストに[書|か]かれた[数|かず]より[多|おお]く[購入|こうにゅう]した。",
+      "おつりとレシート，[購入|こうにゅう]した[食材|しょくざい]の[確認|かくにん]を，Ａさんにすべて[任|まか]せた。",
+      "[冷蔵|れいぞう][庫|こ]を[開|あ]けたとき，[賞味|しょうみ][期限|きげん][切|ぎ]れの[食材|しょくざい]があったため[廃棄|はいき|h]した。",
+      "[買物|かいもの]リストは，[次|つぎ]から[訪問|ほうもん][介護|かいご][員|いん]（ホームヘルパー）が[書|か]くことを[提案|ていあん]した。",
+      "[購入|こうにゅう]した[食材|しょくざい]で[調理|ちょうり]しにくいものがないか，Ａさんに[確認|かくにん]した。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "आफैँ पकाउन चाहनुहुन्छ। त्यसैले कुन गाह्रो छ सोधेर आफैँ गर्ने बाटो खोल्ने।",
+      "en": "She wants to cook herself, so ask what is hard and support that."
+    },
+    "optionNotes": [
+      {
+        "ne": "भनेको मात्रा मात्र किन्ने।",
+        "en": "Buy only what was asked."
+      },
+      {
+        "ne": "पैसा र सामान सँगै जाँच्ने।",
+        "en": "Check the change and items together."
+      },
+      {
+        "ne": "नसोधी फाल्नु हुँदैन।",
+        "en": "Do not throw things away without asking."
+      },
+      {
+        "ne": "लेख्न सक्नुहुन्छ, खोस्नु हुँदैन।",
+        "en": "She can write it herself."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[調理|ちょうり]しにくいものがないか[確認|かくにん]する"
+  },
+  {
+    "id": "official-38-056",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 56,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題56（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[良質|りょうしつ]な[睡眠|すいみん|h]のための[環境|かんきょう]づくりとして，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[日中|にっちゅう]は，[強度|きょうど]の[高|たか]い[運動|うんどう|h]を[多|おお]く[取|と]り[入|い]れる。",
+      "[夜食|やしょく]は，[就寝|しゅうしん][直前|ちょくぜん]にとる。",
+      "[入浴|にゅうよく]は，[就寝|しゅうしん]の1〜2[時間|じかん][前|まえ]に[行|おこな]う。",
+      "[眠気|ねむけ]がなくても，[決|き]まった[時間|じかん]に[目|め]を[閉|と]じる。",
+      "[寝|ね]ている[間|あいだ]も，[照明|しょうめい]は[明|あか]るくしておく。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "नुहाएपछि तातो शरीर बिस्तारै सेलाउँदा निद्रा लाग्छ।",
+      "en": "As the body cools after a bath, sleep comes."
+    },
+    "optionNotes": [
+      {
+        "ne": "धेरै कडा व्यायाम होइन, हलुका राम्रो।",
+        "en": "Moderate exercise is better than hard exercise."
+      },
+      {
+        "ne": "सुत्नुअघि खाँदा पेट चलिरहन्छ।",
+        "en": "Eating late keeps the stomach working."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "निद्रा लागेपछि मात्र ओछ्यानमा जाने।",
+        "en": "Go to bed when sleepy."
+      },
+      {
+        "ne": "उज्यालोले निद्रा बिगार्छ।",
+        "en": "Light disturbs sleep."
+      }
+    ],
+    "keyPhrase": "[入浴|にゅうよく]は[就寝|しゅうしん]の1〜2[時間|じかん][前|まえ]"
+  },
+  {
+    "id": "official-38-057",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 57,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題57（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "Ａさん（83[歳|さい]，[女性|じょせい]，[要|よう][介護|かいご]3）は，[脳|のう][梗塞|こうそく|h]（cerebral infarction）の[後遺|こうい][症|しょう]で[左片麻痺|ひだりかたまひ|h]があり，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]に[入所|にゅうしょ]している。ある[日|ひ]の[夜間|やかん]，[仰臥|ぎょうが|h][位|い|h]（[背臥位|はいがい|h]）で[寝|ね]ていたＡさんが，「[背中|せなか]が[重|おも]く[感|かん]じて，[眠|ねむ]れない」と[介護|かいご][福祉|ふくし][職|しょく]に[訴|うった]えた。　[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][福祉|ふくし][職|しょく]がＡさんに[行|おこな]う[介護|かいご]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ファーラー[位|い]にして，[左下肢|ひだりかし]にクッションを[入|い]れる。",
+      "[両|りょう][上肢|じょうし]の[下|した]に，クッションを[入|い]れる。",
+      "[両膝窩部|りょうしつかぶ|h]に，クッションを[入|い]れる。",
+      "[右側臥位|みぎそくがい|h]にして，クッションを[抱|だ]いてもらう。",
+      "[右|みぎ][下肢|かし]の[足部|そくぶ]に，クッションを[入|い]れる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "पिठ्यूँको भार घटाउन राम्रो (दायाँ) पट्टि कोल्टो पार्ने। लकवा पट्टि तल पार्नु हुँदैन।",
+      "en": "Turn her onto the good (right) side to relieve the back. Avoid lying on the affected side."
+    },
+    "optionNotes": [
+      {
+        "ne": "टाउको उठाउँदा पिठ्यूँ र सेक्रममा भार रहन्छ।",
+        "en": "Raising the head keeps weight on the back."
+      },
+      {
+        "ne": "पाखुरामा कुशनले पिठ्यूँ हलुका हुँदैन।",
+        "en": "This does not relieve the back."
+      },
+      {
+        "ne": "घुँडामुनि राखे पनि पिठ्यूँ थिचिन्छ।",
+        "en": "The back is still pressed."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पैतालामा कुशनले पिठ्यूँ हलुका हुँदैन।",
+        "en": "This does not relieve the back."
+      }
+    ],
+    "keyPhrase": "[患側|かんそく]を[上|うえ]にした[側臥|そくが][位|い]"
+  },
+  {
+    "id": "official-38-058",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 58,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題58（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[介護|かいご][老人|ろうじん][福祉|ふくし][施設|しせつ|h]で，[終末|しゅうまつ][期|き]にある[利用|りよう][者|しゃ]とその[家族|かぞく]に[行|おこな]う[介護|かいご][福祉|ふくし][職|しょく]の[支援|しえん|h]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用|りよう][者|しゃ]の[苦|くる]しそうな[姿|すがた]を[見|み]せないように，[家族|かぞく]には[面会|めんかい]を[控|ひか]えてもらう。",
+      "[利用|りよう][者|しゃ]と[家族|かぞく]の[関係|かんけい]が[良好|りょうこう]でない[場合|ばあい]は，[家族|かぞく]と[連絡|れんらく]を[取|と]らないようにする。",
+      "[好|す]きなものや[食|た]べたいものがある[場合|ばあい]は，[家族|かぞく]に[持|も]ってきてもらう。",
+      "[苦痛|くつう]を[訴|うった]える[場合|ばあい]は，[家族|かぞく]から[激励|げきれい]してもらう。",
+      "[家族|かぞく]が[不安|ふあん]になるため，[体調|たいちょう]の[変化|へんか]は[伝|つた]えないようにする。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "मनपर्ने खाना ल्याउँदा परिवारले पनि सहभागी भएको महसुस गर्छ।",
+      "en": "Bringing a favourite food lets the family take part."
+    },
+    "optionNotes": [
+      {
+        "ne": "सँगै बस्ने समय महत्त्वपूर्ण हुन्छ।",
+        "en": "Time together is precious."
+      },
+      {
+        "ne": "सम्बन्ध राम्रो नभए पनि इच्छा सोधेर खबर गर्ने।",
+        "en": "Even with a difficult relationship, ask and keep contact."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पीडामा हौसला होइन, पीडा घटाउने हेरचाह चाहिन्छ।",
+        "en": "Pain needs relief, not cheering on."
+      },
+      {
+        "ne": "परिवर्तन बताउँदा तयारी गर्न सकिन्छ।",
+        "en": "Knowing the changes helps them prepare."
+      }
+    ],
+    "keyPhrase": "[好|す]きなものを[持|も]ってきてもらう"
+  },
+  {
+    "id": "official-38-059",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 59,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題59（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]の[記述|きじゅつ]のうち，[施設|しせつ|h]で[亡|な]くなった[利用|りよう][者|しゃ][家族|かぞく]への[介護|かいご][福祉|ふくし][職|しょく]の[対応|たいおう]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[悲|かな]しみの[表出|ひょうしゅつ]があった[時点|じてん]からかかわりを[開始|かいし]する。",
+      "[傾聴|けいちょう|h]よりも[励|はげ]ますことを[重視|じゅうし]する。",
+      "[悲嘆|ひたん]は[特異|とくい]な[反応|はんのう]のため[注意|ちゅうい]する。",
+      "[故人|こじん]との[思|おも]い[出|で]には[触|ふ]れないようにする。",
+      "[悲嘆|ひたん]が[長期|ちょうき][化|か]した[場合|ばあい]は，[専門|せんもん][医|い][等|とう]へ[相談|そうだん]するように[助言|じょげん]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "शोक सामान्य हो, तर धेरै लामो भए विशेषज्ञकहाँ जान सल्लाह दिने।",
+      "en": "Grief is natural, but if it goes on very long, suggest a specialist."
+    },
+    "optionNotes": [
+      {
+        "ne": "मृत्युअघिदेखि नै साथ दिने।",
+        "en": "Support starts before the death."
+      },
+      {
+        "ne": "हौसला भन्दा सुन्नु राम्रो।",
+        "en": "Listening matters more than encouraging."
+      },
+      {
+        "ne": "शोक सबैमा आउने प्रतिक्रिया हो।",
+        "en": "Grief is a normal reaction."
+      },
+      {
+        "ne": "सम्झना सुनाउँदा मन हलुका हुन्छ।",
+        "en": "Sharing memories helps."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      }
+    ],
+    "keyPhrase": "[悲嘆|ひたん]が[長期|ちょうき][化|か]したら[専門|せんもん][医|い]へ"
+  },
+  {
+    "id": "official-38-060",
+    "type": "question",
+    "origin": "official",
+    "examNumber": 38,
+    "questionNumber": 60,
+    "subject": "seikatsu",
+    "level": "N2",
+    "source": "第38回介護福祉士国家試験 問題60（公益財団法人 社会福祉振興・試験センター）。Explanations are our own and have no connection with the exam centre.",
+    "factSource": {
+      "title": "第38回 試験問題・正答",
+      "url": "https://www.sssc.or.jp/kaigo/past_exam/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Our explanation and Nepali are drafts: NEEDS CHECK.",
+      "Check that the answer still fits the current law."
+    ],
+    "stem": "[次|つぎ]のうち，[固定|こてい][式|しき][歩行|ほこう][器|き]が[適|てき]した[利用|りよう][者|しゃ]として，[最|もっと]も[適切|てきせつ]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[対麻痺|ついまひ|h]で，[下肢|かし]を[交互|こうご]に[出|だ]すことができない[人|ひと]",
+      "[片|かた|h][麻痺|まひ|h]があって，[麻痺側|まひそく|h]の[指関節|しかんせつ]の[拘縮|こうしゅく]がある[人|ひと]",
+      "[両|りょう][上肢|じょうし]の[筋力|きんりょく]が[弱|よわ]く，[手関節|しゅかんせつ]に[痛|いた]みがある[人|ひと]",
+      "[両手|りょうて]の[握力|あくりょく]が[保|たも]たれていて，[数|すう][秒|びょう][程度|ていど]の[立位|りつい][保持|ほじ]ができる[人|ひと]",
+      "[右|みぎ]の[足根|そっこん][骨|こつ]を[骨折|こっせつ]して，[右|みぎ][下肢|かし]に[体重|たいじゅう]をかけることができない[人|ひと]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "固定式歩行器 उठाएर अगाडि सार्नुपर्छ। त्यसैले पक्रने बल र छोटो समय उभिन सक्ने चाहिन्छ।",
+      "en": "This walker is lifted forward each step, so grip and brief standing are needed."
+    },
+    "optionNotes": [
+      {
+        "ne": "पालैपालो पाइला नचल्ने भए अर्को सामग्री चाहिन्छ।",
+        "en": "If steps cannot alternate, other equipment suits better."
+      },
+      {
+        "ne": "एक हात चल्दैन भने उठाउन सकिँदैन।",
+        "en": "It cannot be lifted with one hand."
+      },
+      {
+        "ne": "कमजोर हात र नाडी दुख्नेलाई गाह्रो।",
+        "en": "Weak arms and painful wrists make it hard."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "तौल राख्न नमिल्ने भए अर्को सामग्री (बैसाखी आदि) चाहिन्छ।",
+        "en": "If no weight can be placed, crutches or similar suit better."
+      }
+    ],
+    "keyPhrase": "[握力|あくりょく]と[数|すう][秒|びょう]の[立位|りつい][保持|ほじ]"
+  }
+]
