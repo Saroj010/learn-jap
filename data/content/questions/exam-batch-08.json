@@ -1,0 +1,497 @@
+[
+  {
+    "id": "q-seikatsu-oto",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護現場における感染対策の手引き (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12300000/001149870.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "ノロウイルスの[感染|かんせん|h]が[疑|うたが]われる[利用者|りようしゃ]の[嘔吐|おうと|h][物|ぶつ]を[処理|しょり]するときの[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[使|つか]い[捨|す]ての[手袋|てぶくろ]、マスク、エプロンをつける。",
+      "アルコールだけを、スプレーでかける。",
+      "[窓|まど]を[閉|し]めたままで、[乾|かわ]くまで[待|ま]つ。",
+      "[内側|うちがわ]から[外側|そとがわ]へ、[広|ひろ]げながらふく。",
+      "[手袋|てぶくろ]をつけていれば、[後|あと]で[手|て]を[洗|あら]わない。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "बाहिरबाट भित्रतिर पुछेर 次亜塩素酸ナトリウム ले कीटाणु मार्ने, अन्त्यमा साबुन–पानीले हात धुने।",
+      "en": "Wipe inward, disinfect with sodium hypochlorite, and finish by washing hands with soap and water."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। आफूलाई पनि अरूलाई पनि जोगाउँछ।",
+        "en": "Correct. This protects you and others."
+      },
+      {
+        "ne": "नोरोभाइरसमा अल्कोहल कम असर गर्छ; स्प्रेले फैलाउँछ।",
+        "en": "Alcohol is weak against norovirus, and spraying spreads it."
+      },
+      {
+        "ne": "झ्याल खोल्ने र छिटो सफा गर्ने हो।",
+        "en": "Open windows and clean up quickly."
+      },
+      {
+        "ne": "बाहिरबाट भित्रतिर पुछ्ने।",
+        "en": "Wipe from the outside inward."
+      },
+      {
+        "ne": "पन्जा खोलेपछि पनि हात धुनुपर्छ।",
+        "en": "Wash hands even after wearing gloves."
+      }
+    ],
+    "keyPhrase": "[手袋|てぶくろ]・マスク・エプロンをつける"
+  },
+  {
+    "id": "q-seikatsu-ashimoto",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[夜間|やかん]にトイレへ[行|い]く[高齢|こうれい][者|しゃ]の[転倒|てんとう|h]を[防|ふせ]ぐための[環境|かんきょう]づくりとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[廊下|ろうか|h]に[小|ちい]さなマットを[何|なん][枚|まい]も[敷|し]く。",
+      "[脱|ぬ]げやすいスリッパをはいてもらう。",
+      "[廊下|ろうか|h]に[使|つか]わない[荷物|にもつ]を[並|なら]べておく。",
+      "[廊下|ろうか|h]に[足元|あしもと]を[照|て]らす[明|あ]かりをつける。",
+      "[部屋|へや]の[電気|でんき]のコードを[床|ゆか]に[出|だ]しておく。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "खुट्टामुनिको बत्ती, ह्यान्डरेल र सामान नभएको बाटोले राति लड्नबाट जोगाउँछ।",
+      "en": "Foot lights, handrails and a clear path prevent night falls."
+    },
+    "optionNotes": [
+      {
+        "ne": "म्याटमा खुट्टा अल्झिन्छ।",
+        "en": "Feet can catch on mats."
+      },
+      {
+        "ne": "चप्पल फुस्किएर लड्न सक्छ।",
+        "en": "Loose slippers can cause a fall."
+      },
+      {
+        "ne": "सामानमा ठोक्किन सक्छ।",
+        "en": "People can bump into things."
+      },
+      {
+        "ne": "सही। बाटो देखिँदा लड्ने खतरा घट्छ।",
+        "en": "Correct. Seeing the path lowers the risk."
+      },
+      {
+        "ne": "तारमा खुट्टा अल्झिन्छ।",
+        "en": "Feet can catch on cords."
+      }
+    ],
+    "keyPhrase": "[足元|あしもと]を[明|あか]るくする"
+  },
+  {
+    "id": "q-seikatsu-clock",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[全盲|ぜんもう]の[利用者|りようしゃ]に、[食器|しょっき]の[位置|いち]を[伝|つた]える[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[何|なに]も[言|い]わないで、[食器|しょっき]を[並|なら]べる。",
+      "[指|ゆび]でさして、[黙|だま]って[位置|いち]を[示|しめ]す。",
+      "[時計|とけい]の[文字|もじ][盤|ばん|h]にたとえて[説明|せつめい]する。",
+      "[料理|りょうり]の[色|いろ]を[使|つか]って[位置|いち]を[説明|せつめい]する。",
+      "「あれ」「そこ」と[言|い]って[説明|せつめい]する。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "जस्तै: \"3 बजेतिर चिया छ।\" हात बिस्तारै लगेर छुन दिँदा झन् स्पष्ट हुन्छ।",
+      "en": "For example: \"The tea is at three o'clock.\" Gently guiding the hand makes it clearer."
+    },
+    "optionNotes": [
+      {
+        "ne": "बोलेर बताउनुपर्छ।",
+        "en": "You need to tell them."
+      },
+      {
+        "ne": "औँलाले देखाएको देखिँदैन।",
+        "en": "They cannot see pointing."
+      },
+      {
+        "ne": "सही। यसलाई クロックポジション भनिन्छ।",
+        "en": "Correct. This is called clock position."
+      },
+      {
+        "ne": "नदेख्ने व्यक्तिलाई रङले ठाउँ बताउँदैन।",
+        "en": "Colour does not show position to a person who cannot see."
+      },
+      {
+        "ne": "\"त्यहाँ\" भन्दा कहाँ हो थाहा हुँदैन।",
+        "en": "\"There\" does not tell where."
+      }
+    ],
+    "keyPhrase": "[時計|とけい]の[文字|もじ][盤|ばん|h]にたとえる"
+  },
+  {
+    "id": "q-seikatsu-rinju",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[臨終|りんじゅう|h]が[近|ちか]く、[反応|はんのう]が[少|すく]なくなった[利用者|りようしゃ]への[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[話|はな]しても[無駄|むだ]なので、[黙|だま]って[見|み]る。",
+      "[手|て]を[握|にぎ|h]り、[声|こえ]をかけ[続|つづ]ける。",
+      "[明|あか]るい[音楽|おんがく]を[大|おお]きな[音|おと]で[流|なが]す。",
+      "[食事|しょくじ]を[無理|むり]に[食|た]べてもらう。",
+      "[家族|かぞく]を[部屋|へや]に[入|い]れないようにする。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "जवाफ नआए पनि नाम बोलाएर, हात समातेर शान्तसँग साथ दिनुहोस्। परिवारलाई पनि यस्तै गर्न भन्नुहोस्।",
+      "en": "Even without a response, say their name, hold their hand and stay calmly. Encourage the family to do the same."
+    },
+    "optionNotes": [
+      {
+        "ne": "सुनिरहेको हुन सक्छ।",
+        "en": "The person may still hear."
+      },
+      {
+        "ne": "सही। अन्त्यसम्म आवाज सुनिन्छ भनिन्छ।",
+        "en": "Correct. Hearing is said to remain until late."
+      },
+      {
+        "ne": "शान्त वातावरण राम्रो हुन्छ।",
+        "en": "A calm environment is better."
+      },
+      {
+        "ne": "जबरजस्ती खुवाउनु खतरनाक हुन्छ।",
+        "en": "Forcing food is dangerous."
+      },
+      {
+        "ne": "परिवारसँग समय बिताउन दिनुपर्छ।",
+        "en": "The family should have time together."
+      }
+    ],
+    "keyPhrase": "[声|こえ]をかけ[続|つづ]ける"
+  },
+  {
+    "id": "q-kokoro-maslow",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "マズローの[欲求|よっきゅう|h][階層|かいそう|h][説|せつ]で、[最|もっと]も[下|した]の[階層|かいそう|h]にある[欲求|よっきゅう|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[承認|しょうにん|h]の[欲求|よっきゅう|h]",
+      "[所属|しょぞく]と[愛|あい]の[欲求|よっきゅう|h]",
+      "[自己|じこ][実現|じつげん]の[欲求|よっきゅう|h]",
+      "[安全|あんぜん]の[欲求|よっきゅう|h]",
+      "[生理|せいり|h][的|てき][欲求|よっきゅう|h]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "क्रम: 生理的 → 安全 → 所属と愛 → 承認 → 自己実現।",
+      "en": "Order: physiological, safety, belonging and love, esteem, self-actualization."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो चौथो हो।",
+        "en": "This is the fourth level."
+      },
+      {
+        "ne": "यो तेस्रो हो।",
+        "en": "This is the third level."
+      },
+      {
+        "ne": "यो सबैभन्दा माथिको हो।",
+        "en": "This is the top level."
+      },
+      {
+        "ne": "यो तलबाट दोस्रो हो।",
+        "en": "This is the second level."
+      },
+      {
+        "ne": "सही। खाना, पानी, निद्रा जस्ता आधारभूत आवश्यकता।",
+        "en": "Correct. Basic needs such as food, water and sleep."
+      }
+    ],
+    "keyPhrase": "[生理|せいり|h][的|てき][欲求|よっきゅう|h]が[一番|いちばん][下|した]"
+  },
+  {
+    "id": "q-kokoro-tetsuzuki",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[手続|てつづ]き[記憶|きおく]に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[昨日|きのう]の[夕食|ゆうしょく]の[内容|ないよう]",
+      "[子|こ]どものころの[旅行|りょこう]",
+      "[今|いま][聞|き]いた[電話番号|でんわばんごう]",
+      "[日本|にほん]の[首都|しゅと]の[名前|なまえ]",
+      "[自転車|じてんしゃ]の[乗|の]り[方|かた]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "手続き記憶 (सीपको सम्झना) डिमेन्सियामा पनि लामो समय रहन्छ। त्यसैले पहिलेदेखिको घरको काम गर्न सकिन्छ।",
+      "en": "Procedural memory often lasts long even with dementia, so familiar household tasks may still be possible."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो घटनाको सम्झना (エピソード記憶) हो।",
+        "en": "This is episodic memory."
+      },
+      {
+        "ne": "यो घटनाको सम्झना (エピソード記憶) हो।",
+        "en": "This is episodic memory."
+      },
+      {
+        "ne": "यो छोटो समयको सम्झना (短期記憶) हो।",
+        "en": "This is short-term memory."
+      },
+      {
+        "ne": "यो ज्ञानको सम्झना (意味記憶) हो।",
+        "en": "This is semantic memory."
+      },
+      {
+        "ne": "सही। शरीरले सिकेको सीप हो।",
+        "en": "Correct. It is a skill the body has learned."
+      }
+    ],
+    "keyPhrase": "[体|からだ]で[覚|おぼ]えた[記憶|きおく]"
+  },
+  {
+    "id": "q-kokoro-senkotsu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[仰臥|ぎょうが|h][位|い]で[褥瘡|じょくそう|h]が[最|もっと]も[発生|はっせい]しやすい[部位|ぶい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[仙骨|せんこつ|h][部|ぶ]",
+      "[膝|ひざ|h]の[内側|うちがわ]",
+      "[大|だい][転子|てんし|h][部|ぶ]",
+      "[足|あし]の[甲|こう]",
+      "[胸|むね]の[中央|ちゅうおう]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "उत्तानो: 仙骨部 र कुर्कुच्चा। कोल्टो: 大転子部।",
+      "en": "On the back: sacrum and heels. On the side: greater trochanter (hip)."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। उत्तानो सुत्दा कम्मरमुनिको हड्डीमा धेरै भार पर्छ।",
+        "en": "Correct. Lying on the back puts the most weight on the sacrum."
+      },
+      {
+        "ne": "यो कोल्टो सुत्दा हुन सक्छ।",
+        "en": "This can happen when lying on the side."
+      },
+      {
+        "ne": "यो कोल्टो सुत्दा (側臥位) हुन्छ।",
+        "en": "This is for lying on the side."
+      },
+      {
+        "ne": "यो घोप्टो सुत्दा थिचिने भाग हो।",
+        "en": "This part is pressed when lying face down."
+      },
+      {
+        "ne": "यो घोप्टो सुत्दा थिचिने भाग हो।",
+        "en": "This part is pressed when lying face down."
+      }
+    ],
+    "keyPhrase": "[仰臥|ぎょうが|h][位|い]は[仙骨|せんこつ|h][部|ぶ]に[注意|ちゅうい]"
+  },
+  {
+    "id": "q-kokoro-daeki",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[唾液|だえき|h]の[働|はたら]きとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[血糖|けっとう|h][値|ち]を[下|さ]げる。",
+      "[尿|にょう]を[体|からだ]の[外|そと]に[出|だ]す。",
+      "でんぷんの[消化|しょうか|h]を[助|たす]ける。",
+      "[便|びん]の[水分|すいぶん]を[吸収|きゅうしゅう|h]する。",
+      "[脂肪|しぼう|h]を[分解|ぶんかい|h]する。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "र्‍यालले मुख सफा राख्छ, निल्न सजिलो बनाउँछ र स्टार्च पचाउन सघाउँछ। बुढ्यौलीमा घट्न सक्छ।",
+      "en": "Saliva cleans the mouth, helps swallowing and helps digest starch. It may decrease with age."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो इन्सुलिनको काम हो।",
+        "en": "This is insulin's work."
+      },
+      {
+        "ne": "यो मूत्र अङ्गको काम हो।",
+        "en": "This is the urinary organs' work."
+      },
+      {
+        "ne": "सही। र्‍यालमा アミラーゼ हुन्छ।",
+        "en": "Correct. Saliva contains amylase."
+      },
+      {
+        "ne": "यो ठूलो आन्द्राको काम हो।",
+        "en": "This is the large intestine's work."
+      },
+      {
+        "ne": "यो मुख्यतः 膵液 को काम हो।",
+        "en": "This is mainly the work of pancreatic juice."
+      }
+    ],
+    "keyPhrase": "[唾液|だえき|h]はでんぷんの[消化|しょうか|h]を[助|たす]ける"
+  },
+  {
+    "id": "q-kokoro-insulin",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "インスリンを[分泌|ぶんぴつ|h]する[臓器|ぞうき|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[胃|い]",
+      "[膵臓|すいぞう|h]",
+      "[腎臓|じんぞう|h]",
+      "[肝臓|かんぞう|h]",
+      "[脾臓|ひぞう|h]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "膵臓 (प्यान्क्रियाज) ले इन्सुलिन निकालेर रगतको चिनी घटाउँछ। कम भए मधुमेह हुन्छ।",
+      "en": "The pancreas releases insulin, which lowers blood sugar. Too little leads to diabetes."
+    },
+    "optionNotes": [
+      {
+        "ne": "पेटले 胃液 बनाउँछ।",
+        "en": "The stomach makes gastric juice."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "मिर्गौलाले पिसाब बनाउँछ।",
+        "en": "The kidneys make urine."
+      },
+      {
+        "ne": "कलेजोले 胆汁 बनाउँछ।",
+        "en": "The liver makes bile."
+      },
+      {
+        "ne": "यसले इन्सुलिन बनाउँदैन।",
+        "en": "The spleen does not make insulin."
+      }
+    ],
+    "keyPhrase": "インスリンは[膵臓|すいぞう|h]から[出|で]る"
+  },
+  {
+    "id": "q-kokoro-shinzo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[全身|ぜんしん]へ[血液|けつえき]を[送|おく]り[出|だ]す[心臓|しんぞう]の[部位|ぶい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[右|う][心室|しんしつ|h]",
+      "[右|う][心房|しんぼう|h]",
+      "[大|だい][静脈|じょうみゃく|h]",
+      "[左|さ][心室|しんしつ|h]",
+      "[左|さ][心房|しんぼう|h]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "बाटो: शरीर → 右心房 → 右心室 → फोक्सो → 左心房 → 左心室 → शरीर।",
+      "en": "Path: body, right atrium, right ventricle, lungs, left atrium, left ventricle, body."
+    },
+    "optionNotes": [
+      {
+        "ne": "यसले फोक्सोतिर रगत पठाउँछ।",
+        "en": "This sends blood to the lungs."
+      },
+      {
+        "ne": "शरीरबाट फर्केको रगत यहाँ आउँछ।",
+        "en": "Blood from the body enters here."
+      },
+      {
+        "ne": "यो रगत फर्काउने नसा हो।",
+        "en": "This is the vein that returns blood."
+      },
+      {
+        "ne": "सही। सबैभन्दा बाक्लो मांसपेशी यहीँ हुन्छ।",
+        "en": "Correct. It has the thickest muscle."
+      },
+      {
+        "ne": "फोक्सोबाट आएको रगत यहाँ आउँछ।",
+        "en": "Blood from the lungs enters here."
+      }
+    ],
+    "keyPhrase": "[左|さ][心室|しんしつ|h]から[全身|ぜんしん]へ"
+  }
+]

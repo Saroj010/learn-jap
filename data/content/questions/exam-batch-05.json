@@ -1,0 +1,502 @@
+[
+  {
+    "id": "q-shakai-hairyo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "障害者白書 令和6年版 (Cabinet Office)",
+      "url": "https://www8.cao.go.jp/shougai/whitepaper/r06hakusho/gaiyou/h01.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[障害|しょうがい|h][者|しゃ][差別|さべつ|h][解消|かいしょう][法|ほう]における[合理|ごうり|h][的|てき][配慮|はいりょ|h]の[例|れい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[配慮|はいりょ|h]を[求|もと]められても、[前例|ぜんれい]がないと[言|い]って[断|ことわ]る。",
+      "[車|くるま]いすを[使|つか]っていることを[理由|りゆう]に、[店|みせ]に[入|はい]るのを[断|ことわ]る。",
+      "[障害|しょうがい|h]のある[人|ひと]だけ、サービスを[使|つか]える[時間|じかん]を[短|みじか]くする。",
+      "[障害|しょうがい|h]のある[人|ひと]には、[必|かなら]ず[家族|かぞく]と[一緒|いっしょ]に[来|き]てもらう。",
+      "[聴覚|ちょうかく|h][障害|しょうがい|h]のある[人|ひと]の[求|もと]めに[応|おう]じて、[筆談|ひつだん|h]で[説明|せつめい]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "धेरै ठूलो बोझ नहुने हदसम्म बाधा हटाउनुपर्छ। 2024 अप्रिल 1 देखि निजी व्यवसायका लागि पनि अनिवार्य छ।",
+      "en": "Barriers must be removed unless the burden is too great. It has been a duty for private businesses since 1 April 2024."
+    },
+    "optionNotes": [
+      {
+        "ne": "\"पहिले गरेको छैन\" भनेर मात्र इन्कार गर्नु उचित होइन।",
+        "en": "\"We have never done it\" is not a good reason to refuse."
+      },
+      {
+        "ne": "यो अनुचित भेदभाव हो।",
+        "en": "This is unfair discrimination."
+      },
+      {
+        "ne": "यो अनुचित भेदभाव हो।",
+        "en": "This is unfair discrimination."
+      },
+      {
+        "ne": "अपाङ्गता नभएकालाई नराखिने शर्त राख्नु भेदभाव हो।",
+        "en": "Adding a condition others do not face is discrimination."
+      },
+      {
+        "ne": "सही। अनुरोधअनुसार बाधा हटाउनु 合理的配慮 हो।",
+        "en": "Correct. Removing a barrier on request is reasonable accommodation."
+      }
+    ],
+    "keyPhrase": "[合理|ごうり|h][的|てき][配慮|はいりょ|h]の[提供|ていきょう]"
+  },
+  {
+    "id": "q-ningen-rapport",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ningenkankei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[利用者|りようしゃ]とのラポールとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "お[金|かね]の[貸|か]し[借|か]りができる[関係|かんけい]",
+      "[互|たが]いに[信頼|しんらい|h]し[合|あ]える[関係|かんけい]",
+      "[仕事|しごと][以外|いがい]でも[毎日|まいにち][会|あ]う[関係|かんけい]",
+      "[意見|いけん]の[違|ちが]いを[言|い]わない[関係|かんけい]",
+      "[職員|しょくいん]が[利用者|りようしゃ]に[指示|しじ]する[関係|かんけい]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "ラポール नै राम्रो सञ्चारको जग हो। कुरा सुन्ने र वाचा पालना गर्ने बानीले विश्वास बढ्छ।",
+      "en": "Rapport is the base of good communication. Listening and keeping promises build it."
+    },
+    "optionNotes": [
+      {
+        "ne": "पैसा लेनदेन गर्नु हुँदैन।",
+        "en": "Lending money is not appropriate."
+      },
+      {
+        "ne": "सही। ラポール भनेको आपसी विश्वासको सम्बन्ध हो।",
+        "en": "Correct. Rapport is a relationship of mutual trust."
+      },
+      {
+        "ne": "काम बाहिर भेट्नु आवश्यक छैन।",
+        "en": "Meeting outside work is not needed."
+      },
+      {
+        "ne": "फरक विचार पनि भन्न सकिने सम्बन्ध राम्रो हो।",
+        "en": "Good trust allows different opinions."
+      },
+      {
+        "ne": "आदेश दिने सम्बन्ध होइन।",
+        "en": "It is not about giving orders."
+      }
+    ],
+    "keyPhrase": "[信頼|しんらい|h][関係|かんけい]を[築|きず]く"
+  },
+  {
+    "id": "q-ningen-kakuchi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ningenkankei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][福祉職|ふくししょく|h]に[必要|ひつよう]な[自己|じこ][覚知|かくち|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自分|じぶん]の[価値|かち|h][観|かん]や[感情|かんじょう]の[傾向|けいこう|h]を[知|し]ること",
+      "[利用者|りようしゃ]の[過去|かこ]の[生活|せいかつ]を[詳|くわ]しく[調|しら]べること",
+      "[自分|じぶん]の[家庭|かてい]の[悩|なや]みを[同僚|どうりょう]に[話|はな]すこと",
+      "[利用者|りようしゃ]の[気持|きも]ちを[自分|じぶん]だけで[決|き]めること",
+      "[自分|じぶん]の[考|かんが]えを[利用者|りようしゃ]に[理解|りかい]させること"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "आफ्नो मूल्य र भावना थाहा भए पूर्वाग्रह नराखी व्यक्तिलाई हेर्न सकिन्छ।",
+      "en": "When you know your own values, you can see the person without bias."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। आफ्नो सोच र भावनाको बानी चिन्नु हो।",
+        "en": "Correct. It means knowing your own values and emotional habits."
+      },
+      {
+        "ne": "यो व्यक्तिको जानकारी लिने काम हो।",
+        "en": "This is collecting information about the person."
+      },
+      {
+        "ne": "यो 自己覚知 होइन।",
+        "en": "This is not self-awareness."
+      },
+      {
+        "ne": "अनुमानले निर्णय गर्नु गलत हो।",
+        "en": "Deciding by guessing is wrong."
+      },
+      {
+        "ne": "आफ्नो विचार थोपर्नु होइन।",
+        "en": "It is not pushing your ideas on others."
+      }
+    ],
+    "keyPhrase": "[自分|じぶん]の[価値|かち|h][観|かん]を[知|し]る"
+  },
+  {
+    "id": "q-ningen-ojt",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ningenkankei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "OJT（On the Job Training）の[例|れい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[休|やす]みの[日|ひ]に、[自分|じぶん]で[本|ほん]を[買|か]って[勉強|べんきょう]する。",
+      "[仕事|しごと]が[終|お]わった[後|あと]に、[同僚|どうりょう]と[食事|しょくじ]に[行|い]く。",
+      "[先輩|せんぱい]と[一緒|いっしょ]に[働|はたら]きながら、[移乗|いじょう|h]の[方法|ほうほう]を[教|おそ]わる。",
+      "[一|いち][年|ねん]に[一|いち][回|かい]、[施設|しせつ|h][長|ちょう]と[給料|きゅうりょう]の[相談|そうだん]をする。",
+      "[仕事|しごと]を[休|やす]んで、[外|そと]の[会場|かいじょう]で[開|ひら]かれる[研修|けんしゅう]を[受|う]ける。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "OJT = कार्यस्थलमा काम गर्दै सिक्नु। OFF-JT = कामबाट छुट्टिएर तालिम लिनु।",
+      "en": "OJT is learning on the job. OFF-JT is training away from the job."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 自己啓発 (आफैँ पढ्नु) हो।",
+        "en": "This is self-development."
+      },
+      {
+        "ne": "यो तालिम होइन।",
+        "en": "This is not training."
+      },
+      {
+        "ne": "सही। काम गर्दैगर्दा सिक्नु OJT हो।",
+        "en": "Correct. Learning while doing the job is OJT."
+      },
+      {
+        "ne": "यो तालिम होइन।",
+        "en": "This is not training."
+      },
+      {
+        "ne": "यो OFF-JT हो।",
+        "en": "This is OFF-JT."
+      }
+    ],
+    "keyPhrase": "[働|はたら]きながら[教|おそ]わる"
+  },
+  {
+    "id": "q-ningen-pdca",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ningenkankei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "PDCAサイクルの「C（Check）」に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[新|あたら]しい[職員|しょくいん]を[集|あつ]めて、[採用|さいよう]する。",
+      "[評価|ひょうか]をもとに、[方法|ほうほう]を[改善|かいぜん]する。",
+      "[立|た]てた[計画|けいかく]のとおりに[実行|じっこう]する。",
+      "[実施|じっし]した[結果|けっか]を、[目標|もくひょう|h]と[比|くら]べて[評価|ひょうか]する。",
+      "[目標|もくひょう|h]を[決|き]めて、[行|おこな]う[計画|けいかく]を[立|た]てる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "P योजना → D कार्यान्वयन → C मूल्याङ्कन → A सुधार।",
+      "en": "Plan, Do, Check, Act: plan, carry out, evaluate, improve."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो PDCA को चरण होइन।",
+        "en": "This is not a PDCA step."
+      },
+      {
+        "ne": "यो A (Act) हो।",
+        "en": "This is A (Act)."
+      },
+      {
+        "ne": "यो D (Do) हो।",
+        "en": "This is D (Do)."
+      },
+      {
+        "ne": "सही। Check = जाँच र मूल्याङ्कन।",
+        "en": "Correct. Check means evaluating results."
+      },
+      {
+        "ne": "यो P (Plan) हो।",
+        "en": "This is P (Plan)."
+      }
+    ],
+    "keyPhrase": "[計画|けいかく]・[実行|じっこう]・[評価|ひょうか]・[改善|かいぜん]"
+  },
+  {
+    "id": "q-commu-keicho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[傾聴|けいちょう|h]の[技法|ぎほう|h]を[用|もち]いた[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[話|はなし]が[分|わ]からなくても、[分|わ]かったふりをする。",
+      "[時間|じかん]がないので、[話|はなし]を[短|みじか]くまとめてもらう。",
+      "うなずきながら、[相手|あいて]の[話|はなし]を[最後|さいご]まで[聞|き]く。",
+      "[話|はなし]の[途中|とちゅう]で、[自分|じぶん]の[意見|いけん]をはっきり[伝|つた]える。",
+      "[記録|きろく]を[書|か]きながら、[下|した]を[向|む]いて[話|はなし]を[聞|き]く。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "傾聴 मा टाउको हल्लाउने (うなずき) र हजुर–हजुर भन्ने (あいづち) ले सुनिरहेको देखाउँछ।",
+      "en": "In active listening, nodding and short responses show that you are listening."
+    },
+    "optionNotes": [
+      {
+        "ne": "नबुझी बुझेको जस्तो गर्नु इमानदारी होइन।",
+        "en": "Pretending to understand is not honest."
+      },
+      {
+        "ne": "हतार गराउँदा मनको कुरा आउँदैन।",
+        "en": "Rushing stops the person from opening up."
+      },
+      {
+        "ne": "सही। टाउको हल्लाउँदै अन्त्यसम्म सुन्नु 傾聴 हो।",
+        "en": "Correct. Nodding and listening to the end is active listening."
+      },
+      {
+        "ne": "बीचमा रोक्नु 傾聴 होइन।",
+        "en": "Interrupting is not active listening."
+      },
+      {
+        "ne": "अनुहार नहेरी सुन्दा \"सुनेको छैन\" जस्तो लाग्छ।",
+        "en": "Looking down seems uninterested."
+      }
+    ],
+    "keyPhrase": "[最後|さいご]まで[話|はなし]を[聞|き]く"
+  },
+  {
+    "id": "q-commu-closed",
+    "type": "question",
+    "origin": "practice",
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[閉|と]じられた[質問|しつもん]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「[今|いま]、どんなお[気持|きも]ちですか」",
+      "「[昨日|きのう]はどのように[過|す]ごしましたか」",
+      "「これからどうしたいですか」",
+      "「どんな[食|た]べ[物|もの]が[好|す]きですか」",
+      "「[昼|ひる]ごはんは[食|た]べましたか」"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "閉じられた質問 \"हो/होइन\" वा एक शब्दले जवाफ दिन मिल्ने प्रश्न हो। थाकेको व्यक्तिलाई पनि सजिलो हुन्छ।",
+      "en": "A closed question can be answered with yes, no or one word. It is easy for a tired person."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो खुला प्रश्न हो।",
+        "en": "This is an open question."
+      },
+      {
+        "ne": "यो खुला प्रश्न हो।",
+        "en": "This is an open question."
+      },
+      {
+        "ne": "यो खुला प्रश्न हो।",
+        "en": "This is an open question."
+      },
+      {
+        "ne": "यो खुला प्रश्न हो।",
+        "en": "This is an open question."
+      },
+      {
+        "ne": "सही। \"हो/होइन\" ले जवाफ दिन मिल्छ।",
+        "en": "Correct. It can be answered with yes or no."
+      }
+    ],
+    "keyPhrase": "「はい」「いいえ」で[答|こた]えられる[質問|しつもん]"
+  },
+  {
+    "id": "q-commu-nancho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[加齢|かれい|h][性|せい][難聴|なんちょう|h]のある[利用者|りようしゃ]に[話|はな]しかけるときの[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "マスクをして、[早口|はやくち]で[短|みじか]く[話|はな]す。",
+      "テレビの[音|おと]を[大|おお]きくして、[近|ちか]くで[話|はな]す。",
+      "[耳元|みみもと]で、できるだけ[大声|おおごえ]で[叫|さけ]ぶ。",
+      "[正面|しょうめん]から、[低|ひく]めの[声|こえ]でゆっくり[話|はな]す。",
+      "[後|うし]ろから、[高|たか]い[声|こえ]で[名前|なまえ]を[呼|よ]ぶ。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "अनुहार देखिने गरी अगाडिबाट, शान्त ठाउँमा, अलि गहिरो आवाजले बिस्तारै बोल्नुहोस्।",
+      "en": "Face the person in a quiet place and speak slowly in a slightly low voice."
+    },
+    "optionNotes": [
+      {
+        "ne": "मुख नदेखिँदा र छिटो बोल्दा बुझ्न गाह्रो हुन्छ।",
+        "en": "A covered mouth and fast speech are hard to follow."
+      },
+      {
+        "ne": "वरपरको आवाज घटाउनुपर्छ।",
+        "en": "Background noise should be reduced."
+      },
+      {
+        "ne": "चिच्याउँदा आवाज फाटेर झन् नबुझिने हुन्छ।",
+        "en": "Shouting distorts the sound."
+      },
+      {
+        "ne": "सही। मसिनो (高い) आवाज सुन्न गाह्रो हुने भएकाले अलि गहिरो आवाज राम्रो हुन्छ।",
+        "en": "Correct. High sounds are hard to hear, so a lower voice helps."
+      },
+      {
+        "ne": "पछाडिबाट र मसिनो आवाजमा बोल्दा सुनिँदैन, तर्सिन पनि सक्छ।",
+        "en": "From behind in a high voice is hard to hear and may startle."
+      }
+    ],
+    "keyPhrase": "[正面|しょうめん]から、ゆっくり[話|はな]す"
+  },
+  {
+    "id": "q-commu-shitsugo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[言葉|ことば]の[理解|りかい]はできるが、[話|はな]すことが[難|むずか]しい[運動|うんどう][性|せい][失語|しつご|h]の[利用者|りようしゃ]との[会話|かいわ]の[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "「はい」か「いいえ」で[答|こた]えられる[質問|しつもん]をする。",
+      "[答|こた]えに[時間|じかん]がかかるときは、[先|さき]に[言|い]ってしまう。",
+      "[言|い]い[間違|まちが]えたときは、すぐに[直|なお]して[言|い]わせる。",
+      "[子|こ]どもに[話|はな]すように、やさしい[言葉|ことば]で[話|はな]す。",
+      "[五十|ごじゅう][音|おん][表|ひょう]の[文字|もじ]を[指|さ]して、[文|ぶん]を[作|つく]ってもらう。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "運動性失語 मा कुरा बुझिन्छ तर शब्द निस्कन गाह्रो हुन्छ। हो/होइन प्रश्न र तस्बिर उपयोगी हुन्छन्।",
+      "en": "In motor aphasia the person understands but cannot find words. Yes/no questions and pictures help."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। बुझ्न सक्ने भएकाले छोटो जवाफ सजिलो हुन्छ।",
+        "en": "Correct. They understand, so short answers are easiest."
+      },
+      {
+        "ne": "पर्खनुपर्छ, अगाडि नै भनिदिनु हुँदैन।",
+        "en": "Wait; do not finish the sentence for them."
+      },
+      {
+        "ne": "धेरै सच्याउँदा बोल्ने इच्छा घट्छ।",
+        "en": "Constant correction lowers the wish to speak."
+      },
+      {
+        "ne": "वयस्कको सम्मान गर्नुपर्छ।",
+        "en": "Respect them as an adult."
+      },
+      {
+        "ne": "失語 मा अक्षर प्रयोग गर्न पनि गाह्रो हुन्छ।",
+        "en": "With aphasia, using letters is also hard."
+      }
+    ],
+    "keyPhrase": "「はい」か「いいえ」で[答|こた]えられる[質問|しつもん]"
+  },
+  {
+    "id": "q-commu-kiroku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "認定介護福祉士養成研修 科目案内 (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12200000/000791436.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][記録|きろく]の[書|か]き[方|かた]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[消|け]しやすいように、[鉛筆|えんぴつ]で[書|か]く。",
+      "[自分|じぶん]が[見|み]た[事実|じじつ]を、[具体|ぐたい|h][的|てき]に[書|か]く。",
+      "[一|いち][週間|しゅうかん][分|ぶん]を、まとめて[書|か]く。",
+      "[自分|じぶん]の[推測|すいそく|h]を、[事実|じじつ]のように[書|か]く。",
+      "[分|わ]からないことは、[想像|そうぞう]して[書|か]く。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "कहिले, कहाँ, कसले, के, कसरी (5W1H) लेख्नुहोस्। छोटो वाक्यमा तथ्य लेख्नु राम्रो हो।",
+      "en": "Write when, where, who, what, why and how. Short factual sentences are best."
+    },
+    "optionNotes": [
+      {
+        "ne": "मेटिन नसक्ने कलमले लेख्नुपर्छ।",
+        "en": "Use ink that cannot be erased."
+      },
+      {
+        "ne": "सही। अनुमान होइन, देखेको कुरा स्पष्ट लेख्ने।",
+        "en": "Correct. Write clearly what you saw, not guesses."
+      },
+      {
+        "ne": "बिर्सिने भएकाले छिटो लेख्नुपर्छ।",
+        "en": "Write soon, before you forget."
+      },
+      {
+        "ne": "अनुमान र तथ्य छुट्याउनुपर्छ।",
+        "en": "Facts and guesses must be kept separate."
+      },
+      {
+        "ne": "नबुझेको कुरा सोधेर लेख्नुपर्छ।",
+        "en": "Ask, then record it."
+      }
+    ],
+    "keyPhrase": "[見|み]た[事実|じじつ]を[具体|ぐたい|h][的|てき]に[書|か]く"
+  }
+]

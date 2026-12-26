@@ -1,0 +1,527 @@
+[
+  {
+    "id": "q-seikatsu-chakui",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[左|ひだり][片麻痺|かたまひ|h]の[利用者|りようしゃ]が、[前開|まえびら]きの[上着|うわぎ]を[着|き]るときの[介護|かいご]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[右腕|みぎうで]から[袖|そで|h]を[通|とお]してもらう。",
+      "[左腕|ひだりうで]から[袖|そで|h]を[通|とお]してもらう。",
+      "[立|た]ったままで[着|き][替|が]えてもらう。",
+      "[職員|しょくいん]がすべての[動作|どうさ]を[行|おこな]う。",
+      "[両腕|りょううで]を[同時|どうじ]に[袖|そで|h]に[通|とお]してもらう。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "नियम 脱健着患: फुकाल्दा राम्रो पट्टि (健側) बाट, लगाउँदा लकवा भएको पट्टि (患側) बाट।",
+      "en": "The rule is 脱健着患: undress from the good side, dress from the affected side."
+    },
+    "optionNotes": [
+      {
+        "ne": "राम्रो हातबाट सुरु गर्दा लकवा भएको हात हाल्न गाह्रो हुन्छ।",
+        "en": "Starting with the good arm makes the affected arm hard to dress."
+      },
+      {
+        "ne": "सही। लगाउँदा लकवा भएको (患側) हातबाट सुरु।",
+        "en": "Correct. When dressing, start with the affected arm."
+      },
+      {
+        "ne": "लड्ने खतरा हुन्छ; बसेर फेर्ने।",
+        "en": "There is a risk of falling; change while sitting."
+      },
+      {
+        "ne": "आफैँले गर्न सक्ने कुरा गर्न दिनुपर्छ।",
+        "en": "The person should do what they can."
+      },
+      {
+        "ne": "दुवै हात सँगै हाल्न गाह्रो र दुख्न सक्छ।",
+        "en": "Both arms at once is hard and may hurt."
+      }
+    ],
+    "keyPhrase": "[脱健着患|だっけんちゃっかん]"
+  },
+  {
+    "id": "q-seikatsu-kaidan",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[左|ひだり][片麻痺|かたまひ|h]の[利用者|りようしゃ]が、[杖|つえ|h]を[使|つか]って[階段|かいだん]を[上|のぼ]るときの[順番|じゅんばん]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[左足|ひだりあし] → [右足|みぎあし] → [杖|つえ|h]",
+      "[杖|つえ|h] → [左足|ひだりあし] → [右足|みぎあし]",
+      "[杖|つえ|h] → [右足|みぎあし] → [左足|ひだりあし]",
+      "[左足|ひだりあし] → [杖|つえ|h] → [右足|みぎあし]",
+      "[右足|みぎあし] → [左足|ひだりあし] → [杖|つえ|h]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "चढ्दा: लट्ठी → राम्रो खुट्टा → लकवा भएको खुट्टा। ओर्लिँदा: लट्ठी → लकवा भएको खुट्टा → राम्रो खुट्टा।",
+      "en": "Up: cane, good leg, affected leg. Down: cane, affected leg, good leg."
+    },
+    "optionNotes": [
+      {
+        "ne": "लट्ठी अन्तिममा राख्दा लड्ने खतरा हुन्छ।",
+        "en": "Moving the cane last risks a fall."
+      },
+      {
+        "ne": "यो ओर्लिँदाको क्रम हो।",
+        "en": "This is the order for going down."
+      },
+      {
+        "ne": "सही। माथि चढ्दा राम्रो खुट्टा पहिला।",
+        "en": "Correct. Going up, the good leg goes first."
+      },
+      {
+        "ne": "पहिला लट्ठी टेकेर स्थिर हुनुपर्छ।",
+        "en": "The cane should go first for stability."
+      },
+      {
+        "ne": "लट्ठी अन्तिममा राख्दा लड्ने खतरा हुन्छ।",
+        "en": "Moving the cane last risks a fall."
+      }
+    ],
+    "keyPhrase": "[上|のぼ]るときは[健側|けんそく]の[足|あし]から"
+  },
+  {
+    "id": "q-seikatsu-kaidankaijo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[片麻痺|かたまひ|h]の[利用者|りようしゃ]が[階段|かいだん]を[上|のぼ]るときに、[介護|かいご][福祉職|ふくししょく|h]が[立|た]つ[位置|いち]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用者|りようしゃ]の[患側|かんそく]の、[一段|いちだん][下|した]",
+      "[階段|かいだん]の[一番|いちばん][上|うえ]の、[広|ひろ]い[場所|ばしょ]",
+      "[利用者|りようしゃ]の[正面|しょうめん]の、[二|に][段|だん][上|うえ]",
+      "[利用者|りようしゃ]の[健側|けんそく]の、[一段|いちだん][上|うえ]",
+      "[階段|かいだん]の[一番|いちばん][下|した]の、[広|ひろ]い[場所|ばしょ]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "चढ्दा पछाडितिर लड्न सक्छ, त्यसैले एक खुट्किलो तल र लकवा भएको पट्टि उभिनुहोस्।",
+      "en": "Going up, a person may fall backward, so stand one step below on the affected side."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। लड्न सक्ने दिशा, अर्थात् लकवा पट्टि र पछाडि, बस्नुपर्छ।",
+        "en": "Correct. Stand where the person may fall: behind and on the affected side."
+      },
+      {
+        "ne": "धेरै टाढा हुन्छ।",
+        "en": "This is too far away."
+      },
+      {
+        "ne": "पछाडि लड्दा समात्न सकिँदैन।",
+        "en": "You could not support a backward fall."
+      },
+      {
+        "ne": "लड्दा समात्न सकिँदैन।",
+        "en": "You could not support a fall from there."
+      },
+      {
+        "ne": "धेरै टाढा हुन्छ।",
+        "en": "This is too far away."
+      }
+    ],
+    "keyPhrase": "[患側|かんそく]の[一段|いちだん][下|した]に[立|た]つ"
+  },
+  {
+    "id": "q-seikatsu-kudari",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[車|くるま]いすで[急|きゅう]な[坂|さか|h]を[下|お]りるときの[介助|かいじょ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[前輪|ぜんりん]を[上|あ]げたまま、[前向|まえむ]きで[下|お]りる。",
+      "[前向|まえむ]きで、[片手|かたて]で[押|お]して[下|お]りる。",
+      "[前向|まえむ]きで、[速|はや]く[下|お]りる。",
+      "[後|うし]ろ[向|む]きで、ゆっくり[下|お]りる。",
+      "[利用者|りようしゃ]に[車輪|しゃりん]を[止|と]めてもらいながら[下|お]りる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "ठाडो भिरालोमा ह्वीलचेयर पछाडि फर्काएर, पछाडि हेर्दै बिस्तारै ओर्लिनुहोस्।",
+      "en": "On a steep slope, go down backward slowly while checking behind you."
+    },
+    "optionNotes": [
+      {
+        "ne": "भिरालोमा अस्थिर र खतरनाक हुन्छ।",
+        "en": "This is unstable on a steep slope."
+      },
+      {
+        "ne": "एक हातले नियन्त्रण गर्न सकिँदैन।",
+        "en": "One hand cannot control the chair."
+      },
+      {
+        "ne": "व्यक्ति अगाडि खस्न सक्छ।",
+        "en": "The person may fall forward."
+      },
+      {
+        "ne": "सही। अगाडि झरेर खस्ने खतरा हुँदैन।",
+        "en": "Correct. The person will not slide forward."
+      },
+      {
+        "ne": "हात च्यापिन सक्छ।",
+        "en": "The hands could be injured."
+      }
+    ],
+    "keyPhrase": "[急|きゅう]な[坂|さか|h]は[後|うし]ろ[向|む]きで[下|お]りる"
+  },
+  {
+    "id": "q-seikatsu-ijoichi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[左|ひだり][片麻痺|かたまひ|h]の[利用者|りようしゃ]が、ベッドの[端|はし]に[座|すわ]った[姿勢|しせい|h]から[車|くるま]いすへ[移乗|いじょう|h]するときの[車|くるま]いすの[位置|いち]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用者|りようしゃ]から2m[離|はな]して[置|お]く。",
+      "[利用者|りようしゃ]の[手|て]が[届|とど]かない[所|ところ]に[置|お]く。",
+      "[利用者|りようしゃ]の[背中|せなか][側|がわ]に[置|お]く。",
+      "[利用者|りようしゃ]の[左側|ひだりがわ]に[置|お]く。",
+      "[利用者|りようしゃ]の[右側|みぎがわ]に[置|お]く。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "सार्दा ह्वीलचेयर राम्रो पट्टि राखिन्छ र ब्रेक लगाइन्छ।",
+      "en": "For a transfer, put the wheelchair on the good side and lock the brakes."
+    },
+    "optionNotes": [
+      {
+        "ne": "धेरै टाढा भए लड्ने खतरा हुन्छ।",
+        "en": "Too far away; there is a risk of falling."
+      },
+      {
+        "ne": "हातले समात्न सक्ने ठाउँ चाहिन्छ।",
+        "en": "The person needs to be able to reach it."
+      },
+      {
+        "ne": "पछाडि सर्न मिल्दैन।",
+        "en": "The person cannot move backward over the bed."
+      },
+      {
+        "ne": "लकवा भएको पट्टि सर्न गाह्रो हुन्छ।",
+        "en": "Moving toward the affected side is hard."
+      },
+      {
+        "ne": "सही। राम्रो पट्टि (健側) राख्दा आफ्नो बल प्रयोग गर्न सकिन्छ।",
+        "en": "Correct. On the good side, the person can use their own strength."
+      }
+    ],
+    "keyPhrase": "[車|くるま]いすは[健側|けんそく]に[置|お]く"
+  },
+  {
+    "id": "q-seikatsu-dansa",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[車|くるま]いすで[段差|だんさ]を[上|あ]がるとき、[介護|かいご][福祉職|ふくししょく|h]がはじめに[行|おこな]うこととして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ティッピングレバーを[踏|ふ]んで、[前輪|ぜんりん]を[上|あ]げる。",
+      "[利用者|りようしゃ]に[立|た]ってもらい、[車|くるま]いすだけを[運|はこ]ぶ。",
+      "[車|くるま]いすを[後|うし]ろから[強|つよ]く[押|お]して、[勢|いきお]いで[上|あ]がる。",
+      "ブレーキをかけたまま、[後輪|こうりん]を[持|も]ち[上|あ]げる。",
+      "フットサポートを[持|も]って、[前輪|ぜんりん]を[持|も]ち[上|あ]げる。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "पहिला \"अब अगाडि उठाउँछु\" भनेर बोल्नुहोस्, अनि लिभर टेकेर अगाडिको पाङ्ग्रा उठाउनुहोस्।",
+      "en": "First tell the person, then step on the lever and raise the front wheels."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। लिभर टेकेर अगाडिको पाङ्ग्रा उठाइन्छ।",
+        "en": "Correct. Step on the tipping lever to raise the front wheels."
+      },
+      {
+        "ne": "उभिन नसक्ने व्यक्तिका लागि खतरनाक हुन्छ।",
+        "en": "This is dangerous for a person who cannot stand well."
+      },
+      {
+        "ne": "व्यक्ति झट्का खाएर खस्न सक्छ।",
+        "en": "The jolt could throw the person out."
+      },
+      {
+        "ne": "पहिले अगाडिको पाङ्ग्रा उठाउनुपर्छ।",
+        "en": "The front wheels must be raised first."
+      },
+      {
+        "ne": "यो भाग समात्दा व्यक्ति असुरक्षित हुन्छ।",
+        "en": "Lifting by the footrest is unsafe."
+      }
+    ],
+    "keyPhrase": "ティッピングレバーを[踏|ふ]む"
+  },
+  {
+    "id": "q-seikatsu-heatshock",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "入浴中の事故防止 (Consumer Affairs Agency)",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_009/",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[冬|ふゆ]の[入浴|にゅうよく]で、[急|きゅう]な[血圧|けつあつ]の[変化|へんか]を[防|ふせ]ぐための[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "お[湯|ゆ]の[温度|おんど]を、43[度|ど][以上|いじょう]に[高|たか]くしておく。",
+      "[脱衣|だつい|h][所|じょ]を[涼|すず]しくして、[浴室|よくしつ|h]だけを[暖|あたた]める。",
+      "[入浴|にゅうよく]の[前|まえ]に、[脱衣|だつい|h][所|じょ]と[浴室|よくしつ|h]を[暖|あたた]めておく。",
+      "お[湯|ゆ]から[出|で]るときは、[急|いそ]いで[立|た]ち[上|あ]がる。",
+      "[体|からだ]が[温|あたた]まるまで、30[分|ぷん][以上|いじょう]お[湯|ゆ]につかる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "उपभोक्ता मामिला एजेन्सी (消費者庁) को सल्लाह: कोठा तताउने, पानी 41 डिग्रीसम्म, करिब 10 मिनेट।",
+      "en": "Consumer Affairs Agency advice: warm the rooms, water up to 41 degrees, about 10 minutes."
+    },
+    "optionNotes": [
+      {
+        "ne": "41 डिग्री वा कम राख्न सिफारिस छ।",
+        "en": "41 degrees or lower is recommended."
+      },
+      {
+        "ne": "तापक्रमको फरक बढ्छ।",
+        "en": "This increases the gap."
+      },
+      {
+        "ne": "सही। तापक्रमको फरक घट्छ।",
+        "en": "Correct. This reduces the temperature gap."
+      },
+      {
+        "ne": "हतारमा उठ्दा रिँगटा लाग्न सक्छ।",
+        "en": "Standing up quickly can cause dizziness."
+      },
+      {
+        "ne": "करिब 10 मिनेटसम्म मात्र सिफारिस छ।",
+        "en": "About 10 minutes at most is recommended."
+      }
+    ],
+    "keyPhrase": "[脱衣|だつい|h][所|じょ]と[浴室|よくしつ|h]を[暖|あたた]める"
+  },
+  {
+    "id": "q-seikatsu-kakeyu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[入浴|にゅうよく]の[介助|かいじょ|h]で、はじめにお[湯|ゆ]をかける[部位|ぶい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[首|くび]",
+      "[胸|むね]",
+      "[背中|せなか]",
+      "[頭|あたま]",
+      "[足先|あしさき]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "पहिला आफूले पानीको तापक्रम जाँच्नुहोस्, अनि बोलेर, खुट्टाको औँलाबाट बिस्तारै मुटुतिर हाल्नुहोस्।",
+      "en": "Check the temperature yourself, tell the person, then pour from the toes toward the heart."
+    },
+    "optionNotes": [
+      {
+        "ne": "मुटु र टाउको नजिक हुन्छ।",
+        "en": "It is near the heart and head."
+      },
+      {
+        "ne": "मुटु नजिक भएकाले झट्का पर्छ।",
+        "en": "It is near the heart and gives a shock."
+      },
+      {
+        "ne": "मुटु नजिक हुन्छ।",
+        "en": "It is near the heart."
+      },
+      {
+        "ne": "अचानक टाउकोमा हाल्नु हुँदैन।",
+        "en": "Do not start with the head."
+      },
+      {
+        "ne": "सही। मुटुबाट टाढाबाट सुरु गर्दा शरीरलाई कम भार पर्छ।",
+        "en": "Correct. Starting far from the heart puts less strain on the body."
+      }
+    ],
+    "keyPhrase": "[心臓|しんぞう]から[遠|とお]い[所|ところ]からお[湯|ゆ]をかける"
+  },
+  {
+    "id": "q-seikatsu-me",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[清拭|せいしき|h]で、[目|め]の[周|まわ]りをふくときの[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[石|せっ]けんをつけた[布|ぬの]でふく。",
+      "[目頭|めがしら|h]から[目尻|めじり|h]に[向|む]かってふく。",
+      "[目尻|めじり|h]から[目頭|めがしら|h]に[向|む]かってふく。",
+      "[目|め]の[上|うえ]を[強|つよ]くこすってふく。",
+      "[同|おな]じ[面|めん]で[両方|りょうほう]の[目|め]をふく。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "आँखा भित्री कुनाबाट बाहिरतिर, प्रत्येक पटक कपडाको सफा भागले पुछ्नुहोस्।",
+      "en": "Wipe from the inner to the outer corner, using a clean part of the cloth each time."
+    },
+    "optionNotes": [
+      {
+        "ne": "साबुन आँखामा पस्न सक्छ।",
+        "en": "Soap could get into the eyes."
+      },
+      {
+        "ne": "सही। भित्री कुनाबाट बाहिरतिर।",
+        "en": "Correct. Wipe from the inner corner outward."
+      },
+      {
+        "ne": "फोहोर भित्री कुनातिर जान्छ।",
+        "en": "Dirt moves toward the inner corner."
+      },
+      {
+        "ne": "आँखा वरपरको छाला नाजुक हुन्छ।",
+        "en": "The skin around the eyes is delicate."
+      },
+      {
+        "ne": "एउटाबाट अर्को आँखामा सङ्क्रमण सर्न सक्छ।",
+        "en": "Infection could spread from one eye to the other."
+      }
+    ],
+    "keyPhrase": "[目頭|めがしら|h]から[目尻|めじり|h]へ"
+  },
+  {
+    "id": "q-seikatsu-inbu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[女性|じょせい]の[利用者|りようしゃ]の[陰部|いんぶ|h]を[洗|あら]うときの[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[熱|あつ]いお[湯|ゆ]で[強|つよ]くこすって[洗|あら]う。",
+      "[後|うし]ろから[前|まえ]に[向|む]かって[洗|あら]う。",
+      "[汚|よご]れが[見|み]えるときだけ[洗|あら]う。",
+      "[前|まえ]から[後|うし]ろに[向|む]かって[洗|あら]う。",
+      "カーテンを[開|あ]けたままで[洗|あら]う。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "अगाडिबाट पछाडि धुँदा पिसाबको सङ्क्रमण (尿路感染) को खतरा घट्छ।",
+      "en": "Washing front to back lowers the risk of urinary infection."
+    },
+    "optionNotes": [
+      {
+        "ne": "छाला नाजुक हुन्छ; मनतातो पानी प्रयोग गर्ने।",
+        "en": "The skin is delicate; use lukewarm water."
+      },
+      {
+        "ne": "कीटाणु मूत्रमार्गतिर सर्छ।",
+        "en": "This moves germs toward the urethra."
+      },
+      {
+        "ne": "नदेखिए पनि सफा राख्नुपर्छ।",
+        "en": "Keep it clean even if dirt is not visible."
+      },
+      {
+        "ne": "सही। मलद्वारको कीटाणु मूत्रमार्गमा जानबाट रोकिन्छ।",
+        "en": "Correct. This keeps germs from the anus away from the urethra."
+      },
+      {
+        "ne": "गोपनीयता जोगाउनुपर्छ।",
+        "en": "Privacy must be protected."
+      }
+    ],
+    "keyPhrase": "[前|まえ]から[後|うし]ろに[洗|あら]う"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "q-iryo-chushi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "喀痰吸引等研修テキスト 喀痰吸引 (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12200000/000521904.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[喀痰|かくたん|h][吸引|きゅういん|h]の[途中|とちゅう]で、[利用者|りようしゃ]の[顔色|かおいろ|h]が[悪|わる]くなったときに、はじめに[行|おこな]う[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[痰|たん|h]がなくなるまで[続|つづ]ける。",
+      "[利用者|りようしゃ]に[水|みず]を[飲|の]ませる。",
+      "[吸引|きゅういん|h]の[圧力|あつりょく|h]を[高|たか]くする。",
+      "[記録|きろく]を[書|か]いてから[考|かんが]える。",
+      "すぐに[吸引|きゅういん|h]を[中止|ちゅうし]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "तुरुन्त रोक्ने → अवस्था हेर्ने → नर्सलाई खबर गर्ने → रेकर्ड गर्ने। एक पटकको 吸引 10 सेकेन्डभित्र राख्ने।",
+      "en": "Stop, check the person, tell the nurse, then record. Keep each suction within 10 seconds."
+    },
+    "optionNotes": [
+      {
+        "ne": "लामो समय तान्दा सास फेर्न सकिँदैन।",
+        "en": "Long suction stops the person from breathing."
+      },
+      {
+        "ne": "श्वासनलीमा जान सक्छ।",
+        "en": "Water could enter the airway."
+      },
+      {
+        "ne": "झन् खतरनाक हुन्छ।",
+        "en": "This is more dangerous."
+      },
+      {
+        "ne": "पहिले सुरक्षा, पछि रेकर्ड।",
+        "en": "Safety first, record later."
+      },
+      {
+        "ne": "सही। अक्सिजन घटेको हुन सक्छ।",
+        "en": "Correct. Oxygen may be falling."
+      }
+    ],
+    "keyPhrase": "すぐに[中止|ちゅうし]する"
+  },
+  {
+    "id": "q-iryo-outo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "喀痰吸引等研修テキスト 経管栄養 (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12200000/000521905.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[胃|い]ろうによる[経管|けいかん|h][栄養|えいよう|h]の[注入|ちゅうにゅう|h][中|ちゅう]に、[利用者|りようしゃ]が[嘔吐|おうと|h]したときに、[介護|かいご][福祉士|ふくしし]がはじめに[行|おこな]う[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[注入|ちゅうにゅう|h]を[止|と]めて、[看護|かんご][職|しょく]に[連絡|れんらく]する。",
+      "[注入|ちゅうにゅう|h]を[続|つづ]けて、[様子|ようす]を[見|み]る。",
+      "[注入|ちゅうにゅう|h]を[速|はや]くして、[早|はや]く[終|お]わらせる。",
+      "[胃|い]ろうのチューブを、[自分|じぶん]で[抜|ぬ]く。",
+      "[栄養|えいよう|h][剤|ざい]を[水|みず]に[替|か]えて、[注入|ちゅうにゅう|h]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "नली बन्द गर्ने, टाउको एकातिर फर्काउने र तुरुन्त नर्सलाई बोलाउने।",
+      "en": "Stop the flow, turn the face to the side and call the nurse at once."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "श्वासनलीमा जान सक्छ।",
+        "en": "Vomit could enter the airway."
+      },
+      {
+        "ne": "बान्ता बढ्छ, खतरनाक हुन्छ।",
+        "en": "This increases vomiting and is dangerous."
+      },
+      {
+        "ne": "केयरवर्करले नली झिक्न मिल्दैन।",
+        "en": "Care workers must not remove the tube."
+      },
+      {
+        "ne": "केही पनि हाल्नु हुँदैन।",
+        "en": "Nothing more should be given."
+      }
+    ],
+    "keyPhrase": "[注入|ちゅうにゅう|h]を[止|と]めて[連絡|れんらく]する"
+  },
+  {
+    "id": "q-katei-junban",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][過程|かてい|h]を[展開|てんかい]する[順番|じゅんばん]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[計画|けいかく]の[立案|りつあん|h] → アセスメント → [評価|ひょうか] → [実施|じっし]",
+      "[実施|じっし] → [計画|けいかく]の[立案|りつあん|h] → アセスメント → [評価|ひょうか]",
+      "[評価|ひょうか] → [実施|じっし] → [計画|けいかく]の[立案|りつあん|h] → アセスメント",
+      "アセスメント → [計画|けいかく]の[立案|りつあん|h] → [実施|じっし] → [評価|ひょうか]",
+      "アセスメント → [実施|じっし] → [計画|けいかく]の[立案|りつあん|h] → [評価|ひょうか]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "मूल्याङ्कनपछि चाहिए फेरि アセスメント मा फर्किन्छ, चक्र जस्तै।",
+      "en": "After evaluation, return to assessment if needed, like a cycle."
+    },
+    "optionNotes": [
+      {
+        "ne": "योजना अघि जानकारी चाहिन्छ।",
+        "en": "Information is needed before planning."
+      },
+      {
+        "ne": "योजनाबिना काम सुरु गर्नु हुँदैन।",
+        "en": "Do not act without a plan."
+      },
+      {
+        "ne": "मूल्याङ्कन काम गरेपछि हुन्छ।",
+        "en": "Evaluation comes after carrying out care."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "काम गर्नुअघि योजना चाहिन्छ।",
+        "en": "The plan comes before the action."
+      }
+    ],
+    "keyPhrase": "アセスメント・[計画|けいかく]・[実施|じっし]・[評価|ひょうか]"
+  },
+  {
+    "id": "q-katei-shukan",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[利用者|りようしゃ]の[情報|じょうほう]のうち、[主観|しゅかん|h][的|てき][情報|じょうほう]に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[一|いち]か[月|げつ]で[体重|たいじゅう]が2kg[減|へ]ったという[記録|きろく]",
+      "[今朝|けさ]の[体温|たいおん]が37.5[度|ど]だったという[測定|そくてい]の[結果|けっか]",
+      "「[足|あし]が[痛|いた]くて[歩|ある]きたくない」という[本人|ほんにん]の[言葉|ことば]",
+      "[廊下|ろうか|h]を20m[歩|ある]いたというリハビリの[記録|きろく]",
+      "[昼食|ちゅうしょく]を[半分|はんぶん][残|のこ]したという[食事|しょくじ]の[記録|きろく]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "主観的情報 = व्यक्तिको भनाइ र भावना। 客観的情報 = नापेको वा देखेको कुरा। दुवै चाहिन्छ।",
+      "en": "Subjective information is the person's words and feelings. Objective information is measured or observed. You need both."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो नापेको तथ्य (客観的情報) हो।",
+        "en": "This is a measured fact (objective)."
+      },
+      {
+        "ne": "यो नापेको तथ्य (客観的情報) हो।",
+        "en": "This is a measured fact (objective)."
+      },
+      {
+        "ne": "सही। व्यक्तिले आफैँ भनेको र महसुस गरेको कुरा।",
+        "en": "Correct. It is what the person feels and says."
+      },
+      {
+        "ne": "यो देखिएको तथ्य (客観的情報) हो।",
+        "en": "This is an observed fact (objective)."
+      },
+      {
+        "ne": "यो देखिएको तथ्य (客観的情報) हो।",
+        "en": "This is an observed fact (objective)."
+      }
+    ],
+    "keyPhrase": "[本人|ほんにん]の[言葉|ことば]は[主観|しゅかん|h][的|てき][情報|じょうほう]"
+  },
+  {
+    "id": "q-katei-tankimokuhyo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][計画|けいかく]の[短期|たんき][目標|もくひょう|h]の[書|か]き[方|かた]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "すべての[利用者|りようしゃ]に、[同|おな]じ[目標|もくひょう|h]を[書|か]く。",
+      "[達成|たっせい|h]したかどうかを、[確認|かくにん]できるように[書|か]く。",
+      "[達成|たっせい|h]が[難|むずか]しい、とても[高|たか]い[目標|もくひょう|h]を[書|か]く。",
+      "[職員|しょくいん]が[行|おこな]う[仕事|しごと]の[内容|ないよう]を、[目標|もくひょう|h]として[書|か]く。",
+      "[期間|きかん]を[決|き]めずに、[自由|じゆう]に[書|か]く。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "राम्रो उदाहरण: \"एक महिनाभित्र, लट्ठी टेकेर भोजन कक्षसम्म हिँड्न सक्ने।\"",
+      "en": "A good example: \"Within one month, can walk to the dining room with a cane.\""
+    },
+    "optionNotes": [
+      {
+        "ne": "लक्ष्य व्यक्तिअनुसार फरक हुन्छ।",
+        "en": "Goals differ for each person."
+      },
+      {
+        "ne": "सही। कहिले र कति भन्ने स्पष्ट हुनुपर्छ।",
+        "en": "Correct. When and how much must be clear."
+      },
+      {
+        "ne": "पुग्न सकिने लक्ष्य राख्नुपर्छ।",
+        "en": "The goal should be reachable."
+      },
+      {
+        "ne": "लक्ष्य व्यक्तिको हो, कर्मचारीको होइन।",
+        "en": "The goal belongs to the person, not the staff."
+      },
+      {
+        "ne": "अवधि तोक्नुपर्छ।",
+        "en": "A time limit is needed."
+      }
+    ],
+    "keyPhrase": "[達成|たっせい|h]を[確認|かくにん]できる[目標|もくひょう|h]"
+  },
+  {
+    "id": "q-katei-kadai",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][過程|かてい|h]における[生活|せいかつ][課題|かだい|h]（ニーズ）として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用者|りようしゃ]が[望|のぞ]む[生活|せいかつ]のために、[解決|かいけつ]が[必要|ひつよう]なこと",
+      "[家族|かぞく]が[利用者|りようしゃ]に[対|たい]して、してほしいこと",
+      "[医師|いし]が[病気|びょうき]を[治|なお]すために、[行|おこな]うこと",
+      "[施設|しせつ|h]が[利益|りえき]を[増|ふ]やすために、[必要|ひつよう]なこと",
+      "[職員|しょくいん]が[仕事|しごと]を[早|はや]く[終|お]えるために、[必要|ひつよう]なこと"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "पहिला \"व्यक्ति कस्तो जीवन चाहनुहुन्छ\" बुझ्नुहोस्, अनि के कुराले रोकेको छ हेर्नुहोस्।",
+      "en": "First ask what life the person wants, then see what stands in the way."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। व्यक्तिले चाहेको जीवनका लागि मिलाउनुपर्ने कुरा।",
+        "en": "Correct. What must be solved for the life the person wants."
+      },
+      {
+        "ne": "परिवारको इच्छा मात्र ニーズ होइन।",
+        "en": "The family's wishes alone are not the need."
+      },
+      {
+        "ne": "यो उपचार हो।",
+        "en": "This is medical treatment."
+      },
+      {
+        "ne": "संस्थाको नाफा होइन।",
+        "en": "It is not about profit."
+      },
+      {
+        "ne": "कर्मचारीको सुविधा होइन।",
+        "en": "It is not about staff convenience."
+      }
+    ],
+    "keyPhrase": "[望|のぞ]む[生活|せいかつ]のために[解決|かいけつ]すること"
+  },
+  {
+    "id": "q-katei-hyoka",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][過程|かてい|h]の[評価|ひょうか]で[確認|かくにん]することとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[担当|たんとう]の[職員|しょくいん]が、どのくらい[残業|ざんぎょう]をしたか",
+      "[利用者|りようしゃ]が[職員|しょくいん]の[指示|しじ]に、[従|したが]ったかどうか",
+      "[決|き]めた[目標|もくひょう|h]が、どのくらい[達成|たっせい|h]できたか",
+      "[他|ほか]の[利用者|りようしゃ]と[比|くら]べて、どちらが[上手|じょうず]か",
+      "[計画|けいかく][書|しょ]の[文字|もじ]が、きれいに[書|か]けているか"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "लक्ष्य पुगेन भने कारण खोजेर योजना सच्याउनुहोस्। पुग्यो भने नयाँ लक्ष्य राख्नुहोस्।",
+      "en": "If the goal was not met, find why and change the plan. If it was, set a new one."
+    },
+    "optionNotes": [
+      {
+        "ne": "मूल्याङ्कनको विषय होइन।",
+        "en": "This is not the subject of evaluation."
+      },
+      {
+        "ne": "आज्ञा मानेको होइन, जीवन राम्रो भयो कि हेर्ने।",
+        "en": "It is about better living, not obedience."
+      },
+      {
+        "ne": "सही। लक्ष्यसँग तुलना गर्ने।",
+        "en": "Correct. Compare with the goal."
+      },
+      {
+        "ne": "अरूसँग तुलना गर्नु हुँदैन।",
+        "en": "Do not compare with others."
+      },
+      {
+        "ne": "अक्षरको सुन्दरता होइन।",
+        "en": "Neat writing is not the point."
+      }
+    ],
+    "keyPhrase": "[目標|もくひょう|h]の[達成|たっせい|h][度|ど]を[確認|かくにん]する"
+  },
+  {
+    "id": "q-katei-doi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][計画|けいかく]を[実施|じっし]する[前|まえ]に[行|おこな]うこととして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[目標|もくひょう|h]を[決|き]めずに、できることから[始|はじ]める。",
+      "[利用者|りようしゃ]には[伝|つた]えずに、[職員|しょくいん]だけで[始|はじ]める。",
+      "[効果|こうか]があるか、[先|さき]に[評価|ひょうか]を[終|お]わらせる。",
+      "[利用者|りようしゃ]や[家族|かぞく]に[説明|せつめい]して、[同意|どうい|h]を[得|う]る。",
+      "[他|ほか]の[施設|しせつ|h]の[利用者|りようしゃ]にも、[計画|けいかく]を[見|み]せる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "बुझिने शब्दमा बताउनुहोस्, सोध्नुहोस्, अनि सहमति लिनुहोस्।",
+      "en": "Explain in simple words, ask, and get agreement."
+    },
+    "optionNotes": [
+      {
+        "ne": "लक्ष्य पहिले चाहिन्छ।",
+        "en": "A goal is needed first."
+      },
+      {
+        "ne": "व्यक्तिको जीवन हो, बताउनुपर्छ।",
+        "en": "It is the person's life; they must be told."
+      },
+      {
+        "ne": "मूल्याङ्कन गरेपछि हुन्छ, पहिले होइन।",
+        "en": "Evaluation comes later."
+      },
+      {
+        "ne": "सही। सहमति लिएर मात्र सुरु गर्ने।",
+        "en": "Correct. Start only after consent."
+      },
+      {
+        "ne": "गोपनीयता उल्लङ्घन हुन्छ।",
+        "en": "This breaks confidentiality."
+      }
+    ],
+    "keyPhrase": "[説明|せつめい]して[同意|どうい|h]を[得|う]る"
+  },
+  {
+    "id": "q-katei-conference",
+    "type": "question",
+    "origin": "practice",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][計画|けいかく]を[検討|けんとう|h]するカンファレンスの[目的|もくてき]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[経験|けいけん]の[長|なが]い[職員|しょくいん]だけで、[結論|けつろん]を[出|だ]す。",
+      "[多|た][職種|しょくしゅ|h]で[情報|じょうほう]を[共有|きょうゆう|h]し、[支援|しえん|h]の[方向|ほうこう]を[合|あ]わせる。",
+      "[計画|けいかく]の[失敗|しっぱい]の[責任|せきにん][者|しゃ]を、[決|き]める。",
+      "[利用者|りようしゃ]の[問題|もんだい]を[見|み]つけて、[注意|ちゅうい]する。",
+      "[職員|しょくいん]の[休|やす]みの[希望|きぼう]を、[調整|ちょうせい]する。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "नयाँ कर्मचारीले पनि देखेको कुरा भन्नु उपयोगी हुन्छ। व्यक्ति र परिवार पनि सहभागी हुन सक्छन्।",
+      "en": "New staff can also share what they noticed. The person and family may join too."
+    },
+    "optionNotes": [
+      {
+        "ne": "सबैको विचार चाहिन्छ।",
+        "en": "Everyone's view is needed."
+      },
+      {
+        "ne": "सही। सबै पेसाले एउटै लक्ष्य राख्ने।",
+        "en": "Correct. All professions share the same goal."
+      },
+      {
+        "ne": "दोष लगाउनु उद्देश्य होइन।",
+        "en": "Blame is not the purpose."
+      },
+      {
+        "ne": "गाली गर्ने बैठक होइन।",
+        "en": "It is not a meeting to scold."
+      },
+      {
+        "ne": "यो ड्युटी मिलाउने काम हो।",
+        "en": "This is shift planning."
+      }
+    ],
+    "keyPhrase": "[多|た][職種|しょくしゅ|h]で[情報|じょうほう]を[共有|きょうゆう|h]する"
+  },
+  {
+    "id": "q-sogo-hansoku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Bさん（78[歳|さい]、[男性|だんせい]）は[脳|のう][梗塞|こうそく|h]の[後|あと]、[左|ひだり][半側|はんそく|h][空間|くうかん][無視|むし]がある。[食事|しょくじ]のとき、[左側|ひだりがわ]の[皿|さら]に[気|き]がつかず、いつも[残|のこ]している。Bさんへの[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自分|じぶん]で[気|き]づくまで、[何|なに]も[言|い]わずに[待|ま]つ。",
+      "[残|のこ]さず[食|た]べるように、[強|つよ]い[言葉|ことば]で[注意|ちゅうい]する。",
+      "[食欲|しょくよく]がないと[考|かんが]えて、[左側|ひだりがわ]の[皿|さら]を[片|かた]づける。",
+      "[見|み]えていないので、[眼鏡|めがね]を[作|つく]るように[勧|すす]める。",
+      "[左側|ひだりがわ]にも[料理|りょうり]があることを[伝|つた]え、[皿|さら]の[位置|いち]を[変|か]える。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "左半側空間無視 मा बायाँतिर ध्यान जाँदैन। बोल्ने, सार्ने र बायाँ हेर्न सम्झाउने सहयोग गर्नुहोस्।",
+      "en": "With left neglect, attention does not go left. Tell him, move things and remind him to look left."
+    },
+    "optionNotes": [
+      {
+        "ne": "आफैँ थाहा हुँदैन।",
+        "en": "He will not notice by himself."
+      },
+      {
+        "ne": "जानाजानी छोडेको होइन।",
+        "en": "He is not leaving it on purpose."
+      },
+      {
+        "ne": "भोक नलागेको होइन, ध्यान नगएको हो।",
+        "en": "He is not without appetite; he does not notice it."
+      },
+      {
+        "ne": "आँखाको समस्या होइन, दिमागको हो।",
+        "en": "The cause is in the brain, not the eyes."
+      },
+      {
+        "ne": "सही। बायाँको खाना देखिने ठाउँमा सार्ने र बोलेर बताउने।",
+        "en": "Correct. Tell him and move the plate where he notices it."
+      }
+    ],
+    "keyPhrase": "[左側|ひだりがわ]に[注意|ちゅうい]を[向|む]ける"
+  }
+]

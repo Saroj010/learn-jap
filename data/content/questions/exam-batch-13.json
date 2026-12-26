@@ -1,0 +1,507 @@
+[
+  {
+    "id": "q-sogo-genshi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Cさん（82[歳|さい]、[女性|じょせい]）はレビー[小体型|しょうたいがた|h][認知症|にんちしょう|h]である。[夜|よる]、「[部屋|へや]の[隅|すみ|h]に[知|し]らない[子|こ]どもがいる」と[不安|ふあん]そうに[話|はな]した。Cさんへの[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[話|はなし]を[聞|き]いて[不安|ふあん]を[受|う]け[止|と]め、[一緒|いっしょ]に[部屋|へや]を[確認|かくにん]する。",
+      "[忙|いそが]しいので、[朝|あさ]まで[待|ま]つように[伝|つた]える。",
+      "「[早|はや]く[寝|ね]てください」と[言|い]って、[電気|でんき]を[消|け]す。",
+      "「[子|こ]どもはいません」と[言|い]って、[強|つよ]く[否定|ひてい]する。",
+      "[子|こ]どもの[話|はなし]に[合|あ]わせて、もっと[怖|こわ]い[話|はなし]をする。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "レビー小体型 मा 幻視 हुन्छ। उज्यालो बनाउने र छायाँ जस्ता कुरा हटाउने पनि उपयोगी हुन्छ।",
+      "en": "Lewy body dementia causes visual hallucinations. Good light and removing things that cast shadows also help."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। डर बुझेर सँगै हेर्दा ढुक्क हुन्छ।",
+        "en": "Correct. Accept the fear and look together."
+      },
+      {
+        "ne": "डराएको बेला एक्लै छोड्नु हुँदैन।",
+        "en": "Do not leave her alone when afraid."
+      },
+      {
+        "ne": "अँध्यारोमा भ्रम बढ्न सक्छ।",
+        "en": "Darkness can make it worse."
+      },
+      {
+        "ne": "उहाँलाई साँच्चै देखिन्छ; नकार्दा झन् डर लाग्छ।",
+        "en": "She really sees it; denying adds fear."
+      },
+      {
+        "ne": "डर बढाउनु हुँदैन।",
+        "en": "Do not add fear."
+      }
+    ],
+    "keyPhrase": "[不安|ふあん]を[受|う]け[止|と]める"
+  },
+  {
+    "id": "q-sogo-teiketto",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Dさん（74[歳|さい]、[男性|だんせい]）は[糖尿|とうにょう|h][病|びょう]で、インスリン[注射|ちゅうしゃ]をしている。[昼食|ちゅうしょく]の[前|まえ]に、[冷|ひ]や[汗|あせ]をかき、[手|て]がふるえて、ぼんやりしていた。[介護|かいご][福祉職|ふくししょく|h]が[最初|さいしょ]に[行|おこな]う[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[汗|あせ]をかいているので、[入浴|にゅうよく]を[勧|すす]める。",
+      "すぐに[看護|かんご][職|しょく]に[知|し]らせて、[指示|しじ]を[受|う]ける。",
+      "インスリンの[注射|ちゅうしゃ]を、もう[一度|いちど][打|う]ってもらう。",
+      "[昼食|ちゅうしょく]が[終|お]わってから、[様子|ようす]を[記録|きろく]する。",
+      "[疲|つか]れていると[考|かんが]えて、[部屋|へや]で[寝|ね]かせておく。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "चिसो पसिना, काँप्नु, अलमल = 低血糖 को शङ्का। नर्सको निर्देशनअनुसार ग्लुकोज आदि दिइन्छ।",
+      "en": "Cold sweat, trembling and confusion suggest low blood sugar. Sugar is given as the nurse directs."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो अवस्थामा नुहाउनु खतरनाक हुन्छ।",
+        "en": "Bathing now is dangerous."
+      },
+      {
+        "ne": "सही। रगतमा चिनी घटेको हुन सक्छ, छिटो खबर गर्ने।",
+        "en": "Correct. This may be low blood sugar, so report at once."
+      },
+      {
+        "ne": "चिनी झन् घटेर ज्यानको खतरा हुन्छ।",
+        "en": "Blood sugar would fall further and be life-threatening."
+      },
+      {
+        "ne": "ढिला हुन्छ।",
+        "en": "That is too late."
+      },
+      {
+        "ne": "होस गुम्न सक्छ, एक्लै छोड्नु हुँदैन।",
+        "en": "He could lose consciousness; do not leave him."
+      }
+    ],
+    "keyPhrase": "すぐに[看護|かんご][職|しょく]に[知|し]らせる"
+  },
+  {
+    "id": "q-sogo-keiyaku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[一人|ひとり][暮|ぐ]らしのEさん（80[歳|さい]、[女性|じょせい]）は、[最近|さいきん][物忘|ものわす]れが[増|ふ]えた。[訪問|ほうもん][介護|かいご][員|いん]が[訪|たず]ねると、[使|つか]っていない[高|たか]い[布団|ふとん]が3[組|くみ]あり、「[断|ことわ]れずに[契約|けいやく|h]した」と[困|こま]っていた。[訪問|ほうもん][介護|かいご][員|いん]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[布団|ふとん]がもったいないので、[訪問|ほうもん][介護|かいご][員|いん]が[買|か]い[取|と]る。",
+      "[訪問|ほうもん][介護|かいご][員|いん]が[一人|ひとり]で[業者|ぎょうしゃ]に[電話|でんわ]をして、[契約|けいやく|h]を[取|と]り[消|け]す。",
+      "[通帳|つうちょう]と[印鑑|いんかん]を[預|あず]かって、[訪問|ほうもん][介護|かいご][員|いん]が[管理|かんり]する。",
+      "[本人|ほんにん]の[気持|きも]ちを[確認|かくにん]し、[上司|じょうし]に[報告|ほうこく]して[相談|そうだん][先|さき]につなぐ。",
+      "[本人|ほんにん]の[契約|けいやく|h]なので、[何|なに]も[聞|き]かなかったことにする。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "消費生活センター र सामुदायिक सहयोग केन्द्र ले सहयोग गर्छन्। केही सम्झौता तोकिएको समयभित्र रद्द गर्न मिल्छ।",
+      "en": "The consumer centre and the community support centre can help. Some contracts can be cancelled within a set period."
+    },
+    "optionNotes": [
+      {
+        "ne": "प्रयोगकर्तासँग किनबेच गर्नु हुँदैन।",
+        "en": "Do not buy from or sell to a client."
+      },
+      {
+        "ne": "एक्लै निर्णय गर्नु हुँदैन।",
+        "en": "Do not act alone."
+      },
+      {
+        "ne": "बैंक पासबुक राख्न मिल्दैन।",
+        "en": "A care worker must not keep her bankbook."
+      },
+      {
+        "ne": "सही। सहमति लिएर टोलीबाट 消費生活センター आदिमा जोड्ने।",
+        "en": "Correct. With her agreement, link her to help such as the consumer centre."
+      },
+      {
+        "ne": "फेरि ठगिन सक्छ।",
+        "en": "She could be cheated again."
+      }
+    ],
+    "keyPhrase": "[上司|じょうし]に[報告|ほうこく]して[相談|そうだん][先|さき]につなぐ"
+  },
+  {
+    "id": "q-sogo-mojiban",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Fさん（58[歳|さい]、[男性|だんせい]）は[筋|すじ][萎縮|いしゅく|h][性|せい][側索|そくさく|h][硬化|こうか|h][症|しょう]（ALS）が[進|すす]み、[声|こえ]が[出|で]ず、[手足|てあし]も[動|うご]かせない。[目|め]を[動|うご]かすことはでき、[話|はなし]の[内容|ないよう]も[理解|りかい]している。Fさんとのコミュニケーションの[方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[手話|しゅわ]を[覚|おぼ]えてもらい、[手|て]の[動|うご]きで[伝|つた]えてもらう。",
+      "[理解|りかい]できるように、[子|こ]ども[向|む]けの[言葉|ことば]で[話|はな]す。",
+      "[紙|かみ]とペンを[渡|わた]して、[言|い]いたいことを[書|か]いてもらう。",
+      "[話|はな]せないので、[家族|かぞく]の[意見|いけん]だけを[聞|き]くようにする。",
+      "[透明|とうめい|h][文字|もじ][盤|ばん|h]を[使|つか]い、[視線|しせん|h]で[文字|もじ]を[選|えら]んでもらう。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "ALS मा आँखाको चाल र बुझाइ प्रायः रहन्छ। 透明文字盤 वा आँखाले चलाउने यन्त्र प्रयोग गरिन्छ।",
+      "en": "In ALS, eye movement and understanding often remain. A clear letter board or an eye-control device is used."
+    },
+    "optionNotes": [
+      {
+        "ne": "हात चल्दैन।",
+        "en": "He cannot move his hands."
+      },
+      {
+        "ne": "वयस्कको सम्मान गर्नुपर्छ।",
+        "en": "Respect him as an adult."
+      },
+      {
+        "ne": "हात चल्दैन।",
+        "en": "He cannot move his hands."
+      },
+      {
+        "ne": "उहाँ बुझ्नुहुन्छ, उहाँलाई नै सोध्नुपर्छ।",
+        "en": "He understands, so ask him."
+      },
+      {
+        "ne": "सही। आँखाले अक्षर छान्न सकिन्छ।",
+        "en": "Correct. He can choose letters with his eyes."
+      }
+    ],
+    "keyPhrase": "[視線|しせん|h]で[文字|もじ]を[選|えら]ぶ"
+  },
+  {
+    "id": "q-sogo-gyakutai",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "高齢者虐待防止マニュアル (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12304250/001452979.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[訪問|ほうもん][介護|かいご][員|いん]がGさん（85[歳|さい]、[女性|じょせい]）の[家|いえ]に[行|い]くと、[腕|うで]に[新|あたら]しいあざがあった。[介護|かいご]をしている[息子|むすこ]は「[疲|つか]れて、たたいてしまった」と[話|はな]した。[訪問|ほうもん][介護|かいご][員|いん]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]が[何|なに]も[言|い]わないので、[記録|きろく]だけしておく。",
+      "[息子|むすこ]が[落|お]ち[着|つ]くまで、[一|いち]か[月|げつ][様子|ようす]を[見|み]る。",
+      "すぐに[事業|じぎょう][所|しょ]に[報告|ほうこく]し、[市町村|しちょうそん|h]への[通報|つうほう|h]につなげる。",
+      "[家族|かぞく]の[問題|もんだい]なので、[誰|だれ]にも[言|い]わないようにする。",
+      "[息子|むすこ]を[強|つよ]く[責|せ]めて、[二|に][度|ど]としないと[約束|やくそく]させる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "खबर गर्नु सजाय दिनका लागि होइन। हेरचाह गर्ने परिवारको थकाइ घटाउने सेवा (短期入所 आदि) पनि जोडिन्छ।",
+      "en": "Reporting is not for punishment. It also brings services, such as short stay, that ease the family's burden."
+    },
+    "optionNotes": [
+      {
+        "ne": "डरले नभन्न सक्नुहुन्छ, रेकर्डले मात्र पुग्दैन।",
+        "en": "She may be afraid to speak; a record is not enough."
+      },
+      {
+        "ne": "त्यो बीचमा थप हानि हुन सक्छ।",
+        "en": "More harm could happen meanwhile."
+      },
+      {
+        "ne": "सही। व्यक्तिलाई जोगाउने र छोरालाई पनि सहयोग मिल्ने।",
+        "en": "Correct. It protects her and also brings help to the son."
+      },
+      {
+        "ne": "दुर्व्यवहार लुकाउनु हुँदैन।",
+        "en": "Abuse must not be hidden."
+      },
+      {
+        "ne": "दोष दिँदा झन् लुकाउन सक्छ।",
+        "en": "Blame may lead to hiding it."
+      }
+    ],
+    "keyPhrase": "[事業|じぎょう][所|しょ]に[報告|ほうこく]し、[通報|つうほう|h]につなげる"
+  },
+  {
+    "id": "q-sogo-tsukin",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Hさん（24[歳|さい]、[男性|だんせい]）は[軽度|けいど|h]の[知的|ちてき|h][障害|しょうがい|h]があり、グループホームで[暮|く]らしている。「[一人|ひとり]でバスに[乗|の]って、[仕事|しごと]に[行|い]きたい」と[話|はな]した。[生活|せいかつ][支援|しえん|h][員|いん]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]の[希望|きぼう]なので、[明日|あす]から[一人|ひとり]で[行|い]ってもらう。",
+      "[危|あぶ]ないので、[一人|ひとり]で[出|で]かけることをあきらめてもらう。",
+      "[家族|かぞく]が[決|き]めることなので、[本人|ほんにん]とは[話|はなし]をしない。",
+      "バスの[乗|の]り[方|かた]を[一緒|いっしょ]に[練習|れんしゅう]して、できる[方法|ほうほう]を[考|かんが]える。",
+      "[毎日|まいにち][職員|しょくいん]が[車|くるま]で[送|おく]り、バスには[乗|の]らないようにする。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "सँगै चढ्ने → पछाडिबाट हेर्ने → एक्लै, यसरी चरणमा गर्नुहोस्। हराउँदा सम्पर्क गर्ने तरिका पनि मिलाउनुहोस्।",
+      "en": "Go in steps: ride together, watch from a distance, then alone. Also agree how to call for help if lost."
+    },
+    "optionNotes": [
+      {
+        "ne": "तयारीबिना पठाउनु खतरनाक हुन्छ।",
+        "en": "Sending him without practice is risky."
+      },
+      {
+        "ne": "सुरुमै रोक्नु उहाँको सम्भावना खोस्नु हो।",
+        "en": "Refusing at the start takes away his chance."
+      },
+      {
+        "ne": "उहाँको जीवन, उहाँसँगै कुरा गर्ने।",
+        "en": "It is his life; talk with him."
+      },
+      {
+        "ne": "सही। इच्छालाई सम्मान गरेर तयारी गर्ने।",
+        "en": "Correct. Respect the wish and prepare together."
+      },
+      {
+        "ne": "आफैँ गर्ने इच्छा पूरा हुँदैन।",
+        "en": "This does not meet his wish."
+      }
+    ],
+    "keyPhrase": "できる[方法|ほうほう]を[一緒|いっしょ]に[考|かんが]える"
+  },
+  {
+    "id": "q-sogo-shumatsu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "人生の最終段階における医療の決定プロセス ガイドライン (MHLW)",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000078981.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Iさん（88[歳|さい]、[男性|だんせい]）は[末期|まっき|h]がんで、[施設|しせつ|h]で[暮|く]らしている。[介護|かいご][福祉職|ふくししょく|h]に「[最期|さいご]は[家|いえ]で[過|す]ごしたい」と[話|はな]したが、[家族|かぞく]には[言|い]えずにいる。[介護|かいご][福祉職|ふくししょく|h]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]の[了解|りょうかい]を[得|え]て、[思|おも]いをチームに[伝|つた]え、[話|はな]し[合|あ]いの[場|ば]を[作|つく]る。",
+      "[本人|ほんにん]の[希望|きぼう]なので、すぐに[一人|ひとり]で[退所|たいしょ]の[手続|てつづ]きをする。",
+      "[家族|かぞく]が[困|こま]るので、「それは[無理|むり]です」とその[場|ば]で[伝|つた]える。",
+      "[気持|きも]ちが[変|か]わるように、[明|あか]るい[話|はなし]だけをする。",
+      "[本人|ほんにん]と[家族|かぞく]の[問題|もんだい]なので、[聞|き]かなかったことにする。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "व्यक्तिको इच्छा फेरिन पनि सक्छ। त्यसैले परिवार र टोलीसँग बारम्बार कुरा गरेर लेखेर राख्नुहोस्।",
+      "en": "Wishes can change, so talk repeatedly with the family and team and write it down."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। व्यक्तिको इच्छा नै आधार हो, सबैसँग बारम्बार छलफल गर्ने।",
+        "en": "Correct. His wishes are the base; talk repeatedly with everyone."
+      },
+      {
+        "ne": "एक्लै निर्णय गर्नु हुँदैन।",
+        "en": "Do not decide alone."
+      },
+      {
+        "ne": "कुरा गर्नुअघि नै बन्द गर्नु हुँदैन।",
+        "en": "Do not close the topic before discussing it."
+      },
+      {
+        "ne": "मनको कुरा सुन्नुपर्छ।",
+        "en": "His feelings should be heard."
+      },
+      {
+        "ne": "उहाँको महत्त्वपूर्ण इच्छा बेवास्ता हुन्छ।",
+        "en": "This ignores an important wish."
+      }
+    ],
+    "keyPhrase": "[本人|ほんにん]の[意思|いし|h]を[基本|きほん]にする"
+  },
+  {
+    "id": "q-sogo-furatsuki",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Jさん（83[歳|さい]、[女性|じょせい]）は、[一|いち][週間|しゅうかん][前|まえ]から[新|あたら]しい[睡眠|すいみん|h][薬|やく]を[飲|の]んでいる。[昨日|きのう]の[夜|よる]、トイレに[行|い]くときにふらついて、[壁|かべ]に[手|て]をついた。[転倒|てんとう|h]はしていない。[夜勤|やきん]の[介護|かいご][福祉職|ふくししょく|h]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[部屋|へや]から[出|で]られないように、ドアに[鍵|かぎ]をかける。",
+      "[睡眠|すいみん|h][薬|やく]を[飲|の]むのを、[自分|じぶん]の[判断|はんだん]でやめてもらう。",
+      "[夜|よる]の[水分|すいぶん]を、[朝|あさ]まで[全部|ぜんぶ]やめてもらう。",
+      "[転倒|てんとう|h]していないので、[誰|だれ]にも[報告|ほうこく]しない。",
+      "[様子|ようす]を[看護|かんご][職|しょく]に[伝|つた]え、[夜間|やかん]のトイレに[付|つ]き[添|そ]う。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "नयाँ औषधि सुरु भएपछि लरखराउनु महत्त्वपूर्ण सङ्केत हो। कहिले र कस्तो थियो नर्सलाई स्पष्ट भन्नुहोस्।",
+      "en": "Unsteadiness after a new medicine is an important sign. Tell the nurse clearly when and how it happened."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 身体拘束 हो।",
+        "en": "This is a form of restraint."
+      },
+      {
+        "ne": "औषधि रोक्ने निर्णय डाक्टरको हो।",
+        "en": "Stopping medicine is the doctor's decision."
+      },
+      {
+        "ne": "शरीरमा पानीको कमी हुन सक्छ।",
+        "en": "This can cause dehydration."
+      },
+      {
+        "ne": "यो ヒヤリ・ハット हो, खबर गर्नुपर्छ।",
+        "en": "This is a near miss and must be reported."
+      },
+      {
+        "ne": "सही। औषधिको असर हुन सक्छ; खबर र सुरक्षा दुवै।",
+        "en": "Correct. The medicine may be the cause, so report it and keep her safe."
+      }
+    ],
+    "keyPhrase": "[看護|かんご][職|しょく]に[伝|つた]え、[付|つ]き[添|そ]う"
+  },
+  {
+    "id": "q-sogo-kaishu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[要|よう][介護|かいご]1のKさん（79[歳|さい]、[男性|だんせい]）は、[右足|みぎあし]の[力|ちから]が[弱|よわ]くなり、[自宅|じたく]の[廊下|ろうか|h]でふらつくことがある。[介護|かいご][保険|ほけん]の[住宅|じゅうたく][改修|かいしゅう|h]を[使|つか]いたいと[考|かんが]えている。[介護|かいご][保険|ほけん]の[住宅|じゅうたく][改修|かいしゅう|h]の[対象|たいしょう|h]になるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[廊下|ろうか|h]に、[動|うご]かせるいすを[置|お]く。",
+      "[広|ひろ]い[部屋|へや]を、[新|あたら]しく[一|ひと]つ[増|ふ]やす。",
+      "[廊下|ろうか|h]の[壁|かべ]に、[手|て]すりを[取|と]り[付|つ]ける。",
+      "[古|ふる]くなった[屋根|やね]を、きれいに[直|なお]す。",
+      "[居間|いま]に、[新|あたら]しいエアコンを[付|つ]ける。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "ह्यान्डरेल, खुट्किलो हटाउने, चिप्लो नहुने भुइँ, तान्ने ढोका, पश्चिमी शैलीको शौचालय आदि पर्छन्। अघि नै निवेदन चाहिन्छ।",
+      "en": "It covers handrails, removing steps, non-slip floors, sliding doors, Western toilets and similar. Apply before the work."
+    },
+    "optionNotes": [
+      {
+        "ne": "सार्न मिल्ने फर्निचर 住宅改修 होइन।",
+        "en": "Movable furniture is not a home modification."
+      },
+      {
+        "ne": "कोठा थप्नु पर्दैन।",
+        "en": "Adding a room is not covered."
+      },
+      {
+        "ne": "सही। ह्यान्डरेल जडान यसमा पर्छ।",
+        "en": "Correct. Installing handrails is covered."
+      },
+      {
+        "ne": "छाना मर्मत पर्दैन।",
+        "en": "Roof repair is not covered."
+      },
+      {
+        "ne": "एसी पर्दैन।",
+        "en": "Air conditioners are not covered."
+      }
+    ],
+    "keyPhrase": "[手|て]すりの[取|と]り[付|つ]け"
+  },
+  {
+    "id": "q-sogo-jakunen",
+    "type": "question",
+    "origin": "practice",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "特定疾病の選定基準の考え方 (MHLW)",
+      "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "Lさん（52[歳|さい]、[女性|じょせい]）は[会社|かいしゃ][員|いん]で、[若年|じゃくねん|h][性|せい]のアルツハイマー[型|がた][認知症|にんちしょう|h]と[診断|しんだん|h]された。[医療|いりょう][保険|ほけん]に[入|はい]っている。「[介護|かいご]が[必要|ひつよう]になったとき、[介護|かいご][保険|ほけん]は[使|つか]えますか」と[相談|そうだん]した。Lさんへの[説明|せつめい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[会社|かいしゃ]を[辞|や]めないと、[申請|しんせい|h]することができません。",
+      "[特定|とくてい][疾病|しっぺい|h]に[当|あ]たるので、[要|よう][介護|かいご][認定|にんてい|h]を[申請|しんせい|h]できます。",
+      "[家族|かぞく]がいる[人|ひと]は、[申請|しんせい|h]することができません。",
+      "[認知症|にんちしょう|h]は、[介護|かいご][保険|ほけん]の[対象|たいしょう|h]になりません。",
+      "65[歳|さい]になるまで、[介護|かいご][保険|ほけん]のサービスは[使|つか]えません。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "40–64 वर्षका चिकित्सा बीमा भएका व्यक्तिले 特定疾病 का कारण हेरचाह चाहिए 要介護認定 का लागि निवेदन दिन सक्छन्।",
+      "en": "People aged 40 to 64 with medical insurance can apply for care-need certification if a specified disease is the cause."
+    },
+    "optionNotes": [
+      {
+        "ne": "काम छोड्नु शर्त होइन।",
+        "en": "Leaving work is not a condition."
+      },
+      {
+        "ne": "सही। 初老期における認知症 特定疾病 मा पर्छ।",
+        "en": "Correct. Dementia in the presenile period is a specified disease."
+      },
+      {
+        "ne": "परिवार हुनु बाधा होइन।",
+        "en": "Having family does not prevent it."
+      },
+      {
+        "ne": "डिमेन्सिया पनि पर्छ।",
+        "en": "Dementia is covered."
+      },
+      {
+        "ne": "40–64 वर्षमा पनि 特定疾病 भए मिल्छ।",
+        "en": "From 40 to 64 it is possible with a specified disease."
+      }
+    ],
+    "keyPhrase": "[特定|とくてい][疾病|しっぺい|h]なら40[歳|さい]から[申請|しんせい|h]できる"
+  }
+]

@@ -25,7 +25,18 @@
     "questions/q-katei-first.json",
     "questions/q-seikatsu-bodymech.json",
     "questions/q-kokoro-nutrients.json",
-    "questions/q-sogo-kitaku.json"
+    "questions/q-sogo-kitaku.json",
+    "questions/exam-batch-03.json",
+    "questions/exam-batch-04.json",
+    "questions/exam-batch-05.json",
+    "questions/exam-batch-06.json",
+    "questions/exam-batch-07.json",
+    "questions/exam-batch-08.json",
+    "questions/exam-batch-09.json",
+    "questions/exam-batch-10.json",
+    "questions/exam-batch-11.json",
+    "questions/exam-batch-12.json",
+    "questions/exam-batch-13.json"
   ],
   "scenes": [
     "scenes/scene-monotorare.json",

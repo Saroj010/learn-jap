@@ -1,0 +1,537 @@
+[
+  {
+    "id": "q-kihon-sanka",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "ICF（[国際|こくさい][生活|せいかつ][機能|きのう][分類|ぶんるい|h]）の「[参加|さんか]」に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自宅|じたく]の[玄関|げんかん|h]に、[高|たか]い[段差|だんさ]がある。",
+      "[脳|のう][梗塞|こうそく|h]のため、[右|みぎ]の[手足|てあし]が[動|うご]きにくい。",
+      "[若|わか]いころから、[人|ひと]と[話|はな]すのが[好|す]きである。",
+      "[町内|ちょうない][会|かい]の[行事|ぎょうじ]で、[受付|うけつけ]の[役割|やくわり]をする。",
+      "[自分|じぶん]の[部屋|へや]で、[一人|ひとり]で[服|ふく]を[着|き][替|が]える。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "活動 भनेको व्यक्तिले गर्ने काम, 参加 भनेको समाज वा परिवारमा भूमिका लिनु हो।",
+      "en": "Activity is a task a person does. Participation is taking part in family or social life."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 環境因子 हो।",
+        "en": "This is an environmental factor."
+      },
+      {
+        "ne": "यो 心身機能 को कुरा हो।",
+        "en": "This concerns body functions."
+      },
+      {
+        "ne": "यो 個人因子 हो।",
+        "en": "This is a personal factor."
+      },
+      {
+        "ne": "सही। समाज वा परिवारमा भूमिका लिनु 参加 हो।",
+        "en": "Correct. Taking a role in community or family life is participation."
+      },
+      {
+        "ne": "यो 活動 हो।",
+        "en": "This is an activity."
+      }
+    ],
+    "keyPhrase": "[参加|さんか]＝[社会|しゃかい]や[家庭|かてい]での[役割|やくわり]"
+  },
+  {
+    "id": "q-shakai-dai2go",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "厚生労働白書 資料編 (介護保険制度の概要)",
+      "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/21-2/dl/10.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][保険|ほけん][制度|せいど]の[第|だい]2[号|ごう][被保険者|ひほけんしゃ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "65[歳|さい][以上|いじょう]の[市町村|しちょうそん|h]の[住民|じゅうみん]",
+      "18[歳|さい][以上|いじょう]の[障害|しょうがい|h][者|しゃ][手帳|てちょう]を[持|も]つ[人|ひと]",
+      "40[歳|さい][以上|いじょう]65[歳|さい][未満|みまん]の[医療|いりょう][保険|ほけん][加入|かにゅう][者|しゃ]",
+      "20[歳|さい][以上|いじょう]60[歳|さい][未満|みまん]の[国民|こくみん][年金|ねんきん][加入|かにゅう][者|しゃ]",
+      "75[歳|さい][以上|いじょう]の[後期|こうき][高齢|こうれい][者|しゃ]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "65 वर्ष र माथि 第1号, 40–64 वर्षका चिकित्सा बीमा भएका व्यक्ति 第2号 हुन्।",
+      "en": "People 65 and over are Category 1. People aged 40 to 64 with medical insurance are Category 2."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 第1号被保険者 हो।",
+        "en": "These are Category 1 insured persons."
+      },
+      {
+        "ne": "यो अपाङ्गता सेवाको कुरा हो।",
+        "en": "This concerns disability services."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो पेन्सनसँग सम्बन्धित उमेर हो।",
+        "en": "This age range concerns the pension."
+      },
+      {
+        "ne": "यो 後期高齢者医療制度 को कुरा हो।",
+        "en": "This concerns the medical system for people 75 and over."
+      }
+    ],
+    "keyPhrase": "40[歳|さい][以上|いじょう]65[歳|さい][未満|みまん]"
+  },
+  {
+    "id": "q-shakai-hokensha",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "厚生労働白書 資料編 (介護保険制度の概要)",
+      "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/21-2/dl/10.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][保険|ほけん][制度|せいど]の[保険者|ほけんしゃ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[国|くに]の[厚生|こうせい][労働|ろうどう][省|しょう]",
+      "[市町村|しちょうそん|h]および[特別|とくべつ][区|く]",
+      "[都道府県|とどうふけん|h]の[知事|ちじ]",
+      "[日本|にっぽん][年金|ねんきん][機構|きこう]",
+      "[社会|しゃかい][福祉|ふくし][協議|きょうぎ][会|かい]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "保険者 भनेको बीमा चलाउने निकाय हो। हेरचाह बीमामा यो 市町村 (特別区 समेत) हो।",
+      "en": "The insurer runs the insurance. For long-term care insurance this is the municipality, including special wards."
+    },
+    "optionNotes": [
+      {
+        "ne": "मन्त्रालयले समग्र नीति बनाउँछ, 保険者 होइन।",
+        "en": "The ministry sets policy but is not the insurer."
+      },
+      {
+        "ne": "सही। हेरचाह बीमा नगरपालिका र टोकियोका 特別区 ले चलाउँछन्।",
+        "en": "Correct. Municipalities and Tokyo's special wards run it."
+      },
+      {
+        "ne": "प्रिफेक्चरले सहयोग गर्छ, 保険者 होइन।",
+        "en": "Prefectures support the system but are not the insurer."
+      },
+      {
+        "ne": "यो पेन्सन चलाउने संस्था हो।",
+        "en": "This runs the pension."
+      },
+      {
+        "ne": "यो सामुदायिक कल्याण गर्ने संस्था हो।",
+        "en": "This is a community welfare organisation."
+      }
+    ],
+    "keyPhrase": "[保険者|ほけんしゃ|h]は[市町村|しちょうそん|h]"
+  },
+  {
+    "id": "q-shakai-tokutei",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "特定疾病の選定基準の考え方 (MHLW)",
+      "url": "https://www.mhlw.go.jp/topics/kaigo/nintei/gaiyo3.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][保険|ほけん][制度|せいど]の[特定|とくてい][疾病|しっぺい|h]に[含|ふく]まれるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[関節|かんせつ|h]リウマチ",
+      "[胃|い][潰瘍|かいよう|h]",
+      "[肺炎|はいえん]",
+      "[白内障|はくないしょう]",
+      "[高|こう][血圧|けつあつ][症|しょう]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "40–64 वर्षका व्यक्तिले 16 वटा 特定疾病 का कारण हेरचाह चाहिएमा मात्र हेरचाह बीमाको सेवा पाउँछन्।",
+      "en": "People aged 40 to 64 can use care insurance only when their need comes from one of 16 specified diseases."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। 16 वटा 特定疾病 मध्ये एक हो।",
+        "en": "Correct. It is one of the 16 specified diseases."
+      },
+      {
+        "ne": "सूचीमा छैन।",
+        "en": "Not on the list."
+      },
+      {
+        "ne": "सूचीमा छैन।",
+        "en": "Not on the list."
+      },
+      {
+        "ne": "सूचीमा छैन।",
+        "en": "Not on the list."
+      },
+      {
+        "ne": "सूचीमा छैन।",
+        "en": "Not on the list."
+      }
+    ],
+    "keyPhrase": "[特定|とくてい][疾病|しっぺい|h]は16[種類|しゅるい]"
+  },
+  {
+    "id": "q-shakai-zaigen",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "厚生労働白書 資料編 (介護保険制度の概要)",
+      "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/21-2/dl/10.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][保険|ほけん]の[給付|きゅうふ|h]に[必要|ひつよう]な[費用|ひよう]のうち、[公費|こうひ]が[占|し|h]める[割合|わりあい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "10％",
+      "25％",
+      "50％",
+      "75％",
+      "100％"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "सेवाको खर्च (प्रयोगकर्ताले तिर्ने भाग बाहेक) आधा सार्वजनिक पैसा (公費) र आधा बीमा शुल्क (保険料) बाट आउँछ।",
+      "en": "Apart from the user's share, half the cost comes from public money and half from premiums."
+    },
+    "optionNotes": [
+      {
+        "ne": "होइन।",
+        "en": "Incorrect."
+      },
+      {
+        "ne": "यो घरमा पाइने सेवामा राष्ट्र (国) को भाग मात्र हो।",
+        "en": "This is only the national government's share for home services."
+      },
+      {
+        "ne": "सही। बाँकी 50% बीमा शुल्कबाट आउँछ।",
+        "en": "Correct. The other 50% comes from premiums."
+      },
+      {
+        "ne": "होइन।",
+        "en": "Incorrect."
+      },
+      {
+        "ne": "बीमा भएकाले शुल्क पनि उठाइन्छ।",
+        "en": "It is insurance, so premiums are also collected."
+      }
+    ],
+    "keyPhrase": "[公費|こうひ]50％、[保険|ほけん][料|りょう]50％"
+  },
+  {
+    "id": "q-shakai-hokatsu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "地域包括支援センターについて (MHLW)",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link2.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[地域|ちいき][包括|ほうかつ|h][支援|しえん|h]センターに[配置|はいち]される[職種|しょくしゅ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[主任|しゅにん|h][介護|かいご][支援|しえん|h][専門員|せんもんいん|h]",
+      "[歯科|しか][衛生|えいせい][士|し]",
+      "[管理|かんり][栄養|えいよう|h][士|し]",
+      "[薬剤|やくざい][師|し]",
+      "[理学|りがく|h][療法士|りょうほうし|h]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "सामुदायिक सहयोग केन्द्रमा 保健師, 社会福祉士 र 主任介護支援専門員 गरी तीन पेसाका मानिस हुन्छन्।",
+      "en": "The centre has three professions: public health nurse, social worker and chief care manager."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। 保健師 र 社会福祉士 सँग मिलेर काम गर्छन्।",
+        "en": "Correct. They work as a team with public health nurses and social workers."
+      },
+      {
+        "ne": "तोकिएका तीन पेसामा पर्दैन।",
+        "en": "Not one of the three set professions."
+      },
+      {
+        "ne": "तोकिएका तीन पेसामा पर्दैन।",
+        "en": "Not one of the three set professions."
+      },
+      {
+        "ne": "तोकिएका तीन पेसामा पर्दैन।",
+        "en": "Not one of the three set professions."
+      },
+      {
+        "ne": "तोकिएका तीन पेसामा पर्दैन।",
+        "en": "Not one of the three set professions."
+      }
+    ],
+    "keyPhrase": "[保健|ほけん][師|し]・[社会|しゃかい][福祉士|ふくしし]・[主任|しゅにん|h][介護|かいご][支援|しえん|h][専門員|せんもんいん|h]"
+  },
+  {
+    "id": "q-shakai-nichijo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "日常生活自立支援事業 (MHLW)",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/chiiki-fukusi-yougo",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[日常|にちじょう][生活|せいかつ][自立|じりつ][支援|しえん|h][事業|じぎょう]で[行|おこな]う[援助|えんじょ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]の[自宅|じたく]を[訪問|ほうもん]して、[入浴|にゅうよく]の[介護|かいご]をする。",
+      "[本人|ほんにん]の[代|か]わりに、[自宅|じたく]の[土地|とち]や[建物|たてもの]を[売|う]る。",
+      "[本人|ほんにん]の[希望|きぼう]を[聞|き]いて、[新|あたら]しい[就職|しゅうしょく][先|さき]を[紹介|しょうかい]する。",
+      "[預金|よきん|h]の[出|だ]し[入|い]れなど、[日常|にちじょう]のお[金|かね]の[管理|かんり]を[手伝|てつだ]う。",
+      "[本人|ほんにん]の[代|か]わりに、[手術|しゅじゅつ]を[受|う]けることに[同意|どうい|h]する。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "निर्णय गर्न अलि गाह्रो हुने तर सम्झौता बुझ्न सक्ने व्यक्तिलाई सेवा प्रयोग र दैनिक पैसामा सहयोग गरिन्छ। 社会福祉協議会 ले चलाउँछ।",
+      "en": "It helps people who struggle with decisions but can understand the contract. Social welfare councils run it."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 訪問介護 को काम हो।",
+        "en": "This is home care."
+      },
+      {
+        "ne": "ठूलो सम्पत्तिको काम 成年後見制度 को क्षेत्र हो।",
+        "en": "Selling property belongs to the adult guardianship system."
+      },
+      {
+        "ne": "यो ハローワーク को काम हो।",
+        "en": "This is the job centre's work."
+      },
+      {
+        "ne": "सही। दैनिक पैसाको व्यवस्थापनमा सहयोग गरिन्छ।",
+        "en": "Correct. It helps with everyday money management."
+      },
+      {
+        "ne": "यो सेवाले शल्यक्रियाको सहमति दिँदैन।",
+        "en": "It does not consent to surgery."
+      }
+    ],
+    "keyPhrase": "[日常|にちじょう]のお[金|かね]の[管理|かんり]"
+  },
+  {
+    "id": "q-shakai-seiho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "生活保護制度 (MHLW)",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[市|し]に[住|す]む[人|ひと]が、[生活|せいかつ][保護|ほご]を[申請|しんせい|h]する[窓口|まどぐち]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[税務|ぜいむ][署|しょ]",
+      "[保健|ほけん][所|じょ]",
+      "[福祉|ふくし][事務|じむ][所|しょ]",
+      "[年金|ねんきん][事務|じむ][所|しょ]",
+      "[家庭|かてい][裁判|さいばん][所|しょ]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "आफू बसेको ठाउँको 福祉事務所 मा सोध्ने र निवेदन दिने हो। जीवन धान्न गाह्रो हुँदा न्यूनतम जीवनस्तर सुरक्षित गर्ने प्रणाली हो।",
+      "en": "Apply at the welfare office for your area. The system guarantees a minimum standard of living."
+    },
+    "optionNotes": [
+      {
+        "ne": "कर कार्यालय हो।",
+        "en": "This is the tax office."
+      },
+      {
+        "ne": "स्वास्थ्य र सङ्क्रामक रोगको कार्यालय हो।",
+        "en": "This is the public health centre."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "पेन्सनको कार्यालय हो।",
+        "en": "This is the pension office."
+      },
+      {
+        "ne": "अदालत हो; 成年後見 को निवेदन यहाँ हुन्छ।",
+        "en": "This is a court, used for adult guardianship."
+      }
+    ],
+    "keyPhrase": "[福祉|ふくし][事務|じむ][所|しょ]に[申請|しんせい|h]する"
+  },
+  {
+    "id": "q-shakai-gyakutai",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "高齢者虐待防止マニュアル (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12304250/001452979.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[施設|しせつ|h]で[働|はたら]く[介護|かいご][福祉職|ふくししょく|h]が、[虐待|ぎゃくたい|h]を[受|う]けたと[思|おも]われる[利用者|りようしゃ]を[見|み]つけたときの[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[証拠|しょうこ]がそろうまで、[誰|だれ]にも[言|い]わずに[待|ま]つ。",
+      "[利用者|りようしゃ]の[家族|かぞく]に[知|し]らせて、[対応|たいおう]を[任|まか]せる。",
+      "[虐待|ぎゃくたい|h]をした[職員|しょくいん]に[注意|ちゅうい]して、[終|お]わりにする。",
+      "[次|つぎ]の[職員|しょくいん][会議|かいぎ]まで、[自分|じぶん]のメモに[残|のこ]しておく。",
+      "[速|すみ]やかに、[市町村|しちょうそん|h]に[通報|つうほう|h]する。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "高齢者虐待防止法 अनुसार संस्थाका कर्मचारीले दुर्व्यवहार भएको जस्तो लागेमा छिटो 市町村 मा खबर गर्नुपर्छ।",
+      "en": "Under the Elder Abuse Prevention Act, facility staff must promptly report suspected abuse to the municipality."
+    },
+    "optionNotes": [
+      {
+        "ne": "प्रमाण नभए पनि \"जस्तो लाग्यो\" भने खबर गर्नुपर्छ।",
+        "en": "Proof is not needed; suspicion is enough."
+      },
+      {
+        "ne": "परिवारलाई छोडेर पुग्दैन।",
+        "en": "Leaving it to the family is not enough."
+      },
+      {
+        "ne": "भित्रै मिलाएर टुङ्ग्याउनु हुँदैन।",
+        "en": "It must not be settled quietly inside."
+      },
+      {
+        "ne": "ढिला गर्दा व्यक्तिलाई थप हानि हुन सक्छ।",
+        "en": "Delay can cause more harm."
+      },
+      {
+        "ne": "सही। शङ्का लागे पनि खबर गर्नु कर्तव्य हो।",
+        "en": "Correct. Staff must report even when they only suspect abuse."
+      }
+    ],
+    "keyPhrase": "[速|すみ]やかに[市町村|しちょうそん|h]に[通報|つうほう|h]する"
+  },
+  {
+    "id": "q-shakai-doko",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "障害福祉サービス等の内容 (Tokyo Metropolitan Government)",
+      "url": "https://www.fukushi.metro.tokyo.lg.jp/shougai/shogai/naiyo",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[障害|しょうがい|h][者|しゃ][総合|そうごう|h][支援|しえん|h][法|ほう]の[同行|どうこう][援護|えんご|h]の[内容|ないよう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[介護|かいご][者|しゃ]が[病気|びょうき]のときに[短|たん][期間|きかん][預|あず]かる。",
+      "[視覚|しかく|h][障害|しょうがい|h]のある[人|ひと]の[外出|がいしゅつ]を[支援|しえん|h]する。",
+      "[自宅|じたく]で[入浴|にゅうよく]や[食事|しょくじ]の[介護|かいご]を[行|おこな]う。",
+      "[夜間|やかん]に[共同|きょうどう][生活|せいかつ]の[住居|じゅうきょ]で[援助|えんじょ]を[行|おこな]う。",
+      "[雇用|こよう|h][契約|けいやく|h]を[結|むす]んで[働|はたら]く[場|ば]を[提供|ていきょう]する。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "同行援護 दृष्टि अपाङ्गताका कारण हिँडडुल गर्न धेरै गाह्रो हुने व्यक्तिका लागि हो। पढिदिने र लेखिदिने काम पनि पर्छ।",
+      "en": "同行援護 is for people who have great difficulty moving because of visual impairment. It includes reading and writing for them."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 短期入所 हो।",
+        "en": "This is short stay."
+      },
+      {
+        "ne": "सही। आवश्यक जानकारी दिने र हिँड्न सघाउने काम हो।",
+        "en": "Correct. It gives information and helps with moving around outside."
+      },
+      {
+        "ne": "यो 居宅介護 हो।",
+        "en": "This is home care (居宅介護)."
+      },
+      {
+        "ne": "यो 共同生活援助 (ग्रुप होम) हो।",
+        "en": "This is a group home."
+      },
+      {
+        "ne": "यो 就労継続支援A型 हो।",
+        "en": "This is Type A employment support."
+      }
+    ],
+    "keyPhrase": "[視覚|しかく|h][障害|しょうがい|h]のある[人|ひと]の[外出|がいしゅつ][支援|しえん|h]"
+  }
+]

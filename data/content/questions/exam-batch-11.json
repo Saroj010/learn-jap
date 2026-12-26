@@ -1,0 +1,507 @@
+[
+  {
+    "id": "q-shogai-tsuima",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[胸髄|きょうずい|h]を[損傷|そんしょう|h]した[人|ひと]に[起|お]こりやすい[麻痺|まひ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[片麻痺|かたまひ|h]",
+      "[対麻痺|ついまひ|h]",
+      "[四肢|しし|h][麻痺|まひ|h]",
+      "[顔面|がんめん][麻痺|まひ|h]",
+      "[単麻痺|たんまひ|h]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "頸髄 → चारै हात–खुट्टा, 胸髄・腰髄 → दुवै खुट्टा। छोएको थाहा नहुने भएकाले बेडसोरमा ध्यान दिनुहोस्।",
+      "en": "Cervical injury affects all four limbs; thoracic or lumbar injury affects both legs. Watch for pressure ulcers, as feeling is lost."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो दिमागको एक पट्टिको समस्याले हुन्छ।",
+        "en": "This comes from damage to one side of the brain."
+      },
+      {
+        "ne": "सही। दुवै खुट्टामा लकवा हुन्छ।",
+        "en": "Correct. Both legs are paralysed."
+      },
+      {
+        "ne": "यो घाँटी (頸髄) मा चोट लाग्दा हुन्छ।",
+        "en": "This follows injury to the neck part (cervical cord)."
+      },
+      {
+        "ne": "यो अनुहारको स्नायुको समस्या हो।",
+        "en": "This is a facial nerve problem."
+      },
+      {
+        "ne": "एउटा हात वा खुट्टामा मात्र हुने लकवा हो।",
+        "en": "This affects one arm or leg only."
+      }
+    ],
+    "keyPhrase": "[対麻痺|ついまひ|h]＝[両足|りょうあし]の[麻痺|まひ|h]"
+  },
+  {
+    "id": "q-shogai-hansoku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[左|ひだり][半側|はんそく|h][空間|くうかん][無視|むし]のある[人|ひと]に[見|み]られる[様子|ようす]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[食事|しょくじ]のとき、[左側|ひだりがわ]の[料理|りょうり]を[残|のこ]す。",
+      "[左|ひだり]の[耳|みみ]だけ、[音|おと]が[聞|き]こえなくなる。",
+      "[食|た]べ[物|もの]の[味|あじ]が、[分|わ]からなくなる。",
+      "[右側|みぎがわ]にある[物|もの]に、[気|き]がつかない。",
+      "[知|し]っている[人|ひと]の[顔|かお]が、[分|わ]からなくなる。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "आँखा ठीक भए पनि दिमागले बायाँ भागलाई बेवास्ता गर्छ। ठोक्किने खतरा हुने भएकाले बायाँतिर ध्यान दिनुहोस्।",
+      "en": "The eyes work but the brain ignores the left. Watch the left side, as the person may bump into things."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। बायाँतिर ध्यान जाँदैन।",
+        "en": "Correct. Attention does not go to the left."
+      },
+      {
+        "ne": "यो सुन्ने समस्या होइन।",
+        "en": "This is not a hearing problem."
+      },
+      {
+        "ne": "स्वादको समस्या होइन।",
+        "en": "It is not a taste problem."
+      },
+      {
+        "ne": "दायाँतिर देख्छ, बायाँतिर ध्यान जाँदैन।",
+        "en": "The right side is noticed; the left is not."
+      },
+      {
+        "ne": "यो 相貌失認 हो।",
+        "en": "This is face blindness."
+      }
+    ],
+    "keyPhrase": "[左側|ひだりがわ]に[気|き]がつかない"
+  },
+  {
+    "id": "q-shogai-suiko",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[高次|こうじ|h][脳|のう][機能|きのう][障害|しょうがい|h]の[遂行|すいこう|h][機能|きのう][障害|しょうがい|h]の[例|れい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[新|あたら]しい[出来事|できごと]を、すぐに[忘|わす]れてしまう。",
+      "[一|ひと]つのことに、[集中|しゅうちゅう]し[続|つづ]けることが[難|むずか]しい。",
+      "[言|い]いたい[言葉|ことば]が、うまく[出|で]てこない。",
+      "[小|ちい]さなことで、[急|きゅう]に[怒|おこ]り[出|だ]してしまう。",
+      "[計画|けいかく]を[立|た]てて、[順番|じゅんばん]に[作業|さぎょう]することが[難|むずか]しい。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "काम साना चरणमा भागेर लेखेको सूची दिँदा सजिलो हुन्छ।",
+      "en": "Breaking a task into small written steps helps."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 記憶障害 हो।",
+        "en": "This is memory impairment."
+      },
+      {
+        "ne": "यो 注意障害 हो।",
+        "en": "This is attention impairment."
+      },
+      {
+        "ne": "यो 失語症 हो।",
+        "en": "This is aphasia."
+      },
+      {
+        "ne": "यो 社会的行動障害 हो।",
+        "en": "This is a social behaviour disorder."
+      },
+      {
+        "ne": "सही। योजना बनाएर क्रमले गर्न गाह्रो हुन्छ।",
+        "en": "Correct. Planning and doing things in order is hard."
+      }
+    ],
+    "keyPhrase": "[計画|けいかく]を[立|た]てて[行|おこな]うことが[難|むずか]しい"
+  },
+  {
+    "id": "q-shogai-asd",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[自閉|じへい|h]スペクトラム[症|しょう]があり、[予定|よてい]の[変更|へんこう]が[苦手|にがて]な[人|ひと]への[支援|しえん|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[変更|へんこう]があるときは、[始|はじ]まる[直前|ちょくぜん]に[口|くち]で[伝|つた]える。",
+      "「[適当|てきとう]にやって」と、[短|みじか]い[言葉|ことば]で[伝|つた]える。",
+      "[変更|へんこう]があるときは、[絵|え]や[文字|もじ]で[前|まえ]もって[伝|つた]える。",
+      "[混乱|こんらん]したときは、[大|おお]きな[声|こえ]で[注意|ちゅうい]する。",
+      "[慣|な]れてもらうため、[毎日|まいにち][予定|よてい]を[変|か]えてみる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "स्पष्ट, देखिने (絵カード) र पहिल्यै दिइने जानकारीले मन शान्त हुन्छ।",
+      "en": "Clear, visual and early information gives a sense of safety."
+    },
+    "optionNotes": [
+      {
+        "ne": "अचानक भन्दा झन् अत्तालिन्छ।",
+        "en": "Late notice causes more distress."
+      },
+      {
+        "ne": "अस्पष्ट शब्द बुझ्न गाह्रो हुन्छ।",
+        "en": "Vague words are hard to understand."
+      },
+      {
+        "ne": "सही। हेरेर बुझ्न सक्ने गरी पहिल्यै भन्ने।",
+        "en": "Correct. Tell them early, in a way they can see."
+      },
+      {
+        "ne": "ठूलो आवाजले झन् गाह्रो हुन्छ।",
+        "en": "Loud voices make it worse."
+      },
+      {
+        "ne": "बारम्बार फेर्दा तनाव बढ्छ।",
+        "en": "Constant change adds stress."
+      }
+    ],
+    "keyPhrase": "[絵|え]や[文字|もじ]で[前|まえ]もって[伝|つた]える"
+  },
+  {
+    "id": "q-shogai-als",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[筋|きん][萎縮|いしゅく|h][性|せい][側索|そくさく|h][硬化|こうか|h][症|しょう]（ALS）の[特徴|とくちょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[薬|くすり]を[飲|の]めば、[数|すう][日|じつ]で[治|なお]る。",
+      "[物忘|ものわす]れから[始|はじ]まり、[筋力|きんりょく]は[変|か]わらない。",
+      "[関節|かんせつ|h]がはれて、[朝|あさ]にこわばりが[出|で]る。",
+      "[筋力|きんりょく]は[低下|ていか]するが、[感覚|かんかく]は[保|たも]たれやすい。",
+      "[感覚|かんかく]はなくなるが、[筋力|きんりょく]は[保|たも]たれやすい。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "बोल्न, निल्न र सास फेर्न गाह्रो हुँदै जान्छ। आँखाको चाल लामो समय रहने भएकाले 文字盤 प्रयोग गर्न सकिन्छ।",
+      "en": "Speaking, swallowing and breathing become hard. Eye movement often remains, so a letter board can be used."
+    },
+    "optionNotes": [
+      {
+        "ne": "निको पार्ने उपचार अझै छैन।",
+        "en": "There is no cure yet."
+      },
+      {
+        "ne": "बिर्सने रोग होइन।",
+        "en": "It does not start with memory loss."
+      },
+      {
+        "ne": "यो 関節リウマチ हो।",
+        "en": "This is rheumatoid arthritis."
+      },
+      {
+        "ne": "सही। चलाउन गाह्रो हुन्छ तर छोएको थाहा हुन्छ।",
+        "en": "Correct. Movement is lost, but feeling usually remains."
+      },
+      {
+        "ne": "ठीक उल्टो हो।",
+        "en": "This is the opposite."
+      }
+    ],
+    "keyPhrase": "[感覚|かんかく]は[保|たも]たれやすい"
+  },
+  {
+    "id": "q-shogai-agata",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "障害福祉サービス等の内容 (Tokyo Metropolitan Government)",
+      "url": "https://www.fukushi.metro.tokyo.lg.jp/shougai/shogai/naiyo",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[就労|しゅうろう|h][継続|けいぞく|h][支援|しえん|h]A[型|がた]の[説明|せつめい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[会社|かいしゃ]で[働|はたら]くために、[必要|ひつよう]な[訓練|くんれん|h]を[行|おこな]う。",
+      "[会社|かいしゃ]で[働|はたら]き[始|はじ]めた[人|ひと]の、[相談|そうだん]を[受|う]ける。",
+      "[雇用|こよう|h][契約|けいやく|h]を[結|むす]んで、[働|はたら]く[機会|きかい]を[提供|ていきょう]する。",
+      "[夜間|やかん]に、[共同|きょうどう][生活|せいかつ]の[住居|じゅうきょ]で[援助|えんじょ]を[行|おこな]う。",
+      "[雇用|こよう|h][契約|けいやく|h]を[結|むす]ばずに、[働|はたら]く[機会|きかい]を[提供|ていきょう]する。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "A = सम्झौता छ, B = सम्झौता छैन। दुवै कम्पनीमा काम गर्न गाह्रो हुने व्यक्तिका लागि हुन्।",
+      "en": "A has a contract, B does not. Both are for people who find regular employment difficult."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 就労移行支援 हो।",
+        "en": "This is transition support for employment."
+      },
+      {
+        "ne": "यो 就労定着支援 हो।",
+        "en": "This is support for staying in a job."
+      },
+      {
+        "ne": "सही। A型 मा रोजगार सम्झौता हुन्छ।",
+        "en": "Correct. Type A has an employment contract."
+      },
+      {
+        "ne": "यो 共同生活援助 हो।",
+        "en": "This is a group home."
+      },
+      {
+        "ne": "यो B型 हो।",
+        "en": "This is Type B."
+      }
+    ],
+    "keyPhrase": "A[型|がた]は[雇用|こよう|h][契約|けいやく|h]を[結|むす]ぶ"
+  },
+  {
+    "id": "q-shogai-strength",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "ストレングスの[視点|してん]に[基|もと]づく[支援|しえん|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[本人|ほんにん]の[苦手|にがて]なことを、[毎日|まいにち][練習|れんしゅう]してもらう。",
+      "[本人|ほんにん]のできないことだけを、[記録|きろく]に[残|のこ]す。",
+      "[本人|ほんにん]の[代|か]わりに、[職員|しょくいん]がすべて[行|おこな]う。",
+      "[本人|ほんにん]の[得意|とくい]なことや、[好|す]きなことを[生|い]かす。",
+      "[本人|ほんにん]の[障害|しょうがい|h]の[原因|げんいん]を、[詳|くわ]しく[調|しら]べる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "ストレングス = सक्ने कुरा, रुचि, चाहना र वरपरका मानिसको सहयोग।",
+      "en": "Strengths include abilities, interests, wishes and support from people around."
+    },
+    "optionNotes": [
+      {
+        "ne": "गाह्रो कुरा मात्र दोहोर्‍याउनु होइन।",
+        "en": "It is not repeating only what is hard."
+      },
+      {
+        "ne": "कमजोरी मात्र हेर्नु उल्टो हो।",
+        "en": "Looking only at weaknesses is the opposite."
+      },
+      {
+        "ne": "व्यक्तिको क्षमता प्रयोग हुँदैन।",
+        "en": "This does not use the person's abilities."
+      },
+      {
+        "ne": "सही। व्यक्तिको बल र रुचि हेर्ने दृष्टि हो।",
+        "en": "Correct. It looks at the person's strengths and interests."
+      },
+      {
+        "ne": "यो रोग हेर्ने दृष्टि हो।",
+        "en": "This focuses on the illness."
+      }
+    ],
+    "keyPhrase": "[強|つよ]みを[生|い]かす"
+  },
+  {
+    "id": "q-shogai-togo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[統合|とうごう|h][失調|しっちょう|h][症|しょう]の[陽性|ようせい|h][症状|しょうじょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[幻聴|げんちょう|h]",
+      "[意欲|いよく]の[低下|ていか]",
+      "[会話|かいわ]の[減少|げんしょう]",
+      "[人|ひと]との[交流|こうりゅう]の[減少|げんしょう]",
+      "[感情|かんじょう][表現|ひょうげん]の[減少|げんしょう]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "陽性症状 = नभएको कुरा थपिनु (आवाज सुनिने, भ्रम)। 陰性症状 = भएको कुरा घट्नु (इच्छा, भावना)।",
+      "en": "Positive symptoms add something (voices, delusions). Negative symptoms take something away (motivation, emotion)."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। नभएको आवाज सुनिनु।",
+        "en": "Correct. Hearing voices that are not there."
+      },
+      {
+        "ne": "यो 陰性症状 हो।",
+        "en": "This is a negative symptom."
+      },
+      {
+        "ne": "यो 陰性症状 हो।",
+        "en": "This is a negative symptom."
+      },
+      {
+        "ne": "यो 陰性症状 हो।",
+        "en": "This is a negative symptom."
+      },
+      {
+        "ne": "यो 陰性症状 हो।",
+        "en": "This is a negative symptom."
+      }
+    ],
+    "keyPhrase": "[幻聴|げんちょう|h]・[妄想|もうそう|h]は[陽性|ようせい|h][症状|しょうじょう]"
+  },
+  {
+    "id": "q-iryo-keibi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護職員等による喀痰吸引等 (MHLW)",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/tannokyuuin/dl/1-1-2.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[経鼻|けいび|h][経管|けいかん|h][栄養|えいよう|h]を[始|はじ]める[前|まえ]に、[栄養|えいよう|h]チューブが[胃|い]の[中|なか]に[入|はい]っていることを[確認|かくにん]する[職種|しょくしゅ|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[作業|さぎょう][療法士|りょうほうし|h]",
+      "[介護|かいご][支援|しえん|h][専門員|せんもんいん|h]",
+      "[管理|かんり][栄養|えいよう|h][士|し]",
+      "[介護|かいご][福祉士|ふくしし]",
+      "[看護|かんご][職員|しょくいん]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "नली पेटमा नभई फोक्सोमा गए ज्यानको खतरा हुन्छ। त्यसैले डाक्टर वा नर्सले जाँच्नुपर्छ।",
+      "en": "If the tube is in the lungs, life is at risk. So a doctor or nurse must check."
+    },
+    "optionNotes": [
+      {
+        "ne": "दैनिक क्रियाकलापको तालिम गराउने पेसा हो।",
+        "en": "This profession trains daily activities."
+      },
+      {
+        "ne": "केयर म्यानेजरको काम होइन।",
+        "en": "This is not the care manager's work."
+      },
+      {
+        "ne": "पोषण योजना बनाउने पेसा हो।",
+        "en": "This profession plans nutrition."
+      },
+      {
+        "ne": "केयरवर्करले यो जाँच गर्न मिल्दैन।",
+        "en": "Care workers may not do this check."
+      },
+      {
+        "ne": "सही। यो डाक्टर वा नर्सको काम हो।",
+        "en": "Correct. This is done by a doctor or nurse."
+      }
+    ],
+    "keyPhrase": "[確認|かくにん]は[医師|いし]または[看護|かんご][職員|しょくいん]が[行|おこな]う"
+  },
+  {
+    "id": "q-iryo-taii",
+    "type": "question",
+    "origin": "practice",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "喀痰吸引等研修テキスト 経管栄養 (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12200000/000521905.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[経管|けいかん|h][栄養|えいよう|h]の[栄養|えいよう|h][剤|ざい]を[注入|ちゅうにゅう|h]するときの[利用者|りようしゃ]の[体位|たいい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "うつ[伏|ぶ]せになって[寝|ね]る。",
+      "[上体|じょうたい]を30[度|ど]から60[度|ど]に[起|お]こす。",
+      "ベッドの[横|よこ]に[立|た]ってもらう。",
+      "[平|たい]らな[状態|じょうたい]で、[仰向|あおむ|h]けに[寝|ね]る。",
+      "[頭|あたま]を[足|あし]より[低|ひく]くして[寝|ね]る。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "सकिएपछि पनि केही समय शरीर उठाएर राख्नुहोस्। सधैँ डाक्टर वा नर्सको निर्देशन मान्नुहोस्।",
+      "en": "Keep the upper body raised for a while afterwards too. Always follow the instructions of the doctor or nurse."
+    },
+    "optionNotes": [
+      {
+        "ne": "पेट थिचिन्छ र नली सर्न सक्छ।",
+        "en": "The stomach is pressed and the tube may move."
+      },
+      {
+        "ne": "सही। पेटबाट फर्किन र बान्ता हुनबाट रोकिन्छ।",
+        "en": "Correct. It helps prevent backflow and vomiting."
+      },
+      {
+        "ne": "असुरक्षित र थकाउने हुन्छ।",
+        "en": "This is unsafe and tiring."
+      },
+      {
+        "ne": "फर्केर श्वासनलीमा जान सक्छ।",
+        "en": "Backflow could enter the airway."
+      },
+      {
+        "ne": "फर्कने खतरा धेरै बढ्छ।",
+        "en": "The risk of backflow becomes much higher."
+      }
+    ],
+    "keyPhrase": "[上体|じょうたい]を30[度|ど]から60[度|ど]に[起|お]こす"
+  }
+]
