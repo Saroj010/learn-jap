@@ -20,6 +20,12 @@ const tap = async (sel) => { await p.locator(sel).first().click(); await wait();
 
 // 2 am on 17 Dec counts as 16 Dec (night shift)
 await p.clock.install({ time: new Date(2026, 11, 17, 2, 0) });
+await fresh('#/practice/run/sample'); await p.waitForSelector('.question');
+let n = 0;
+for (let i = 0; i < 5 && await p.locator('.question').count(); i++) { n++; await p.locator('.option').first().click(); await wait(); await tap('[data-act=qnext]'); }
+ok(n === 3, 'free sample has 3 questions, one per Part');
+ok(await p.locator('a[href="#/setup"]').count() === 1, 'sample ends by offering to make a plan');
+await p.evaluate(() => localStorage.clear());
 await fresh('#/home');
 ok((await p.textContent('.start')).includes('१५'), 'first-time text says the check has up to 15 questions');
 await tap('.start');
@@ -73,6 +79,27 @@ const q2 = await p.getAttribute('.question', 'data-qid');
 await fresh('#/practice');
 await tap('a[href="#/practice/run/weak"]');
 ok(await p.getAttribute('.question', 'data-qid') === q2 && q1 !== q2, 'closing the app mid-practice picks up at the same question');
+
+// Feedback after the 5th finished session
+await p.evaluate((day) => {
+  const k = 'learnjap.state.v1'; const s = JSON.parse(localStorage.getItem(k));
+  s.progress.log = { ...(s.progress.log || {}), '2026-12-10': { s: 4 } };
+  s.session = { date: day, minutes: 5, step: 'result', reviews: [], reviewsDone: 0, ratings: {}, lessonId: null, questions: [], qIdx: 0, qResults: {}, startedAt: Date.now() };
+  localStorage.setItem(k, JSON.stringify(s));
+}, '2026-12-16');
+await fresh('#/today');
+ok(await p.locator('#feedback').count() === 1, 'feedback card appears after the 5th session');
+await p.screenshot({ path: 'shots/61-feedback.png', fullPage: true });
+ok(await p.locator('[data-act=fbSend][disabled]').count() === 1, 'send waits until question 1 is answered');
+await tap('[data-act=fbEase][data-v="4"]');
+await tap('[data-act=fbHelp][data-v="nepali"]');
+await p.fill('#fbbetter', 'धेरै प्रश्न चाहियो');
+await tap('[data-act=fbSend]');
+s = await state();
+ok(s.feedback?.ease === 4 && s.feedback.helped === 'nepali' && s.feedback.better === 'धेरै प्रश्न चाहियो' && s.feedback.sessions === 5, 'feedback saved with the 3 answers');
+ok(await p.locator('#feedback').count() === 0 && (await p.textContent('#app')).includes('धन्यवाद'), 'thanks shown and the card is gone');
+await fresh('#/today');
+ok((await state()).progress.log['2026-12-16'].s === 1, 'a session is counted once, even if the result is opened again');
 
 // Not-found has a heading; progress table header is not empty
 await fresh('#/work/nothing');

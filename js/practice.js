@@ -27,6 +27,11 @@ async function buildList(mode) {
   const groups = X.exam.passRules.groups;
   const groupOf = (s) => groups.findIndex((g) => g.includes(s));
   let pool;
+  if (mode === 'sample') {
+    // Free sample for a first visit: one question from each Part, no setup needed.
+    return X.exam.parts.map((pt) => questions.find((q) => pt.subjects.some((x) => x.id === q.subject) && q.origin !== 'word'))
+      .filter(Boolean).map((q) => q.id);
+  }
   if (mode === 'weak') pool = questions.filter((q) => !isPassedSubject(q.subject));
   else if (mode.startsWith('part-')) {
     const part = X.exam.parts.find((p) => p.id === mode.slice(5));
@@ -92,7 +97,7 @@ export function resetRun(fresh = false, mode = null) {
 export async function runScreen(mode) {
   loadRun();
   if (!run || run.mode !== mode) { run = { mode, list: await buildList(mode), idx: 0, answers: {}, day: store.today() }; saveRun(); }
-  const title = mode === 'weak' ? t('practice.weak') : mode.startsWith('part-') ? t('exam.part', { id: mode.slice(5) }) : ja(X.term(mode)?.ja || mode);
+  const title = mode === 'sample' ? t('sample.title') : mode === 'weak' ? t('practice.weak') : mode.startsWith('part-') ? t('exam.part', { id: mode.slice(5) }) : ja(X.term(mode)?.ja || mode);
   const back = `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>`;
   if (!run.list.length) return `${back}<h1>${title}</h1><p class="card muted">${t('practice.none')}</p>`;
   if (run.idx >= run.list.length) {
@@ -101,7 +106,7 @@ export async function runScreen(mode) {
       <h1>${t('practice.doneTitle')}</h1>
       <p>${t('today.questionsRight', { n: X.toNe(right), of: X.toNe(Object.keys(run.answers).length) })}</p>
       <p class="muted">${t('practice.doneSub')}</p>
-      <a class="btn" href="#/practice/run/${mode}" data-act="startpractice" data-fresh="1">${t('practice.again')}</a>
+      ${mode === 'sample' ? `<p>${t('sample.next')}</p><a class="btn" href="#/setup">${t('sample.start')}</a>` : `<a class="btn" href="#/practice/run/${mode}" data-act="startpractice" data-fresh="1">${t('practice.again')}</a>`}
       <a class="btn secondary" href="#/practice">${t('lesson.back')}</a></section>`;
   }
   const { questions } = await loadContent();

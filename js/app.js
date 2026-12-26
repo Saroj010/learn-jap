@@ -8,6 +8,7 @@ import * as trainer from './trainer.js';
 import * as today from './today.js';
 import { initQuestion } from './question.js';
 import * as practice from './practice.js';
+import * as feedback from './feedback.js';
 import * as mock from './mock.js';
 import * as work from './work.js';
 import * as prog from './progress.js';
@@ -108,7 +109,28 @@ function weekCard() {
       </section>`;
 }
 
+// First visit: say who this is for and what a session looks like, with a free sample.
+function welcome() {
+  return `
+    <section class="home welcome-page">
+      <h1>${t('welcome.title')}</h1>
+      <p class="lead">${t('welcome.lead')}</p>
+      <ul class="ticks">${['welcome.w1', 'welcome.w2', 'welcome.w3'].map((k) => `<li>${t(k)}</li>`).join('')}</ul>
+      <section class="card">
+        <h2>${t('welcome.sessionTitle')}</h2>
+        <ol class="steps">${['welcome.s1', 'welcome.s2', 'welcome.s3', 'welcome.s4'].map((k) => `<li>${t(k)}</li>`).join('')}</ol>
+        <p class="muted small">${t('welcome.honest')}</p>
+      </section>
+      <a class="btn secondary" href="#/practice/run/sample" data-act="startpractice" data-fresh="1">${t('welcome.sample')}</a>
+      <p class="muted small center">${t('welcome.free')}</p>
+      <div class="spacer"></div>
+      ${startButton()}
+    </section>`;
+}
+
 function home() {
+  const S0 = store.getState();
+  if (today.needsSetup() && !S0.progress.studyDays.length && !S0.setup) return welcome();
   const e = myExam();
   let chip;
   if (!e.examDate) chip = t('home.chipNoDate', { n: toNe(e.number) });
@@ -289,9 +311,13 @@ const ROUTES = {
 };
 const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', group: 'progress', settings: 'settings', account: 'settings', privacy: 'settings', admin: 'settings' };
 
+// Home and settings show before the lessons and questions finish downloading.
+let contentReady = null;
+const NO_CONTENT = ['home', 'settings'];
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
   if (!ROUTES[screen]) screen = 'home';
+  if (!NO_CONTENT.includes(screen) || arg) await contentReady;
   if (screen === 'practice' && arg && arg !== 'run') { location.replace('#/practice/run/' + arg); return; }
   $app.innerHTML = screen === 'practice' && arg === 'run'
     ? await practice.runScreen(decodeURIComponent(arg2 || 'weak'))
@@ -351,6 +377,8 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'rate') {
     if (b.closest('[data-ctx=today]')) today.onRate(b.dataset.r); else trainer.rate(b.dataset.r);
     render(); window.scrollTo(0, 0);
+  } else if (act?.startsWith('fb')) {
+    if (await feedback.onFeedback(b)) { await render(); document.getElementById('feedback')?.scrollIntoView({ block: 'nearest' }); }
   } else if (act === 'partToggle') {
     togglePart(b.dataset.part); render();
   } else if (act === 'setup') {
@@ -459,6 +487,9 @@ if (navigator.serviceWorker) {
 
 (async function start() {
   applySettings();
+  // Start every download at once; on slow phone internet the waiting adds up.
+  const langP = loadLang(S().lang);
+  const contentP = Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
   initParts(exam);
@@ -470,10 +501,11 @@ if (navigator.serviceWorker) {
   account.initAccount({ toNe });
   cloud.onChange(() => { if (['account', 'admin'].includes($app.dataset.screen)) render(); });
   if (cloud.available() && cloud.wasSignedIn()) cloud.init();
-  const [examWords, content] = await Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
-  const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
-  initQuestion({ glossary, examWords, wordIdsByTerm, toNe });
-  await loadLang(S().lang);
+  contentReady = contentP.then(([examWords, content]) => {
+    const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
+    initQuestion({ glossary, examWords, wordIdsByTerm, toNe, groupOf: (subj) => exam.passRules.groups.findIndex((g) => g.includes(subj)) });
+  });
+  await langP;
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();
   updateOnline();

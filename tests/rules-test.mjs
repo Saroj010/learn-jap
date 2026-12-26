@@ -45,6 +45,22 @@ await ok(assertSucceeds(getDoc(doc(anon, 'public/content'))), 'Everyone can read
 await ok(assertFails(setDoc(doc(alice, 'admins/alice'), { role: 'owner' })), 'Nobody can make themselves admin');
 await ok(assertFails(getDoc(doc(alice, 'admins/owner'))), 'A learner cannot see who is admin');
 
+console.log('— Launch measures and feedback');
+const M = { m: JSON.stringify({ sessions: 3 }), updatedAt: 1 };
+await ok(assertSucceeds(setDoc(doc(alice, 'measures/alice'), M)), 'Alice saves her own measures (counts only)');
+await ok(assertFails(setDoc(doc(alice, 'measures/bob'), M)), 'Alice cannot write Bob\'s measures');
+await ok(assertFails(getDocs(collection(alice, 'measures'))), 'A learner cannot list measures');
+await ok(assertFails(setDoc(doc(alice, 'measures/alice'), { ...M, email: 'a@b.c' })), 'Measures cannot carry extra personal fields');
+await ok(assertFails(setDoc(doc(anon, 'measures/x'), M)), 'Someone not signed in cannot write measures');
+await ok(assertSucceeds(getDocs(collection(owner, 'measures'))), 'Owner reads measures');
+const F = { ease: 4, helped: 'words', better: 'More questions', sessions: 5, lang: 'ne', createdAt: 1, appVersion: '0.11.0' };
+await ok(assertSucceeds(addDoc(collection(anon, 'feedback'), F)), 'Anyone can send feedback (no account needed)');
+await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, ease: 9 })), 'Feedback score must be 0 to 5');
+await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, better: 'x'.repeat(501) })), 'Very long feedback is refused');
+await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, name: 'Ram' })), 'Feedback cannot carry extra personal fields');
+await ok(assertFails(getDocs(collection(alice, 'feedback'))), 'A learner cannot read feedback');
+await ok(assertSucceeds(getDocs(collection(owner, 'feedback'))), 'Owner reads feedback');
+
 console.log('— Mistake reports');
 await ok(assertSucceeds(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'Wrong option', lang: 'ne', createdAt: 1, appVersion: '0.9.0' })), 'Anyone can send a report (no account needed)');
 await ok(assertFails(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'x'.repeat(1001), lang: 'ne', createdAt: 1, appVersion: '0' })), 'Very long reports are refused');

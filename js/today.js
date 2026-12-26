@@ -3,6 +3,7 @@
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
+import { feedbackCard, thanksCard } from './feedback.js';
 import { passedParts, togglePart, isPassedSubject, isPassedGroup } from './parts.js';
 import { loadContent } from './content.js';
 import { buildQueue } from './srs.js';
@@ -232,8 +233,8 @@ export function lastStudyGap() {
   if (!days.length) return null;
   const last = days[days.length - 1];
   const [y, m, d] = last.split('-').map(Number);
-  const now = new Date(); now.setHours(0, 0, 0, 0);
-  return Math.round((now - new Date(y, m - 1, d)) / 86400000);
+  const [ty, tm, td] = store.today().split('-').map(Number);
+  return Math.round((new Date(ty, tm - 1, td) - new Date(y, m - 1, d)) / 86400000);
 }
 
 async function newSession(minutes) {
@@ -355,6 +356,7 @@ export function speakScene() {
 }
 
 async function resultScreen(s) {
+  if (!s.counted) { s.counted = true; saveSess(s); store.countSession(); }
   const words = await trainer.allWords();
   const cards = trainer.cardsState();
   const tomorrowEnd = (() => { const d = new Date(); d.setDate(d.getDate() + 2); d.setHours(4, 0, 0, 0); return d.getTime(); })();
@@ -377,6 +379,7 @@ async function resultScreen(s) {
       <li>${t('today.wordsTomorrow', { n: X.toNe(dueTomorrow) })}</li>
       ${wrongQ ? `<li>${t('today.qTomorrow', { n: X.toNe(wrongQ) })}</li>` : ''}
     </ul></section>
+    ${feedbackCard()}${thanksCard()}
     <p class="center">${t('today.stop')}</p>
     <a class="btn" href="#/home">${t('today.home')}</a>
     <button class="btn ghost" data-act="startSession" data-min="5">${t('today.more')}</button>`;

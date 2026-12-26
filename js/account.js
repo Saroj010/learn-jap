@@ -3,6 +3,7 @@ import { escapeHtml as esc, renderJa } from './furigana.js';
 import { t, currentLang } from './i18n.js';
 import * as store from './storage.js';
 import * as cloud from './cloud.js';
+import { summarise } from './measures.js';
 import { loadAllContent, resetContentCache } from './content.js';
 
 let X = null; // { toNe }
@@ -179,6 +180,38 @@ export async function downloadAll() {
 }
 
 // ---------- Admin page (owner only; the database rules enforce this too) ----------
+const pct = ([c, n]) => (n ? Math.round((100 * c) / n) + '%' : '—');
+function measuresCard(A) {
+  if (!A.measures) return `<section class="card soft"><h2 class="h-small">${t('admin.measures')}</h2><p class="small">${t('admin.needRules')}</p></section>`;
+  const m = summarise(A.measures);
+  const groups = Object.entries(m.groups).sort(([a], [b]) => a - b);
+  return `<section class="card" id="measures"><h2 class="h-small">${t('admin.measures')}</h2>
+    <p class="small muted">${t('admin.measuresSub', { n: m.n })}</p>
+    <ol class="bullets">
+      <li>${t('admin.m1', { a: m.firstSession, b: m.started })}</li>
+      <li>${t('admin.m2', { a: m.back7, b: m.old })}</li>
+      <li>${t('admin.m3', { n: m.perWeek })}</li>
+      <li>${t('admin.m4')}</li>
+    </ol>
+    ${groups.length ? `<table class="cmp"><thead><tr><th>${t('admin.group')}</th><th>${t('admin.early')}</th><th>${t('admin.recent')}</th></tr></thead><tbody>
+      ${groups.map(([gi, g]) => `<tr><th scope="row">${Number(gi) + 1}</th><td>${pct(g.early)} <span class="muted small">(${g.early[1]})</span></td><td>${pct(g.recent)} <span class="muted small">(${g.recent[1]})</span></td></tr>`).join('')}</tbody></table>
+      <p class="small muted">${t('admin.m4note')}</p>` : ''}
+  </section>`;
+}
+function feedbackListCard(A) {
+  if (!A.feedback) return '';
+  const list = A.feedback;
+  const avg = list.length ? (list.reduce((n, f) => n + (f.ease || 0), 0) / list.length).toFixed(1) : '—';
+  const helped = {};
+  for (const f of list) if (f.helped) helped[f.helped] = (helped[f.helped] || 0) + 1;
+  return `<section class="card" id="feedbacklist"><h2 class="h-small">${t('admin.feedback', { n: list.length })}</h2>
+    ${list.length ? `<p class="small">${t('admin.fbEase', { n: avg })}</p>
+      <p class="small">${Object.entries(helped).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${t('fb.h.' + k)}: ${n}`).join(' · ')}</p>
+      <ul class="list">${list.filter((f) => f.better).slice(0, 50).map((f) => `<li class="report-item"><span class="small muted">${when(f.createdAt)} · ${'★'.repeat(f.ease || 0)}</span><p>${esc(f.better)}</p></li>`).join('')}</ul>`
+      : `<p class="muted small">${t('admin.noFeedback')}</p>`}
+  </section>`;
+}
+
 export async function adminScreen() {
   const back = `<a class="back" href="#/account">‹ ${t('lesson.back')}</a><h1>🛠 ${t('admin.title')}</h1>`;
   if (!cloud.available()) return back + `<p class="card">${t('acct.soon')}</p>`;
@@ -207,10 +240,19 @@ export async function adminScreen() {
         ${hard.map((h) => `<tr><th scope="row">${esc(h.id)}</th><td>${Math.round(h.rate * 100)}% (${h.w}/${h.c + h.w})</td><td>${h.learners}</td></tr>`).join('')}</tbody></table>`
         : `<p class="muted small">${t('admin.noStats')}</p>`}
     </section>
+    ${measuresCard(A)}
+    ${feedbackListCard(A)}
     <section class="card"><h2 class="h-small">${t('admin.reports', { n: A.reports.length })}</h2>
       ${A.reports.length ? `<ul class="list">${A.reports.map((r) => `<li class="report-item"><b>${esc(r.qid)}</b> · ${esc(r.kind)} · <span class="small muted">${when(r.createdAt)}</span>
         <p>${esc(r.text)}</p><button class="btn ghost" data-act="adminDelReport" data-id="${esc(r.id)}">${t('admin.done')}</button></li>`).join('')}</ul>
         <button class="btn secondary" data-act="adminReportsDl">⬇ ${t('report.download')}</button>` : `<p class="muted small">${t('admin.noReports')}</p>`}
+    </section>
+    <section class="card" id="backup"><h2 class="h-small">${t('admin.backup')}</h2>
+      <p class="small muted">${t('admin.backupSub')}</p>
+      <button class="btn secondary" data-act="adminBackup">⬇ ${t('admin.backupBtn')}</button>
+      <label class="small" for="adminrestore">${t('admin.restoreLabel')}</label>
+      <input type="file" id="adminrestore" accept=".json,application/json">
+      <button class="btn ghost" data-act="adminRestore">${t('admin.restoreBtn')}</button>
     </section>
     <section class="card"><h2 class="h-small">${t('admin.add')}</h2>
       <p class="small muted">${t('admin.addSub')}</p>
@@ -237,6 +279,16 @@ export async function onAdminAct(b) {
       localStorage.removeItem('learnjap.public');
     } else if (act === 'adminDelReport') {
       await cloud.adminDeleteReport(b.dataset.id); A.reports = A.reports.filter((r) => r.id !== b.dataset.id); ui.adminMsg = 'admin.saved';
+    } else if (act === 'adminBackup') {
+      // Free backup of what only lives online: review status, added items, reports, feedback, measures.
+      download(`learn-jap-admin-backup-${store.today()}.json`, JSON.stringify({ made: new Date().toISOString(), appVersion: window.APP_VERSION,
+        publicContent: A.content, reports: A.reports, feedback: A.feedback, measures: A.measures, questionStats: A.stats }, null, 2));
+    } else if (act === 'adminRestore') {
+      const file = document.getElementById('adminrestore')?.files?.[0]; if (!file) return;
+      const bk = JSON.parse(await file.text());
+      if (!bk.publicContent || typeof bk.publicContent.status !== 'object') throw Object.assign(new Error('bad file'), { code: 'bad-file' });
+      await cloud.adminSaveContent(bk.publicContent); A.content = bk.publicContent; ui.adminMsg = 'admin.restored';
+      localStorage.removeItem('learnjap.public');
     } else if (act === 'adminReportsDl') {
       download(`learn-jap-reports-${store.today()}.json`, JSON.stringify(A.reports, null, 2));
     } else if (act === 'adminAdd') {
@@ -258,21 +310,21 @@ const PRIVACY = {
     <p><b>खाता बिना:</b> तपाईंको प्रगति (शब्द, उत्तर, सेटिङ) यही फोनमा मात्र सेभ हुन्छ। हामीले हेर्न सक्दैनौँ।</p>
     <p><b>खाता बनाए:</b> तपाईंको इमेल र प्रगतिको प्रतिलिपि Google Firebase (टोकियो क्षेत्र) मा सेभ हुन्छ, ताकि अर्को फोनमा पनि प्रयोग गर्न सकियोस्। यो तपाईंले मात्र पढ्न सक्नुहुन्छ।</p>
     <p><b>हामी कहिल्यै सोध्दैनौँ:</b> भिसा, पासपोर्ट, काम गर्ने ठाउँ (रोजगारदाता), वा स्वास्थ्यको जानकारी। बासिन्दाको नाम वा स्वास्थ्य विवरण पनि कहिल्यै नलेख्नुहोस्।</p>
-    <p><b>प्रशासक (एप चलाउने व्यक्ति) ले देख्ने:</b> नाम बिना, कुन प्रश्न धेरैले गल्ती गर्छन् भन्ने सङ्ख्या मात्र, र तपाईंले पठाएको "गल्ती रिपोर्ट"।</p>
+    <p><b>प्रशासक (एप चलाउने व्यक्ति) ले देख्ने:</b> नाम बिना, कुन प्रश्न धेरैले गल्ती गर्छन् भन्ने सङ्ख्या, खाता भएकाको अध्ययन सङ्ख्या (कति पटक पढ्नुभयो, कुन विषयमा कति सही), र तपाईंले पठाएको "गल्ती रिपोर्ट" र ३ प्रश्नको राय मात्र।</p>
     <p><b>तपाईंको अधिकार:</b> तलको बटनबाट आफ्नो सबै डाटा डाउनलोड गर्न वा मेटाउन सक्नुहुन्छ।</p>
     <p class="small muted">विज्ञापन छैन। डाटा बेचिँदैन।</p>`,
   ja: `<h2>プライバシー</h2>
     <p><b>アカウントなし：</b>学習の記録（ことば・答え・設定）はこの端末だけに保存されます。運営者は見ることができません。</p>
     <p><b>アカウントあり：</b>メールアドレスと学習記録のコピーが Google Firebase（東京リージョン）に保存され、ほかの端末でも続けられます。読めるのはご本人だけです。</p>
     <p><b>集めない情報：</b>在留資格・ビザ、パスポート、勤務先、健康に関する情報は集めません。利用者さんの名前や健康情報も書かないでください。</p>
-    <p><b>運営者が見られるもの：</b>名前のない「どの問題をまちがえる人が多いか」の数と、送られた「まちがいの報告」だけです。</p>
+    <p><b>運営者が見られるもの：</b>名前のない「どの問題をまちがえる人が多いか」の数、アカウントがある人の学習回数と分野ごとの正答数、送られた「まちがいの報告」と3つの質問へのご意見だけです。</p>
     <p><b>あなたの権利：</b>下のボタンで、自分のデータをダウンロード・削除できます。</p>
     <p class="small muted">広告はありません。データを売ることはありません。</p>`,
   en: `<h2>Privacy</h2>
     <p><b>Without an account:</b> your progress (words, answers, settings) is saved only on this phone. We cannot see it.</p>
     <p><b>With an account:</b> your email and a copy of your progress are saved in Google Firebase (Tokyo region), so you can continue on another phone. Only you can read it.</p>
     <p><b>We never ask for:</b> visa, passport, employer or health information. Please never write a resident's name or health details either.</p>
-    <p><b>What the admin can see:</b> only counts of which questions many learners get wrong (no names), and the "report a mistake" notes you send.</p>
+    <p><b>What the admin can see:</b> only counts of which questions many learners get wrong (no names), study counts for learners with an account (how many sessions, how many right per subject group), and the "report a mistake" notes and 3-question feedback you send.</p>
     <p><b>Your rights:</b> use the buttons below to download or delete all your data.</p>
     <p class="small muted">No ads. Your data is never sold.</p>`
 };
