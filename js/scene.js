@@ -4,6 +4,8 @@
 // picture is the same on every visit. Colours are in css/app.css (.scene), with a night version.
 //   draw()       still picture, for everyone, also with motion off
 //   start(gsap)  falling petals, and the samurai walks along the road as the page is scrolled
+// The sakura trees of the home screen and the falling petals are painted pictures in img/
+// (made by tools/sakura/make.mjs), because blossoms need more detail than flat shapes give.
 //   show(...)    called after each screen: where the picture sits, and whether it must keep still
 import { strongEnough, keepClear } from './paper.js';
 
@@ -152,7 +154,7 @@ export function draw() {
     sky = document.createElement('div'); sky.className = 'sky';
     [box$, sky].forEach((el) => el.setAttribute('aria-hidden', 'true'));
     document.querySelector('.paper').before(box$); document.querySelector('.paper').after(sky);
-    addEventListener('resize', () => { if (Math.abs(box$.clientWidth - W) > 1) paint(); watchText(document.getElementById('app')); }, { passive: true });
+    addEventListener('resize', () => { if (Math.abs(box$.clientWidth - W) > 1) paint(); watchText(document.getElementById('app')); plantTrees(document.getElementById('app')); if (off) sway(); }, { passive: true });
   }
   paint();
 }
@@ -168,11 +170,12 @@ function paint() {
   const near = ridge(rnd, W, line - 2, wide ? 7 : 3, wide ? 260 : 130);
   road = near.h; home = W * (wide ? 0.8 : 0.72);
   const on = (x, s, inner) => at(x, near.h(x) + 2, s, inner);
+  const side = (inner) => `<g class="side">${inner}</g>`; // makes room for the painted trees
   let fields = '';
   for (let i = 1; i < 6; i++) fields += `M0 ${n(line + 8 + i * i * 4)}Q${n(W * 0.4)} ${n(line + 2 + i * i * 4.6)} ${W} ${n(line + 10 + i * i * 3.6)}`;
   const village = wide
-    ? [on(W * 0.70, k, pine(rnd)), on(W * 0.735, k * 1.25, pagoda()), on(W * 0.79, k, tree(rnd, 40)), on(W * 0.845, k, town()), on(W * 0.9, k, farm()), on(W * 0.955, k * 1.2, tree(rnd, 44)), on(W * 0.05, k, tree(rnd, 40)), on(W * 0.12, k, torii())]
-    : [on(W * 0.68, k * 0.9, pagoda()), on(W * 0.76, k, tree(rnd, 34)), on(W * 0.86, k, town()), on(W * 0.985, k, tree(rnd, 38)), on(W * 0.05, k, tree(rnd, 30))];
+    ? [on(W * 0.70, k, pine(rnd)), on(W * 0.735, k * 1.25, pagoda()), on(W * 0.79, k, tree(rnd, 40)), on(W * 0.845, k, town()), on(W * 0.9, k, farm()), side(on(W * 0.955, k * 1.2, tree(rnd, 44))), side(on(W * 0.05, k, tree(rnd, 40))), on(W * 0.12, k, torii())]
+    : [on(W * 0.68, k * 0.9, pagoda()), on(W * 0.76, k, tree(rnd, 34)), on(W * 0.86, k, town()), side(on(W * 0.985, k, tree(rnd, 38))), on(W * 0.05, k, tree(rnd, 30))];
   box$.style.height = `${H}px`;
   box$.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
     <circle class="s-sun" cx="${n(cx + tall * 0.62)}" cy="${n(line - tall * 0.82)}" r="${n(tall * 0.17)}"/>
@@ -194,6 +197,52 @@ function place() {
   legs[0].setAttribute('transform', `rotate(${n(step)} -1 -24)`); legs[1].setAttribute('transform', `rotate(${n(-step)} 1 -24)`);
 }
 
+// ---------- Sakura trees on the home screen ----------
+
+// Computer: a big tree in the right margin and a smaller one on the left. Phone: one tree at the right
+// edge, its crown in the empty corner beside the greeting. The crown fades out before it reaches any text.
+const PHONE_TREE = { src: 'img/sakura-phone.webp', w: 300, h: 590, trunk: 0.79 };
+const WIDE_TREE = { src: 'img/sakura-wide.webp', w: 530, h: 670, trunk: 0.545 };
+let trees = null, free = 0; // free: from here to the right edge there is no text
+const saving = () => navigator.connection?.saveData && !navigator.serviceWorker?.controller;
+
+function plantTrees(app) {
+  const page = app.querySelector('.home');
+  const wide = innerWidth >= 1200;
+  const old = trees; trees = null; free = 0;
+  if (page && !saving() && (wide || !page.matches('.welcome-page'))) {
+    const left = box$.getBoundingClientRect().left;
+    const col = app.getBoundingClientRect(), range = document.createRange();
+    let end = 0; // right end of the text that has no card
+    [...page.children].filter((el) => !el.matches('.card, .start, .spacer, .tapword-card, .btn')).forEach((el) => { range.selectNodeContents(el); end = Math.max(end, range.getBoundingClientRect().right); });
+    end = Math.ceil(end) + 10;
+    // The trunk stands on the hill, and the crown stays on the screen
+    const foot = H - GROUND + 14, room = innerHeight - bottomGap() - (H - foot) - (wide ? 8 : 46);
+    if (wide || innerWidth - end >= 100) {
+      const list = wide
+        ? [{ ...WIDE_TREE, x: Math.min(innerWidth - 70, (col.right + innerWidth) / 2 + 30), size: Math.min(1.15, room / WIDE_TREE.h), from: end },
+          { ...WIDE_TREE, flip: true, x: left + (col.left - left) * 0.42, size: Math.min(0.72, (col.left - left) / 400, (room * 0.8) / WIDE_TREE.h), to: col.left - 4 }]
+        : [{ ...PHONE_TREE, x: innerWidth - 42, size: Math.min(1, room / PHONE_TREE.h), from: end }];
+      free = end;
+      const key = JSON.stringify([list, innerHeight, H]);
+      if (old?.dataset.key === key) { trees = old; return; }
+      trees = document.createElement('div'); trees.className = 'trees'; trees.dataset.key = key; trees.setAttribute('aria-hidden', 'true');
+      list.forEach((q) => {
+        const holder = document.createElement('div'), im = new Image(), w = q.w * q.size, h = q.h * q.size;
+        const fade = q.from ? `linear-gradient(90deg, transparent ${q.from}px, #000 ${q.from + 44}px)` : `linear-gradient(270deg, transparent ${innerWidth - q.to}px, #000 ${innerWidth - q.to + 44}px)`;
+        holder.style.webkitMaskImage = holder.style.maskImage = fade;
+        im.alt = ''; im.decoding = 'async'; im.style.cssText = `width:${n(w)}px;height:${n(h)}px;left:${n(q.x - w * (q.flip ? 1 - q.trunk : q.trunk))}px;bottom:${n(bottomGap() + H - foot)}px;transform-origin:${(q.flip ? 1 - q.trunk : q.trunk) * 100}% 100%`;
+        if (q.flip) im.style.scale = '-1 1', im.style.transformOrigin = '50% 100%';
+        im.onload = () => { holder.classList.add('ready'); sky.classList.add('has-tree'); box$.classList.add('has-tree'); };
+        im.src = q.src; holder.append(im); trees.append(holder);
+      });
+      sky.before(trees);
+    }
+  }
+  old?.remove();
+  if (!trees) [sky, box$].forEach((el) => el.classList.remove('has-tree'));
+}
+
 // ---------- Motion ----------
 
 let gsap = null, off = null, petals = [], quiet = false, calmDown = null, blow = null;
@@ -208,33 +257,49 @@ export function start(lib) {
   const listeners = [['scroll', onScroll], ['pointerdown', gust]];
   listeners.forEach(([type, fn]) => addEventListener(type, fn, { passive: true }));
   off = () => listeners.forEach(([type, fn]) => removeEventListener(type, fn));
-  const count = innerWidth >= 1200 ? 20 : 9;
-  petals = Array.from({ length: count }, () => {
+  const count = innerWidth >= 1200 ? 26 : 12;
+  petals = Array.from({ length: count }, (_, i) => {
     const el = document.createElement('i'); el.className = 'petal';
-    el.innerHTML = `<svg viewBox="-5 -10 10 10" width="13" height="13"><path d="${PETAL}"/></svg>`;
+    el.innerHTML = '<b></b>';
     sky.append(el);
-    return { el, tl: null };
+    return { el, tl: null, leaf: i % 5 === 2 };
   });
 }
 
 export function stop() {
   if (!off) return;
   off(); off = null; clearTimeout(calmDown); blow?.kill(); gsap.killTweensOf(state);
-  petals.forEach((p) => { p.tl?.kill(); p.el.remove(); }); petals = [];
+  clear(); petals.forEach((p) => p.el.remove()); petals = [];
   state.p = REST; place();
 }
 
 // One petal: it leaves the branch, sways like a pendulum, turns over, and lands behind the hills.
 function drop(p, wait) {
   const r = gsap.utils.random, wide = innerWidth >= 1200;
-  const time = r(8, 13), x = innerWidth * (wide ? r(0.3, 1) : r(0.25, 1.05));
-  gsap.set(p.el, { x, y: r(-20, wide ? 90 : 30), rotation: r(0, 360), scale: r(0.75, 1.2) * (wide ? 1.3 : 1), opacity: 0 });
+  // On the home screen they come from the crown and stay beside the text. Leaves are darker than petals,
+  // so they fall only there.
+  const tree = !!trees, leaf = p.leaf && tree;
+  if (p.leaf && !tree) { p.tl = null; return; }
+  const time = r(8, 13), x = tree ? r(free + 70, innerWidth + 30) : innerWidth * (wide ? r(0.3, 1) : r(0.25, 1.05));
+  const y = tree ? r(innerHeight * 0.08, innerHeight * 0.34) : r(-20, wide ? 90 : 30);
+  const drift = tree ? Math.min(r(40, 260), Math.max(0, x - free - 50)) : r(60, wide ? 420 : 190);
+  p.el.firstChild.style.backgroundPositionX = `${(100 / 7) * (leaf ? r(6, 7, 1) : r(0, 5, 1))}%`;
+  gsap.set(p.el, { x, y, rotation: r(0, 360), rotationY: 0, scale: r(0.75, 1.15) * (wide ? 1.25 : 1) * (leaf ? 1.35 : 1), opacity: 0 });
   p.tl = gsap.timeline({ delay: wait, onComplete: () => { p.tl = null; if (falling) drop(p, r(0, 2)); } })
     .to(p.el, { y: innerHeight - 40, duration: time, ease: 'none' }, 0)
-    .to(p.el, { x: x - r(60, wide ? 420 : 190), duration: time, ease: 'none' }, 0)
+    .to(p.el, { x: x - drift, duration: time, ease: 'none' }, 0)
     .to(p.el.firstChild, { x: r(16, 34), rotation: r(30, 70), duration: time / 5, repeat: 4, yoyo: true, ease: 'sine.inOut' }, 0)
     .to(p.el, { rotationY: 360 * Math.round(r(1, 3)), rotation: '+=120', duration: time, ease: 'none' }, 0)
     .to(p.el, { opacity: 1, duration: 0.8 }, 0).to(p.el, { opacity: 0, duration: 1 }, time - 1);
+}
+
+// The crowns move a little in the wind, bending from the foot of the trunk. Only while petals fall.
+let swaying = null;
+function sway() {
+  swaying?.kill(); swaying = null;
+  if (!trees || !falling) return;
+  swaying = gsap.timeline();
+  trees.querySelectorAll('img').forEach((im, i) => swaying.fromTo(im, { skewX: 0 }, { skewX: i ? -0.7 : 0.7, duration: 3.2 + i * 0.7, repeat: 2 * Math.ceil(PETAL_TIME / 6.4) + 1, yoyo: true, ease: 'sine.inOut' }, 0));
 }
 
 // Petals fall while someone is here, then let the phone rest.
@@ -244,10 +309,11 @@ function fall() {
   clearTimeout(calmDown); calmDown = setTimeout(() => { falling = false; }, PETAL_TIME * 1000);
   if (falling) return;
   falling = true;
-  petals.forEach((p, i) => { if (!p.tl) drop(p, i * 0.9); });
+  petals.forEach((p, i) => { if (!p.tl) drop(p, i * 0.7); });
+  sway();
 }
 function clear() {
-  falling = false; clearTimeout(calmDown);
+  falling = false; clearTimeout(calmDown); swaying?.progress(0).kill(); swaying = null;
   petals.forEach((p) => { p.tl?.kill(); p.tl = null; p.el.style.opacity = 0; });
 }
 
@@ -291,9 +357,10 @@ const bottomGap = () => parseFloat(getComputedStyle(box$).bottom) || 0;
 export function show(app, inExam, newPlace) {
   if (!box$) return;
   box$.classList.toggle('high', !!app.querySelector('.start'));
-  watchText(app);
+  watchText(app); plantTrees(app);
   quiet = inExam || !!app.querySelector('.question, .trainer');
   if (!off) return;
+  if (newPlace && !quiet) clear(); // petals of the last screen do not cross the text of this one
   if (quiet) { clear(); blow?.kill(); gsap.killTweensOf(state); return; }
   fall();
   if (newPlace) state.p = Math.max(0, goal() - 0.3);

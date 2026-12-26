@@ -65,7 +65,7 @@ const still = async () => {
     ok(await p.locator('.petal').count() === 0 && await p.locator('.branch').count() === 1, name + ': still picture, no petals');
     await ctx.close();
   }
-  const { ctx, p } = await open('#/home', COMPUTER, { motion: 'off' });
+  const { ctx, p } = await open('#/learn', COMPUTER, { motion: 'off' });
   ok(await p.evaluate(() => { const r = document.querySelector('main').getBoundingClientRect(), a = document.querySelector('.branch').getBoundingClientRect(); return a.left >= r.right - 24; }), 'computer: the branch stays clear of the text');
   await p.setViewportSize({ width: 1000, height: 700 }); await p.waitForTimeout(500);
   ok(await p.evaluate(() => Math.abs(document.querySelector('.scene > svg').clientWidth - document.querySelector('.scene').clientWidth) < 2 && document.documentElement.scrollWidth <= innerWidth), 'the picture follows the window size, no sideways scrolling');
@@ -76,7 +76,7 @@ const still = async () => {
 const contrast = async (theme, width) => {
   const { ctx, p } = await open('#/learn', { viewport: { width, height: 800 }, isMobile: false, hasTouch: false }, { theme, motion: 'off' });
   await p.waitForTimeout(400);
-  const vars = await p.evaluate(() => { const c = getComputedStyle(document.documentElement); return Object.fromEntries(['--muted', '--accent', '--petal'].map((k) => [k, c.getPropertyValue(k).trim()])); });
+  const vars = await p.evaluate(() => { const c = getComputedStyle(document.documentElement); return Object.fromEntries(['--muted', '--accent'].map((k) => [k, c.getPropertyValue(k).trim()])); });
   const box = await p.evaluate(() => { const r = document.querySelector('main').getBoundingClientRect(); return [Math.floor(r.left), Math.ceil(r.right)]; });
   await p.addStyleTag({ content: 'body > *:not(.scene):not(.paper) { visibility: hidden !important } .scene { transform: none !important }' });
   await p.evaluate(() => document.querySelector('.scene').classList.add('soft')); await p.waitForTimeout(900);
@@ -92,11 +92,41 @@ const contrast = async (theme, width) => {
     const d = x.getImageData(l, 0, r - l, img.height).data;
     let low = 1, high = 0;
     for (let i = 0; i < d.length; i += 4) { const v = lum([d[i], d[i + 1], d[i + 2]]); if (v < low) low = v; if (v > high) high = v; }
-    const petal = lum(hex(colours['--petal']));
-    return Math.min(...['--muted', '--accent'].flatMap((k) => [low, high, petal].map((v) => ratio(lum(hex(colours[k])), v))));
+    // The middle colour of each falling petal (leaves fall only beside text)
+    const strip = new Image(); strip.src = 'img/petals.webp'; await strip.decode();
+    const c2 = document.createElement('canvas'); c2.width = strip.width; c2.height = strip.height; const y = c2.getContext('2d'); y.drawImage(strip, 0, 0);
+    const bright = document.documentElement.dataset.theme === 'dark' ? 0.27 : 1, S = strip.height;
+    const petals = [0, 1, 2, 3, 4, 5].map((i) => { const q = y.getImageData(i * S, 0, S, S).data, sum = [0, 0, 0]; let m = 0; for (let j = 0; j < q.length; j += 4) if (q[j + 3] > 200) { m++; for (const e of [0, 1, 2]) sum[e] += q[j + e] * bright; } return lum(sum.map((v) => v / m)); });
+    return Math.min(...['--muted', '--accent'].flatMap((k) => [low, high, ...petals].map((v) => ratio(lum(hex(colours[k])), v))));
   }, [png, box, vars]);
   ok(worst >= 4.5, `${theme} ${width}px: small text on the picture or a petal at least 4.5:1 (${worst.toFixed(2)})`);
   await ctx.close();
+};
+// The painted trees of the home screen
+const trees = async () => {
+  const clear = (p) => p.evaluate(() => {
+    const range = document.createRange(); let end = 0;
+    document.querySelectorAll('.home > :is(h1, p)').forEach((el) => { range.selectNodeContents(el); end = Math.max(end, range.getBoundingClientRect().right); });
+    const list = [...document.querySelectorAll('.trees div')];
+    return list.length && list.every((d, i) => { const at = parseFloat(d.style.maskImage.match(/transparent ([\d.]+)px/)[1]); return i ? innerWidth - at <= document.querySelector('main').getBoundingClientRect().left : at >= end; });
+  });
+  for (const [name, opts, set] of [['phone', {}, {}], ['small phone', { viewport: { width: 360, height: 640 } }, {}], ['computer', COMPUTER, {}], ['small computer', { ...COMPUTER, viewport: { width: 1240, height: 700 } }, {}]]) {
+    const { ctx, p } = await open('#/home', opts, set); await p.waitForSelector('.trees .ready'); await p.waitForTimeout(1500);
+    ok(await clear(p), name + ': the crown ends before the text');
+    ok(await p.evaluate(() => { const r = document.querySelector('.trees img').getBoundingClientRect(); return r.top > -30 && document.documentElement.scrollWidth <= innerWidth; }), name + ': the whole tree is on the screen');
+    if (name === 'phone') {
+      await p.waitForTimeout(5000);
+      const kinds = await p.evaluate(() => [...document.querySelectorAll('.petal')].filter((e) => +e.style.opacity > 0).map((e) => parseFloat(e.firstChild.style.backgroundPositionX) > 80));
+      ok(kinds.includes(true) && kinds.includes(false), 'petals and leaves fall together');
+      ok(await p.evaluate(() => /matrix|skew/.test(document.querySelector('.trees img').style.transform)), 'the crown moves in the wind');
+      await go(p, '#/learn'); await p.waitForTimeout(700);
+      ok(await p.locator('.trees').count() === 0 && await p.locator('.branch').isVisible(), 'other screens keep the branch');
+    }
+    await ctx.close();
+  }
+  { const { ctx, p } = await open('#/home', {}, { textSize: 'xl' }); await p.waitForTimeout(2500); ok(await p.locator('.trees').count() === 0 || await clear(p), 'largest text: text stays clear of the tree'); await ctx.close(); }
+  { const { ctx, p } = await open('#/home', { serviceWorkers: 'allow' }); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await ctx.setOffline(true); await p.reload();
+    ok(await p.waitForSelector('.trees .ready', { timeout: 8000 }).then(() => true, () => false), 'the tree is there in flight mode'); await ctx.close(); }
 };
 const veil = async () => {
   const { ctx, p } = await open('#/work', { viewport: { width: 360, height: 640 } }); await p.waitForTimeout(1500);
@@ -113,7 +143,7 @@ const veil = async () => {
   ok(wrong === 0 && closed > 0, `the veil is closed whenever text stands on the picture (closed ${closed} times)`);
   await ctx.close();
 };
-await Promise.all([moving(), resting(), still(), veil()]);
+await Promise.all([moving(), resting(), still(), veil(), trees()]);
 await Promise.all(['light', 'dark'].flatMap((t) => [360, 768, 1280].map((w) => contrast(t, w))));
 ok(errors.length === 0, 'no page errors ' + errors.join(' | '));
 await b.close(); srv.kill();

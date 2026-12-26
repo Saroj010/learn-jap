@@ -11,7 +11,7 @@
   --font: system-ui, -apple-system, "Segoe UI", "Noto Sans Devanagari", "Kohinoor Devanagari",
     "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
   --font-ja: "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
-  --petal: #f7cbd6; --paper-ink: 47, 111, 94;
+  --paper-ink: 47, 111, 94;
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%232f6f5e'%3E%3Cpath stroke-opacity='.11' d='M.5 48V.5H48'/%3E%3Cpath stroke-opacity='.08' stroke-dasharray='3 5' d='M24.5 2v46M2 24.5h46'/%3E%3C/svg%3E");
   --lift: 0 1px 2px rgba(84, 62, 36, .05), 0 8px 24px -14px rgba(84, 62, 36, .28);
   color-scheme: light;
@@ -21,7 +21,7 @@ html[data-theme="dark"] {
   --accent: #7fc2a8; --accent-deep: #98d3bc; --accent-ink: #13211c; --soft: #2c3a35; --line: #3a3c40;
   --focus: #f1b65c; --rest: #55514b; --warn-bg: #3b3020; --warn-ink: #f1cf8f;
   --ok: #7fc2a8; --bad-bg: #3d2a24; --bad-ink: #f0b49a;
-  --petal: #4d363d; --paper-ink: 127, 194, 168;
+  --paper-ink: 127, 194, 168;
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%237fc2a8'%3E%3Cpath stroke-opacity='.08' d='M.5 48V.5H48'/%3E%3Cpath stroke-opacity='.05' stroke-dasharray='3 5' d='M24.5 2v46M2 24.5h46'/%3E%3C/svg%3E");
   --lift: none;
   color-scheme: dark;
@@ -80,7 +80,17 @@ body {
 .b-wood { fill: none; stroke: #9b7b69; stroke-linecap: round; }
 .b-pink { fill: #f0a3b5; } .b-pale { fill: #f8cbd5; } .b-heart { fill: #cf6480; } .b-bud { fill: #df7f97; }
 .petal { position: fixed; top: 0; left: 0; opacity: 0; will-change: transform; }
-.petal svg { display: block; fill: var(--petal); }
+.petal b { display: block; width: 16px; height: 16px; background: url(../img/petals.webp) 0 0 / 800% 100%; }
+html[data-theme="dark"] .petal b { filter: brightness(.27); }
+/* Painted sakura trees on the home screen */
+.trees, .trees div { position: fixed; inset: 0; pointer-events: none; }
+.trees { z-index: -1; overflow: hidden; }
+.trees div { opacity: 0; transition: opacity 1s; }
+.trees div.ready { opacity: 1; }
+.trees img { position: absolute; max-width: none; }
+html[data-theme="dark"] .trees img { filter: brightness(.62) saturate(.9); }
+html[data-theme="dark"] .sky.has-tree .petal b { filter: brightness(.66); } /* no text where they fall */
+.scene.has-tree .side, .sky.has-tree .branch { display: none; }
 
 /* Icons: one set, one line weight */
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }

@@ -5,7 +5,7 @@ const SHELL = [
   './',
   'index.html',
   'css/app.css',
-  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/picker.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'js/welcome.js', 'js/motion.js', 'js/paper.js', 'js/scene.js', 'js/icons.js', 'vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'data/exam-words.json',
+  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/picker.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'js/welcome.js', 'js/motion.js', 'js/paper.js', 'js/scene.js', 'img/petals.webp', 'img/sakura-phone.webp', 'js/icons.js', 'vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'data/exam-words.json',
   'i18n/ne.json', 'i18n/en.json',
   'data/exam-settings.json', 'data/glossary.json', 'data/content/index.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
@@ -26,7 +26,7 @@ self.addEventListener('activate', (e) => {
       const old = await caches.open(k);
       for (const req of await old.keys()) {
         const path = new URL(req.url).pathname;
-        if ((path.includes('/data/content/') || path.includes('/vendor/')) && !(await cache.match(req, { ignoreSearch: true }))) await cache.put(req, await old.match(req));
+        if ((path.includes('/data/content/') || path.includes('/vendor/') || path.includes('/img/')) && !(await cache.match(req, { ignoreSearch: true }))) await cache.put(req, await old.match(req));
       }
     }
     await Promise.all(keys.filter((k) => k.startsWith('learnjap-') && k !== CACHE).map((k) => caches.delete(k)));
