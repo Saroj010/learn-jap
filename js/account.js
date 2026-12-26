@@ -212,6 +212,59 @@ function feedbackListCard(A) {
   </section>`;
 }
 
+// Review lists: open lists stay open after each tap, drafts-only filter, by subject,
+// tick several (or all shown) and mark them reviewed in one save.
+const openLists = new Set();
+document.addEventListener('toggle', (e) => {
+  const d = e.target; if (!(d instanceof HTMLDetailsElement) || !d.dataset.list) return;
+  d.open ? openLists.add(d.dataset.list) : openLists.delete(d.dataset.list);
+}, true);
+const filt = { drafts: true, subject: '' };
+document.addEventListener('change', (e) => {
+  const sel = e.target.closest?.('[data-subject-filter]'); if (!sel) return;
+  filt.subject = sel.value || ''; openLists.add(sel.dataset.subjectFilter);
+  X.render?.();
+});
+const justMarked = new Set(); // marked during this visit: stay in the list so nothing seems to vanish
+function shownItems(k, items, statusOf) {
+  return items.filter((it) => (!filt.drafts || statusOf(it) !== 'reviewed' || justMarked.has(it.id)) && (!filt.subject || it.subject === filt.subject));
+}
+function reviewList(k, label, items, statusOf, title) {
+  const done = items.filter((i) => statusOf(i) === 'reviewed').length;
+  const shown = shownItems(k, items, statusOf);
+  const subjects = [...new Set(items.map((i) => i.subject).filter(Boolean))].sort();
+  const confirming = ui.bulkConfirm?.list === k;
+  return `<details class="card" data-list="${k}"${openLists.has(k) ? ' open' : ''}><summary><b>${label}</b> · ${done}/${items.length} ${t('admin.reviewed')}</summary>
+    <div class="adminfilters">
+      <button class="choice${filt.drafts ? ' on' : ''}" data-act="adminFilter" data-list="${k}" data-f="drafts" aria-pressed="${filt.drafts}">${t('admin.onlyDrafts')}</button>
+      ${subjects.length > 1 ? `<label class="small" for="subj-${k}">${t('admin.subject')}</label>
+      <select id="subj-${k}" data-subject-filter="${k}"><option value="">${t('admin.allSubjects')}</option>${subjects.map((x) => `<option value="${esc(x)}"${filt.subject === x ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select>` : ''}
+    </div>
+    ${shown.length ? `<div class="bulkbar">
+      <button class="btn secondary" data-act="adminBulk" data-list="${k}" data-sel="1">${t('admin.markTicked')}</button>
+      <button class="btn ghost" data-act="adminBulk" data-list="${k}">${t('admin.markAllShown', { n: shown.filter((i) => statusOf(i) !== 'reviewed').length })}</button>
+      ${confirming ? `<div class="card confirm"><p>${t('admin.bulkSure', { n: ui.bulkConfirm.ids.length })}</p>
+        <button class="btn" data-act="adminBulkYes" data-list="${k}">${t('admin.bulkYes')}</button>
+        <button class="btn secondary" data-act="adminBulkNo">${t('mock.keep')}</button></div>` : ''}
+    </div>` : `<p class="muted small">${t('admin.noneShown')}</p>`}
+    <ul class="list">${shown.map((it) => {
+      const st = statusOf(it);
+      return `<li class="admin-item"><input type="checkbox" class="tick" data-tick="${esc(it.id)}" aria-label="${esc(it.id)}"${st === 'reviewed' ? ' disabled' : ''}>
+        <span class="row-main"><b>${title(it)}</b><br><span class="small muted">${esc(it.id)}${it.addedOnline ? ' · ' + t('admin.online') : ''}</span></span>
+        <button class="choice ${st === 'reviewed' ? 'on' : ''}" data-act="adminStatus" data-list="${k}" data-id="${esc(it.id)}" data-to="${st === 'reviewed' ? 'draft' : 'reviewed'}" aria-pressed="${st === 'reviewed'}">${st === 'reviewed' ? '✓ ' + t('admin.reviewed') : t('admin.markReviewed')}</button></li>`;
+    }).join('')}</ul></details>`;
+}
+
+// Saves run one after another and always send the newest status, so quick taps
+// on several items can never undo each other.
+let saveChain = Promise.resolve();
+function saveStatus(A) {
+  ui.saving = true;
+  const run = saveChain.then(() => cloud.adminSaveContent({ ...A.content, status: { ...A.content.status } }));
+  saveChain = run.catch(() => {});
+  return run.finally(() => { ui.saving = false; localStorage.removeItem('learnjap.public'); });
+}
+
 export async function adminScreen() {
   const back = `<a class="back" href="#/account">‹ ${t('lesson.back')}</a><h1>🛠 ${t('admin.title')}</h1>`;
   if (!cloud.available()) return back + `<p class="card">${t('acct.soon')}</p>`;
@@ -220,9 +273,9 @@ export async function adminScreen() {
   if (!s.user || !s.isAdmin) return back + `<p class="card" id="noaccess">${t('admin.noAccess')}</p>`;
   if (!ui.admin) {
     try { ui.admin = await cloud.adminData(); } catch (e) { return back + `<p class="card soft">${t('admin.loadFail')} (${esc(e.code || e.message)})</p>`; }
+    resetContentCache(); // fresh file list once per visit, not on every tap
   }
   const A = ui.admin;
-  resetContentCache();
   const content = await loadAllContent();
   const lists = [['questions', t('admin.questions')], ['wordsets', t('admin.words')], ['scenes', t('admin.scenes')], ['work', t('admin.work')], ['lessons', t('admin.lessons')]];
   const statusOf = (it) => A.content.status?.[it.id] || it.status;
@@ -234,7 +287,7 @@ export async function adminScreen() {
   const title = (it) => esc(typeof it.title === 'object' ? (it.title.en || it.title.ne) : (it.stem ? String(it.stem).replace(/\[([^|\]]+)\|[^\]]+\]/g, '$1').slice(0, 60) : it.id));
   return `${back}
     <p class="small muted">${t('admin.sub', { n: X.toNe(A.stats.length) })}</p>
-    ${ui.adminMsg ? `<p class="ok small">${t(ui.adminMsg)}</p>` : ''}
+    ${ui.adminMsg ? `<p class="ok small" role="status">${t(ui.adminMsg)}</p>` : ''}
     <section class="card"><h2 class="h-small">${t('admin.hardest')}</h2>
       ${hard.length ? `<table class="cmp"><thead><tr><th>${t('admin.q')}</th><th>${t('admin.wrong')}</th><th>${t('admin.learners')}</th></tr></thead><tbody>
         ${hard.map((h) => `<tr><th scope="row">${esc(h.id)}</th><td>${Math.round(h.rate * 100)}% (${h.w}/${h.c + h.w})</td><td>${h.learners}</td></tr>`).join('')}</tbody></table>`
@@ -261,22 +314,35 @@ export async function adminScreen() {
     </section>
     <h2>${t('admin.review')}</h2>
     <p class="small muted">${t('admin.reviewSub')}</p>
-    ${lists.map(([k, label]) => `<details class="card"><summary><b>${label}</b> · ${content[k].filter((i) => statusOf(i) === 'reviewed').length}/${content[k].length} ${t('admin.reviewed')}</summary>
-      <ul class="list">${content[k].map((it) => {
-        const st = statusOf(it);
-        return `<li class="admin-item"><span class="row-main"><b>${title(it)}</b><br><span class="small muted">${esc(it.id)}${it.addedOnline ? ' · ' + t('admin.online') : ''}</span></span>
-          <button class="choice ${st === 'reviewed' ? 'on' : ''}" data-act="adminStatus" data-id="${esc(it.id)}" data-to="${st === 'reviewed' ? 'draft' : 'reviewed'}" aria-pressed="${st === 'reviewed'}">${st === 'reviewed' ? '✓ ' + t('admin.reviewed') : t('admin.markReviewed')}</button></li>`;
-      }).join('')}</ul></details>`).join('')}`;
+    ${ui.saving ? `<p class="small muted" id="adminsaving" role="status">${t('admin.saving')}</p>` : ''}
+    ${lists.map(([k, label]) => reviewList(k, label, content[k], statusOf, title)).join('')}`;
 }
 
 export async function onAdminAct(b) {
   const A = ui.admin; if (!A) return;
   const act = b.dataset.act;
   try {
+    if (b.dataset.list) openLists.add(b.dataset.list);
     if (act === 'adminStatus') {
-      const status = { ...(A.content.status || {}), [b.dataset.id]: b.dataset.to };
-      await cloud.adminSaveContent({ ...A.content, status }); A.content.status = status; ui.adminMsg = 'admin.saved';
-      localStorage.removeItem('learnjap.public');
+      A.content.status = { ...(A.content.status || {}), [b.dataset.id]: b.dataset.to }; justMarked.add(b.dataset.id);
+      await saveStatus(A); ui.adminMsg = 'admin.saved';
+    } else if (act === 'adminFilter') {
+      filt.drafts = !filt.drafts; justMarked.clear();
+    } else if (act === 'adminBulk') {
+      const content = await loadAllContent();
+      const statusOf = (it) => A.content.status?.[it.id] || it.status;
+      const k = b.dataset.list;
+      const ticked = [...document.querySelectorAll(`details[data-list="${k}"] .tick:checked`)].map((x) => x.dataset.tick);
+      const ids = b.dataset.sel ? ticked : shownItems(k, content[k], statusOf).filter((i) => statusOf(i) !== 'reviewed').map((i) => i.id);
+      ui.bulkConfirm = ids.length ? { list: k, ids } : null;
+      if (!ids.length) ui.adminMsg = 'admin.tickFirst';
+    } else if (act === 'adminBulkYes' && ui.bulkConfirm) {
+      const status = { ...(A.content.status || {}) };
+      for (const id of ui.bulkConfirm.ids) { status[id] = 'reviewed'; justMarked.add(id); }
+      A.content.status = status; const n = ui.bulkConfirm.ids.length; ui.bulkConfirm = null;
+      await saveStatus(A); ui.adminMsg = 'admin.bulkSaved'; ui.adminN = n;
+    } else if (act === 'adminBulkNo') {
+      ui.bulkConfirm = null;
     } else if (act === 'adminDelReport') {
       await cloud.adminDeleteReport(b.dataset.id); A.reports = A.reports.filter((r) => r.id !== b.dataset.id); ui.adminMsg = 'admin.saved';
     } else if (act === 'adminBackup') {

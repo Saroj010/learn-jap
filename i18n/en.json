@@ -594,5 +594,16 @@
   "month.8": "September",
   "month.9": "October",
   "month.10": "November",
-  "month.11": "December"
+  "month.11": "December",
+  "admin.saving": "Saving…",
+  "admin.onlyDrafts": "Show only drafts",
+  "admin.subject": "Subject",
+  "admin.allSubjects": "All subjects",
+  "admin.markTicked": "Mark ticked items reviewed",
+  "admin.markAllShown": "Mark all {n} shown reviewed",
+  "admin.bulkSure": "Mark {n} items as reviewed? Learners will see them. Only do this for items you have checked.",
+  "admin.bulkYes": "Yes, mark them reviewed",
+  "admin.noneShown": "Nothing left to review here.",
+  "admin.tickFirst": "Tick at least one item first.",
+  "admin.bulkSaved": "Saved. The items are now reviewed."
 }

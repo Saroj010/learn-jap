@@ -555,7 +555,7 @@ if (navigator.serviceWorker) {
   mock.initMock({ exam, term, toNe });
   work.initWork({ term, toNe });
   prog.initProgress({ exam, term, toNe, formatDate, weekCard });
-  account.initAccount({ toNe });
+  account.initAccount({ toNe, render });
   cloud.onChange(() => { if (['account', 'admin'].includes($app.dataset.screen)) render(); });
   if (cloud.available() && cloud.wasSignedIn()) cloud.init();
   startContent();

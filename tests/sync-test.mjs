@@ -112,6 +112,38 @@ const L = await phone('L');
 await L.p.goto(base + '?emulator=1#/practice/run/seikatsu'); await L.p.waitForSelector('.question, .finish, .card', { timeout: 10000 });
 ok(await L.p.getAttribute('.question', 'data-qid') === 'q-goen-1', 'learners now see the reviewed question (and no drafts)');
 
+// Admin review: quick taps on several items all stay saved; the list stays open; tick + mark in one go
+await O.p.goto('about:blank'); await O.p.goto(base + '?emulator=1#/admin');
+await O.p.waitForSelector('details[data-list=questions]', { state: 'attached', timeout: 15000 });
+await O.p.locator('details[data-list=questions] summary').click();
+const drafts = await O.p.locator('details[data-list=questions] [data-act=adminStatus][data-to=reviewed]').evaluateAll((els) => els.map((e) => e.dataset.id));
+ok(drafts.length >= 5 && !drafts.includes('q-goen-1'), 'drafts-only list: already reviewed items are hidden');
+const three = drafts.slice(0, 3);
+for (const id of three) await O.p.locator(`[data-act=adminStatus][data-id="${id}"]`).click({ noWaitAfter: true });
+await O.p.waitForTimeout(2500);
+let rs = (await cloudDoc('public/content'))?.fields.status.mapValue.fields || {};
+ok(three.every((id) => rs[id]?.stringValue === 'reviewed') && rs['q-goen-1']?.stringValue === 'reviewed', 'three quick taps: all three saved, earlier one kept');
+ok(await O.p.locator('details[data-list=questions][open]').count() === 1, 'the list stays open after marking');
+ok(await O.p.locator(`[data-act=adminStatus][data-id="${three[0]}"][data-to=draft]`).count() === 1, 'a marked item stays in view, shown as reviewed');
+await O.p.waitForTimeout(2000);
+const two = drafts.slice(3, 5);
+for (const id of two) await O.p.locator(`.tick[data-tick="${id}"]`).check({ force: true }); // the bottom menu can cover it in a test viewport
+await O.p.click('details[data-list=questions] [data-act=adminBulk][data-sel="1"]'); await O.p.waitForSelector('[data-act=adminBulkYes]');
+ok((await O.p.textContent('.bulkbar .confirm')).includes('2'), 'asks once before marking the 2 ticked items');
+await O.p.click('[data-act=adminBulkYes]'); await O.p.waitForTimeout(2000);
+rs = (await cloudDoc('public/content'))?.fields.status.mapValue.fields || {};
+ok(two.every((id) => rs[id]?.stringValue === 'reviewed') && three.every((id) => rs[id]?.stringValue === 'reviewed'), 'ticked items saved as reviewed in one go');
+await O.p.goto('about:blank'); await O.p.goto(base + '?emulator=1#/admin');
+await O.p.waitForSelector('details[data-list=questions]', { state: 'attached', timeout: 15000 });
+await O.p.locator('details[data-list=questions] summary').click();
+await O.p.click('details[data-list=questions] [data-act=adminFilter]');
+ok(await O.p.locator(`[data-act=adminStatus][data-id="${two[1]}"][data-to=draft]`).count() === 1, 'after reopening the page they are still reviewed');
+const [ex] = [await O.p.locator('details[data-list=questions] [data-act=adminBulk]:not([data-sel])').textContent()];
+ok(/\d/.test(ex), 'mark-all button shows how many');
+await O.p.setViewportSize({ width: 360, height: 760 });
+ok(await O.p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'admin review fits a phone screen');
+await O.p.screenshot({ path: 'shots/103-admin-review.png' });
+
 // 6. Privacy: download and delete
 await B.p.goto(base + '?emulator=1#/privacy'); await B.p.waitForSelector('#priv-ja');
 ok(await B.p.locator('#priv-ne').count() && await B.p.locator('#priv-ja').count() && await B.p.locator('#priv-en').count(), 'privacy page in Nepali, Japanese and English');
