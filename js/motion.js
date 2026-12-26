@@ -37,6 +37,7 @@ function rest() { if (watching && !ScrollTrigger.getAll().length) { watching = f
 
 export function stop() {
   resizeWatch?.disconnect();
+  waiting.forEach((eye) => eye.disconnect()); waiting = [];
   if (!ctx) return;
   ctx.revert();
   ctx = gsap.context(() => {});
@@ -191,29 +192,36 @@ function petals(card) {
 
 // ---------- Long pages: parts rise in as they are reached ----------
 
-const LONG = ['progress', 'exam', 'mock', 'plan', 'work', 'learn'];
+const LONG = ['progress', 'exam', 'mock', 'plan', 'work', 'learn', 'practice', 'settings', 'account', 'privacy', 'words', 'wordset', 'group'];
+
+// Simple one-time reveals wait with the browser's own IntersectionObserver, which costs nothing
+// while the page is still. ScrollTrigger is kept for motion that follows the scroll itself.
+let waiting = [];
+function whenSeen(items, margin, show) {
+  const eye = new IntersectionObserver((seen) => {
+    const now = seen.filter((x) => x.isIntersecting).map((x) => x.target);
+    now.forEach((el) => eye.unobserve(el));
+    if (now.length) show(now);
+  }, { rootMargin: `0px 0px -${margin}% 0px` });
+  items.forEach((el) => eye.observe(el));
+  waiting.push(eye);
+}
 
 function riseIn(items) {
   if (!items.length) return;
-  watchScroll();
   gsap.set(items, { y: 18, opacity: 0 });
-  ScrollTrigger.batch(items, {
-    start: 'clamp(top 96%)', once: true,
-    onEnter: (els) => gsap.to(els, { y: 0, opacity: 1, duration: 0.4, ease: EASE, stagger: 0.06, overwrite: true, clearProps: DONE })
-  });
+  // The observer measures the moved card, so it needs no margin of its own.
+  whenSeen(items, 0, (els) => gsap.to(els, { y: 0, opacity: 1, duration: 0.4, ease: EASE, stagger: 0.06, overwrite: true, clearProps: DONE }));
 }
 
 function reveals(app, screen) {
-  if (!LONG.includes(screen)) return;
+  // Never while a question is on the page: its options must all be there at once.
+  if (!LONG.includes(screen) || app.querySelector('.question')) return;
   riseIn(all('.card, .group, .row, .partrow', app).filter((el) => belowFold(el) && !el.parentElement.closest('.card')));
   // Bars that show real progress fill up when they come into view
-  all('.ms .bar i, .meter i', app).filter(belowFold).forEach((bar) => {
-    watchScroll();
-    gsap.from(bar, {
-      scaleX: 0, transformOrigin: '0 50%', duration: 0.9, ease: EASE, clearProps: 'transform',
-      scrollTrigger: { trigger: bar.parentElement, start: 'clamp(top 88%)', once: true }
-    });
-  });
+  const bars = all('.ms .bar, .meter', app).filter((bar) => belowFold(bar) && bar.querySelector('i'));
+  bars.forEach((bar) => gsap.set(bar.querySelector('i'), { scaleX: 0, transformOrigin: '0 50%' }));
+  if (bars.length) whenSeen(bars, 10, (els) => gsap.to(els.map((bar) => bar.querySelector('i')), { scaleX: 1, duration: 0.9, ease: EASE, stagger: 0.1, clearProps: 'transform' }));
 }
 
 // ---------- First-visit page ----------
@@ -239,6 +247,8 @@ function welcome(app) {
   gsap.fromTo(app.querySelector('.s-line i'), { scaleY: 0 }, { scaleY: 1, transformOrigin: '50% 0', ease: 'none',
     scrollTrigger: { trigger: story, start: 'top 62%', end: 'clamp(bottom 66%)', scrub: 0.4 } });
   const scenes = [reviewScene, newScene, talkScene, quizScene];
+  // A little depth: the word card stays behind for a moment while the page moves on
+  if (card) gsap.to(card, { y: 14, ease: 'none', scrollTrigger: { trigger: card, start: 'top 12%', end: 'bottom top', scrub: true } });
   steps.forEach((li, i) => {
     ScrollTrigger.create({ trigger: li, start: 'clamp(top 62%)', onEnter: () => li.classList.add('on'), onLeaveBack: () => li.classList.remove('on') });
     const demo = li.querySelector('.demo');

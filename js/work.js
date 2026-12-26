@@ -2,6 +2,7 @@
 // reporting, families) plus word packs (older residents' words, regional words,
 // Kansai and Kanto). Each situation: listen → key phrases → role-play → produce.
 // Learners' own writing is never saved.
+import { icon, doneMark } from './icons.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -16,8 +17,8 @@ const ja = (text) => renderJa(text, store.getState().settings.furigana);
 const mx = (text) => ja(text).replace(/^<span lang="ja">/, '').replace(/<\/span>$/, '');
 const draftTag = (item) => item.status === 'draft' ? ' <span class="tag">DRAFT</span>' : '';
 const draftBanner = (item) => item.status === 'draft' ? `<p class="banner draft">${t('draft.banner')}</p>` : '';
-const speakBtn = (text, label = '🔊') => canSpeak()
-  ? `<button class="btn ghost speak-sm" data-act="speak" data-text="${esc(plainJa(text))}" aria-label="${t('learn.listen')}">${label}</button>` : '';
+const speakBtn = (text, label = '') => canSpeak()
+  ? `<button class="btn ghost speak-sm${label ? '' : ' icon-only'}" data-act="speak" data-text="${esc(plainJa(text))}" aria-label="${t('learn.listen')}">${label || icon('sound')}</button>` : '';
 const STEPS = ['listen', 'phrases', 'roleplay', 'produce'];
 const rec = (id) => store.getItemProgress(id) || {};
 const usedCount = (id) => (rec(id).used || []).length;
@@ -48,7 +49,7 @@ export async function workHome() {
     return `<li><a class="row" href="#/work/${encodeURIComponent(s.id)}">
       <span class="row-main">${mx(pick(s.title))}${draftTag(s)}
         ${n ? `<br><span class="small muted">${t('work.usedN', { n: X.toNe(n) })}</span>` : ''}</span>
-      <span class="row-side">${r.status === 'done' ? '✓' : t('lesson.min', { n: X.toNe(s.minutes || 8) })}</span></a></li>`;
+      <span class="row-side">${r.status === 'done' ? doneMark() : t('lesson.min', { n: X.toNe(s.minutes || 8) })}</span></a></li>`;
   };
   const packRow = (p) => `<li><a class="row" href="#/work/pack/${encodeURIComponent(p.id)}">
       <span class="row-main">${mx(pick(p.title))}${draftTag(p)}</span>
@@ -65,7 +66,7 @@ export async function workHome() {
       <ul class="list">${situations.map(sitRow).join('')}
       ${lessons.map((l) => `<li><a class="row" href="#/lesson/${encodeURIComponent(l.id)}">
         <span class="row-main">${mx(pick(l.title))}${draftTag(l)}</span>
-        <span class="row-side">${rec(l.id).status === 'done' ? '✓' : t('lesson.min', { n: X.toNe(l.minutes || 5) })}</span></a></li>`).join('')}</ul>
+        <span class="row-side">${rec(l.id).status === 'done' ? doneMark() : t('lesson.min', { n: X.toNe(l.minutes || 5) })}</span></a></li>`).join('')}</ul>
     </section>` : ''}
     ${kinds('elders').length || kinds('regional').length ? `<section>
       <h2 class="h-small">${t('work.wordsTitle')}</h2>
@@ -90,16 +91,16 @@ export async function situationScreen(id) {
   if (!rec(id).status) store.setItemProgress(id, { status: 'seen' });
   const subj = X.term(s.subject);
   const head = `${draftBanner(s)}
-    <a class="back" href="#/work">‹ ${t('lesson.back')}</a>
+    <a class="back" href="#/work">${icon('back')}${t('lesson.back')}</a>
     <h1>${mx(pick(s.title))}</h1>
     <p class="muted small">${esc(s.level)} · ${t('work.examSubject')}: ${ja(subj?.ja || s.subject)}</p>`;
   if (c.step >= STEPS.length) return head + finishView(s, c);
   const stepper = `<ol class="stepper">${STEPS.map((k, i) => `<li class="${i === c.step ? 'on' : i < c.step ? 'done' : ''}">
-      <button class="stepbtn" data-act="workStep" data-i="${i}" aria-label="${t('work.step.' + k)}"><span>${i < c.step ? '✓' : X.toNe(i + 1)}</span></button>${t('work.step.' + k)}</li>`).join('')}</ol>`;
+      <button class="stepbtn" data-act="workStep" data-i="${i}" aria-label="${t('work.step.' + k)}"><span>${i < c.step ? doneMark() : X.toNe(i + 1)}</span></button>${t('work.step.' + k)}</li>`).join('')}</ol>`;
   const body = [listenStep, phrasesStep, roleplayStep, produceStep][c.step](s, c);
   const nav = `<div class="mocknav">
-      <button class="btn secondary" data-act="workPrev" ${c.step === 0 ? 'disabled' : ''}>‹ ${t('work.prev')}</button>
-      <button class="btn" data-act="workNext">${c.step === STEPS.length - 1 ? t('work.finish') : t('work.next') + ' ›'}</button></div>`;
+      <button class="btn secondary" data-act="workPrev" ${c.step === 0 ? 'disabled' : ''}>${icon('back')}${t('work.prev')}</button>
+      <button class="btn" data-act="workNext">${c.step === STEPS.length - 1 ? t('work.finish') : t('work.next') + ' ' + icon('next')}</button></div>`;
   return head + stepper + body + nav;
 }
 
@@ -131,14 +132,14 @@ function listenStep(s, c) {
   const record = s.listen.modelRecord ? `<section class="card">
       <p class="kind">${t('work.betterRecord')}</p><p class="ja">${ja(s.listen.modelRecord)}</p></section>` : '';
   return `<section class="card intro"><p>${mx(pick(s.intro))}</p></section>
-    ${canSpeak() ? `<button class="btn ghost" data-act="workSpeakAll">🔊 ${t('today.playScene')}</button>` : ''}
+    ${canSpeak() ? `<button class="btn ghost" data-act="workSpeakAll">${icon('sound')} ${t('today.playScene')}</button>` : ''}
     <ol class="scene">${lines}</ol>${record}${task}`;
 }
 
 function phrasesStep(s) {
-  return `<p class="muted">${t('work.phrasesSub')}</p>
+  return `<p class="muted">${t('work.phrasesSub').replace('🔊', icon('sound'))}</p>
     <ol class="phrases">${s.keyPhrases.map((p) => `<li class="card">
-      <p class="ja big-ja">${ja(p.ja)}</p><p>${mx(pick(p))}</p>${speakBtn(p.ja, '🔊 ' + t('learn.listen'))}</li>`).join('')}</ol>`;
+      <p class="ja big-ja">${ja(p.ja)}</p><p>${mx(pick(p))}</p>${speakBtn(p.ja, icon('sound') + ' ' + t('learn.listen'))}</li>`).join('')}</ol>`;
 }
 
 function roleplayStep(s, c) {
@@ -149,7 +150,7 @@ function roleplayStep(s, c) {
       const cls = isPicked ? (o.ok ? 'right' : 'wrong') : '';
       return `<button class="option ${cls}" data-act="workPick" data-r="${ri}" data-i="${oi}" aria-pressed="${isPicked}">
         <span class="opt-body"><span class="ja">${ja(o.ja)}</span>
-        ${isPicked ? `<br><span class="small">${o.ok ? '✓ ' : '✗ '}${mx(pick(o.why))}</span>` : ''}</span></button>`;
+        ${isPicked ? `<br><span class="small">${o.ok ? icon('check') + ' ' : icon('cross') + ' '}${mx(pick(o.why))}</span>` : ''}</span></button>`;
     }).join('');
     return `<section class="card roleplay"><h2 class="h-small">${X.toNe(ri + 1)}. ${mx(pick(r.prompt))}</h2>${opts}
       ${picked !== undefined && !r.options[picked].ok ? `<p class="small muted">${t('work.tryAgain')}</p>` : ''}</section>`;
@@ -169,7 +170,7 @@ function produceStep(s) {
       <summary>${t('work.showModel')}</summary>
       <p class="note-label small">${t('work.modelLabel')}</p>
       <p class="ja big-ja">${ja(p.model)}</p>
-      ${speakBtn(p.model, '🔊 ' + t('learn.listen'))}
+      ${speakBtn(p.model, icon('sound') + ' ' + t('learn.listen'))}
       <p class="kind">${t('work.checkYours')}</p>
       <ul class="checks">${p.checklist.map((x, i) => `<li><label class="radio"><input type="checkbox" id="chk${i}"> ${mx(pick(x))}</label></li>`).join('')}</ul>
     </details>`;
@@ -178,17 +179,17 @@ function produceStep(s) {
 function finishView(s, c) {
   const n = usedCount(s.id);
   return `<section class="card finish center">
-      <p class="big-emoji">🌸</p>
+      <p class="big-emoji">${icon('flower')}</p>
       <h2>${t('work.doneTitle')}</h2>
       <p>${t('work.doneSub')}</p>
     </section>
     <section class="card center">
       <p>${t('work.usedAsk')}</p>
-      <button class="btn ${c.usedNow ? 'secondary' : ''}" data-act="workUsed" ${c.usedNow ? 'disabled' : ''}>💬 ${c.usedNow ? t('work.usedThanks') : t('work.usedBtn')}</button>
+      <button class="btn ${c.usedNow ? 'secondary' : ''}" data-act="workUsed" ${c.usedNow ? 'disabled' : ''}>${icon('work')} ${c.usedNow ? t('work.usedThanks') : t('work.usedBtn')}</button>
       ${n ? `<p class="small muted">${t('work.usedN', { n: X.toNe(n) })}</p>` : ''}
     </section>
     <a class="row" href="#/practice/run/${encodeURIComponent(s.subject)}" data-act="startpractice">
-      <span class="row-main">${t('work.examLink')}<br><span class="small">${ja(X.term(s.subject)?.ja || s.subject)}</span></span><span class="row-side">›</span></a>
+      <span class="row-main">${t('work.examLink')}<br><span class="small">${ja(X.term(s.subject)?.ja || s.subject)}</span></span><span class="row-side">${icon('next')}</span></a>
     <button class="btn secondary" data-act="workStep" data-i="0">${t('work.again')}</button>
     <a class="btn" href="#/work">${t('work.backList')}</a>`;
 }
@@ -201,13 +202,13 @@ export async function packScreen(id) {
   if (!p) return `<h1 class="h-small">${t('lesson.notFound')}</h1><a class="btn" href="#/work">${t('lesson.back')}</a>`;
   if (!rec(id).status) store.setItemProgress(id, { status: 'seen' });
   return `${draftBanner(p)}
-    <a class="back" href="#/work">‹ ${t('lesson.back')}</a>
+    <a class="back" href="#/work">${icon('back')}${t('lesson.back')}</a>
     <h1>${mx(pick(p.title))}</h1>
     <section class="card intro"><p>${mx(pick(p.intro))}</p></section>
     ${p.groups.map((g) => `<h2 class="h-small">${mx(pick(g.title))}</h2>
       <ul class="list packlist">${g.items.map((w) => `<li class="card packword">
         <div class="word-top"><p class="ja big-ja">${ja(w.ja)}</p>${speakBtn(w.ja)}</div>
-        ${w.region ? `<p><span class="tag-line">📍 ${mx(pick(w.region))}</span></p>` : ''}
+        ${w.region ? `<p><span class="tag-line">${icon('place')} ${mx(pick(w.region))}</span></p>` : ''}
         <p>${mx(pick(w))}</p>
         <p class="small muted">${t('work.standardWord')}: <span class="ja">${ja(w.std)}</span></p>
         ${w.ex ? `<p class="ex"><span class="ja">${ja(w.ex.ja)}</span><br><span class="small">${mx(pick(w.ex))}</span></p>` : ''}

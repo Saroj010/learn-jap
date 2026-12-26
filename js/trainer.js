@@ -1,4 +1,5 @@
 // Word and kanji trainer: daily queue, 4 practice types, Again/Hard/Good/Easy.
+import { icon } from './icons.js';
 import { schedule, buildQueue, pickType, whenLabel, newCard, MIN } from './srs.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
@@ -90,16 +91,16 @@ export async function cardHtml(id, { left, done, back, mode = 'learn' }) {
   const isNew = !rec?.srs || (rec.srs.fromTap && !rec.introduced);
   const type = isNew ? 'new' : pickType(state, { hasKanji: hasKanji(w.g.ja), canListen: canSpeak(), seed: [...id].reduce((n, ch) => n + ch.charCodeAt(0), 0) });
   shownType[id] = type;
-  const head = `<div class="trainer-top"><a class="back" href="${back}">‹ ${t('lesson.back')}</a>
+  const head = `<div class="trainer-top"><a class="back" href="${back}">${icon('back')}${t('lesson.back')}</a>
     <span class="muted small">${t('words.left', { n: toNe(left) })}</span></div>
     <div class="bar"><i style="width:${Math.round(100 * done / Math.max(1, done + left))}%"></i></div>
     ${w.set.status === 'draft' ? '<span class="tag">DRAFT</span>' : ''}`;
-  const listenBtn = canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.g.ja))}">🔊 ${t('learn.listen')}</button>` : '';
+  const listenBtn = canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.g.ja))}">${icon('sound')} ${t('learn.listen')}</button>` : '';
   const answer = `
     <p class="meaning"><b>${esc(pick(w.g))}</b></p>
     <p class="ja">${ja(w.example.ja)}</p>
     <p class="muted">${esc(pick(w.example))}</p>
-    ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">🔊 ${t('words.listenSentence')}</button>` : ''}
+    ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">${icon('sound')} ${t('words.listenSentence')}</button>` : ''}
     <p class="muted small">${ja(ctx.glossary.terms.find((x) => x.id === w.set.subject)?.ja || '')}</p>`;
 
   let body = '';
@@ -119,7 +120,7 @@ export async function cardHtml(id, { left, done, back, mode = 'learn' }) {
     const opts = options(w, words);
     body = `<p class="kind">${t('words.t.' + type)}</p>
       ${type === 'choose' ? `<p class="prompt"><b>${esc(pick(w.g))}</b></p>`
-        : `<button class="btn listen-big" data-act="speak" data-text="${esc(plainJa(w.g.ja))}" data-autoplay="1">🔊 ${t('words.playAgain')}</button>`}
+        : `<button class="btn listen-big" data-act="speak" data-text="${esc(plainJa(w.g.ja))}" data-autoplay="1">${icon('sound')} ${t('words.playAgain')}</button>`}
       <ol class="options">${opts.map((o, i) => `<li><button class="option" data-act="pickword" data-ok="${o.id === w.id ? 1 : 0}">
         <span class="num">${toNe(i + 1)}</span><span class="ja">${ja(o.g.ja)}</span></button></li>`).join('')}</ol>
       <div class="reveal" hidden>${answer}
@@ -135,7 +136,7 @@ function finishedScreen() {
   const s = session;
   session = null;
   return `<section class="card center finish">
-    <p class="big-emoji">🌿</p>
+    <p class="big-emoji">${icon('sprout')}</p>
     <h1>${t('words.doneTitle')}</h1>
     <p>${s && s.done ? t('words.doneText', { n: toNe(s.done) }) : t('words.nothingDue')}</p>
     <p class="muted">${t('words.doneTomorrow')}</p>
@@ -182,11 +183,11 @@ export async function learnHome() {
       ${c.backlog ? `<p class="muted small">${t('words.backlog')}</p>` : ''}
       ${pendingNow ? `<a class="btn" href="#/review" data-act="startreview">${t('words.start')}</a>` : ''}
     </section>` : `<p class="card muted">${t('learn.empty')}</p>`}
-    ${wordsets.map((ws) => `<a class="row" href="#/wordset/${encodeURIComponent(ws.id)}">
+    <div class="list">${wordsets.map((ws) => `<a class="row" href="#/wordset/${encodeURIComponent(ws.id)}">
       <span class="row-main">${esc(pick(ws.title))}${ws.status === 'draft' ? ' <span class="tag">DRAFT</span>' : ''}<br>
       <span class="muted small">${ja(ctx.glossary.terms.find((x) => x.id === ws.subject)?.ja || '')}</span></span>
-      <span class="row-side">${toNe(ws.words.length)}</span></a>`).join('')}
-    <a class="row" href="#/words"><span class="row-main">${t('learn.glossary')}</span><span class="row-side">›</span></a>`;
+      <span class="row-side">${toNe(ws.words.length)}</span></a>`).join('')}</div>
+    <a class="row" href="#/words"><span class="row-main">${t('learn.glossary')}</span><span class="row-side">${icon('next')}</span></a>`;
 }
 
 export async function wordsetScreen(id) {
@@ -194,7 +195,7 @@ export async function wordsetScreen(id) {
   const ws = wordsets.find((x) => x.id === id);
   if (!ws) return `<h1 class="h-small">${t('lesson.notFound')}</h1>`;
   const words = (await allWords()).filter((w) => w.set.id === id);
-  return `<a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
+  return `<a class="back" href="#/learn">${icon('back')}${t('lesson.back')}</a>
     <h1>${esc(pick(ws.title))}</h1>
     ${ws.status === 'draft' ? `<p class="banner draft">${t('draft.banner')}</p>` : ''}
     ${words.map((w) => `<article class="card word">
@@ -202,7 +203,7 @@ export async function wordsetScreen(id) {
       <p><b>${esc(pick(w.g))}</b></p>
       <p class="ja">${ja(w.example.ja)}</p>
       <p class="muted">${esc(pick(w.example))}</p>
-      ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">🔊 ${t('learn.listen')}</button>` : ''}
+      ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(w.example.ja))}">${icon('sound')} ${t('learn.listen')}</button>` : ''}
       ${ws.status === 'draft' && ((w.needsCheck || []).length || w.g.note) ? `<p class="small needs">NEEDS CHECK: ${esc([...(w.needsCheck || []), w.g.note].filter(Boolean).join('; '))}</p>` : ''}
     </article>`).join('')}
     <p class="muted small">${esc(ws.source)}</p>`;

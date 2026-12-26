@@ -80,6 +80,45 @@ const started = { schema: 1, plan: { focus: [], score: [] }, setup: { step: 'don
   await ctx.close();
 }
 
+// ---------- Background paper ----------
+{
+  const lit = (p) => p.evaluate(() => { const c = document.querySelector('.paper-light'); if (!c) return -1; const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; });
+  const frames = (p) => p.evaluate(async () => { let n = 0; const raf = window.requestAnimationFrame; window.requestAnimationFrame = (f) => { n++; return raf.call(window, f); }; await new Promise((r) => setTimeout(r, 1000)); window.requestAnimationFrame = raf; return n; });
+  const { ctx, p } = await phone({ viewport: { width: 1200, height: 800 }, isMobile: false, hasTouch: false }, started);
+  await p.goto(base + '?preview=draft#/learn'); await p.waitForSelector('.paper-light', { state: 'attached' });
+  await p.waitForTimeout(3500);
+  ok(await lit(p) === 0 && await frames(p) < 5, 'paper at rest draws nothing');
+  await p.mouse.move(1100, 300); await p.mouse.move(1100, 340); await p.waitForTimeout(80);
+  ok(await lit(p) > 500, 'squares light up near the cursor');
+  await p.waitForTimeout(2500);
+  ok(await lit(p) === 0, 'and fade away again');
+  const at = await p.evaluate(() => document.querySelector('.paper').getBoundingClientRect().top);
+  await p.evaluate(() => scrollTo(0, 200)); await p.waitForTimeout(100);
+  const moved = at - await p.evaluate(() => document.querySelector('.paper').getBoundingClientRect().top);
+  ok(moved > 20 && moved < 40, 'the paper drifts slower than the page ' + moved);
+  ok(await p.evaluate(() => getComputedStyle(document.querySelector('.paper-light')).pointerEvents) === 'none', 'the paper never catches a click');
+  await p.evaluate(() => { location.hash = '#/settings'; }); await p.waitForSelector('[data-set=motion]');
+  await p.locator('[data-set=motion][data-value=off]').click();
+  ok(await p.locator('.paper-light').count() === 0, 'motion off removes the moving layer, the still paper stays');
+  await p.locator('[data-set=motion][data-value=on]').click(); await p.waitForTimeout(300);
+  ok(await p.locator('.paper-light').count() === 1, 'and back on again');
+  await p.evaluate(() => { location.hash = '#/mock'; }); await p.waitForSelector('[data-mode=C]'); await p.locator('[data-mode=C]').click(); await p.waitForSelector('.mockbar'); await p.waitForTimeout(1500);
+  await p.mouse.click(1100, 500); await p.waitForTimeout(80);
+  ok(await lit(p) === 0, 'mock exam: the paper stays still');
+  // Keyboard: skip link first, then a visible ring
+  await p.evaluate(() => { location.hash = '#/home'; }); await p.waitForSelector('.home'); await p.waitForTimeout(500);
+  await p.evaluate(() => document.activeElement?.blur()); await p.keyboard.press('Tab');
+  ok(await p.evaluate(() => document.activeElement.className) === 'skip', 'first Tab reaches the skip link');
+  await p.keyboard.press('Enter');
+  ok(await p.evaluate(() => document.activeElement.id === 'app' && location.hash === '#/home'), 'skip link goes to the main part');
+  await ctx.close();
+  const weak = await phone({}, started);
+  await weak.ctx.addInitScript(() => Object.defineProperty(navigator, 'deviceMemory', { get: () => 2 }));
+  await weak.p.goto(base + '?preview=draft#/home'); await weak.p.waitForFunction(() => window.ScrollTrigger); await weak.p.waitForTimeout(500);
+  ok(await weak.p.locator('.paper-light').count() === 0, 'low-power phone keeps the still paper');
+  await weak.ctx.close();
+}
+
 // ---------- Motion refused ----------
 for (const [name, opts, saved] of [['phone asks for less motion', { reducedMotion: 'reduce' }, null], ['turned off in Settings', {}, { schema: 1, settings: { motion: 'off' } }]]) {
   const { ctx, p } = await phone(opts, saved);

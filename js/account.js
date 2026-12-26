@@ -1,4 +1,5 @@
 // Screens for the optional account, privacy, offline download and the owner's admin page.
+import { icon } from './icons.js';
 import { escapeHtml as esc, renderJa } from './furigana.js';
 import { t, currentLang } from './i18n.js';
 import * as store from './storage.js';
@@ -21,16 +22,16 @@ const notes = () => `${ui.msg ? `<p class="ok small">${t(ui.msg)}</p>` : ''}${ui
 
 // ---------- Account ----------
 export async function accountScreen() {
-  const back = `<a class="back" href="#/settings">‹ ${t('lesson.back')}</a><h1>${t('acct.title')}</h1>`;
+  const back = `<a class="back" href="#/settings">${icon('back')}${t('lesson.back')}</a><h1>${t('acct.title')}</h1>`;
   if (!cloud.available()) {
     return `${back}<section class="card"><p>${t('acct.soon')}</p><p class="muted small">${t('acct.soonSub')}</p>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button></section>
-      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">${icon('next')}</span></a>`;
   }
   if (!(await cloud.init())) {
     return `${back}<section class="card"><p>${t('acct.needNet')}</p><p class="muted small">${t('acct.needNetSub')}</p>
       <button class="btn secondary" data-act="acctRetry">${t('acct.retry')}</button></section>
-      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">${icon('next')}</span></a>`;
   }
   const s = cloud.status();
   if (!s.user) {
@@ -50,7 +51,7 @@ export async function accountScreen() {
         ${up ? '' : `<button class="linkbtn" data-act="acctReset">${t('acct.forgot')}</button>`}
       </form>
       <p class="small muted">${t('acct.only')}</p>
-      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">${icon('next')}</span></a>`;
   }
   const syncLine = s.syncing ? t('acct.syncing') : s.syncError === 'offline' || !navigator.onLine ? t('acct.offlineSaved')
     : s.syncError ? t('acct.syncFail') : s.lastSync ? t('acct.synced', { t: when(s.lastSync) }) : '';
@@ -59,12 +60,12 @@ export async function accountScreen() {
       <p>${t('acct.signedAs')}<br><b>${esc(s.user.email || '')}</b></p>
       <p class="small ${s.syncError && s.syncError !== 'offline' ? 'soft' : 'muted'}" id="syncline">${syncLine}</p>
       ${notes()}
-      <button class="btn" data-act="acctSync">🔄 ${t('acct.syncNow')}</button>
+      <button class="btn" data-act="acctSync">${icon('sync')} ${t('acct.syncNow')}</button>
       <button class="btn secondary" data-act="acctSignout">${t('acct.signout')}</button>
     </section>
     <p class="small muted">${t('acct.syncHow')}</p>
-    ${s.isAdmin ? `<a class="row mockrow" href="#/admin"><span class="row-main">🛠 ${t('admin.title')}</span><span class="row-side">›</span></a>` : ''}
-    <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+    ${s.isAdmin ? `<a class="row mockrow" href="#/admin"><span class="row-main">${icon('admin')} ${t('admin.title')}</span><span class="row-side">${icon('next')}</span></a>` : ''}
+    <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">${icon('next')}</span></a>`;
 }
 
 export async function onAccountAct(b) {
@@ -96,13 +97,13 @@ export function privacyScreen() {
   const first = currentLang() === 'en' ? ['en', 'ne', 'ja'] : PRIV;
   const signed = cloud.status().user;
   const c = ui.confirm;
-  return `<a class="back" href="#/settings">‹ ${t('lesson.back')}</a>
+  return `<a class="back" href="#/settings">${icon('back')}${t('lesson.back')}</a>
     <h1>${t('priv.title')}</h1>
     <nav class="choices langtabs">${first.map((l) => `<button type="button" class="choice" onclick="document.getElementById('priv-${l}').scrollIntoView({behavior:'smooth'})">${{ ne: 'नेपाली', ja: '日本語', en: 'English' }[l]}</button>`).join('')}</nav>
     ${first.map((l) => `<section class="card priv" id="priv-${l}" lang="${l}">${PRIVACY[l]}</section>`).join('')}
     <section class="card">
       <h2 class="h-small">${t('priv.mine')}</h2>
-      <button class="btn secondary" data-act="privDownload">⬇ ${t('priv.download')}</button>
+      <button class="btn secondary" data-act="privDownload">${icon('download')} ${t('priv.download')}</button>
       ${notes()}
       ${c === 'local' || c === 'all' ? `<div class="confirm card"><p>${t(c === 'all' ? 'priv.sureAll' : 'priv.sureLocal')}</p>
         <div class="mocknav"><button class="btn secondary" data-act="privCancel">${t('group.stay')}</button>
@@ -146,12 +147,12 @@ const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent);
 export function offlineCard() {
   const saved = localStorage.getItem('learnjap.offlineAt');
   return `<section class="card" id="offline">
-      <h2>📶 ${t('off.title')}</h2>
+      <h2>${icon('offline')} ${t('off.title')}</h2>
       <p class="small muted">${t('off.sub')}</p>
       ${standalone() ? `<p class="small ok">${t('off.installed')}</p>`
-        : installEvt ? `<button class="btn secondary" data-act="offInstall">📲 ${t('off.install')}</button>`
+        : installEvt ? `<button class="btn secondary" data-act="offInstall">${icon('phone')} ${t('off.install')}</button>`
         : `<p class="small">${t(isIos() ? 'off.iosHow' : 'off.androidHow')}</p>`}
-      <button class="btn" data-act="offDownload" ${ui.offline === 'busy' ? 'disabled' : ''}>⬇ ${ui.offline === 'busy' ? t('off.busy') : t('off.download')}</button>
+      <button class="btn" data-act="offDownload" ${ui.offline === 'busy' ? 'disabled' : ''}>${icon('download')} ${ui.offline === 'busy' ? t('off.busy') : t('off.download')}</button>
       ${ui.offline === 'fail' ? `<p class="soft small">${t('off.fail')}</p>` : saved ? `<p class="small ok">${t('off.ready', { t: when(Number(saved)) })}</p>` : ''}
     </section>`;
 }
@@ -251,7 +252,7 @@ function reviewList(k, label, items, statusOf, title) {
       const st = statusOf(it);
       return `<li class="admin-item"><input type="checkbox" class="tick" data-tick="${esc(it.id)}" aria-label="${esc(it.id)}"${st === 'reviewed' ? ' disabled' : ''}>
         <span class="row-main"><b>${title(it)}</b><br><span class="small muted">${esc(it.id)}${it.addedOnline ? ' · ' + t('admin.online') : ''}</span></span>
-        <button class="choice ${st === 'reviewed' ? 'on' : ''}" data-act="adminStatus" data-list="${k}" data-id="${esc(it.id)}" data-to="${st === 'reviewed' ? 'draft' : 'reviewed'}" aria-pressed="${st === 'reviewed'}">${st === 'reviewed' ? '✓ ' + t('admin.reviewed') : t('admin.markReviewed')}</button></li>`;
+        <button class="choice ${st === 'reviewed' ? 'on' : ''}" data-act="adminStatus" data-list="${k}" data-id="${esc(it.id)}" data-to="${st === 'reviewed' ? 'draft' : 'reviewed'}" aria-pressed="${st === 'reviewed'}">${st === 'reviewed' ? icon('check') + ' ' + t('admin.reviewed') : t('admin.markReviewed')}</button></li>`;
     }).join('')}</ul></details>`;
 }
 
@@ -266,7 +267,7 @@ function saveStatus(A) {
 }
 
 export async function adminScreen() {
-  const back = `<a class="back" href="#/account">‹ ${t('lesson.back')}</a><h1>🛠 ${t('admin.title')}</h1>`;
+  const back = `<a class="back" href="#/account">${icon('back')}${t('lesson.back')}</a><h1>${icon('admin')} ${t('admin.title')}</h1>`;
   if (!cloud.available()) return back + `<p class="card">${t('acct.soon')}</p>`;
   await cloud.init();
   const s = cloud.status();
@@ -298,7 +299,7 @@ export async function adminScreen() {
     <section class="card"><h2 class="h-small">${t('admin.reports', { n: A.reports.length })}</h2>
       ${A.reports.length ? `<ul class="list">${A.reports.map((r) => `<li class="report-item"><b>${esc(r.qid)}</b> · ${esc(r.kind)} · <span class="small muted">${when(r.createdAt)}</span>
         <p>${esc(r.text)}</p><button class="btn ghost" data-act="adminDelReport" data-id="${esc(r.id)}">${t('admin.done')}</button></li>`).join('')}</ul>
-        <button class="btn secondary" data-act="adminReportsDl">⬇ ${t('report.download')}</button>
+        <button class="btn secondary" data-act="adminReportsDl">${icon('download')} ${t('report.download')}</button>
         ${ui.delAllConfirm ? `<div class="card confirm"><p>${t('admin.delAllSure', { n: A.reports.length })}</p>
           <button class="btn danger" data-act="adminDelAllYes">${t('admin.delAllYes')}</button>
           <button class="btn secondary" data-act="adminDelAllNo">${t('mock.keep')}</button></div>`
@@ -306,7 +307,7 @@ export async function adminScreen() {
     </section>
     <section class="card" id="backup"><h2 class="h-small">${t('admin.backup')}</h2>
       <p class="small muted">${t('admin.backupSub')}</p>
-      <button class="btn secondary" data-act="adminBackup">⬇ ${t('admin.backupBtn')}</button>
+      <button class="btn secondary" data-act="adminBackup">${icon('download')} ${t('admin.backupBtn')}</button>
       <label class="small" for="adminrestore">${t('admin.restoreLabel')}</label>
       <input type="file" id="adminrestore" accept=".json,application/json">
       <button class="btn ghost" data-act="adminRestore">${t('admin.restoreBtn')}</button>

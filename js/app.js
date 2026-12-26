@@ -1,3 +1,4 @@
+import { icon, doneMark } from './icons.js';
 import { initParts, passedParts, togglePart } from './parts.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { loadLang, t, pick, currentLang } from './i18n.js';
@@ -19,6 +20,7 @@ import { initWelcome, welcomeHtml, nextWord } from './welcome.js';
 const $app = document.getElementById('app');
 let exam = null;
 let glossary = null;
+let paper = null;  // js/paper.js, the background that answers touch and scrolling
 let motion = null; // js/motion.js once it has loaded; the site works the same without it
 
 const S = () => store.getState().settings;
@@ -86,7 +88,7 @@ function startButton() {
   if (today.needsSetup()) return `<a class="start" href="#/setup">${t('home.startFirst')}<small>${t('home.startFirstSub')}</small></a>`;
   const st = today.sessionStatus();
   if (st === 'running') return `<a class="start" href="#/today">${t('home.continue')}<small>${t('home.continueSub')}</small></a>`;
-  if (st === 'done') return `<a class="start done" href="#/today">✓ ${t('home.doneToday')}<small>${t('home.doneSub')}</small></a>`;
+  if (st === 'done') return `<a class="start done" href="#/today"><span class="start-line">${doneMark()} ${t('home.doneToday')}</span><small>${t('home.doneSub')}</small></a>`;
   return `<a class="start" href="#/today">${t('home.start')}<small>${t('home.startSub', { n: toNe(mins) })}</small></a>`;
 }
 
@@ -104,14 +106,14 @@ function weekCard() {
           ${days.map((d) => {
             const k = store.dayKey(d);
             const cls = p.studyDays.includes(k) ? 'ok' : p.restDays.includes(k) ? 'rest' : '';
-            const mark = cls === 'ok' ? '✓' : cls === 'rest' ? '☾' : '';
+            const mark = cls === 'ok' ? doneMark() : cls === 'rest' ? icon('rest') : '';
             const future = k > todayKey;
             return `<button class="day ${cls}${k === todayKey ? ' today' : ''}" data-act="rest" data-day="${k}"
-              ${cls === 'ok' || future ? 'disabled' : ''} aria-label="${t('day.' + d.getDay())}">
+              ${cls === 'ok' || future ? 'disabled' : ''} aria-label="${t('day.' + d.getDay())}${cls === 'ok' ? ' ✓' : cls === 'rest' ? ' ☾' : ''}">
               <b>${mark}</b><span>${t('day.' + d.getDay())}</span></button>`;
           }).join('')}
         </div>
-        <p class="muted small">${t('home.restHint')}</p>
+        <p class="muted small">${t('home.restHint').replace('☾', icon('rest'))}</p>
       </section>`;
 }
 
@@ -123,14 +125,14 @@ function home() {
   if (!e.examDate) chip = t('home.chipNoDate', { n: toNe(e.number) });
   else {
     const left = daysUntil(e.examDate);
-    chip = left > 0 ? t('home.chip', { n: toNe(left) }) : left === 0 ? t('home.chipToday') : t('home.chipNoDate', { n: toNe(e.number + 1) });
+    chip = left > 0 ? t('home.chip', { n: `<b>${toNe(left)}</b>` }) : left === 0 ? t('home.chipToday') : t('home.chipNoDate', { n: toNe(e.number + 1) });
   }
 
   return `
     <section class="home">
       <h1>${greeting()}</h1>
       <p class="muted">${(today.lastStudyGap() ?? 0) >= 3 ? t('home.welcomeBack') : t('home.sub')}</p>
-      <p class="chip">${chip}</p>
+      <p class="chip${chip.includes('<b>') ? ' count' : ''}">${chip}</p>
       ${weekCard()}
       <div class="spacer"></div>
       ${startButton()}
@@ -144,7 +146,7 @@ async function words() {
   const reviewed = (x) => x.status === 'reviewed' || inSets.has(x.id);
   const list = glossary.terms.filter((x) => x.kind !== 'subject' && (reviewed(x) || PREVIEW));
   return `
-    <a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
+    <a class="back" href="#/learn">${icon('back')}${t('lesson.back')}</a>
     <h1>${t('words.title')}</h1>
     ${list.length ? `<ul class="list">${list.map((g) => `<li class="row">
       <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}${reviewed(g) ? '' : draftTag(g)}</span></li>`).join('')}</ul>`
@@ -157,7 +159,7 @@ function examInfo() {
   const subj = (s) => `<li class="row"><span class="row-main">${ja(term(s.id).ja)}<br><span class="muted small">${esc(pick(term(s.id)))}</span></span>
       <span class="row-side">${toNe(s.questions)}</span></li>`;
   return `
-    <a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
+    <a class="back" href="#/practice">${icon('back')}${t('lesson.back')}</a>
     <h1>${t('exam.title')}</h1>
     <section class="card">
       <p class="big">${ja(exam.examNameJa)}（${toNe(e.number)}）</p>
@@ -198,20 +200,20 @@ async function lesson(id) {
   if (!store.getItemProgress(l.id)) store.setItemProgress(l.id, { status: 'seen' });
   return `
     ${draftBanner(l)}
-    <a class="back" href="${back}">‹ ${t('lesson.back')}</a>
+    <a class="back" href="${back}">${icon('back')}${t('lesson.back')}</a>
     <h1>${esc(pick(l.title))}</h1>
     <p class="muted">${esc(l.level)} · ${ja(term(l.subject)?.ja || l.subject)}</p>
     <ol class="phrases">
       ${l.items.map((it) => `<li class="card">
         <p class="ja">${ja(it.ja)}</p>
         <p>${esc(pick(it))}</p>
-        ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(it.ja))}">🔊 ${t('learn.listen')}</button>` : ''}
+        ${canSpeak() ? `<button class="btn ghost" data-act="speak" data-text="${esc(plainJa(it.ja))}">${icon('sound')} ${t('learn.listen')}</button>` : ''}
       </li>`).join('')}
     </ol>
     ${l.ourNote ? `<aside class="card note"><h2>${t('lesson.ourNote')}</h2><p>${esc(pick(l.ourNote))}</p></aside>` : ''}
     <p class="muted small">${esc(l.source)}</p>
     ${isDone
-      ? `<p class="done-msg">✓ ${t('lesson.done')}</p><button class="btn secondary" data-act="undo" data-id="${esc(l.id)}">${t('lesson.undo')}</button>`
+      ? `<p class="done-msg">${doneMark()} ${t('lesson.done')}</p><button class="btn secondary" data-act="undo" data-id="${esc(l.id)}">${t('lesson.undo')}</button>`
       : `<button class="btn" data-act="done" data-id="${esc(l.id)}">${t('lesson.markDone')}</button>`}`;
 }
 
@@ -289,8 +291,8 @@ function settings() {
     ${account.offlineCard()}
     <section class="card">
       <p>${t('settings.saved')}</p>
-      <a class="row" href="#/account"><span class="row-main">👤 ${t('acct.title')}<br><span class="small muted">${cloud.status().user ? esc(cloud.status().user.email || '') : t('acct.rowSub')}</span></span><span class="row-side">›</span></a>
-      <a class="row" href="#/privacy"><span class="row-main">🔒 ${t('priv.title')}</span><span class="row-side">›</span></a>
+      <a class="row" href="#/account"><span class="row-main">${icon('user')} ${t('acct.title')}<br><span class="small muted">${cloud.status().user ? esc(cloud.status().user.email || '') : t('acct.rowSub')}</span></span><span class="row-side">${icon('next')}</span></a>
+      <a class="row" href="#/privacy"><span class="row-main">${icon('lock')} ${t('priv.title')}</span><span class="row-side">${icon('next')}</span></a>
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button>
       ${(store.getState().reports || []).length ? `<p class="muted small">${t('report.saved', { n: toNe(store.getState().reports.length) })}</p>
       <button class="btn ghost" data-act="reports">${t('report.download')}</button>` : ''}
@@ -349,6 +351,7 @@ async function render() {
   $app.innerHTML = html;
   markTab(screen);
   motion?.after($app, was, screen, inExam());
+  paper?.rest(inExam());
   const ver = document.getElementById('ver');
   if (ver) ver.textContent = window.APP_VERSION || '';
   if (screen === 'review') trainer.autoplay();
@@ -361,13 +364,15 @@ async function render() {
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const motionAllowed = () => S().motion !== 'off' && !calm.matches;
 const inExam = () => location.hash.startsWith('#/mock/run'); // nothing moves during a timed exam
-calm.addEventListener?.('change', () => { if (calm.matches) motion?.stop(); else startMotion(); });
+calm.addEventListener?.('change', () => { if (calm.matches) stopMotion(); else startMotion(); });
+function stopMotion() { motion?.stop(); paper?.stop(); }
 
 // Fetched last, when the page and the lessons are ready, so it never slows the start.
 // On very slow internet or data saver, wait until the offline copy has it.
 let motionLoading = false;
 async function startMotion() {
-  if (motion || motionLoading || !motionAllowed()) return;
+  if (motionLoading || !motionAllowed()) return;
+  if (motion) { paper?.start(document.querySelector('.paper')); return; }
   const net = navigator.connection;
   if (!navigator.serviceWorker?.controller && (net?.saveData || /2g/.test(net?.effectiveType || ''))) return;
   motionLoading = true;
@@ -377,6 +382,8 @@ async function startMotion() {
     const m = await import('./motion.js');
     await m.load(motionAllowed);
     motion = m;
+    paper ||= await import('./paper.js');
+    paper.start(document.querySelector('.paper')); paper.rest(inExam());
     motion.firstScreen($app, $app.dataset.screen, inExam());
   } catch (e) { console.warn('[motion]', e); }
   motionLoading = false;
@@ -390,6 +397,7 @@ function markTab(screen) {
     const lbl = a.querySelector('.lbl'); if (lbl) lbl.textContent = t(`nav.${a.dataset.tab}`);
     on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   });
+  const skip = document.querySelector('.skip'); if (skip) skip.textContent = t('nav.skip');
   document.querySelector('.gear')?.setAttribute('aria-label', t('nav.settings'));
 }
 
@@ -418,6 +426,7 @@ document.body.addEventListener('keydown', (e) => {
 });
 
 document.body.addEventListener('click', async (e) => {
+  if (e.target.closest('.skip')) { e.preventDefault(); $app.focus(); return; } // a plain #link would change the screen
   if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
   const sp = e.target.closest('[data-act=startpractice]');
   if (sp) practice.resetRun(!!sp.dataset.fresh, (sp.getAttribute('href') || '').split('/')[3] || null);
@@ -433,7 +442,7 @@ document.body.addEventListener('click', async (e) => {
     store.setSetting(b.dataset.set, v);
     if (b.dataset.set === 'lang') await loadLang(v);
     applySettings();
-    if (b.dataset.set === 'motion') { motion?.stop(); startMotion(); }
+    if (b.dataset.set === 'motion') { if (motionAllowed()) startMotion(); else stopMotion(); }
     render();
   } else if (act === 'nextWord') {
     if (motion) motion.turnWord(b, () => nextWord(b)); else nextWord(b);
@@ -581,6 +590,7 @@ if (navigator.serviceWorker) {
   if (cloud.available() && cloud.wasSignedIn()) cloud.init();
   startContent();
   await langP;
+  $app.classList.add('opening'); setTimeout(() => $app.classList.remove('opening'), 1200);
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();
   updateOnline();

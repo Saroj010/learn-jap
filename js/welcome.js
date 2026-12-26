@@ -1,5 +1,6 @@
 // First-visit page: a word card to tap, and a 10-minute session told in four small scenes.
 // Everything here is complete and readable without motion. js/motion.js only animates it.
+import { icon } from './icons.js';
 import { renderJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 
@@ -42,7 +43,7 @@ const demos = [
   () => `<div class="demo d-talk">${TALK.map((l) => `<p class="ja${l.me ? ' me' : ''}">${ja(l.ja)}</p>`).join('')}</div>`,
   // 4. A question, with the right answer marked
   () => `<div class="demo d-quiz"><p class="ja">「${ja(word(QUIZ.answer).ja)}」の${ja('[意味|いみ]')}はどれですか。</p>
-    ${QUIZ.options.map((id, i) => `<p class="d-opt${id === QUIZ.answer ? ' d-right' : ''}"><b>${X.toNe(i + 1)}</b><span>${esc(pick(word(id)))}</span>${id === QUIZ.answer ? '<i class="d-check">✓</i>' : ''}</p>`).join('')}</div>`
+    ${QUIZ.options.map((id, i) => `<p class="d-opt${id === QUIZ.answer ? ' d-right' : ''}"><b>${X.toNe(i + 1)}</b><span>${esc(pick(word(id)))}</span>${id === QUIZ.answer ? `<i class="d-check">${icon('check')}</i>` : ''}</p>`).join('')}</div>`
 ];
 
 export function welcomeHtml(startButton) {
@@ -51,7 +52,7 @@ export function welcomeHtml(startButton) {
       <h1>${t('welcome.title')}</h1>
       <p class="lead">${t('welcome.lead')}</p>
       ${tapCard()}
-      <ul class="ticks">${['welcome.w1', 'welcome.w2', 'welcome.w3'].map((k) => `<li>${t(k)}</li>`).join('')}</ul>
+      <ul class="ticks">${['welcome.w1', 'welcome.w2', 'welcome.w3'].map((k) => `<li>${icon('check')}<span>${t(k)}</span></li>`).join('')}</ul>
       <h2>${t('welcome.sessionTitle')}</h2>
       <div class="story-wrap"><span class="s-line" aria-hidden="true"><i></i></span><ol class="steps story">${demos.map((demo, i) => `<li><span class="s-dot" aria-hidden="true">${X.toNe(i + 1)}</span>
         <p class="s-text">${t('welcome.s' + (i + 1))}</p><div aria-hidden="true">${demo()}</div></li>`).join('')}</ol></div>

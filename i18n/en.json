@@ -1,5 +1,6 @@
 {
   "appName": "Learn Jap",
+  "nav.skip": "Skip to the main part",
   "nav.home": "Home",
   "nav.settings": "Settings",
   "greet.morning": "Good morning",

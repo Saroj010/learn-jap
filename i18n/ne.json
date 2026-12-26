@@ -1,6 +1,7 @@
 {
   "_about": "Nepali menu text. Draft by Claude; NEEDS CHECK by a native Nepali speaker.",
   "appName": "Learn Jap",
+  "nav.skip": "मुख्य भागमा जानुहोस्",
   "nav.home": "गृह",
   "nav.settings": "सेटिङ",
   "greet.morning": "शुभ प्रभात",
