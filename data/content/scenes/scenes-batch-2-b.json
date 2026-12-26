@@ -1,0 +1,1308 @@
+[
+  {
+    "id": "scene-jokuso",
+    "type": "scene",
+    "track": "exam",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording",
+      "Not massaging, and the outer hip bone point, are from general care knowledge"
+    ],
+    "words": [
+      "w-jokuso",
+      "w-senkotsu",
+      "w-hosseki"
+    ],
+    "title": {
+      "ne": "छाला रातो भएको छ",
+      "en": "The skin is red"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[看護師|かんごし]さん、[伊藤|いとう]さんのおしりの[上|うえ]が[赤|あか]くなっています。",
+        "ne": "नर्स, इतो-सानको पुट्ठामाथिको भाग रातो भएको छ।",
+        "en": "Nurse, the area above Mrs Ito's buttocks is red."
+      },
+      {
+        "who": "kango",
+        "ja": "いつ[気|き]づきましたか。",
+        "ne": "कहिले थाहा पाउनुभयो?",
+        "en": "When did you notice it?"
+      },
+      {
+        "who": "suni",
+        "ja": "[今|いま]、おむつを[替|か]えたときです。[朝|あさ]から[仰向|あおむ]けで[寝|ね]ていました。",
+        "ne": "अहिले डाइपर फेर्दा। बिहानदेखि उत्तानो सुतिरहनुभएको थियो।",
+        "en": "Just now, when I changed the pad. She has been lying on her back since morning."
+      },
+      {
+        "who": "kango",
+        "ja": "[見|み]ます。[赤|あか]いところは、もんだり、こすったりしないでくださいね。",
+        "ne": "म हेर्छु। रातो ठाउँलाई नमोल्नुहोस्, नरगड्नुहोस् है।",
+        "en": "I'll look. Please don't massage or rub the red area."
+      },
+      {
+        "who": "suni",
+        "ja": "はい。[横向|よこむ]きになってもらいましょうか。",
+        "ne": "हुन्छ। कोल्टो फर्काऔँ कि?",
+        "en": "All right. Shall I help her turn onto her side?"
+      },
+      {
+        "who": "kango",
+        "ja": "お[願|ねが]いします。[向|む]きを[変|か]えた[時間|じかん]も[記録|きろく]してください。",
+        "ne": "गर्नुहोस्। आसन फेरेको समय पनि लेख्नुहोस्।",
+        "en": "Yes, please. And write down the time you turned her."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: उत्तानो सुत्दा 仙骨部 मा घाउ",
+        "en": "Today's exam idea: Lying on the back: the sacral area"
+      },
+      "ne": "एकै आसनमा धेरै बस्दा हड्डी निस्किएको ठाउँमा दबाब पर्छ र 褥瘡 (बेडसोर) हुन्छ। उत्तानो सुत्दा सबैभन्दा धेरै हुने ठाउँ 仙骨部 हो। छाला रातो देखिए नमोल्ने, आसन फेर्ने र नर्सलाई भन्ने। कोल्टो सुत्दा 大転子部 (तिघ्राको बाहिरी हड्डी) मा हुन सक्छ।",
+      "en": "Staying in one position puts pressure on bony areas and causes 褥瘡. When lying on the back, the most common place is the 仙骨部. If the skin is red, don't massage it; change the position and tell the nurse. When lying on the side, it can happen at the 大転子部 (outer hip bone).",
+      "keyPhrase": "[仰臥|ぎょうが|h][位|い]では[仙骨|せんこつ|h][部|ぶ]"
+    }
+  },
+  {
+    "id": "scene-suimin",
+    "type": "scene",
+    "track": "exam",
+    "subject": "kokoro",
+    "level": "N4",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "健康づくりのための睡眠ガイド2023 (MHLW)",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-suiminyaku"
+    ],
+    "title": {
+      "ne": "राति निद्रा लाग्दैन",
+      "en": "I can't sleep at night"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "tanaka": {
+        "ne": "तानाका-सान (बासिन्दा)",
+        "en": "Mr Tanaka (resident)",
+        "ja": "[田中|たなか]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "tanaka",
+        "ja": "[昨日|きのう]の[夜|よる]も、よく[眠|ねむ]れなかったよ。",
+        "ne": "हिजो राति पनि राम्ररी निदाउन सकिनँ।",
+        "en": "I couldn't sleep well again last night."
+      },
+      {
+        "who": "suni",
+        "ja": "つらいですね。[昼間|ひるま]は、[何|なに]をしていましたか。",
+        "ne": "गाह्रो भयो होला। दिउँसो के गर्नुहुन्थ्यो?",
+        "en": "That's hard. What were you doing during the day?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "することがなくて、ずっとベッドで[寝|ね]ていたよ。",
+        "ne": "गर्ने काम नभएर ओछ्यानमै सुतिरहेँ।",
+        "en": "I had nothing to do, so I stayed in bed the whole time."
+      },
+      {
+        "who": "suni",
+        "ja": "[今日|きょう]は[天気|てんき]がいいので、[庭|にわ]を[散歩|さんぽ]しませんか。",
+        "ne": "आज मौसम राम्रो छ, बगैँचामा घुम्न जाऔँ न?",
+        "en": "The weather is nice today. Shall we walk in the garden?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "そうだな。[花|はな]も[見|み]たいし、[行|い]ってみるか。",
+        "ne": "हुन्छ। फूल पनि हेर्न मन छ, जाऔँ।",
+        "en": "Sure. I'd like to see the flowers too. Let's go."
+      },
+      {
+        "who": "suni",
+        "ja": "はい。[夕方|ゆうがた]のお[茶|ちゃ]は、カフェインのないものにしましょう。",
+        "ne": "हजुर। साँझको चिया क्याफिन नभएको लिऔँ।",
+        "en": "Good. And let's have caffeine-free tea in the evening."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: राति निदाउन दिउँसो मिलाउने",
+        "en": "Today's exam idea: Better nights start in the day"
+      },
+      "ne": "दिउँसो घामको उज्यालो लिने र शरीर चलाउने गर्दा राति निदाउन सजिलो हुन्छ। लामो दिउँसोको निद्रा र साँझको क्याफिनले निद्रा बिगार्न सक्छ। परीक्षामा पहिले दैनिक जीवन मिलाउने उत्तर हेर्नुहोस्। निद्राको औषधि बढाउने कुरा केयरवर्करले निर्णय गर्दैनन्।",
+      "en": "Daylight and moving the body in the day make it easier to sleep at night. Long naps and caffeine in the evening can disturb sleep. In the exam, look first for answers that adjust daily life. A care worker does not decide to increase sleeping medicine.",
+      "keyPhrase": "[日中|にっちゅう]に[活動|かつどう]する"
+    }
+  },
+  {
+    "id": "scene-senkoki",
+    "type": "scene",
+    "track": "exam",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "摂食・嚥下障害とは (健康長寿ネット)",
+        "url": "https://www.tyojyu.or.jp/net/byouki/sesshokushougai/about.html",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-enge",
+      "w-shokujikaijo"
+    ],
+    "title": {
+      "ne": "खानामा हात जाँदैन",
+      "en": "She doesn't start eating"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "ito": {
+        "ne": "इतो-सान (बासिन्दा)",
+        "en": "Mrs Ito (resident)",
+        "ja": "[伊藤|いとう]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[伊藤|いとう]さん、お[昼|ひる]ご[飯|はん]ですよ。",
+        "ne": "इतो-सान, दिउँसोको खाना आयो।",
+        "en": "Mrs Ito, it's lunch."
+      },
+      {
+        "who": "ito",
+        "ja": "……。",
+        "ne": "……",
+        "en": "……"
+      },
+      {
+        "who": "suni",
+        "ja": "[今日|きょう]は[焼|や]き[魚|ざかな]です。いいにおいですね。",
+        "ne": "आज पोलेको माछा छ। मिठो बास्ना आइरहेको छ है।",
+        "en": "Today it's grilled fish. It smells good."
+      },
+      {
+        "who": "ito",
+        "ja": "[魚|さかな]…。ああ、[魚|さかな]なの。",
+        "ne": "माछा… ए, माछा पो।",
+        "en": "Fish… Oh, it's fish."
+      },
+      {
+        "who": "suni",
+        "ja": "はい。おはしは、ここにありますよ。",
+        "ne": "हजुर। चपस्टिक यहाँ छ।",
+        "en": "Yes. Your chopsticks are here."
+      },
+      {
+        "who": "ito",
+        "ja": "おいしそうね。いただきます。",
+        "ne": "मिठो होला जस्तो छ। खान्छु है।",
+        "en": "It looks delicious. Thank you for the meal."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: निल्ने 5 चरण: पहिलो हो 先行期",
+        "en": "Today's exam idea: The five stages of eating: the first is 先行期"
+      },
+      "ne": "खाने र निल्ने काम 5 चरणमा हुन्छ: 先行期 (खाना चिन्ने) → 準備期 (चपाउने) → 口腔期 (जिब्रोले घाँटीतिर पठाउने) → 咽頭期 (निलेर अन्ननलीमा पठाउने) → 食道期 (पेटमा पठाउने)। यस कथामा खाना देखाएर, बास्ना र नाम भनेर 先行期 मा सघाइएको छ।",
+      "en": "Eating and swallowing has five stages: 先行期 (recognising food) → 準備期 (chewing) → 口腔期 (the tongue sends it to the throat) → 咽頭期 (swallowing into the food pipe) → 食道期 (moving to the stomach). In this scene, showing the food and naming it helps with the 先行期.",
+      "keyPhrase": "[先行期|せんこうき|h]→[準備期|じゅんびき|h]→[口腔期|こうくうき|h]→[咽頭期|いんとうき|h]→[食道期|しょくどうき|h]"
+    }
+  },
+  {
+    "id": "scene-baitaru",
+    "type": "scene",
+    "track": "exam",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "status": "draft",
+    "needsCheck": [
+      "Care response is from general care knowledge, no source page linked: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-kokyu",
+      "w-myakuhaku"
+    ],
+    "title": {
+      "ne": "ओठ नीलो देखिन्छ",
+      "en": "Her lips look blue"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "yamada": {
+        "ne": "यामादा-सान (बासिन्दा)",
+        "en": "Mrs Yamada (resident)",
+        "ja": "[山田|やまだ]さん"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[山田|やまだ]さん、お[顔|かお]の[色|いろ]がよくないですね。[苦|くる]しいですか。",
+        "ne": "यामादा-सान, अनुहारको रङ राम्रो छैन। सास फेर्न गाह्रो छ?",
+        "en": "Mrs Yamada, you don't look well. Is it hard to breathe?"
+      },
+      {
+        "who": "yamada",
+        "ja": "ちょっと…[息|いき]が[苦|くる]しいの。",
+        "ne": "अलि… सास फेर्न गाह्रो छ।",
+        "en": "A little… it's hard to breathe."
+      },
+      {
+        "who": "suni",
+        "ja": "すぐ[看護師|かんごし]を[呼|よ]びます。そばにいますよ。",
+        "ne": "तुरुन्तै नर्सलाई बोलाउँछु। म यहीँ छु।",
+        "en": "I'll call the nurse right away. I'm staying with you."
+      },
+      {
+        "who": "suni",
+        "ja": "[看護師|かんごし]さん、[山田|やまだ]さんの[唇|くちびる]が[青|あお]いです。[息|いき]も[速|はや]いです。",
+        "ne": "नर्स, यामादा-सानको ओठ नीलो छ। सास पनि छिटो छ।",
+        "en": "Nurse, Mrs Yamada's lips are blue. Her breathing is fast too."
+      },
+      {
+        "who": "kango",
+        "ja": "すぐ[行|い]きます。いつからですか。",
+        "ne": "अहिले नै आउँछु। कहिलेदेखि?",
+        "en": "I'm coming. Since when?"
+      },
+      {
+        "who": "suni",
+        "ja": "[今|いま]、[部屋|へや]に[来|き]て[気|き]づきました。[朝|あさ]は[普通|ふつう]でした。",
+        "ne": "अहिले कोठामा आउँदा थाहा पाएँ। बिहान ठीकै हुनुहुन्थ्यो।",
+        "en": "I noticed just now when I came in. She was fine this morning."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: ओठ वा नङ नीलो हुनु: チアノーゼ",
+        "en": "Today's exam idea: Blue lips or nails: チアノーゼ"
+      },
+      "ne": "ओठ वा नङ नीलो–बैजनी देखिनुलाई チアノーゼ भनिन्छ। यो रगतमा अक्सिजन कम भएको सङ्केत हो। केयरवर्करले रोग के हो भनेर निर्णय गर्दैनन्; देखेको कुरा र सुरु भएको समय तुरुन्तै नर्स वा डाक्टरलाई भन्छन्, र व्यक्तिलाई एक्लै छोड्दैनन्।",
+      "en": "When lips or nails look bluish purple, it is called チアノーゼ, a sign of low oxygen in the blood. A care worker does not decide what illness it is. They tell the nurse or doctor at once what they saw and when it began, and do not leave the person alone.",
+      "keyPhrase": "[唇|くちびる]や[爪|つめ]が[青紫色|あおむらさきいろ|h]になる"
+    }
+  },
+  {
+    "id": "scene-dassui",
+    "type": "scene",
+    "track": "exam",
+    "subject": "hattatsu",
+    "level": "N4",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording",
+      "Thirst and body water with age are from general care knowledge"
+    ],
+    "words": [
+      "w-dassui",
+      "w-karei"
+    ],
+    "title": {
+      "ne": "\"तिर्खा लागेको छैन\"",
+      "en": "\"I'm not thirsty\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "tanaka": {
+        "ne": "तानाका-सान (बासिन्दा)",
+        "en": "Mr Tanaka (resident)",
+        "ja": "[田中|たなか]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[田中|たなか]さん、お[茶|ちゃ]が[残|のこ]っていますね。",
+        "ne": "तानाका-सान, चिया बाँकी छ है।",
+        "en": "Mr Tanaka, you still have some tea left."
+      },
+      {
+        "who": "tanaka",
+        "ja": "のどがかわいていないから、いらないよ。",
+        "ne": "तिर्खा लागेको छैन, चाहिँदैन।",
+        "en": "I'm not thirsty, so I don't need it."
+      },
+      {
+        "who": "suni",
+        "ja": "[今日|きょう]は[暑|あつ]いので、[少|すこ]しずつ[飲|の]みませんか。",
+        "ne": "आज गर्मी छ, अलि–अलि गरेर पिउने कि?",
+        "en": "It's hot today. How about drinking a little at a time?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "お[茶|ちゃ]は[飽|あ]きたなあ。",
+        "ne": "चिया पिएर वाक्क लाग्यो।",
+        "en": "I'm tired of tea."
+      },
+      {
+        "who": "suni",
+        "ja": "では、[冷|つめ]たいゼリーはいかがですか。",
+        "ne": "त्यसो भए चिसो जेली कस्तो हुन्छ?",
+        "en": "Then how about some cold jelly?"
+      },
+      {
+        "who": "tanaka",
+        "ja": "それはいいね。もらおうか。",
+        "ne": "त्यो राम्रो। लिऊँ न त।",
+        "en": "That sounds nice. I'll have some."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: वृद्ध व्यक्तिमा पानीको कमी किन सजिलै हुन्छ",
+        "en": "Today's exam idea: Why older people easily get dehydrated"
+      },
+      "ne": "उमेर बढेपछि तिर्खा कम थाहा हुन्छ, र शरीरमा रहने पानीको मात्रा पनि घट्छ। त्यसैले तिर्खा लाग्न नकुरी अलि–अलि गरेर पिउन दिनुहोस्। चिया मन नपरे जेली वा सुप पनि हुन्छ। मुख सुक्खा, पिसाब थोरै, वा सधैँभन्दा सुस्त भए नर्सलाई भन्नुहोस्।",
+      "en": "With age, people feel less thirst and the body holds less water. So don't wait for thirst; offer a little at a time. If they don't want tea, jelly or soup is fine. If the mouth is dry, there is little urine, or they seem more tired than usual, tell the nurse.",
+      "keyPhrase": "のどがかわく[前|まえ]に、[少|すこ]しずつ[飲|の]む"
+    }
+  },
+  {
+    "id": "scene-haiyo",
+    "type": "scene",
+    "track": "exam",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-haiyo",
+      "w-kinryoku"
+    ],
+    "title": {
+      "ne": "\"सुतिरहन मन छ\"",
+      "en": "\"I just want to stay in bed\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kobayashi": {
+        "ne": "कोबायासी-सान (बासिन्दा)",
+        "en": "Mrs Kobayashi (resident)",
+        "ja": "[小林|こばやし]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "kobayashi",
+        "ja": "かぜは[治|なお]ったけど、まだ[寝|ね]ていたいわ。",
+        "ne": "रुघा त निको भयो, तर अझै सुतिरहन मन छ।",
+        "en": "My cold is gone, but I still want to stay in bed."
+      },
+      {
+        "who": "suni",
+        "ja": "[一週間|いっしゅうかん]、[大変|たいへん]でしたね。",
+        "ne": "एक हप्ता गाह्रो भयो है।",
+        "en": "It was a hard week, wasn't it?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "[立|た]つと、[足|あし]に[力|ちから]が[入|はい]らないの。",
+        "ne": "उठ्दा खुट्टामा बल आउँदैन।",
+        "en": "When I stand, my legs have no strength."
+      },
+      {
+        "who": "suni",
+        "ja": "[今日|きょう]は、ベッドに[座|すわ]ってお[茶|ちゃ]を[飲|の]むのはどうですか。",
+        "ne": "आज ओछ्यानमा बसेर चिया पिउने कि?",
+        "en": "How about sitting on the bed and having some tea today?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "それならできそうね。",
+        "ne": "त्यति त सक्छु होला।",
+        "en": "I think I can do that."
+      },
+      {
+        "who": "suni",
+        "ja": "[明日|あした]は[食堂|しょくどう]まで[行|い]けるか、[看護師|かんごし]とも[相談|そうだん]しますね。",
+        "ne": "भोलि खाना खाने कोठासम्म जान सकिन्छ कि, नर्ससँग पनि सल्लाह गर्छु है।",
+        "en": "I'll ask the nurse whether we can go to the dining room tomorrow."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: नचल्दा कमजोर हुने अवस्था (廃用症候群)",
+        "en": "Today's exam idea: Weakness from not moving (廃用症候群)"
+      },
+      "ne": "धेरै समय सुतिरहँदा वा नचल्दा शरीर र मन दुवै कमजोर हुन्छ: मांसपेशी घट्ने, जोर्नी अररो हुने, बेडसोर हुने, मन उदास हुने। यसलाई 廃用症候群 भनिन्छ। बिमारपछि पनि सकेसम्म छिटो, सानो कामबाट उठ्न सुरु गर्नु राम्रो। कति चल्ने हो, नर्स वा डाक्टरसँग मिलाउनुहोस्।",
+      "en": "Staying in bed or not moving for long weakens body and mind: muscles shrink, joints stiffen, pressure ulcers form, mood drops. This is 廃用症候群. After an illness, it is good to start getting up early, with small steps. Check with the nurse or doctor how much to move.",
+      "keyPhrase": "[寝|ね]たきりを[防|ふせ]ぐ"
+    }
+  },
+  {
+    "id": "scene-haien",
+    "type": "scene",
+    "track": "exam",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-haien",
+      "w-taion"
+    ],
+    "title": {
+      "ne": "ज्वरो छैन, तर केही फरक छ",
+      "en": "No fever, but something is different"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[看護師|かんごし]さん、[佐藤|さとう]さんの[様子|ようす]がいつもと[違|ちが]います。",
+        "ne": "नर्स, सातो-सानको अवस्था सधैँको जस्तो छैन।",
+        "en": "Nurse, Mr Sato doesn't seem like his usual self."
+      },
+      {
+        "who": "kango",
+        "ja": "どんなふうに[違|ちが]いますか。",
+        "ne": "कस्तो फरक छ?",
+        "en": "How is he different?"
+      },
+      {
+        "who": "suni",
+        "ja": "ぼんやりしていて、[朝|あさ]ご[飯|はん]を[半分|はんぶん][残|のこ]しました。",
+        "ne": "अलमलिएजस्तो हुनुहुन्छ, र बिहानको खाना आधा छोड्नुभयो।",
+        "en": "He seems dazed, and he left half his breakfast."
+      },
+      {
+        "who": "kango",
+        "ja": "[熱|ねつ]はありますか。",
+        "ne": "ज्वरो छ?",
+        "en": "Does he have a fever?"
+      },
+      {
+        "who": "suni",
+        "ja": "36[度|ど]8[分|ぶ]です。でも、[呼吸|こきゅう]が[少|すこ]し[速|はや]いです。",
+        "ne": "36.8 डिग्री छ। तर सास अलि छिटो छ।",
+        "en": "It's 36.8. But his breathing is a little fast."
+      },
+      {
+        "who": "kango",
+        "ja": "よく[気|き]づきましたね。すぐに[見|み]に[行|い]きます。",
+        "ne": "राम्रोसँग याद गर्नुभयो। अहिले नै हेर्न जान्छु।",
+        "en": "Well noticed. I'll go and see him right away."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: वृद्ध व्यक्तिमा रोगको लक्षण प्रस्ट नदेखिने",
+        "en": "Today's exam idea: Illness in older people may not show clearly"
+      },
+      "ne": "वृद्ध व्यक्तिमा निमोनिया (肺炎) हुँदा पनि उच्च ज्वरो वा खोकी नआउन सक्छ। \"सधैँभन्दा फरक\", खान मन नलाग्ने, अलमलिने जस्ता साना परिवर्तन महत्त्वपूर्ण सङ्केत हुन्। \"ज्वरो छैन, त्यसैले ठीक छ\" भन्ने उत्तर गलत हो। याद गरेको कुरा नर्सलाई भन्नुहोस्।",
+      "en": "In older people, pneumonia (肺炎) may come without high fever or cough. Small changes such as \"different from usual\", poor appetite or confusion are important signs. \"No fever, so it's fine\" is a wrong answer. Tell the nurse what you noticed.",
+      "keyPhrase": "いつもと[違|ちが]う[様子|ようす]に[気|き]づく"
+    }
+  },
+  {
+    "id": "scene-genshi",
+    "type": "scene",
+    "track": "exam",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-genshi",
+      "w-lewy"
+    ],
+    "title": {
+      "ne": "\"कोठामा बच्चा छ\"",
+      "en": "\"There's a child in my room\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "ito": {
+        "ne": "इतो-सान (लुई बडी डिमेन्सिया)",
+        "en": "Mrs Ito (dementia with Lewy bodies)",
+        "ja": "[伊藤|いとう]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "ito",
+        "ja": "ほら、そこに[小|ちい]さい[子|こ]がいるでしょう。",
+        "ne": "हेर्नुहोस् त, त्यहाँ सानो बच्चा छ नि।",
+        "en": "Look, there's a little child over there."
+      },
+      {
+        "who": "suni",
+        "ja": "[小|ちい]さい[子|こ]が[見|み]えるんですね。[怖|こわ]いですか。",
+        "ne": "सानो बच्चा देख्नुहुन्छ है। डर लाग्छ?",
+        "en": "You see a little child. Does it scare you?"
+      },
+      {
+        "who": "ito",
+        "ja": "[知|し]らない[子|こ]だから、[心配|しんぱい]なの。",
+        "ne": "नचिनेको बच्चा हो, त्यसैले चिन्ता लाग्छ।",
+        "en": "I don't know the child, so I'm worried."
+      },
+      {
+        "who": "suni",
+        "ja": "[一緒|いっしょ]に[見|み]に[行|い]きましょう。[電気|でんき]もつけますね。",
+        "ne": "सँगै हेर्न जाऔँ। बत्ती पनि बाल्छु है।",
+        "en": "Let's go and look together. I'll turn on the light too."
+      },
+      {
+        "who": "ito",
+        "ja": "あら…、コートだったのかしら。",
+        "ne": "ए… कोट पो रहेछ कि।",
+        "en": "Oh… maybe it was the coat."
+      },
+      {
+        "who": "suni",
+        "ja": "コートは[別|べつ]の[所|ところ]にかけておきますね。",
+        "ne": "कोट अर्को ठाउँमा झुन्ड्याइदिन्छु है।",
+        "en": "I'll hang the coat somewhere else."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: レビー小体型認知症 र 幻視",
+        "en": "Today's exam idea: レビー小体型認知症 and 幻視"
+      },
+      "ne": "レビー小体型認知症 मा नभएको मान्छे वा जनावर प्रस्ट देखिने (幻視) लक्षण आउँछ। साथै सानो पाइलामा हिँड्ने जस्ता パーキンソン症状 पनि हुन्छ, त्यसैले लड्न सक्छ। \"त्यहाँ कोही छैन\" भनेर कडा इन्कार नगर्नुहोस्। डर बुझ्ने, सँगै हेर्ने, र बत्ती वा सामान मिलाउने गर्नुहोस्।",
+      "en": "In レビー小体型認知症, people clearly see persons or animals that are not there (幻視). There are also パーキンソン症状, such as walking in small steps, so falls can happen. Don't firmly deny it (\"nobody is there\"). Accept the fear, look together, and adjust the light or objects.",
+      "keyPhrase": "[見|み]えていることを[否定|ひてい]しない"
+    }
+  },
+  {
+    "id": "scene-furo",
+    "type": "scene",
+    "track": "exam",
+    "subject": "ninchisho",
+    "level": "N4",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "status": "draft",
+    "needsCheck": [
+      "Care response is from general care knowledge, no source page linked: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-nyuyoku",
+      "w-ninchisho_w"
+    ],
+    "title": {
+      "ne": "\"नुहाउँदिनँ!\"",
+      "en": "\"I won't take a bath!\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "yamada": {
+        "ne": "यामादा-सान (बासिन्दा)",
+        "en": "Mrs Yamada (resident)",
+        "ja": "[山田|やまだ]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[山田|やまだ]さん、お[風呂|ふろ]に[行|い]きませんか。",
+        "ne": "यामादा-सान, नुहाउन जाने कि?",
+        "en": "Mrs Yamada, shall we go to the bath?"
+      },
+      {
+        "who": "yamada",
+        "ja": "[入|はい]らない！[昨日|きのう][入|はい]ったもの。",
+        "ne": "नुहाउँदिनँ! हिजो नुहाएकी थिएँ।",
+        "en": "I won't! I had one yesterday."
+      },
+      {
+        "who": "suni",
+        "ja": "そうでしたか。[今|いま]は、[入|はい]りたくないんですね。",
+        "ne": "ए, हो र? अहिले मन छैन है।",
+        "en": "I see. You don't feel like it now."
+      },
+      {
+        "who": "yamada",
+        "ja": "[寒|さむ]いし、[知|し]らない[人|ひと]に[見|み]られるのはいやよ。",
+        "ne": "जाडो छ, अनि नचिनेको मान्छेले हेर्नु मन पर्दैन।",
+        "en": "It's cold, and I don't want strangers to see me."
+      },
+      {
+        "who": "suni",
+        "ja": "それはいやですよね。では、[先|さき]にお[茶|ちゃ]を[飲|の]みましょうか。",
+        "ne": "त्यो त मन पर्दैन नै। त्यसो भए पहिले चिया पिऔँ कि?",
+        "en": "Of course you don't. Then shall we have tea first?"
+      },
+      {
+        "who": "yamada",
+        "ja": "ええ、お[茶|ちゃ]ならいただくわ。",
+        "ne": "हुन्छ, चिया भए लिन्छु।",
+        "en": "Yes, I'll have some tea."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: मान्नुभएन भने कारण खोज्ने",
+        "en": "Today's exam idea: When a person refuses, look for the reason"
+      },
+      "ne": "\"नुहाउँदिनँ\" भन्नुको कारण हुन्छ: जाडो, लाज, डर वा नुहाउने काम के हो भन्ने नबुझ्नु। जबर्जस्ती गर्ने, झुटो बोल्ने वा \"हिजो नुहाउनुभएको छैन\" भनेर विवाद गर्ने काम नगर्नुहोस्। कारण सुन्नुहोस्, केही समयपछि फेरि सोध्नुहोस्, चाहिए अर्को कर्मचारीले भन्नुहोस्।",
+      "en": "There is a reason behind \"I won't\": cold, shyness, fear, or not understanding what a bath is. Don't force, lie or argue (\"you didn't have one yesterday\"). Listen to the reason, ask again after some time, or have another worker ask.",
+      "keyPhrase": "[理由|りゆう]を[聞|き]いて、[時間|じかん]をおく"
+    }
+  },
+  {
+    "id": "scene-kaeritai",
+    "type": "scene",
+    "track": "exam",
+    "subject": "ninchisho",
+    "level": "N4",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "「家に帰りたい」への対応 (認知症介護研究・研修センター)",
+        "url": "https://www.dcnet.gr.jp/pdf/download/support/research/center3/228/s_h25kaigokaisetsu_kitaku.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-kentoshiki",
+      "w-bpsd"
+    ],
+    "title": {
+      "ne": "\"घर जान्छु\"",
+      "en": "\"I'm going home\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kobayashi": {
+        "ne": "कोबायासी-सान (डिमेन्सिया भएकी बासिन्दा)",
+        "en": "Mrs Kobayashi (resident with dementia)",
+        "ja": "[小林|こばやし]さん"
+      }
+    },
+    "lines": [
+      {
+        "who": "kobayashi",
+        "ja": "もう[夕方|ゆうがた]だから、[家|いえ]に[帰|かえ]ります。",
+        "ne": "साँझ परिसक्यो, म घर जान्छु।",
+        "en": "It's evening already, so I'm going home."
+      },
+      {
+        "who": "suni",
+        "ja": "お[家|うち]に[帰|かえ]りたいんですね。[何|なに]かご[用事|ようじ]がありますか。",
+        "ne": "घर जान मन लाग्यो है। केही काम छ कि?",
+        "en": "You want to go home. Is there something you need to do?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "[子|こ]どもたちに、ご[飯|はん]を[作|つく]らないと。",
+        "ne": "छोराछोरीलाई खाना बनाउनुपर्छ।",
+        "en": "I have to cook for my children."
+      },
+      {
+        "who": "suni",
+        "ja": "いつもご[飯|はん]を[作|つく]っていたんですね。[何|なに]が[得意|とくい]でしたか。",
+        "ne": "सधैँ खाना बनाउनुहुन्थ्यो है। के राम्रो बनाउनुहुन्थ्यो?",
+        "en": "You always cooked for them. What was your best dish?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "カレーよ。みんな[大好|だいす]きだったの。",
+        "ne": "करी नि। सबैलाई साह्रै मन पर्थ्यो।",
+        "en": "Curry. Everyone loved it."
+      },
+      {
+        "who": "suni",
+        "ja": "すてきですね。[座|すわ]って、もっと[聞|き]かせてください。",
+        "ne": "कति राम्रो। बसेर अझ सुनाउनुहोस् न।",
+        "en": "How lovely. Let's sit down, and please tell me more."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: \"घर जान्छु\" को पछाडिको भावना",
+        "en": "Today's exam idea: The feeling behind \"I want to go home\""
+      },
+      "ne": "\"यहीँ तपाईंको घर हो\" भनेर सम्झाउने वा ढोका थुन्ने गर्दा चिन्ता झन् बढ्न सक्छ। पहिले इन्कार नगरी सुन्नुहोस्, र किन जान मन लाग्यो बुझ्नुहोस्। शौचालय, भोक वा दुखाइ पनि कारण हुन सक्छ। अनि ढुक्क लाग्ने कुरा वा काममा सँगै लाग्नुहोस्।",
+      "en": "Arguing (\"this is your home\") or locking the door can increase worry. First listen without denying, and find out why they want to go. Needing the toilet, hunger or pain can also be the reason. Then spend time together on something that makes them feel safe.",
+      "keyPhrase": "[否定|ひてい]しないで、[気持|きも]ちを[聞|き]く"
+    }
+  },
+  {
+    "id": "scene-clock",
+    "type": "scene",
+    "track": "exam",
+    "subject": "shogai",
+    "level": "N4",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-shikakushogai"
+    ],
+    "title": {
+      "ne": "खाना कहाँ–कहाँ छ?",
+      "en": "Where is the food?"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "hayashi": {
+        "ne": "हायासी-सान (आँखा नदेख्ने)",
+        "en": "Mr Hayashi (blind)",
+        "ja": "[林|はやし]さん（[全盲|ぜんもう|h]）"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[林|はやし]さん、こんにちは。スニタです。お[昼|ひる]ご[飯|はん]をお[持|も]ちしました。",
+        "ne": "हायासी-सान, नमस्ते। म सुनिता। दिउँसोको खाना ल्याएकी छु।",
+        "en": "Hello, Mr Hayashi. It's Sunita. I've brought your lunch."
+      },
+      {
+        "who": "hayashi",
+        "ja": "ありがとう。[今日|きょう]は[何|なん]ですか。",
+        "ne": "धन्यवाद। आज के छ?",
+        "en": "Thank you. What is it today?"
+      },
+      {
+        "who": "suni",
+        "ja": "[時計|とけい]で[言|い]いますね。7[時|じ]にご[飯|はん]、5[時|じ]におみそ[汁|しる]です。",
+        "ne": "घडीको हिसाबले भन्छु है। 7 बजेको ठाउँमा भात, 5 बजेको ठाउँमा मिसो सुप छ।",
+        "en": "I'll say it like a clock. Rice is at 7 o'clock, miso soup at 5 o'clock."
+      },
+      {
+        "who": "hayashi",
+        "ja": "おかずは？",
+        "ne": "तरकारी नि?",
+        "en": "And the main dish?"
+      },
+      {
+        "who": "suni",
+        "ja": "12[時|じ]に[魚|さかな]です。おみそ[汁|しる]は[熱|あつ]いので、[気|き]をつけてください。",
+        "ne": "12 बजेको ठाउँमा माछा छ। सुप तातो छ, ध्यान दिनुहोस्।",
+        "en": "Fish is at 12 o'clock. The soup is hot, so please be careful."
+      },
+      {
+        "who": "hayashi",
+        "ja": "よくわかりました。いただきます。",
+        "ne": "राम्ररी बुझेँ। खान्छु है।",
+        "en": "That's very clear. Thank you for the meal."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: घडीजस्तै गरी ठाउँ भन्ने (クロックポジション)",
+        "en": "Today's exam idea: Saying places like a clock (クロックポジション)"
+      },
+      "ne": "दृष्टि अपाङ्गता भएका व्यक्तिलाई खानाको ठाउँ घडीको अङ्कले भन्दा सजिलो हुन्छ। \"त्यहाँ\", \"यता\" जस्ता शब्दले बुझिँदैन। नजिक गएपछि पहिले आफ्नो नाम भन्नुहोस्, र एक्कासि नछुनुहोस्। तातो कुरा छ भने पहिले नै भन्नुहोस्।",
+      "en": "For a person with visual impairment, telling the place of food by clock numbers is easy to understand. Words like \"there\" or \"this way\" don't help. When you come near, say your name first and don't touch suddenly. Warn them about hot things.",
+      "keyPhrase": "[時計|とけい]の[文字盤|もじばん|h]にたとえる"
+    }
+  },
+  {
+    "id": "scene-hansoku",
+    "type": "scene",
+    "track": "exam",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "status": "draft",
+    "needsCheck": [
+      "Care response is from general care knowledge, no source page linked: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-hansokukukan",
+      "w-kojino"
+    ],
+    "title": {
+      "ne": "बायाँको खाना छुट्यो",
+      "en": "The food on the left is left over"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kimura": {
+        "ne": "किमुरा-सान (बायाँ पट्टि ध्यान नजाने)",
+        "en": "Mr Kimura (left-side neglect)",
+        "ja": "[木村|きむら]さん（[左|ひだり][半側|はんそく|h][空間|くうかん][無視|むし]）"
+      }
+    },
+    "lines": [
+      {
+        "who": "kimura",
+        "ja": "ごちそうさま。[今日|きょう]は[少|すく]なかったね。",
+        "ne": "खाएँ। आज थोरै थियो है।",
+        "en": "I'm finished. There wasn't much today."
+      },
+      {
+        "who": "suni",
+        "ja": "[木村|きむら]さん、[左側|ひだりがわ]に、まだお[皿|さら]がありますよ。",
+        "ne": "किमुरा-सान, बायाँ पट्टि अझै थाल छ नि।",
+        "en": "Mr Kimura, there's still a plate on your left."
+      },
+      {
+        "who": "kimura",
+        "ja": "え、どこ？",
+        "ne": "हँ, कहाँ?",
+        "en": "Oh, where?"
+      },
+      {
+        "who": "suni",
+        "ja": "（[皿|さら]にふれて）ここです。[左|ひだり]を[見|み]てみましょう。",
+        "ne": "(थाल छोएर) यहाँ। बायाँतिर हेरौँ।",
+        "en": "(touching the plate) Here. Let's look to the left."
+      },
+      {
+        "who": "kimura",
+        "ja": "ああ、あった。[気|き]がつかなかったよ。",
+        "ne": "ए, रहेछ। थाहै पाइनँ।",
+        "en": "Ah, there it is. I didn't notice."
+      },
+      {
+        "who": "suni",
+        "ja": "お[皿|さら]を[少|すこ]し[右|みぎ]に[動|うご]かしますね。",
+        "ne": "थाल अलि दायाँ सार्छु है।",
+        "en": "I'll move the plate a little to the right."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: 半側空間無視: आँखाको समस्या होइन",
+        "en": "Today's exam idea: 半側空間無視: not an eye problem"
+      },
+      "ne": "मस्तिष्कको रोग वा चोटपछि एक पट्टिका कुरामा ध्यान नजानुलाई 半側空間無視 भनिन्छ। आँखा देखे पनि थाहा हुँदैन। प्रायः बायाँ पट्टि हुन्छ। \"मन नपरेर छोडेको\" नसोची, बायाँ पट्टि ध्यान लैजान सघाउनुहोस्। हिँड्दा वा ह्वीलचेयरमा बायाँ पट्टि ठोक्किन सक्छ।",
+      "en": "After a brain illness or injury, not noticing things on one side is called 半側空間無視. The eyes work, but the person is not aware. It is usually the left side. Don't assume they left food because they disliked it; help them look to the left. They may bump into things on the left when walking or in a wheelchair.",
+      "keyPhrase": "[左側|ひだりがわ]に[注意|ちゅうい]を[向|む]ける"
+    }
+  },
+  {
+    "id": "scene-asd",
+    "type": "scene",
+    "track": "exam",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "status": "draft",
+    "needsCheck": [
+      "Care response is from general care knowledge, no source page linked: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-hattatsushogai"
+    ],
+    "title": {
+      "ne": "आज बस आउँदैन",
+      "en": "The bus isn't coming today"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "ken": {
+        "ne": "केन-सान (अटिजम स्पेक्ट्रम)",
+        "en": "Ken (autism spectrum disorder)",
+        "ja": "ケンさん（[自閉|じへい|h]スペクトラム[症|しょう]）"
+      }
+    },
+    "lines": [
+      {
+        "who": "ken",
+        "ja": "10[時|じ]です。バスに[乗|の]ります。[公園|こうえん]に[行|い]きます。",
+        "ne": "10 बज्यो। बस चढ्छु। पार्क जान्छु।",
+        "en": "It's 10 o'clock. I take the bus. I go to the park."
+      },
+      {
+        "who": "suni",
+        "ja": "ケンさん、[今日|きょう]は[予定|よてい]が[変|か]わります。この[紙|かみ]を[見|み]てください。",
+        "ne": "केन-सान, आज योजना फेरिन्छ। यो कागज हेर्नुहोस्।",
+        "en": "Ken, today's plan changes. Please look at this paper."
+      },
+      {
+        "who": "ken",
+        "ja": "バスに[乗|の]りません…？",
+        "ne": "बस चढ्दिनँ…?",
+        "en": "I don't take the bus…?"
+      },
+      {
+        "who": "suni",
+        "ja": "はい。バスはお[休|やす]みです。10[時|じ]は、[絵|え]をかきます。",
+        "ne": "हो। बस आज बन्द छ। 10 बजे चित्र कोर्छौँ।",
+        "en": "That's right. The bus is not running. At 10 o'clock, we draw."
+      },
+      {
+        "who": "ken",
+        "ja": "10[時|じ]は、[絵|え]。[公園|こうえん]は？",
+        "ne": "10 बजे चित्र। पार्क?",
+        "en": "10 o'clock, drawing. The park?"
+      },
+      {
+        "who": "suni",
+        "ja": "[公園|こうえん]は[明日|あした]です。ここに[書|か]きますね。",
+        "ne": "पार्क भोलि। यहाँ लेख्छु है।",
+        "en": "The park is tomorrow. I'll write it here."
+      },
+      {
+        "who": "ken",
+        "ja": "[明日|あした]、[公園|こうえん]。わかりました。",
+        "ne": "भोलि पार्क। बुझेँ।",
+        "en": "Tomorrow, the park. OK."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: योजना फेरिँदा चित्र र अक्षरले पहिले नै भन्ने",
+        "en": "Today's exam idea: Tell changes in advance with pictures and words"
+      },
+      "ne": "自閉スペクトラム症 भएका कतिपय व्यक्तिलाई एक्कासि फेरबदल गाह्रो हुन्छ। फेरिने कुरा सकेसम्म छिटो, चित्र वा अक्षरले, छोटो र स्पष्ट भाषामा भन्नुहोस्। \"पछि\", \"अलिकति\" जस्ता अस्पष्ट शब्दको सट्टा समय भन्नुहोस्। हरेक व्यक्ति फरक हुन्छ, त्यसैले उहाँलाई मिल्ने तरिका खोज्नुहोस्।",
+      "en": "Some people with 自閉スペクトラム症 find sudden change hard. Tell them about changes as early as you can, with pictures or writing, in short clear words. Give a time instead of vague words like \"later\" or \"a little\". Everyone is different, so find what suits the person.",
+      "keyPhrase": "[絵|え]や[文字|もじ]で[前|まえ]もって[伝|つた]える"
+    }
+  },
+  {
+    "id": "scene-kyuin",
+    "type": "scene",
+    "track": "exam",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "喀痰吸引等研修テキスト 喀痰吸引 (MHLW)",
+        "url": "https://www.mhlw.go.jp/content/12200000/000521904.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-kakutan",
+      "w-ishinoshiji"
+    ],
+    "title": {
+      "ne": "घाँटीबाट घ्यारघ्यार आवाज",
+      "en": "A gurgling sound"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "sato": {
+        "ne": "सातो-सान (बासिन्दा)",
+        "en": "Mr Sato (resident)",
+        "ja": "[佐藤|さとう]さん"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[佐藤|さとう]さん、のどがゴロゴロしていますね。[苦|くる]しいですか。",
+        "ne": "सातो-सान, घाँटीमा घ्यारघ्यार आवाज आइरहेको छ। गाह्रो छ?",
+        "en": "Mr Sato, your throat is rattling. Is it uncomfortable?"
+      },
+      {
+        "who": "sato",
+        "ja": "（うなずく）",
+        "ne": "(टाउको हल्लाउँछन्)",
+        "en": "(nods)"
+      },
+      {
+        "who": "kango",
+        "ja": "[佐藤|さとう]さん、[今|いま]から[口|くち]の[中|なか]の[吸引|きゅういん|h]をしてもいいですか。",
+        "ne": "सातो-सान, अब मुखभित्रको खकार तानिदिऊँ?",
+        "en": "Mr Sato, may I suction the inside of your mouth now?"
+      },
+      {
+        "who": "sato",
+        "ja": "（うなずく）",
+        "ne": "(टाउको हल्लाउँछन्)",
+        "en": "(nods)"
+      },
+      {
+        "who": "kango",
+        "ja": "すぐ[終|お]わりますよ。…はい、[終|お]わりました。",
+        "ne": "छिट्टै सकिन्छ। …लौ, सकियो।",
+        "en": "It will be quick. …There, all done."
+      },
+      {
+        "who": "suni",
+        "ja": "[顔色|かおいろ]はよさそうです。[楽|らく]になりましたか。",
+        "ne": "अनुहारको रङ ठीक देखिन्छ। सजिलो भयो?",
+        "en": "Your colour looks good. Do you feel better?"
+      },
+      {
+        "who": "sato",
+        "ja": "（うなずく）ありがとう。",
+        "ne": "(टाउको हल्लाउँछन्) धन्यवाद।",
+        "en": "(nods) Thank you."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: खकार तान्ने काम: कसले, कहाँसम्म",
+        "en": "Today's exam idea: Suctioning: who, and how far"
+      },
+      "ne": "喀痰吸引 तोकिएको तालिम लिएका व्यक्तिले मात्र, डाक्टरको निर्देशनअनुसार गर्न सक्छन्। केयर कर्मचारीले गर्न सक्ने ठाउँ 3 हुन्: मुखभित्र, नाकभित्र र 気管カニューレ भित्र। घाँटीको भित्री भाग (咽頭) मा गर्न मिल्दैन। सुरु गर्नुअघि बुझाएर सहमति लिने, बीचमा अनुहारको रङ बिग्रिए तुरुन्त रोक्ने।",
+      "en": "喀痰吸引 can only be done by people with the set training, following the doctor's instructions. Care staff may suction three places: inside the mouth, inside the nose and inside the 気管カニューレ. They may not suction the throat (咽頭). Explain and get consent first, and stop at once if the person's colour gets worse.",
+      "keyPhrase": "[吸引|きゅういん|h]の[前|まえ]に[説明|せつめい]し、[同意|どうい|h]をもらう"
+    }
+  },
+  {
+    "id": "scene-keikan",
+    "type": "scene",
+    "track": "exam",
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "喀痰吸引等研修テキスト 経管栄養 (MHLW)",
+        "url": "https://www.mhlw.go.jp/content/12200000/000521905.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording",
+      "Turning the face to the side is from general care knowledge"
+    ],
+    "words": [
+      "w-keikan",
+      "w-iro",
+      "w-eiyozai"
+    ],
+    "title": {
+      "ne": "पेट नलीबाट खाना दिने बेला",
+      "en": "During tube feeding"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "sato": {
+        "ne": "सातो-सान (पेटमा नली राखिएको)",
+        "en": "Mr Sato (has a gastrostomy)",
+        "ja": "[佐藤|さとう]さん（[胃|い]ろう）"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "kango",
+        "ja": "[佐藤|さとう]さん、お[食事|しょくじ]を[始|はじ]めますね。[上体|じょうたい]を[起|お]こします。",
+        "ne": "सातो-सान, खाना सुरु गर्छु है। माथिल्लो शरीर उठाउँछु।",
+        "en": "Mr Sato, I'll start your meal. I'll raise your upper body."
+      },
+      {
+        "who": "sato",
+        "ja": "はい、お[願|ねが]いします。",
+        "ne": "हुन्छ, गर्नुहोस्।",
+        "en": "Yes, please."
+      },
+      {
+        "who": "suni",
+        "ja": "[佐藤|さとう]さん、[気持|きも]ち[悪|わる]くないですか。",
+        "ne": "सातो-सान, वाकवाकी लागेको छैन?",
+        "en": "Mr Sato, do you feel sick at all?"
+      },
+      {
+        "who": "sato",
+        "ja": "ちょっと…[吐|は]きそうだ。",
+        "ne": "अलि… बान्ता होलाजस्तो छ।",
+        "en": "A little… I think I'm going to be sick."
+      },
+      {
+        "who": "suni",
+        "ja": "[看護師|かんごし]さん！[佐藤|さとう]さんが[吐|は]きそうです。",
+        "ne": "नर्स! सातो-सानलाई बान्ता होलाजस्तो छ रे।",
+        "en": "Nurse! Mr Sato feels like vomiting."
+      },
+      {
+        "who": "kango",
+        "ja": "すぐに[止|と]めます。[顔|かお]を[横|よこ]に[向|む]けましょう。",
+        "ne": "तुरुन्त रोक्छु। अनुहार छेउतिर फर्काऔँ।",
+        "en": "I'll stop it right away. Let's turn his face to the side."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: नलीबाट पोषण दिँदाको आसन र रोक्ने बेला",
+        "en": "Today's exam idea: Position for tube feeding, and when to stop"
+      },
+      "ne": "経管栄養 दिँदा पोषण झोल माथि नफर्कियोस् भनेर माथिल्लो शरीर 30–60 डिग्री उठाइन्छ। सकिएपछि पनि केही समय त्यही आसनमा राखिन्छ। बीचमा वाकवाकी, बान्ता वा सास फेर्न गाह्रो भए तुरुन्त रोकेर नर्सलाई खबर गर्नुहोस्। अनुहार छेउ फर्काउँदा बान्ता श्वासनलीमा जान कम हुन्छ।",
+      "en": "During 経管栄養, the upper body is raised 30 to 60 degrees so the liquid does not come back up. Keep the position for a while afterwards too. If there is nausea, vomiting or trouble breathing, stop at once and contact the nurse. Turning the face to the side helps keep vomit out of the airway.",
+      "keyPhrase": "すぐに[注入|ちゅうにゅう|h]を[止|と]める"
+    }
+  }
+]

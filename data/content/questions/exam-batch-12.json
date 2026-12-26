@@ -51,7 +51,8 @@
         "en": "Correct. Oxygen may be falling."
       }
     ],
-    "keyPhrase": "すぐに[中止|ちゅうし]する"
+    "keyPhrase": "すぐに[中止|ちゅうし]する",
+    "lesson": "scene-kyuin"
   },
   {
     "id": "q-iryo-outo",
@@ -105,7 +106,8 @@
         "en": "Nothing more should be given."
       }
     ],
-    "keyPhrase": "[注入|ちゅうにゅう|h]を[止|と]めて[連絡|れんらく]する"
+    "keyPhrase": "[注入|ちゅうにゅう|h]を[止|と]めて[連絡|れんらく]する",
+    "lesson": "scene-keikan"
   },
   {
     "id": "q-katei-junban",
@@ -154,7 +156,8 @@
         "en": "The plan comes before the action."
       }
     ],
-    "keyPhrase": "アセスメント・[計画|けいかく]・[実施|じっし]・[評価|ひょうか]"
+    "keyPhrase": "アセスメント・[計画|けいかく]・[実施|じっし]・[評価|ひょうか]",
+    "lesson": "scene-assessment"
   },
   {
     "id": "q-katei-shukan",
@@ -203,7 +206,8 @@
         "en": "This is an observed fact (objective)."
       }
     ],
-    "keyPhrase": "[本人|ほんにん]の[言葉|ことば]は[主観|しゅかん|h][的|てき][情報|じょうほう]"
+    "keyPhrase": "[本人|ほんにん]の[言葉|ことば]は[主観|しゅかん|h][的|てき][情報|じょうほう]",
+    "lesson": "scene-assessment"
   },
   {
     "id": "q-katei-tankimokuhyo",
@@ -252,7 +256,8 @@
         "en": "A time limit is needed."
       }
     ],
-    "keyPhrase": "[達成|たっせい|h]を[確認|かくにん]できる[目標|もくひょう|h]"
+    "keyPhrase": "[達成|たっせい|h]を[確認|かくにん]できる[目標|もくひょう|h]",
+    "lesson": "scene-mokuhyo"
   },
   {
     "id": "q-katei-kadai",
@@ -497,6 +502,7 @@
         "en": "Correct. Tell him and move the plate where he notices it."
       }
     ],
-    "keyPhrase": "[左側|ひだりがわ]に[注意|ちゅうい]を[向|む]ける"
+    "keyPhrase": "[左側|ひだりがわ]に[注意|ちゅうい]を[向|む]ける",
+    "lesson": "scene-hansoku"
   }
 ]

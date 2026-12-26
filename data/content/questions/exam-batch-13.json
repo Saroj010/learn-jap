@@ -46,7 +46,8 @@
         "en": "Do not add fear."
       }
     ],
-    "keyPhrase": "[不安|ふあん]を[受|う]け[止|と]める"
+    "keyPhrase": "[不安|ふあん]を[受|う]け[止|と]める",
+    "lesson": "scene-genshi"
   },
   {
     "id": "q-sogo-teiketto",
@@ -95,7 +96,8 @@
         "en": "He could lose consciousness; do not leave him."
       }
     ],
-    "keyPhrase": "すぐに[看護|かんご][職|しょく]に[知|し]らせる"
+    "keyPhrase": "すぐに[看護|かんご][職|しょく]に[知|し]らせる",
+    "lesson": "scene-teiketto"
   },
   {
     "id": "q-sogo-keiyaku",
@@ -247,7 +249,8 @@
         "en": "Blame may lead to hiding it."
       }
     ],
-    "keyPhrase": "[事業|じぎょう][所|しょ]に[報告|ほうこく]し、[通報|つうほう|h]につなげる"
+    "keyPhrase": "[事業|じぎょう][所|しょ]に[報告|ほうこく]し、[通報|つうほう|h]につなげる",
+    "lesson": "scene-tsuho"
   },
   {
     "id": "q-sogo-tsukin",
@@ -350,7 +353,8 @@
         "en": "This ignores an important wish."
       }
     ],
-    "keyPhrase": "[本人|ほんにん]の[意思|いし|h]を[基本|きほん]にする"
+    "keyPhrase": "[本人|ほんにん]の[意思|いし|h]を[基本|きほん]にする",
+    "lesson": "scene-iedesugosu"
   },
   {
     "id": "q-sogo-furatsuki",

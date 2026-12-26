@@ -64,8 +64,10 @@ export function buildQueue({ cards, allIds, now = Date.now(), newPerDay = DEFAUL
   const reviews = due.slice(0, maxReviewsPerDay);
   const introducedToday = allIds.filter((id) => cards[id]?.introduced === today).length;
   const newLeft = Math.max(0, Math.min(15, Math.max(5, newPerDay)) - introducedToday);
-  // While old words are still waiting (after a break), add no new ones.
-  const fresh = due.length > reviews.length ? [] : allIds.filter((id) => !cards[id]).slice(0, newLeft);
+  // While old words are still waiting (after a break), add no new ones: either too many
+  // for one day, or some that have waited 3 days or more.
+  const longWait = due.length > 0 && cards[due[0]].due < now - 3 * DAY;
+  const fresh = due.length > reviews.length || longWait ? [] : allIds.filter((id) => !cards[id]).slice(0, newLeft);
   return { reviews, fresh, backlog: due.length - reviews.length };
 }
 

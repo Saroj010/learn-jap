@@ -1,0 +1,704 @@
+[
+  {
+    "id": "words-kokoro",
+    "type": "wordset",
+    "title": {
+      "ne": "मन र शरीर",
+      "en": "Mind and body"
+    },
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-senkotsu",
+        "term": "senkotsu",
+        "example": {
+          "ja": "[仙骨|せんこつ|h][部|ぶ]の[皮膚|ひふ]が[赤|あか]くなっていました。",
+          "ne": "कम्मरमुनिको हड्डीको भागको छाला रातो भएको थियो।",
+          "en": "The skin over the sacral area was red."
+        }
+      },
+      {
+        "id": "w-suiminyaku",
+        "term": "suiminyaku",
+        "example": {
+          "ja": "[睡眠|すいみん|h][薬|やく]を[飲|の]んだ[後|あと]は、ふらつきに[気|き]をつけます。",
+          "ne": "निद्राको औषधि खाएपछि लरखराउन सक्छ, ध्यान दिन्छु।",
+          "en": "After sleeping medicine, I watch for unsteadiness."
+        }
+      },
+      {
+        "id": "w-ketsuatsu",
+        "term": "ketsuatsu",
+        "example": {
+          "ja": "[入浴|にゅうよく]の[前|まえ]に、[血圧|けつあつ]を[測|はか]ります。",
+          "ne": "नुहाउनुअघि रक्तचाप नाप्छु।",
+          "en": "I measure blood pressure before bathing."
+        }
+      },
+      {
+        "id": "w-myakuhaku",
+        "term": "myakuhaku",
+        "example": {
+          "ja": "[脈拍|みゃくはく|h]がいつもより[速|はや]いです。",
+          "ne": "नाडी सधैँभन्दा छिटो चलेको छ।",
+          "en": "The pulse is faster than usual."
+        }
+      },
+      {
+        "id": "w-kokyu",
+        "term": "kokyu",
+        "example": {
+          "ja": "[呼吸|こきゅう]が[苦|くる]しそうなので、すぐ[看護師|かんごし]を[呼|よ]びます。",
+          "ne": "सास फेर्न गाह्रो भएजस्तो छ, त्यसैले तुरुन्त नर्सलाई बोलाउँछु।",
+          "en": "Breathing looks difficult, so I call the nurse at once."
+        }
+      },
+      {
+        "id": "w-taion",
+        "term": "taion",
+        "example": {
+          "ja": "[体温|たいおん]は36[度|ど]5[分|ぶ]でした。",
+          "ne": "शरीरको तापक्रम 36.5 डिग्री थियो।",
+          "en": "The body temperature was 36.5 degrees."
+        }
+      },
+      {
+        "id": "w-kansetsu",
+        "term": "kansetsu",
+        "example": {
+          "ja": "[関節|かんせつ|h]は、[無理|むり]に[動|うご]かしません。",
+          "ne": "जोर्नीलाई जबर्जस्ती चलाउँदिनँ।",
+          "en": "I don't force the joints to move."
+        }
+      },
+      {
+        "id": "w-kinryoku",
+        "term": "kinryoku",
+        "example": {
+          "ja": "[体|からだ]を[動|うご]かさないと、[筋力|きんりょく|h]が[落|お]ちます。",
+          "ne": "शरीर नचलाए मांसपेशीको बल घट्छ।",
+          "en": "If you don't move, you lose muscle strength."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-soshaku",
+        "term": "soshaku",
+        "example": {
+          "ja": "[咀嚼|そしゃく|h]すると、[食|た]べ[物|もの]が[飲|の]み[込|こ]みやすくなります。",
+          "ne": "चपाउँदा खाना निल्न सजिलो हुन्छ।",
+          "en": "Chewing makes food easier to swallow."
+        }
+      },
+      {
+        "id": "w-daeki",
+        "term": "daeki",
+        "example": {
+          "ja": "[唾液|だえき|h]が[少|すく]ないと、[口|くち]が[乾|かわ]きます。",
+          "ne": "र्‍याल कम भए मुख सुक्छ।",
+          "en": "With little saliva, the mouth gets dry."
+        }
+      },
+      {
+        "id": "w-hosseki",
+        "term": "hosseki",
+        "example": {
+          "ja": "かかとに[発赤|ほっせき|h]があったので、[報告|ほうこく]しました。",
+          "ne": "कुर्कुच्चा रातो भएकाले जानकारी दिएँ।",
+          "en": "There was redness on the heel, so I reported it."
+        }
+      },
+      {
+        "id": "w-fushu",
+        "term": "fushu",
+        "example": {
+          "ja": "[足|あし]に[浮腫|ふしゅ|h]が[見|み]られます。",
+          "ne": "खुट्टा सुन्निएको देखिन्छ।",
+          "en": "There is swelling in the legs."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-hattatsu",
+    "type": "wordset",
+    "title": {
+      "ne": "बुढ्यौली र रोग",
+      "en": "Ageing and illness"
+    },
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-ronenki",
+        "term": "ronenki",
+        "example": {
+          "ja": "[老年期|ろうねんき|h]には、[仕事|しごと]や[役割|やくわり]が[変|か]わることがあります。",
+          "ne": "बुढ्यौलीमा काम र भूमिका फेरिन सक्छ।",
+          "en": "In old age, work and roles may change."
+        }
+      },
+      {
+        "id": "w-karei",
+        "term": "karei",
+        "example": {
+          "ja": "[加齢|かれい|h]によって、[耳|みみ]が[聞|き]こえにくくなることがあります。",
+          "ne": "उमेर बढेपछि कान कम सुनिन सक्छ।",
+          "en": "With ageing, hearing may become harder."
+        }
+      },
+      {
+        "id": "w-haiyo",
+        "term": "haiyo",
+        "example": {
+          "ja": "[長|なが]く[寝|ね]ていると、[廃用|はいよう|h][症候|しょうこう|h][群|ぐん]になることがあります。",
+          "ne": "धेरै समय सुतिरहे शरीर कमजोर हुने अवस्था आउन सक्छ।",
+          "en": "Staying in bed for a long time can lead to disuse syndrome."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-furairu",
+        "term": "furairu",
+        "example": {
+          "ja": "フレイルを[防|ふせ]ぐために、よく[食|た]べて、[体|からだ]を[動|うご]かします。",
+          "ne": "कमजोर हुन नदिन राम्ररी खाने र शरीर चलाउने गरिन्छ।",
+          "en": "To prevent frailty, we eat well and keep moving."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-kotsusosho",
+        "term": "kotsusosho",
+        "example": {
+          "ja": "[骨粗鬆症|こつそしょうしょう|h]の[人|ひと]は、[骨|ほね]が[折|お]れやすいです。",
+          "ne": "यो रोग भएका व्यक्तिको हड्डी सजिलै भाँचिन्छ।",
+          "en": "People with osteoporosis break bones easily."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-kossetsu",
+        "term": "kossetsu",
+        "example": {
+          "ja": "[転倒|てんとう|h]して、[足|あし]を[骨折|こっせつ|h]しました。",
+          "ne": "लडेर खुट्टाको हड्डी भाँचियो।",
+          "en": "The person fell and broke a leg."
+        }
+      },
+      {
+        "id": "w-koketsuatsu",
+        "term": "koketsuatsu",
+        "example": {
+          "ja": "[高血圧|こうけつあつ|h]なので、[塩分|えんぶん]に[気|き]をつけています。",
+          "ne": "उच्च रक्तचाप भएकाले नुनमा ध्यान दिनुहुन्छ।",
+          "en": "Because of high blood pressure, the person is careful about salt."
+        }
+      },
+      {
+        "id": "w-tonyobyo",
+        "term": "tonyobyo",
+        "example": {
+          "ja": "[糖尿病|とうにょうびょう|h]の[方|かた]の[足|あし]に、[傷|きず]がないか[見|み]ます。",
+          "ne": "मधुमेह भएका व्यक्तिको खुट्टामा घाउ छ कि हेर्छु।",
+          "en": "I check the feet of a person with diabetes for wounds."
+        }
+      },
+      {
+        "id": "w-teiketto",
+        "term": "teiketto",
+        "example": {
+          "ja": "[低|てい][血糖|けっとう|h]になると、[冷|ひ]や[汗|あせ]が[出|で]ることがあります。",
+          "ne": "रगतमा चिनी कम हुँदा चिसो पसिना आउन सक्छ।",
+          "en": "Low blood sugar can cause a cold sweat."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-nokosoku",
+        "term": "nokosoku",
+        "example": {
+          "ja": "[脳梗塞|のうこうそく|h]では、[脳|のう]の[血管|けっかん]がつまります。",
+          "ne": "यस रोगमा मस्तिष्कको रक्तनली थुनिन्छ।",
+          "en": "In cerebral infarction, a blood vessel in the brain is blocked."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-haien",
+        "term": "haien",
+        "example": {
+          "ja": "[誤嚥|ごえん|h]が[原因|げんいん]で、[肺炎|はいえん|h]になることがあります。",
+          "ne": "खाना श्वासनलीमा गएर निमोनिया हुन सक्छ।",
+          "en": "Aspiration can cause pneumonia."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-hakunaisho",
+        "term": "hakunaisho",
+        "example": {
+          "ja": "[白内障|はくないしょう|h]で、[目|め]がかすんで[見|み]えます。",
+          "ne": "मोतीबिन्दुले आँखा धमिलो देखिन्छ।",
+          "en": "With a cataract, things look blurry."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "words-ninchisho-2",
+    "type": "wordset",
+    "title": {
+      "ne": "डिमेन्सिया (2)",
+      "en": "Dementia (2)"
+    },
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-genshi",
+        "term": "genshi",
+        "example": {
+          "ja": "「[子|こ]どもがいる」と[言|い]うのは、[幻視|げんし|h]かもしれません。",
+          "ne": "\"बच्चा छ\" भन्नु नभएको कुरा देखिएको हुन सक्छ।",
+          "en": "Saying \"there is a child\" may be a visual hallucination."
+        }
+      },
+      {
+        "id": "w-gencho",
+        "term": "gencho",
+        "example": {
+          "ja": "[幻聴|げんちょう|h]があって、「[声|こえ]が[聞|き]こえる」と[話|はな]します。",
+          "ne": "नभएको आवाज सुनिने भएकाले \"आवाज आउँछ\" भन्नुहुन्छ।",
+          "en": "The person hears voices and says \"I can hear someone\"."
+        }
+      },
+      {
+        "id": "w-moso",
+        "term": "moso",
+        "example": {
+          "ja": "[妄想|もうそう|h]があっても、[強|つよ]く[否定|ひてい]しません。",
+          "ne": "भ्रम भए पनि कडा रूपमा इन्कार गर्दिनँ।",
+          "en": "Even when there is a delusion, I don't strongly deny it."
+        }
+      },
+      {
+        "id": "w-jodo",
+        "term": "jodo",
+        "example": {
+          "ja": "[同|おな]じ[道|みち]を[毎日|まいにち][歩|ある]くのは、[常同|じょうどう|h][行動|こうどう]のことがあります。",
+          "ne": "हरेक दिन एउटै बाटो हिँड्नु एउटै काम दोहोर्‍याउने लक्षण हुन सक्छ।",
+          "en": "Walking the same route every day can be stereotyped behaviour."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-mci",
+        "term": "mci",
+        "example": {
+          "ja": "[軽度|けいど|h][認知|にんち][障害|しょうがい|h]では、[日常|にちじょう][生活|せいかつ]はほぼ[自立|じりつ]しています。",
+          "ne": "MCI मा दैनिक जीवन प्रायः आफैँ गर्न सकिन्छ।",
+          "en": "In MCI, daily life is mostly independent."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-ftd",
+        "term": "ftd",
+        "example": {
+          "ja": "[前頭|ぜんとう|h][側頭|そくとう|h][型|がた][認知症|にんちしょう|h]では、[性格|せいかく]が[変|か]わったように[見|み]えることがあります。",
+          "ne": "यस डिमेन्सियामा स्वभाव फेरिएजस्तो देखिन सक्छ।",
+          "en": "In frontotemporal dementia, the person's character may seem to change."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-jakunen",
+        "term": "jakunen",
+        "example": {
+          "ja": "[若年性|じゃくねんせい|h][認知症|にんちしょう|h]の[人|ひと]には、[仕事|しごと]の[相談|そうだん]も[大切|たいせつ]です。",
+          "ne": "कम उमेरमा डिमेन्सिया भएका व्यक्तिलाई कामबारे सल्लाह पनि महत्त्वपूर्ण हुन्छ।",
+          "en": "For people with early-onset dementia, advice about work also matters."
+        }
+      },
+      {
+        "id": "w-senmo",
+        "term": "senmo",
+        "example": {
+          "ja": "[急|きゅう]に[様子|ようす]が[変|か]わったときは、せん[妄|もう|h]のこともあります。",
+          "ne": "एक्कासि अवस्था फेरिँदा डेलिरियम पनि हुन सक्छ।",
+          "en": "When someone suddenly changes, it may be delirium."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-shikko",
+        "term": "shikko",
+        "example": {
+          "ja": "[失行|しっこう|h]があると、[服|ふく]の[着方|きかた]がわからなくなることがあります。",
+          "ne": "यो अवस्थामा लुगा कसरी लगाउने थाहा नहुन सक्छ।",
+          "en": "With apraxia, a person may not know how to put on clothes."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-shitsunin",
+        "term": "shitsunin",
+        "example": {
+          "ja": "[失認|しつにん|h]があると、[見|み]えていても[何|なに]かわからないことがあります。",
+          "ne": "यो अवस्थामा देखे पनि के हो थाहा नहुन सक्छ।",
+          "en": "With agnosia, a person may see a thing but not know what it is."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-kaisoho",
+        "term": "kaisoho",
+        "example": {
+          "ja": "[回想法|かいそうほう|h]では、[昔|むかし]の[写真|しゃしん]を[見|み]ながら[話|はな]します。",
+          "ne": "यस विधिमा पुराना फोटो हेर्दै कुरा गरिन्छ।",
+          "en": "In reminiscence therapy, we talk while looking at old photos."
+        }
+      },
+      {
+        "id": "w-grouphome",
+        "term": "grouphome",
+        "example": {
+          "ja": "グループホームでは、[少|すく]ない[人数|にんずう]で[一緒|いっしょ]に[暮|く]らします。",
+          "ne": "ग्रुप होममा थोरै जना सँगै बस्छन्।",
+          "en": "In a group home, a small number of people live together."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-shogai",
+    "type": "wordset",
+    "title": {
+      "ne": "अपाङ्गता",
+      "en": "Disability"
+    },
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-naibushogai",
+        "term": "naibushogai",
+        "example": {
+          "ja": "[内部|ないぶ][障害|しょうがい|h]は、[外|そと]から[見|み]てわかりにくいです。",
+          "ne": "शरीरभित्रको अपाङ्गता बाहिरबाट थाहा पाउन गाह्रो हुन्छ।",
+          "en": "Internal organ disabilities are hard to see from outside."
+        }
+      },
+      {
+        "id": "w-hansokukukan",
+        "term": "hansokukukan",
+        "example": {
+          "ja": "[左|ひだり][半側|はんそく|h][空間|くうかん][無視|むし]があると、[左|ひだり]の[物|もの]に[気|き]づきにくいです。",
+          "ne": "बायाँ पट्टि ध्यान नजाने अवस्थामा बायाँका सामान याद हुँदैनन्।",
+          "en": "With left-side neglect, it is hard to notice things on the left."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-suiko",
+        "term": "suiko",
+        "example": {
+          "ja": "[遂行|すいこう|h][機能|きのう][障害|しょうがい|h]があると、[料理|りょうり]の[順番|じゅんばん]に[迷|まよ]うことがあります。",
+          "ne": "यो अवस्थामा खाना पकाउने क्रममा अलमल हुन सक्छ।",
+          "en": "With executive function disorder, a person may get lost in the order of cooking steps."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-kojino",
+        "term": "kojino",
+        "example": {
+          "ja": "[高次脳|こうじのう|h][機能|きのう][障害|しょうがい|h]は、[事故|じこ]で[頭|あたま]を[打|う]った[後|あと]に[起|お]こることがあります。",
+          "ne": "यो अवस्था दुर्घटनामा टाउकोमा चोट लागेपछि हुन सक्छ।",
+          "en": "Higher brain dysfunction can occur after a head injury in an accident."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-tsuimahi",
+        "term": "tsuimahi",
+        "example": {
+          "ja": "[対麻痺|ついまひ|h]の[方|かた]は、[車|くるま]いすで[仕事|しごと]に[行|い]きます。",
+          "ne": "दुवै खुट्टामा लकवा भएका व्यक्ति ह्वीलचेयरमा काममा जानुहुन्छ।",
+          "en": "The person with paralysis of both legs goes to work in a wheelchair."
+        }
+      },
+      {
+        "id": "w-sekizui",
+        "term": "sekizui",
+        "example": {
+          "ja": "[脊髄|せきずい|h][損傷|そんしょう|h]のため、[足|あし]が[動|うご]きません。",
+          "ne": "मेरुदण्डको नसामा चोट लागेकाले खुट्टा चल्दैन।",
+          "en": "Because of a spinal cord injury, the legs do not move."
+        }
+      },
+      {
+        "id": "w-shikakushogai",
+        "term": "shikakushogai",
+        "example": {
+          "ja": "[視覚|しかく|h][障害|しょうがい|h]のある[方|かた]には、[先|さき]に[名前|なまえ]を[言|い]います。",
+          "ne": "दृष्टि अपाङ्गता भएका व्यक्तिलाई पहिले आफ्नो नाम भन्छु।",
+          "en": "I say my name first to a person with visual impairment."
+        }
+      },
+      {
+        "id": "w-chokakushogai",
+        "term": "chokakushogai",
+        "example": {
+          "ja": "[聴覚|ちょうかく|h][障害|しょうがい|h]のある[方|かた]と、[手話|しゅわ]で[話|はな]します。",
+          "ne": "सुनाइसम्बन्धी अपाङ्गता भएका व्यक्तिसँग साङ्केतिक भाषामा कुरा गर्छु।",
+          "en": "I use sign language with a person with hearing impairment."
+        }
+      },
+      {
+        "id": "w-chitekishogai",
+        "term": "chitekishogai",
+        "example": {
+          "ja": "[知的|ちてき|h][障害|しょうがい|h]のある[方|かた]に、[短|みじか]い[言葉|ことば]で[説明|せつめい]します。",
+          "ne": "बौद्धिक अपाङ्गता भएका व्यक्तिलाई छोटो वाक्यमा बुझाउँछु।",
+          "en": "I explain in short sentences to a person with an intellectual disability."
+        }
+      },
+      {
+        "id": "w-seishinshogai",
+        "term": "seishinshogai",
+        "example": {
+          "ja": "[精神|せいしん|h][障害|しょうがい|h]のある[方|かた]の[話|はなし]を、ゆっくり[聞|き]きます。",
+          "ne": "मानसिक स्वास्थ्यसम्बन्धी अपाङ्गता भएका व्यक्तिको कुरा धैर्यपूर्वक सुन्छु।",
+          "en": "I listen patiently to a person with a mental disability."
+        }
+      },
+      {
+        "id": "w-hattatsushogai",
+        "term": "hattatsushogai",
+        "example": {
+          "ja": "[発達|はったつ|h][障害|しょうがい|h]のある[方|かた]に、[予定|よてい]を[絵|え]で[見|み]せます。",
+          "ne": "विकाससम्बन्धी अपाङ्गता भएका व्यक्तिलाई दिनको योजना चित्रमा देखाउँछु।",
+          "en": "I show the plan in pictures to a person with a developmental disability."
+        }
+      },
+      {
+        "id": "w-togo",
+        "term": "togo",
+        "example": {
+          "ja": "[統合|とうごう|h][失調症|しっちょうしょう|h]の[症状|しょうじょう]に、[幻聴|げんちょう|h]があります。",
+          "ne": "स्किजोफ्रेनियाको एउटा लक्षण नभएको आवाज सुनिनु हो।",
+          "en": "Hearing voices is one symptom of schizophrenia."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-hakujo",
+        "term": "hakujo",
+        "example": {
+          "ja": "[白杖|はくじょう|h]を[持|も]った[方|かた]に、「お[手伝|てつだ]いしましょうか」と[聞|き]きます。",
+          "ne": "सेतो छडी बोकेका व्यक्तिलाई \"सहयोग गरौँ कि?\" भनेर सोध्छु।",
+          "en": "I ask a person with a white cane, \"May I help you?\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-iryo",
+    "type": "wordset",
+    "title": {
+      "ne": "चिकित्सकीय हेरचाह",
+      "en": "Medical care"
+    },
+    "subject": "iryo",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-kakutan",
+        "term": "kakutan",
+        "example": {
+          "ja": "[喀痰|かくたん|h][吸引|きゅういん|h]は、[研修|けんしゅう]を[受|う]けた[人|ひと]だけができます。",
+          "ne": "खकार तान्ने काम तालिम लिएका व्यक्तिले मात्र गर्न सक्छन्।",
+          "en": "Only people who have had the training can do suctioning."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-keikan",
+        "term": "keikan",
+        "example": {
+          "ja": "[経管|けいかん|h][栄養|えいよう|h]の[間|あいだ]、[顔色|かおいろ]を[見|み]ます。",
+          "ne": "नलीबाट पोषण दिँदा अनुहारको रङ हेर्छु।",
+          "en": "During tube feeding, I watch the person's colour."
+        }
+      },
+      {
+        "id": "w-iro",
+        "term": "iro",
+        "example": {
+          "ja": "[胃|い]ろうのまわりの[皮膚|ひふ]を[見|み]ます。",
+          "ne": "पेटको नली राखिएको ठाउँ वरिपरिको छाला हेर्छु।",
+          "en": "I look at the skin around the gastrostomy."
+        }
+      },
+      {
+        "id": "w-oto",
+        "term": "oto",
+        "example": {
+          "ja": "[嘔吐|おうと|h]があったので、すぐに[看護師|かんごし]に[伝|つた]えました。",
+          "ne": "बान्ता भएकाले तुरुन्तै नर्सलाई भनेँ।",
+          "en": "There was vomiting, so I told the nurse at once."
+        }
+      },
+      {
+        "id": "w-keibi",
+        "term": "keibi",
+        "example": {
+          "ja": "[経鼻|けいび|h][経管|けいかん|h][栄養|えいよう|h]では、[鼻|はな]からチューブを[入|い]れています。",
+          "ne": "यसमा नाकबाट नली हालिएको हुन्छ।",
+          "en": "In nasogastric tube feeding, a tube goes in through the nose."
+        }
+      },
+      {
+        "id": "w-eiyozai",
+        "term": "eiyozai",
+        "example": {
+          "ja": "[栄養剤|えいようざい|h]の[名前|なまえ]と[量|りょう]を[確認|かくにん]します。",
+          "ne": "पोषण झोलको नाम र मात्रा जाँच्छु।",
+          "en": "I check the name and amount of the liquid nutrition."
+        }
+      },
+      {
+        "id": "w-kikansekkai",
+        "term": "kikansekkai",
+        "example": {
+          "ja": "[気管|きかん|h][切開|せっかい|h]をしている[方|かた]は、[声|こえ]が[出|で]にくいことがあります。",
+          "ne": "घाँटीमा प्वाल बनाइएका व्यक्तिको आवाज निस्कन गाह्रो हुन सक्छ।",
+          "en": "A person with a tracheostomy may find it hard to use their voice."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-jinkokokyuki",
+        "term": "jinkokokyuki",
+        "example": {
+          "ja": "[人工|じんこう][呼吸器|こきゅうき|h]の[音|おと]がいつもと[違|ちが]うので、[看護師|かんごし]を[呼|よ]びます。",
+          "ne": "भेन्टिलेटरको आवाज सधैँभन्दा फरक छ, त्यसैले नर्सलाई बोलाउँछु।",
+          "en": "The ventilator sounds different from usual, so I call the nurse."
+        }
+      },
+      {
+        "id": "w-shodoku",
+        "term": "shodoku",
+        "example": {
+          "ja": "[手|て]を[消毒|しょうどく|h]してから、ケアを[始|はじ]めます。",
+          "ne": "हात किटाणुमुक्त गरेर मात्र हेरचाह सुरु गर्छु।",
+          "en": "I disinfect my hands before starting care."
+        }
+      },
+      {
+        "id": "w-mekkin",
+        "term": "mekkin",
+        "example": {
+          "ja": "[滅菌|めっきん|h]された[手袋|てぶくろ]を[使|つか]います。",
+          "ne": "सबै किटाणु मारिएको पन्जा प्रयोग गरिन्छ।",
+          "en": "Sterilized gloves are used."
+        }
+      },
+      {
+        "id": "w-ishinoshiji",
+        "term": "ishinoshiji",
+        "example": {
+          "ja": "[吸引|きゅういん|h]は、[医師|いし]の[指示|しじ]にしたがって[行|おこな]います。",
+          "ne": "खकार तान्ने काम डाक्टरको निर्देशनअनुसार गरिन्छ।",
+          "en": "Suctioning is done according to the doctor's instructions."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-kyuhen",
+        "term": "kyuhen",
+        "example": {
+          "ja": "[急変|きゅうへん|h]のときは、[一人|ひとり]で[判断|はんだん]しないで[人|ひと]を[呼|よ]びます。",
+          "ne": "एक्कासि अवस्था बिग्रिए एक्लै निर्णय नगरी अरूलाई बोलाउँछु।",
+          "en": "In a sudden change, I call others instead of deciding alone."
+        }
+      }
+    ]
+  }
+]
