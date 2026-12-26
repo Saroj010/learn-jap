@@ -2,7 +2,7 @@ import { initParts, passedParts, togglePart } from './parts.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { loadLang, t, pick, currentLang } from './i18n.js';
 import * as store from './storage.js';
-import { loadContent, loadJSON, PREVIEW } from './content.js';
+import { loadContent, loadJSON, resetContentCache, saveForOffline, PREVIEW } from './content.js';
 import { speak, canSpeak } from './audio.js';
 import * as trainer from './trainer.js';
 import * as today from './today.js';
@@ -54,7 +54,10 @@ function daysUntil(dateStr) {
 
 function formatDate(dateStr) {
   if (!dateStr) return t('progress.notAnnounced');
-  return parseDate(dateStr).toLocaleDateString(currentLang() === 'ne' ? 'ne-NP' : 'en-GB',
+  const d = parseDate(dateStr);
+  // Many phones have no Nepali dates built in and would show English, so write them here.
+  if (currentLang() === 'ne') return `${toNe(d.getFullYear())} ${t('month.' + d.getMonth())} ${toNe(d.getDate())} (${t('day.' + d.getDay())})`;
+  return d.toLocaleDateString('en-GB',
     { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short' });
 }
 
@@ -150,13 +153,17 @@ function home() {
     </section>`;
 }
 
-function words() {
-  const list = glossary.terms.filter((x) => x.kind !== 'subject' && (x.status === 'reviewed' || PREVIEW));
+async function words() {
+  // A term is also reviewed when it belongs to a reviewed word set (same word and meaning).
+  const { wordsets } = await loadContent();
+  const inSets = new Set(wordsets.filter((ws) => ws.status === 'reviewed').flatMap((ws) => ws.words.map((w) => w.term)));
+  const reviewed = (x) => x.status === 'reviewed' || inSets.has(x.id);
+  const list = glossary.terms.filter((x) => x.kind !== 'subject' && (reviewed(x) || PREVIEW));
   return `
     <a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
     <h1>${t('words.title')}</h1>
     ${list.length ? `<ul class="list">${list.map((g) => `<li class="row">
-      <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}${draftTag(g)}</span></li>`).join('')}</ul>`
+      <span class="row-main"><span class="ja">${ja(g.ja)}</span><br>${esc(pick(g))}${reviewed(g) ? '' : draftTag(g)}</span></li>`).join('')}</ul>`
       : `<p class="card muted">${t('words.empty')}</p>`}`;
 }
 
@@ -256,7 +263,7 @@ function settings() {
       <h2>${t('settings.exam')}</h2>
       <div class="choices">${exam.exams.map((e) => {
         const on = e.number === currentExam;
-        return `<button class="choice${on ? ' on' : ''}" data-set="examNumber" data-value="${e.number}" data-num="1" aria-pressed="${on}">${t('settings.examN', { n: toNe(e.number) })}<br><span class="small">${e.examDate ? e.examDate.slice(0, 4) : '?'}</span></button>`;
+        return `<button class="choice${on ? ' on' : ''}" data-set="examNumber" data-value="${e.number}" data-num="1" aria-pressed="${on}">${t('settings.examN', { n: toNe(e.number) })}<br><span class="small">${e.examDate ? toNe(e.examDate.slice(0, 4)) : '?'}</span></button>`;
       }).join('')}</div>
     </section>
     <section class="card">
@@ -305,23 +312,60 @@ function settings() {
 // ---------- Router ----------
 
 const ROUTES = {
-  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: () => today.planScreen() || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work: (a, b) => work.route(a, b), progress: () => prog.progressScreen(), group: (a, b) => prog.groupScreen(a, b), settings, account: () => account.accountScreen(), privacy: () => account.privacyScreen(), admin: () => account.adminScreen(),
+  practice: (a) => practice.practiceHome(), home, setup: () => today.setupScreen(), today: () => today.todayScreen(), plan: async () => (await today.planScreen()) || home(), learn: () => trainer.learnHome(), review: () => trainer.reviewScreen(), wordset: (a) => trainer.wordsetScreen(a), words, exam: examInfo, work: (a, b) => work.route(a, b), progress: () => prog.progressScreen(), group: (a, b) => prog.groupScreen(a, b), settings, account: () => account.accountScreen(), privacy: () => account.privacyScreen(), admin: () => account.adminScreen(),
   lesson: (a) => lesson(a),
   mock: (a) => (a === 'run' ? mock.runScreen() : a === 'result' ? mock.resultScreen() : mock.mockHome())
 };
 const TAB_OF = { home: 'home', setup: 'home', today: 'home', plan: 'progress', learn: 'learn', words: 'learn', review: 'learn', wordset: 'learn', practice: 'practice', exam: 'practice', mock: 'practice', work: 'work', lesson: 'work', progress: 'progress', group: 'progress', settings: 'settings', account: 'settings', privacy: 'settings', admin: 'settings' };
 
-// Home and settings show before the lessons and questions finish downloading.
+// These screens show before (or without) the lessons and questions.
 let contentReady = null;
-const NO_CONTENT = ['home', 'settings'];
+let contentState = 'loading'; // 'loading' | 'ready' | 'failed'
+const NO_CONTENT = ['home', 'settings', 'exam', 'account', 'privacy', 'admin'];
+const SETUP_QUESTIONS = ['exam', 'parts', 'level', 'days', 'minutes'];
+const needsContent = (screen) => !NO_CONTENT.includes(screen)
+  && !(screen === 'setup' && SETUP_QUESTIONS.includes(store.getState().setup?.step || 'exam'));
+
+function startContent() {
+  contentState = 'loading';
+  contentReady = Promise.all([loadJSON('data/exam-words.json'), loadContent()]).then(([examWords, content]) => {
+    const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
+    initQuestion({ glossary, examWords, wordIdsByTerm, toNe, groupOf: (subj) => exam.passRules.groups.findIndex((g) => g.includes(subj)) });
+    contentState = 'ready';
+  }).catch((e) => { console.warn('[content]', e); resetContentCache(); contentState = 'failed'; });
+  return contentReady;
+}
+function retryContent() { if (contentState === 'failed') { startContent(); render(); } }
+
+const loadingCard = () => `<section class="card center" role="status"><p>${t('load.wait')}</p></section>`;
+const failedCard = () => `<section class="card center" role="alert"><p><b>${t('load.failed')}</b></p>
+  <p class="muted">${t('load.failedSub')}</p><button class="btn" data-act="retryContent">${t('load.retry')}</button></section>`;
+
+let renderNo = 0;
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
   if (!ROUTES[screen]) screen = 'home';
-  if (!NO_CONTENT.includes(screen) || arg) await contentReady;
+  const my = ++renderNo;
+  if (needsContent(screen)) {
+    if (contentState === 'loading') { $app.innerHTML = loadingCard(); markTab(screen); await contentReady; }
+    if (my !== renderNo) return; // the learner has moved on to another screen
+    if (contentState === 'failed') { $app.innerHTML = failedCard(); markTab(screen); return; }
+  }
   if (screen === 'practice' && arg && arg !== 'run') { location.replace('#/practice/run/' + arg); return; }
-  $app.innerHTML = screen === 'practice' && arg === 'run'
+  const html = screen === 'practice' && arg === 'run'
     ? await practice.runScreen(decodeURIComponent(arg2 || 'weak'))
     : await ROUTES[screen](decodeURIComponent(arg || ''), decodeURIComponent(arg2 || ''));
+  if (my !== renderNo) return;
+  $app.innerHTML = html;
+  markTab(screen);
+  const ver = document.getElementById('ver');
+  if (ver) ver.textContent = window.APP_VERSION || '';
+  if (screen === 'review') trainer.autoplay();
+  startMockTimer(screen === 'mock' && arg === 'run');
+  if (screen === 'settings' && arg === 'reminders') document.getElementById('reminders')?.scrollIntoView();
+}
+
+function markTab(screen) {
   $app.dataset.screen = screen;
   document.querySelectorAll('[data-tab]').forEach((a) => {
     const on = a.dataset.tab === TAB_OF[screen];
@@ -330,11 +374,12 @@ async function render() {
     on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   });
   document.querySelector('.gear')?.setAttribute('aria-label', t('nav.settings'));
-  const ver = document.getElementById('ver');
-  if (ver) ver.textContent = window.APP_VERSION || '';
-  if (screen === 'review') trainer.autoplay();
-  startMockTimer(screen === 'mock' && arg === 'run');
-  if (screen === 'settings' && arg === 'reminders') document.getElementById('reminders')?.scrollIntoView();
+}
+
+// After an answer, bring "right / wrong" onto the screen if it is below the options.
+function showVerdict() {
+  const p = $app.querySelector('.feedback p');
+  if (p && p.getBoundingClientRect().bottom > innerHeight - 90) p.scrollIntoView({ block: 'center' });
 }
 
 let mockTimer = null;
@@ -364,7 +409,9 @@ document.body.addEventListener('click', async (e) => {
   const b = e.target.closest('button');
   if (!b || !$app.contains(b)) return;
   const act = b.dataset.act;
-  if (b.dataset.set) {
+  if (act === 'retryContent') {
+    retryContent();
+  } else if (b.dataset.set) {
     const v = b.dataset.num ? Number(b.dataset.value) : b.dataset.value;
     store.setSetting(b.dataset.set, v);
     if (b.dataset.set === 'lang') await loadLang(v);
@@ -444,8 +491,10 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'answer') {
     const c = b.dataset.ctx;
     if (c === 'check') { await today.onCheckAnswer(b); render(); }
-    else if (c === 'today') { await today.onAnswer(b); render(); }
-    else { await practice.onAnswer(b.dataset.qid, Number(b.dataset.i)); render(); }
+    else {
+      if (c === 'today') await today.onAnswer(b); else await practice.onAnswer(b.dataset.qid, Number(b.dataset.i));
+      await render(); showVerdict();
+    }
   } else if (act === 'speak') {
     speak(b.dataset.text);
   } else if (act === 'backup') {
@@ -465,7 +514,7 @@ function showStatus(text, onClick) {
   $status.onclick = onClick || null; $status.classList.toggle('tappable', !!onClick);
 }
 function updateOnline() { showStatus(navigator.onLine ? '' : t('status.offline')); }
-window.addEventListener('online', updateOnline);
+window.addEventListener('online', () => { updateOnline(); retryContent(); });
 window.addEventListener('offline', updateOnline);
 
 if (navigator.serviceWorker) {
@@ -475,12 +524,20 @@ if (navigator.serviceWorker) {
       w?.addEventListener('statechange', () => {
         if (w.state !== 'installed') return;
         if (navigator.serviceWorker.controller) showStatus(t('status.update'), () => w.postMessage('skipWaiting'));
-        else { showStatus(t('status.ready')); setTimeout(updateOnline, 4000); }
       });
     });
   });
   let reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+  let firstVisit = !navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    // First visit: nothing old to replace, so do not reload under the learner's fingers.
+    if (firstVisit) {
+      firstVisit = false;
+      loadContent().then(saveForOffline, () => saveForOffline().then(() => Promise.reject())).then(() => { showStatus(t('status.ready')); setTimeout(updateOnline, 4000); }).catch(() => {});
+      return;
+    }
+    if (!reloaded) { reloaded = true; location.reload(); }
+  });
 }
 
 // ---------- Start ----------
@@ -489,7 +546,7 @@ if (navigator.serviceWorker) {
   applySettings();
   // Start every download at once; on slow phone internet the waiting adds up.
   const langP = loadLang(S().lang);
-  const contentP = Promise.all([loadJSON('data/exam-words.json'), loadContent()]);
+  loadContent().catch(() => {}); // startContent() below reports a failure
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
   initParts(exam);
@@ -501,10 +558,7 @@ if (navigator.serviceWorker) {
   account.initAccount({ toNe });
   cloud.onChange(() => { if (['account', 'admin'].includes($app.dataset.screen)) render(); });
   if (cloud.available() && cloud.wasSignedIn()) cloud.init();
-  contentReady = contentP.then(([examWords, content]) => {
-    const wordIdsByTerm = Object.fromEntries(content.wordsets.flatMap((ws) => ws.words.map((w) => [w.term, w.id])));
-    initQuestion({ glossary, examWords, wordIdsByTerm, toNe, groupOf: (subj) => exam.passRules.groups.findIndex((g) => g.includes(subj)) });
-  });
+  startContent();
   await langP;
   if (!location.hash) history.replaceState(null, '', '#/home');
   await render();

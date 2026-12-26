@@ -136,6 +136,7 @@ planner for this project.
 - `data/content/` — lessons and questions; schema in `docs/content-schema.md`.
 - `data/content/work/` + `js/work.js` — Japanese for work (situations and dialect/word packs).
 - `i18n/ne.json`, `i18n/en.json` — menu text.
+- `js/picker.js` — chooses the next exam questions (mistakes, new, old), used by daily study and practice.
 - `js/storage.js` — saved progress (on the phone); sync adapter hook for Firebase.
 - `js/cloud.js`, `js/account.js`, `js/firebase-config.js`, `firestore.rules` — optional accounts, sync, admin, privacy (setup: `docs/firebase-setup.md`, tests: `docs/security-tests.md`).
 - `sw.js` — offline cache. Bump `VERSION` (and `APP_VERSION` in `index.html`) on every release.

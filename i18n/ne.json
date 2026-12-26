@@ -578,5 +578,22 @@
   "admin.backupBtn": "Download backup",
   "admin.restoreLabel": "Undo a wrong review change: choose an older backup file",
   "admin.restoreBtn": "Put back review status from this file",
-  "admin.restored": "Review status put back from the backup."
+  "admin.restored": "Review status put back from the backup.",
+  "load.wait": "पाठ र प्रश्न खोल्दै… इन्टरनेट ढिलो भए केही समय लाग्छ।",
+  "load.failed": "पाठ र प्रश्न ल्याउन सकिएन।",
+  "load.failedSub": "इन्टरनेट जाँचेर फेरि प्रयास गर्नुहोस्। तपाईंको प्रगति सुरक्षित छ।",
+  "load.retry": "फेरि प्रयास गर्नुहोस्",
+  "draft.tag": "जाँच हुन बाँकी",
+  "month.0": "जनवरी",
+  "month.1": "फेब्रुअरी",
+  "month.2": "मार्च",
+  "month.3": "अप्रिल",
+  "month.4": "मे",
+  "month.5": "जुन",
+  "month.6": "जुलाई",
+  "month.7": "अगस्ट",
+  "month.8": "सेप्टेम्बर",
+  "month.9": "अक्टोबर",
+  "month.10": "नोभेम्बर",
+  "month.11": "डिसेम्बर"
 }

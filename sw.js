@@ -1,23 +1,34 @@
 // Offline support. Bump VERSION whenever any file changes so phones get the update.
-const VERSION = 'v0.11.0';
+const VERSION = 'v0.12.0';
 const CACHE = `learnjap-${VERSION}`;
 const SHELL = [
   './',
   'index.html',
   'css/app.css',
-  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'data/exam-words.json',
+  'js/app.js', 'js/furigana.js', 'js/i18n.js', 'js/storage.js', 'js/content.js', 'js/audio.js', 'js/srs.js', 'js/trainer.js', 'js/today.js', 'js/question.js', 'js/practice.js', 'js/picker.js', 'js/mock.js', 'js/work.js', 'js/progress.js', 'js/parts.js', 'js/feedback.js', 'js/measures.js', 'js/cloud.js', 'js/account.js', 'js/firebase-config.js', 'data/exam-words.json',
   'i18n/ne.json', 'i18n/en.json',
   'data/exam-settings.json', 'data/glossary.json', 'data/content/index.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
+  e.waitUntil(caches.open(CACHE).then((c) =>
+    // Ask the server, not the browser's 10-minute cache, so an update never mixes old and new files.
+    c.addAll(SHELL.map((u) => new Request(u, { cache: 'no-cache' })))));
 });
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
+    // Carry the saved lessons and questions over, so an update never empties the offline copy.
+    const cache = await caches.open(CACHE);
+    for (const k of keys.filter((x) => x.startsWith('learnjap-') && x !== CACHE)) {
+      const old = await caches.open(k);
+      for (const req of await old.keys()) {
+        const path = new URL(req.url).pathname;
+        if ((path.includes('/data/content/') || path.includes('/vendor/')) && !(await cache.match(req, { ignoreSearch: true }))) await cache.put(req, await old.match(req));
+      }
+    }
     await Promise.all(keys.filter((k) => k.startsWith('learnjap-') && k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
