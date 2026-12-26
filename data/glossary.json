@@ -521,6 +521,376 @@
       "status": "draft",
       "needsCheck": true,
       "source": "Our draft translation"
+    },
+    {
+      "id": "kenriyogo",
+      "ja": "[権利|けんり|h][擁護|ようご|h]",
+      "ne": "アドボカシー जस्तै अधिकार जोगाउनु",
+      "en": "Protecting rights (advocacy)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "himitsuhoji",
+      "ja": "[秘密|ひみつ|h][保持|ほじ]",
+      "ne": "गोपनीयता राख्नु",
+      "en": "Confidentiality",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "shintaikosoku",
+      "ja": "[身体|しんたい][拘束|こうそく|h]",
+      "ne": "शरीर बाँधेर वा थुनेर चल्न नदिनु",
+      "en": "Physical restraint",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "hyojunyobo",
+      "ja": "[標準|ひょうじゅん|h][予防|よぼう|h][策|さく]",
+      "ne": "सबैका लागि गरिने आधारभूत सङ्क्रमण रोकथाम",
+      "en": "Standard precautions",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "kansen",
+      "ja": "[感染|かんせん|h]",
+      "ne": "सङ्क्रमण",
+      "en": "Infection",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "tokuteishippei",
+      "ja": "[特定|とくてい][疾病|しっぺい|h]",
+      "ne": "हेरचाह बीमाले तोकेका 16 रोग",
+      "en": "Specified diseases (care insurance)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "gyakutai",
+      "ja": "[虐待|ぎゃくたい|h]",
+      "ne": "दुर्व्यवहार",
+      "en": "Abuse",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "goritekihairyo",
+      "ja": "[合理|ごうり|h][的|てき][配慮|はいりょ|h]",
+      "ne": "अपाङ्गता भएको व्यक्तिका लागि बाधा हटाउने उचित सहयोग",
+      "en": "Reasonable accommodation",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "dokoengo",
+      "ja": "[同行|どうこう][援護|えんご|h]",
+      "ne": "दृष्टि अपाङ्गता भएको व्यक्तिलाई बाहिर जाँदा सहयोग",
+      "en": "Accompanying support for visually impaired people",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "seikatsuhogo",
+      "ja": "[生活|せいかつ][保護|ほご]",
+      "ne": "जीवन धान्न गाह्रो हुनेका लागि सरकारी सहायता",
+      "en": "Public assistance",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "keicho",
+      "ja": "[傾聴|けいちょう|h]",
+      "ne": "ध्यान दिएर अन्त्यसम्म सुन्नु",
+      "en": "Active listening",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "shitsugo",
+      "ja": "[失語|しつご|h]",
+      "ne": "बोल्ने वा बुझ्ने क्षमता गुम्नु",
+      "en": "Aphasia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "katamahi",
+      "ja": "[片麻痺|かたまひ|h]",
+      "ne": "शरीरको एक पट्टि लकवा",
+      "en": "Paralysis of one side of the body",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "tsuimahi",
+      "ja": "[対麻痺|ついまひ|h]",
+      "ne": "दुवै खुट्टामा लकवा",
+      "en": "Paralysis of both legs",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "kensoku",
+      "ja": "[健側|けんそく]",
+      "ne": "राम्रो पट्टि (लकवा नभएको)",
+      "en": "Unaffected side",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "kansoku",
+      "ja": "[患側|かんそく]",
+      "ne": "लकवा भएको पट्टि",
+      "en": "Affected side",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "gishi",
+      "ja": "[義歯|ぎし|h]",
+      "ne": "कृत्रिम दाँत",
+      "en": "Dentures",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "benpi",
+      "ja": "[便秘|べんぴ|h]",
+      "ne": "कब्जियत",
+      "en": "Constipation",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "gyogai",
+      "ja": "[仰臥|ぎょうが|h][位|い]",
+      "ne": "उत्तानो सुतेको आसन",
+      "en": "Lying on the back",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "senkotsu",
+      "ja": "[仙骨|せんこつ|h][部|ぶ]",
+      "ne": "कम्मरमुनिको बीचको हड्डीको भाग",
+      "en": "Sacral area",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "suiminyaku",
+      "ja": "[睡眠|すいみん|h][薬|やく]",
+      "ne": "निद्राको औषधि",
+      "en": "Sleeping medicine",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "teiketto",
+      "ja": "[低|てい][血糖|けっとう|h]",
+      "ne": "रगतमा चिनी कम हुनु",
+      "en": "Low blood sugar",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "haiyo",
+      "ja": "[廃用|はいよう|h][症候|しょうこう|h][群|ぐん]",
+      "ne": "धेरै समय नचल्दा शरीर कमजोर हुने अवस्था",
+      "en": "Disuse syndrome",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "genshi",
+      "ja": "[幻視|げんし|h]",
+      "ne": "नभएको कुरा देखिनु",
+      "en": "Visual hallucination",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "gencho",
+      "ja": "[幻聴|げんちょう|h]",
+      "ne": "नभएको आवाज सुनिनु",
+      "en": "Hearing voices",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "jodo",
+      "ja": "[常同|じょうどう|h][行動|こうどう]",
+      "ne": "एउटै काम दोहोर्‍याइरहनु",
+      "en": "Stereotyped behaviour",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "mci",
+      "ja": "[軽度|けいど|h][認知|にんち][障害|しょうがい|h]",
+      "ne": "डिमेन्सिया हुनुअघिको हल्का बिर्सने अवस्था (MCI)",
+      "en": "Mild cognitive impairment (MCI)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "naibushogai",
+      "ja": "[内部|ないぶ][障害|しょうがい|h]",
+      "ne": "शरीरभित्रको अङ्गको अपाङ्गता",
+      "en": "Internal organ disability",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "hansokukukan",
+      "ja": "[半側|はんそく|h][空間|くうかん][無視|むし]",
+      "ne": "एक पट्टि ध्यान नजाने अवस्था",
+      "en": "Neglect of one side of space",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "suiko",
+      "ja": "[遂行|すいこう|h][機能|きのう][障害|しょうがい|h]",
+      "ne": "योजना बनाएर काम गर्न गाह्रो हुने अवस्था",
+      "en": "Executive function disorder",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "keikan",
+      "ja": "[経管|けいかん|h][栄養|えいよう|h]",
+      "ne": "नलीबाट पोषण दिनु",
+      "en": "Tube feeding",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "kakutan",
+      "ja": "[喀痰|かくたん|h][吸引|きゅういん|h]",
+      "ne": "खकार तान्ने काम",
+      "en": "Suctioning of phlegm",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "iro",
+      "ja": "[胃|い]ろう",
+      "ne": "पेटमा प्वाल बनाएर नली राखिएको ठाउँ",
+      "en": "Gastrostomy",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "kadai",
+      "ja": "[生活|せいかつ][課題|かだい|h]",
+      "ne": "चाहेको जीवनका लागि मिलाउनुपर्ने कुरा",
+      "en": "Life needs to be solved",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "tankimokuhyo",
+      "ja": "[短期|たんき][目標|もくひょう|h]",
+      "ne": "छोटो अवधिको लक्ष्य",
+      "en": "Short-term goal",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "shukan",
+      "ja": "[主観|しゅかん|h][的|てき][情報|じょうほう]",
+      "ne": "व्यक्तिले भनेको वा महसुस गरेको जानकारी",
+      "en": "Subjective information",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "jutakukaishu",
+      "ja": "[住宅|じゅうたく][改修|かいしゅう|h]",
+      "ne": "घरको सुधार (ह्यान्डरेल आदि)",
+      "en": "Home modification",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from exam question batches 3-13."
     }
   ]
 }

@@ -1,0 +1,517 @@
+[
+  {
+    "id": "q-seikatsu-shokujikaijo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[食事|しょくじ]の[介助|かいじょ|h]をするときの[介護|かいご][福祉職|ふくししょく|h]の[姿勢|しせい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[利用者|りようしゃ]の[横|よこ]に[座|すわ]り、[同|おな]じ[目|め]の[高|たか]さにする。",
+      "[利用者|りようしゃ]から[離|はな]れて[座|すわ]り、[声|こえ]だけをかける。",
+      "[利用者|りようしゃ]の[前|まえ]に[立|た]ち、[上|うえ]から[食|た]べ[物|もの]を[運|はこ]ぶ。",
+      "[利用者|りようしゃ]の[後|うし]ろに[立|た]ち、[手|て]を[回|まわ]して[介助|かいじょ|h]する。",
+      "[二人|ふたり]の[利用者|りようしゃ]の[間|あいだ]に[立|た]ち、[順番|じゅんばん]に[介助|かいじょ|h]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "सँगै बसेर, निलेको हेर्दै, व्यक्तिको गतिमा खुवाउनुहोस्।",
+      "en": "Sit beside the person, check each swallow and follow their pace."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। उभिएर खुवाउँदा टाउको माथि उठ्छ र श्वासनलीमा जान सक्छ।",
+        "en": "Correct. Feeding while standing makes the chin rise and food may enter the airway."
+      },
+      {
+        "ne": "आवश्यक सहयोग गर्न सकिँदैन।",
+        "en": "You cannot give the help needed."
+      },
+      {
+        "ne": "चिउँडो उठ्छ र श्वासनलीमा जाने खतरा बढ्छ।",
+        "en": "The chin rises and aspiration risk goes up."
+      },
+      {
+        "ne": "अनुहार र निलेको देखिँदैन।",
+        "en": "You cannot see the face or swallowing."
+      },
+      {
+        "ne": "उभिएर हतारमा खुवाउनु सुरक्षित होइन।",
+        "en": "Standing and hurrying is not safe."
+      }
+    ],
+    "keyPhrase": "[同|おな]じ[目|め]の[高|たか]さで[介助|かいじょ|h]する"
+  },
+  {
+    "id": "q-seikatsu-shokugo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[誤嚥|ごえん|h]を[防|ふせ]ぐための、[食後|しょくご]の[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "すぐにベッドで、[平|たい]らに[寝|ね]てもらう。",
+      "30[分|ぷん]ほど、[上体|じょうたい]を[起|お]こして[過|す]ごしてもらう。",
+      "[下|した]を[向|む]いたまま、しばらく[寝|ね]てもらう。",
+      "すぐに[浴室|よくしつ|h]へ[行|い]き、[入浴|にゅうよく]してもらう。",
+      "[口|くち]の[中|なか]を[見|み]ないで、[部屋|へや]へ[戻|もど]ってもらう。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "खानापछि मुखको सरसफाइ गरेर करिब 30 मिनेट शरीर उठाएर राख्नुहोस्।",
+      "en": "After a meal, do oral care and keep the upper body raised for about 30 minutes."
+    },
+    "optionNotes": [
+      {
+        "ne": "पेटको खाना फर्केर श्वासनलीमा जान सक्छ।",
+        "en": "Food may flow back into the airway."
+      },
+      {
+        "ne": "सही। खाना माथि फर्कनबाट रोकिन्छ।",
+        "en": "Correct. This helps keep food from coming back up."
+      },
+      {
+        "ne": "यो आसन असुविधाजनक र असुरक्षित हुन्छ।",
+        "en": "This position is uncomfortable and unsafe."
+      },
+      {
+        "ne": "खानापछि तुरुन्त नुहाउनु हुँदैन।",
+        "en": "Avoid bathing right after a meal."
+      },
+      {
+        "ne": "मुखमा खाना बाँकी छ कि हेर्नुपर्छ।",
+        "en": "Check whether food is left in the mouth."
+      }
+    ],
+    "keyPhrase": "[食後|しょくご]は[上体|じょうたい]を[起|お]こす"
+  },
+  {
+    "id": "q-seikatsu-koku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[右|みぎ][片麻痺|かたまひ|h]の[利用者|りようしゃ]の[口腔|こうくう|h]ケアで、[特|とく]に[注意|ちゅうい]して[確認|かくにん]する[所|ところ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[前歯|まえば]の[色|いろ]が、[前|まえ]の[月|つき]と[変|か]わっていないか。",
+      "[歯|は]ブラシの[色|いろ]が、[本人|ほんにん]の[好|この]みに[合|あ]っているか。",
+      "[右|みぎ]の[頬|ほお]の[内側|うちがわ]に、[食|た]べ[物|もの]が[残|のこ]っていないか。",
+      "[歯|は]みがき[粉|こな]が、[十分|じゅうぶん]に[泡立|あわだ]っているか。",
+      "[左|ひだり]の[頬|ほお]の[内側|うちがわ]だけに、[食|た]べ[物|もの]が[残|のこ]っていないか。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "लकवा भएको पट्टि स्पर्श कम हुने भएकाले खाना गालामा अड्किन्छ। निमोनिया रोक्न जाँच्नुहोस्।",
+      "en": "Feeling is weak on the affected side, so food stays in the cheek. Check to help prevent pneumonia."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो मुख्य कुरा होइन।",
+        "en": "This is not the main point."
+      },
+      {
+        "ne": "सुरक्षासँग सम्बन्धित छैन।",
+        "en": "This is not a safety point."
+      },
+      {
+        "ne": "सही। लकवा भएको पट्टि खाना अड्किएको थाहा हुँदैन।",
+        "en": "Correct. Food left on the affected side is not felt."
+      },
+      {
+        "ne": "फिँज भन्दा खाना बाँकी छ कि महत्त्वपूर्ण हो।",
+        "en": "Leftover food matters more than foam."
+      },
+      {
+        "ne": "राम्रो पट्टि कम अड्किन्छ; लकवा पट्टि मुख्य हो।",
+        "en": "Less food stays on the good side; the affected side matters most."
+      }
+    ],
+    "keyPhrase": "[麻痺|まひ|h][側|がわ]に[食|た]べ[物|もの]が[残|のこ]りやすい"
+  },
+  {
+    "id": "q-seikatsu-gishi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[総|そう][義歯|ぎし|h]を[外|はず]した[後|あと]の[保管|ほかん|h][方法|ほうほう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[日|ひ]の[当|あ]たる[所|ところ]で[乾|かわ]かす。",
+      "[歯|は]みがき[粉|こな]をつけておく。",
+      "[熱|あつ]いお[湯|ゆ]につけておく。",
+      "[水|みず]または[洗浄|せんじょう|h][液|えき]につけておく。",
+      "[乾|かわ]いた[紙|かみ]に[包|つつ]んでおく。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "कृत्रिम दाँत हरेक दिन सफा गरेर पानी वा सफाइ झोलमा राख्नुहोस्।",
+      "en": "Clean dentures every day and keep them in water or cleaning solution."
+    },
+    "optionNotes": [
+      {
+        "ne": "सुकाउनु हुँदैन।",
+        "en": "It must not be dried."
+      },
+      {
+        "ne": "टुथपेस्टले कोर्न सक्छ।",
+        "en": "Toothpaste can scratch it."
+      },
+      {
+        "ne": "तातो पानीले आकार बिगार्छ।",
+        "en": "Hot water changes its shape."
+      },
+      {
+        "ne": "सही। सुक्दा आकार बिग्रिन्छ।",
+        "en": "Correct. Drying can change its shape."
+      },
+      {
+        "ne": "सुकेर बाङ्गिन वा फ्याँकिन सक्छ।",
+        "en": "It may dry out or be thrown away."
+      }
+    ],
+    "keyPhrase": "[義歯|ぎし|h]は[水|みず]につけて[保管|ほかん|h]する"
+  },
+  {
+    "id": "q-seikatsu-benpi",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[便秘|べんぴ|h]を[防|ふせ]ぐための[生活|せいかつ][上|じょう]の[支援|しえん|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[朝|あさ]ごはんを[食|た]べないようにしてもらう。",
+      "[水分|すいぶん]をできるだけ[減|へ]らしてもらう。",
+      "[便意|べんい|h]があっても[我慢|がまん]してもらう。",
+      "[一日|いちにち][中|じゅう]ベッドで[過|す]ごしてもらう。",
+      "[水分|すいぶん]と[食物|しょくもつ][繊維|せんい|h]を[十分|じゅうぶん]にとってもらう。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "पानी, रेसादार खाना, हलुका व्यायाम र बिहान खानापछि शौचालय बस्ने बानीले सहयोग गर्छ।",
+      "en": "Water, fibre, light exercise and sitting on the toilet after breakfast all help."
+    },
+    "optionNotes": [
+      {
+        "ne": "बिहानको खानाले आन्द्रा चलाउँछ।",
+        "en": "Breakfast helps the bowels move."
+      },
+      {
+        "ne": "दिसा साह्रो हुन्छ।",
+        "en": "This makes the stool hard."
+      },
+      {
+        "ne": "रोक्दा कब्जियत बढ्छ।",
+        "en": "Holding it makes constipation worse."
+      },
+      {
+        "ne": "नचल्दा आन्द्रा कम चल्छ।",
+        "en": "Inactivity slows the bowels."
+      },
+      {
+        "ne": "सही। दिसा नरम हुन्छ।",
+        "en": "Correct. This softens the stool."
+      }
+    ],
+    "keyPhrase": "[水分|すいぶん]と[食物|しょくもつ][繊維|せんい|h]をとる"
+  },
+  {
+    "id": "q-seikatsu-kinosei",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "トイレの[場所|ばしょ]は[分|わ]かるが、ズボンを[下|お]ろすのに[時間|じかん]がかかり、[間|ま]に[合|あ]わずに[尿|にょう]がもれる[利用者|りようしゃ]への[支援|しえん|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "すぐにおむつを[使|つか]ってもらう。",
+      "[水分|すいぶん]をとらないように[伝|つた]える。",
+      "[着脱|ちゃくだつ|h]しやすいズボンを[一緒|いっしょ]に[選|えら]ぶ。",
+      "トイレの[場所|ばしょ]を[何|なん][度|ど]も[教|おし]える。",
+      "もれたことを[強|つよ]く[注意|ちゅうい]する。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "शरीरको चाल वा वातावरणका कारण समयमा नपुगी चुहिनुलाई 機能性尿失禁 भनिन्छ। लुगा र वातावरण मिलाउनुहोस्।",
+      "en": "Leaking because movement or surroundings make you too slow is functional incontinence. Adjust clothing and surroundings."
+    },
+    "optionNotes": [
+      {
+        "ne": "आफैँ गर्न सक्ने क्षमता घट्छ र मर्यादामा असर पर्छ।",
+        "en": "This lowers ability and dignity."
+      },
+      {
+        "ne": "शरीरमा पानीको कमी हुन्छ।",
+        "en": "This can cause dehydration."
+      },
+      {
+        "ne": "सही। कारण लुगा भएकाले त्यही समाधान गर्ने।",
+        "en": "Correct. The clothing is the cause, so solve that."
+      },
+      {
+        "ne": "ठाउँ थाहा छ, समस्या त्यो होइन।",
+        "en": "They know where it is; that is not the problem."
+      },
+      {
+        "ne": "लाज लाग्छ; गाली गर्नु हुँदैन।",
+        "en": "Do not scold; it causes shame."
+      }
+    ],
+    "keyPhrase": "[着脱|ちゃくだつ|h]しやすい[衣服|いふく]を[選|えら]ぶ"
+  },
+  {
+    "id": "q-seikatsu-portable",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[左|ひだり][片麻痺|かたまひ|h]の[利用者|りようしゃ]が、[夜間|やかん]にベッドの[横|よこ]でポータブルトイレを[使|つか]うときの[置|お]き[場所|ばしょ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ベッドから[離|はな]れた、[部屋|へや]の[入|い]り[口|ぐち]",
+      "[仰向|あおむ|h]けに[寝|ね]たときの、[左側|ひだりがわ]の[足元|あしもと]",
+      "ベッドから[見|み]えない、カーテンの[後|うし]ろ",
+      "[仰向|あおむ|h]けに[寝|ね]たときの、[右側|みぎがわ]の[足元|あしもと]",
+      "[仰向|あおむ|h]けに[寝|ね]たときの、[左側|ひだりがわ]の[枕元|まくらもと]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "ह्वीलचेयर जस्तै, पोर्टेबल शौचालय पनि राम्रो पट्टि (健側) को खुट्टातिर राखिन्छ।",
+      "en": "As with a wheelchair, put it on the good side near the feet."
+    },
+    "optionNotes": [
+      {
+        "ne": "राति टाढा हिँड्दा लड्न सक्छ।",
+        "en": "Walking far at night risks a fall."
+      },
+      {
+        "ne": "लकवा भएको पट्टि हुन्छ।",
+        "en": "This is the affected side."
+      },
+      {
+        "ne": "नदेखिँदा प्रयोग गर्न गाह्रो हुन्छ।",
+        "en": "It is hard to use if it cannot be seen."
+      },
+      {
+        "ne": "सही। राम्रो पट्टि र खुट्टातिर राख्दा उठेर सर्न सजिलो हुन्छ।",
+        "en": "Correct. On the good side near the feet, moving is easy."
+      },
+      {
+        "ne": "लकवा पट्टि र टाउको नजिक हुन्छ।",
+        "en": "This is the affected side, near the head."
+      }
+    ],
+    "keyPhrase": "[健側|けんそく]の[足元|あしもと]に[置|お]く"
+  },
+  {
+    "id": "q-seikatsu-jokuso",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[自分|じぶん]で[寝返|ねがえ]りができない[利用者|りようしゃ]の[褥瘡|じょくそう|h]を[防|ふせ]ぐための[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[定期|ていき][的|てき]に[体位|たいい|h][変換|へんかん]を[行|おこな]う。",
+      "[同|おな]じ[姿勢|しせい|h]で[長|なが]く[休|やす]んでもらう。",
+      "[赤|あか]くなった[所|ところ]を[強|つよ]くマッサージする。",
+      "シーツのしわをそのままにしておく。",
+      "おむつの[交換|こうかん]の[回数|かいすう]を[減|へ]らす。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "कोल्टो फेराउने, छाला सफा–सुक्खा राख्ने र पोषण पुर्‍याउने तीन कुरा महत्त्वपूर्ण छन्।",
+      "en": "Three things matter: repositioning, clean dry skin, and good nutrition."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। एउटै ठाउँमा लामो समय थिचिनबाट रोकिन्छ।",
+        "en": "Correct. This avoids long pressure on one place."
+      },
+      {
+        "ne": "थिचाइ बढ्छ।",
+        "en": "This increases pressure."
+      },
+      {
+        "ne": "मालिसले भित्री तन्तु बिगार्न सक्छ।",
+        "en": "Massage can damage the tissue."
+      },
+      {
+        "ne": "चाउरीले छालालाई थिच्छ।",
+        "en": "Wrinkles press on the skin."
+      },
+      {
+        "ne": "ओसिलो छाला छिटो बिग्रिन्छ।",
+        "en": "Damp skin breaks down faster."
+      }
+    ],
+    "keyPhrase": "[定期|ていき][的|てき]な[体位|たいい|h][変換|へんかん]"
+  },
+  {
+    "id": "q-seikatsu-suimin",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[夜|よる]よく[眠|ねむ]れない[利用者|りようしゃ]への[支援|しえん|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[眠|ねむ]くなるまで、[明|あか]るい[画面|がめん]を[見|み]てもらう。",
+      "[寝|ね]る[前|まえ]に、[濃|こ]いコーヒーを[飲|の]んでもらう。",
+      "[夕方|ゆうがた]に、2[時間|じかん][以上|いじょう]の[昼寝|ひるね]をしてもらう。",
+      "[寝|ね]る[直前|ちょくぜん]に、[熱|あつ]いお[風呂|ふろ]に[入|はい]ってもらう。",
+      "[朝|あさ][起|お]きたら、[日光|にっこう]を[浴|あ]びてもらう。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "बिहानको घाम, दिउँसो सक्रिय बस्नु र राति शान्त–अँध्यारो कोठाले निद्रा राम्रो हुन्छ।",
+      "en": "Morning light, daytime activity and a quiet dark room help sleep."
+    },
+    "optionNotes": [
+      {
+        "ne": "उज्यालो स्क्रिनले निद्रा भगाउँछ।",
+        "en": "A bright screen keeps you awake."
+      },
+      {
+        "ne": "क्याफिनले निद्रा बिगार्छ।",
+        "en": "Caffeine disturbs sleep."
+      },
+      {
+        "ne": "साँझ लामो निदाउँदा राति निद्रा लाग्दैन।",
+        "en": "A long evening nap makes night sleep harder."
+      },
+      {
+        "ne": "धेरै तातो पानीले शरीर जगाउँछ।",
+        "en": "A very hot bath wakes the body up."
+      },
+      {
+        "ne": "सही। घामले शरीरको घडी मिलाउँछ।",
+        "en": "Correct. Sunlight resets the body clock."
+      }
+    ],
+    "keyPhrase": "[朝|あさ]、[日光|にっこう]を[浴|あ]びる"
+  },
+  {
+    "id": "q-seikatsu-shokuchudoku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[食中毒|しょくちゅうどく|h][予防|よぼう|h]の[三|さん][原則|げんそく|h]「つけない、[増|ふ]やさない、やっつける」のうち、「やっつける」に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[調理|ちょうり]の[前|まえ]に、[手|て]をよく[洗|あら]う。",
+      "[食品|しょくひん]の[中心|ちゅうしん]まで、[十分|じゅうぶん]に[加熱|かねつ]する。",
+      "[買|か]った[食品|しょくひん]を、すぐ[冷蔵|れいぞう][庫|こ]に[入|い]れる。",
+      "[肉|にく]と[野菜|やさい]で、まな[板|いた]を[分|わ]ける。",
+      "[作|つく]った[料理|りょうり]を、[早|はや]めに[食|た]べる。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "つけない = नसार्ने, 増やさない = बढ्न नदिने, やっつける = तापले मार्ने।",
+      "en": "Do not transfer, do not let grow, and kill with heat."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो \"つけない\" हो।",
+        "en": "This is \"do not transfer\"."
+      },
+      {
+        "ne": "सही। तापले कीटाणु मार्छ।",
+        "en": "Correct. Heat kills germs."
+      },
+      {
+        "ne": "यो \"増やさない\" हो।",
+        "en": "This is \"do not let them grow\"."
+      },
+      {
+        "ne": "यो \"つけない\" हो।",
+        "en": "This is \"do not transfer\"."
+      },
+      {
+        "ne": "यो \"増やさない\" हो।",
+        "en": "This is \"do not let them grow\"."
+      }
+    ],
+    "keyPhrase": "つけない、[増|ふ]やさない、やっつける"
+  }
+]

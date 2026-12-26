@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q-songen-advocacy",
+    "type": "question",
+    "origin": "practice",
+    "subject": "songen",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][福祉職|ふくししょく|h]が[行|おこな]うアドボカシー（[権利|けんり|h][擁護|ようご|h]）として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[施設|しせつ|h]の[決|き]まりに[従|したが]うように、[利用者|りようしゃ]を[説得|せっとく]する。",
+      "[利用者|りようしゃ]の[思|おも]いを[代|か]わりに[伝|つた]え、[権利|けんり|h]を[守|まも]る。",
+      "[利用者|りようしゃ]の[代|か]わりに、[職員|しょくいん]が[生活|せいかつ]の[方針|ほうしん]を[決|き]める。",
+      "[利用者|りようしゃ]の[不満|ふまん]を、[記録|きろく]に[残|のこ]さないようにする。",
+      "[家族|かぞく]の[希望|きぼう]を、[利用者|りようしゃ]の[希望|きぼう]より[優先|ゆうせん]する。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "アドボカシー (権利擁護) भनेको व्यक्तिको इच्छा बुझेर उहाँको तर्फबाट बोल्नु र अधिकार जोगाउनु हो।",
+      "en": "Advocacy means understanding the person's wishes, speaking for them and protecting their rights."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो संस्थाको सुविधा हो, व्यक्तिको अधिकार होइन।",
+        "en": "This serves the facility, not the person's rights."
+      },
+      {
+        "ne": "सही। आफ्नो कुरा भन्न गाह्रो हुने व्यक्तिको पक्षमा बोल्नु アドボカシー हो।",
+        "en": "Correct. Advocacy means speaking up for a person who finds it hard to do so."
+      },
+      {
+        "ne": "निर्णय गर्ने व्यक्ति स्वयं हो, कर्मचारी होइन।",
+        "en": "The person decides, not the staff."
+      },
+      {
+        "ne": "गुनासो लुकाउँदा अधिकार जोगिँदैन।",
+        "en": "Hiding complaints does not protect rights."
+      },
+      {
+        "ne": "परिवारको भन्दा व्यक्तिको इच्छा पहिले आउँछ।",
+        "en": "The person's own wishes come before the family's."
+      }
+    ],
+    "keyPhrase": "[利用者|りようしゃ]の[権利|けんり|h]を[守|まも]る"
+  },
+  {
+    "id": "q-songen-normalization",
+    "type": "question",
+    "origin": "practice",
+    "subject": "songen",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "ノーマライゼーションの[考|かんが]え[方|かた]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[障害|しょうがい|h]のある[人|ひと]を、[地域|ちいき]から[離|はな]れた[大|おお]きな[施設|しせつ|h]に[集|あつ]める。",
+      "[障害|しょうがい|h]のある[人|ひと]が、[障害|しょうがい|h]のない[人|ひと]と[同|おな]じ[能力|のうりょく]を[持|も]つようにする。",
+      "[障害|しょうがい|h]があっても、[地域|ちいき]で[普通|ふつう]の[生活|せいかつ]を[送|おく]れる[社会|しゃかい]にする。",
+      "[障害|しょうがい|h]のある[人|ひと]への[支援|しえん|h]を、[家族|かぞく]だけに[任|まか]せるようにする。",
+      "[障害|しょうがい|h]のある[人|ひと]の[生活|せいかつ]を、[専門|せんもん][職|しょく]がすべて[決|き]めるようにする。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "ノーマライゼーション को अर्थ अपाङ्गता भएको व्यक्तिले पनि समुदायमा अरू जस्तै सामान्य जीवन बिताउन सक्ने समाज बनाउनु हो।",
+      "en": "Normalization means building a society where people with disabilities live ordinary lives in the community."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो ठीक उल्टो सोच हो।",
+        "en": "This is the opposite idea."
+      },
+      {
+        "ne": "व्यक्तिलाई होइन, समाज र वातावरणलाई बदल्ने सोच हो।",
+        "en": "It is about changing society, not making the person \"normal\"."
+      },
+      {
+        "ne": "सही। अपाङ्गता भए पनि सबैसँगै सामान्य जीवन बिताउन पाउनुपर्छ।",
+        "en": "Correct. People with disabilities should be able to live ordinary lives in the community."
+      },
+      {
+        "ne": "समाज मिलेर सहयोग गर्ने सोच हो।",
+        "en": "Support is shared by society, not left to the family."
+      },
+      {
+        "ne": "आफ्नो जीवन आफैँ रोज्न पाउनु महत्त्वपूर्ण छ।",
+        "en": "Choosing one's own life is important."
+      }
+    ],
+    "keyPhrase": "[地域|ちいき]で[普通|ふつう]の[生活|せいかつ]を[送|おく]る"
+  },
+  {
+    "id": "q-kihon-himitsu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "社会福祉士及び介護福祉士法 (MHLW law database)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82021000",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][福祉士|ふくしし]の[秘密|ひみつ|h][保持|ほじ][義務|ぎむ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[名前|なまえ]を[出|だ]せば、SNSに[利用者|りようしゃ]の[様子|ようす]を[書|か]いてよい。",
+      "[友人|ゆうじん]に[話|はな]すときは、[秘密|ひみつ|h]を[守|まも]る[必要|ひつよう]はない。",
+      "[仕事|しごと]を[辞|や]めた[後|あと]は、[利用者|りようしゃ]の[秘密|ひみつ|h]を[話|はな]してよい。",
+      "[利用者|りようしゃ]の[家族|かぞく]には、どんなことでも[話|はな]してよい。",
+      "[仕事|しごと]を[辞|や]めた[後|あと]も、[利用者|りようしゃ]の[秘密|ひみつ|h]を[守|まも]る。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "社会福祉士及び介護福祉士法 को धारा 46 ले कामको क्रममा थाहा पाएको गोप्य कुरा उचित कारणबिना भन्न रोक्छ। काम छोडेपछि पनि यही नियम हुन्छ।",
+      "en": "Article 46 forbids revealing secrets learned at work without good reason, even after leaving."
+    },
+    "optionNotes": [
+      {
+        "ne": "SNS मा राख्नु गोपनीयता उल्लङ्घन हो।",
+        "en": "Posting about a resident online breaks confidentiality."
+      },
+      {
+        "ne": "साथीलाई भन्नु पनि मिल्दैन।",
+        "en": "Telling friends is also not allowed."
+      },
+      {
+        "ne": "काम छोडेपछि पनि गोपनीयता राख्नुपर्छ।",
+        "en": "Confidentiality continues after leaving."
+      },
+      {
+        "ne": "परिवारलाई पनि व्यक्तिको सहमतिबिना सबै भन्न मिल्दैन।",
+        "en": "Not everything may be told to the family without consent."
+      },
+      {
+        "ne": "सही। ऐनको धारा 46 अनुसार काम छोडेपछि पनि लागू हुन्छ।",
+        "en": "Correct. Article 46 of the Act applies even after leaving the work."
+      }
+    ],
+    "keyPhrase": "[秘密|ひみつ|h]を[守|まも]る"
+  },
+  {
+    "id": "q-kihon-shishitsu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "社会福祉士及び介護福祉士法 (MHLW law database)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82021000",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[社会|しゃかい][福祉士|ふくしし][及|およ]び[介護|かいご][福祉士|ふくしし][法|ほう]に[定|さだ]められた[介護|かいご][福祉士|ふくしし]の[責務|せきむ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[介護|かいご]に[関|かん]する[知識|ちしき]と[技能|ぎのう]の[向上|こうじょう|h]に[努|つと]める。",
+      "[利用者|りようしゃ]の[財産|ざいさん|h]を[家族|かぞく]の[代|か]わりに[管理|かんり]する。",
+      "[介護|かいご]サービスの[利用|りよう][料|りょう]を[自分|じぶん]で[決|き]める。",
+      "[医師|いし]の[代|か]わりに[利用者|りようしゃ]の[病気|びょうき]を[診断|しんだん|h]する。",
+      "5[年|ねん]ごとに[介護|かいご][福祉士|ふくしし]の[資格|しかく]を[更新|こうしん]する。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "यो ऐनमा इमानदार काम, विश्वास नबिगार्ने, गोपनीयता, सहकार्य र ज्ञान–सीप बढाउने कर्तव्य छन्।",
+      "en": "The Act lists duties: sincerity, not harming trust, confidentiality, cooperation and improving one's skills."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। धारा 47-2 (資質向上の責務) मा छ।",
+        "en": "Correct. This is Article 47-2, the duty to improve one's skills."
+      },
+      {
+        "ne": "सम्पत्ति व्यवस्थापन यस ऐनको कर्तव्य होइन।",
+        "en": "Managing property is not a duty in this Act."
+      },
+      {
+        "ne": "शुल्क केयरवर्करले तोक्दैन।",
+        "en": "Care workers do not set fees."
+      },
+      {
+        "ne": "रोग पत्ता लगाउने काम डाक्टरको हो।",
+        "en": "Diagnosis is the doctor's job."
+      },
+      {
+        "ne": "介護福祉士 को योग्यता नवीकरण गर्नुपर्ने नियम छैन।",
+        "en": "The qualification has no renewal requirement."
+      }
+    ],
+    "keyPhrase": "[知識|ちしき]と[技能|ぎのう]の[向上|こうじょう|h]に[努|つと]める"
+  },
+  {
+    "id": "q-kihon-meisho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "社会福祉士及び介護福祉士法 (MHLW law database)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82021000",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[介護|かいご][福祉士|ふくしし]の[資格|しかく]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[働|はたら]く[施設|しせつ|h]が[変|か]わると、もう[一度|いちど][試験|しけん]を[受|う]ける。",
+      "65[歳|さい]になると、[介護|かいご][福祉士|ふくしし]の[資格|しかく]を[失|うしな]う。",
+      "[資格|しかく]の[登録|とうろく|h]をしなくても、[介護|かいご][福祉士|ふくしし]と[名乗|なの]れる。",
+      "[介護|かいご][福祉士|ふくしし]でない[人|ひと]は、[介護|かいご][福祉士|ふくしし]の[名称|めいしょう|h]を[使|つか]えない。",
+      "[介護|かいご][福祉士|ふくしし]でない[人|ひと]は、[介護|かいご]の[仕事|しごと]ができない。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "介護福祉士 नाम प्रयोग गर्न मात्र सीमित योग्यता हो। काम नै रोक्ने (業務独占) योग्यता होइन।",
+      "en": "Kaigo Fukushishi is a protected title, not a licence that reserves the work itself."
+    },
+    "optionNotes": [
+      {
+        "ne": "कार्यस्थल फेरिँदा फेरि परीक्षा दिनु पर्दैन।",
+        "en": "Changing workplace does not require a new exam."
+      },
+      {
+        "ne": "उमेरका कारण योग्यता गुम्दैन।",
+        "en": "Age does not end the qualification."
+      },
+      {
+        "ne": "परीक्षा पास गरेर दर्ता गरेपछि मात्र यो नाम प्रयोग गर्न मिल्छ।",
+        "en": "You must register before using the title."
+      },
+      {
+        "ne": "सही। यसलाई 名称独占 भनिन्छ (धारा 48)।",
+        "en": "Correct. This is a protected title (Article 48)."
+      },
+      {
+        "ne": "योग्यता नभए पनि हेरचाहको काम गर्न मिल्छ।",
+        "en": "People without the qualification can still do care work."
+      }
+    ],
+    "keyPhrase": "[介護|かいご][福祉士|ふくしし]の[名称|めいしょう|h]"
+  },
+  {
+    "id": "q-kihon-kosoku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "高齢者虐待防止マニュアル (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12304250/001452979.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[緊急|きんきゅう]やむを[得|え]ず[身体|しんたい][拘束|こうそく|h]を[行|おこな]うときの3つの[要件|ようけん]に[含|ふく]まれるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[継続|けいぞく|h][性|せい]",
+      "[計画|けいかく][性|せい]",
+      "[経済|けいざい][性|せい]",
+      "[一時|いちじ][性|せい]",
+      "[効率|こうりつ|h][性|せい]"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "तीन शर्त: 切迫性 (ज्यानको तत्काल खतरा), 非代替性 (अर्को उपाय नभएको), 一時性 (अस्थायी)। तीनै पूरा हुनुपर्छ र रेकर्ड राख्नुपर्छ।",
+      "en": "The three conditions are imminent danger, no alternative, and temporary. All three are needed, and it must be recorded."
+    },
+    "optionNotes": [
+      {
+        "ne": "लगातार गर्नु उल्टो हो; छोटो समय मात्र हुनुपर्छ।",
+        "en": "Continuing is the opposite of \"temporary\"."
+      },
+      {
+        "ne": "यो तीन शर्तमा पर्दैन।",
+        "en": "This is not one of the three conditions."
+      },
+      {
+        "ne": "खर्च घटाउनु कारण हुन सक्दैन।",
+        "en": "Saving cost is not a reason."
+      },
+      {
+        "ne": "सही। छोटो समयका लागि मात्र हुनुपर्छ।",
+        "en": "Correct. It must be temporary."
+      },
+      {
+        "ne": "काम छिटो सक्न बाँध्न मिल्दैन।",
+        "en": "Efficiency is never a reason for restraint."
+      }
+    ],
+    "keyPhrase": "[切迫|せっぱく|h][性|せい]・[非|ひ][代替|だいたい|h][性|せい]・[一|いち][時|じ][性|せい]"
+  },
+  {
+    "id": "q-kihon-hyojun",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護現場における感染対策の手引き (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12300000/001149870.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[標準|ひょうじゅん|h][予防|よぼう|h][策|さく]（スタンダード・プリコーション）で、[感染|かんせん|h]の[可能|かのう][性|せい]があるものとして[扱|あつか]うものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[便|びん]",
+      "[汗|あせ]",
+      "[髪|かみ]の[毛|け]",
+      "[傷|きず]のない[皮膚|ひふ|h]",
+      "[切|き]った[爪|つめ|h]"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "標準予防策 मा रोग भए पनि नभए पनि रगत, शरीरको तरल (पसिना बाहेक), दिसा–पिसाब, घाउ भएको छाला र भित्री झिल्लीलाई सङ्क्रमण हुन सक्ने मानिन्छ।",
+      "en": "Standard precautions treat blood, body fluids except sweat, excretions, broken skin and mucous membranes as infectious for everyone."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। दिसा, रगत, थुक आदि भिजेका कुरा सबै सङ्क्रमण हुन सक्ने मानिन्छ।",
+        "en": "Correct. Stool, blood, saliva and other moist body substances are treated as infectious."
+      },
+      {
+        "ne": "शरीरको तरलमध्ये पसिना यसमा पर्दैन।",
+        "en": "Sweat is the exception among body fluids."
+      },
+      {
+        "ne": "सुकेको कपाल यसको मुख्य वस्तु होइन।",
+        "en": "Hair is not a target."
+      },
+      {
+        "ne": "घाउ भएको छाला पर्छ, घाउ नभएको पर्दैन।",
+        "en": "Broken skin counts, intact skin does not."
+      },
+      {
+        "ne": "काटेको नङ यसको मुख्य वस्तु होइन।",
+        "en": "Cut nails are not a target."
+      }
+    ],
+    "keyPhrase": "[汗|あせ]を[除|のぞ]く[体液|たいえき]"
+  },
+  {
+    "id": "q-kihon-kekkaku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護現場における感染対策の手引き (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12300000/001149870.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[結核|けっかく|h]の[主|おも]な[感染|かんせん|h][経路|けいろ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[飛沫|ひまつ|h][感染|かんせん|h]",
+      "[空気|くうき][感染|かんせん|h]",
+      "[血液|けつえき][感染|かんせん|h]",
+      "[経口|けいこう|h][感染|かんせん|h]",
+      "[接触|せっしょく|h][感染|かんせん|h]"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "टीबी (結核) हावाबाट सर्छ। दादुरा (麻しん) र ठेउला (水痘) पनि हावाबाट सर्छन्।",
+      "en": "Tuberculosis is airborne. Measles and chickenpox are also airborne."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो इन्फ्लुएन्जाको मुख्य बाटो हो।",
+        "en": "This is the main route for influenza."
+      },
+      {
+        "ne": "सही। टीबी हावाबाट सर्छ।",
+        "en": "Correct. Tuberculosis spreads through the air."
+      },
+      {
+        "ne": "यो रगतबाट सर्ने हेपाटाइटिस बी जस्ता रोगको बाटो हो।",
+        "en": "This is for blood-borne diseases such as hepatitis B."
+      },
+      {
+        "ne": "यो दूषित खाना–पानीबाट सर्ने बाटो हो।",
+        "en": "This is spread through contaminated food or water."
+      },
+      {
+        "ne": "यो 疥癬 वा नोरोभाइरसको बाटो हो।",
+        "en": "This is the route for scabies or norovirus."
+      }
+    ],
+    "keyPhrase": "[結核|けっかく|h]は[空気|くうき][感染|かんせん|h]"
+  },
+  {
+    "id": "q-kihon-hiyari",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "ヒヤリ・ハット[報告|ほうこく][書|しょ]を[書|か]く[目的|もくてき]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "ミスをした[職員|しょくいん]の[責任|せきにん]を、はっきりさせる。",
+      "[事故|じこ]が[起|お]きた[後|あと]の、[裁判|さいばん]の[準備|じゅんび]をする。",
+      "[事故|じこ]を[防|ふせ]ぐために、[情報|じょうほう]をチームで[共有|きょうゆう|h]する。",
+      "[職員|しょくいん]の[給料|きゅうりょう]を[決|き]めるための、[資料|しりょう]にする。",
+      "[利用者|りようしゃ]の[家族|かぞく]に、[書|か]いた[報告|ほうこく][書|しょ]を[配|くば]る。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "ヒヤリ・ハット भनेको दुर्घटना हुन लागेको तर नभएको घटना हो। कारण खोजेर सबैले थाहा पाउँदा दुर्घटना घट्छ।",
+      "en": "A near miss is an event that almost became an accident. Sharing causes helps the team prevent accidents."
+    },
+    "optionNotes": [
+      {
+        "ne": "व्यक्तिलाई दोष लगाउनु उद्देश्य होइन।",
+        "en": "Blaming a person is not the purpose."
+      },
+      {
+        "ne": "दुर्घटना हुनुअघिको घटना लेखिन्छ।",
+        "en": "It records near misses, before an accident."
+      },
+      {
+        "ne": "सही। दोष लगाउन होइन, दुर्घटना रोक्न लेखिन्छ।",
+        "en": "Correct. It is written to prevent accidents, not to blame."
+      },
+      {
+        "ne": "तलब तोक्ने कागज होइन।",
+        "en": "It is not for deciding pay."
+      },
+      {
+        "ne": "यो कर्मचारीबीच सिक्नका लागि हो।",
+        "en": "It is for staff learning, not for handing out to families."
+      }
+    ],
+    "keyPhrase": "[情報|じょうほう]をチームで[共有|きょうゆう|h]する"
+  },
+  {
+    "id": "q-kihon-gengo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[言語|げんご|h][聴覚|ちょうかく|h][士|し]の[業務|ぎょうむ]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[立|た]つことや[歩|ある]くことの[訓練|くんれん|h]を[行|おこな]う。",
+      "[利用者|りようしゃ]に[合|あ]った[義歯|ぎし|h]を[作|つく]って[直|なお]す。",
+      "[医師|いし]の[処方|しょほう]せんを[見|み]て[薬|くすり]を[用意|ようい]する。",
+      "[栄養|えいよう|h]を[考|かんが]えて[食事|しょくじ]の[計画|けいかく]を[立|た]てる。",
+      "[話|はな]すことや[飲|の]み[込|こ]むことの[訓練|くんれん|h]を[行|おこな]う。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "कसको काम के हो भन्ने थाहा भए, निल्न गाह्रो हुने व्यक्तिबारे कससँग सल्लाह गर्ने थाहा हुन्छ।",
+      "en": "Knowing each role tells you whom to consult, for example about swallowing."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 理学療法士 (PT) को काम हो।",
+        "en": "This is a physiotherapist's work."
+      },
+      {
+        "ne": "यो 歯科技工士 को काम हो।",
+        "en": "This is a dental technician's work."
+      },
+      {
+        "ne": "यो 薬剤師 को काम हो।",
+        "en": "This is a pharmacist's work."
+      },
+      {
+        "ne": "यो 管理栄養士 को काम हो।",
+        "en": "This is a dietitian's work."
+      },
+      {
+        "ne": "सही। 言語聴覚士 (ST) ले बोल्ने र निल्ने अभ्यास गराउँछन्।",
+        "en": "Correct. Speech therapists train speaking and swallowing."
+      }
+    ],
+    "keyPhrase": "[話|はな]すことや[飲|の]み[込|こ]むことの[訓練|くんれん|h]"
+  }
+]

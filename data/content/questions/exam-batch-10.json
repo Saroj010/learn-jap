@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q-hattatsu-teiketto",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[糖尿|とうにょう|h][病|びょう]の[薬|くすり]を[使|つか]っている[高齢|こうれい][者|しゃ]に、[低|てい][血糖|けっとう|h]が[起|お]きたときの[症状|しょうじょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[皮膚|ひふ|h]や[白目|しろめ]の[黄|き]ばみ",
+      "[片方|かたほう]の[足|あし]だけのむくみ",
+      "[尿|にょう]の[量|りょう]の[増加|ぞうか]",
+      "[強|つよ]いのどの[渇|かわ|h]き",
+      "[冷|ひ]や[汗|あせ]や[手|て]のふるえ"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "चिसो पसिना, काँप्नु, मुटु ढुकढुक, अलमल देखिए तुरुन्त नर्सलाई भन्नुहोस्।",
+      "en": "If you see cold sweat, trembling, a fast heartbeat or confusion, tell a nurse at once."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 黄疸 हो।",
+        "en": "This is jaundice."
+      },
+      {
+        "ne": "यो 低血糖 को लक्षण होइन।",
+        "en": "This is not a sign of low blood sugar."
+      },
+      {
+        "ne": "यो चिनी धेरै (高血糖) हुँदा देखिन्छ।",
+        "en": "This is seen with high blood sugar."
+      },
+      {
+        "ne": "यो चिनी धेरै (高血糖) हुँदा देखिन्छ।",
+        "en": "This is seen with high blood sugar."
+      },
+      {
+        "ne": "सही। रगतमा चिनी घटेको सङ्केत।",
+        "en": "Correct. Signs that blood sugar is low."
+      }
+    ],
+    "keyPhrase": "[冷|ひ]や[汗|あせ]・[手|て]のふるえ"
+  },
+  {
+    "id": "q-ninchisho-lewy",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "レビー[小体型|しょうたいがた|h][認知症|にんちしょう|h]に[特徴|とくちょう][的|てき]な[症状|しょうじょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[実際|じっさい]にはいない[人|ひと]や[動物|どうぶつ]が[見|み]える。",
+      "[話|はな]し[言葉|ことば]が[急|きゅう]に[全|まった]く[出|で]なくなる。",
+      "[若|わか]いころの[出来事|できごと]から[忘|わす]れていく。",
+      "[同|おな]じ[時刻|じこく]に[同|おな]じ[行動|こうどう]を[繰|く]り[返|かえ]す。",
+      "[脳|のう][梗塞|こうそく|h]のたびに[段階|だんかい|h][的|てき]に[悪|わる]くなる。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "幻視 सँगै पार्किन्सन जस्तो चाल, लड्ने, र दिनअनुसार अवस्था फेरिने लक्षण हुन्छ।",
+      "en": "Along with visual hallucinations there are Parkinson-like movement, falls and changes from day to day."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। यसलाई 幻視 भनिन्छ।",
+        "en": "Correct. This is called visual hallucination."
+      },
+      {
+        "ne": "यो मुख्य लक्षण होइन।",
+        "en": "This is not a main feature."
+      },
+      {
+        "ne": "पुरानो सम्झना धेरै समय रहन्छ।",
+        "en": "Old memories usually stay longer."
+      },
+      {
+        "ne": "यो 前頭側頭型 मा धेरै देखिन्छ।",
+        "en": "This is typical of the frontotemporal type."
+      },
+      {
+        "ne": "यो 血管性 मा देखिन्छ।",
+        "en": "This is seen in the vascular type."
+      }
+    ],
+    "keyPhrase": "[実際|じっさい]にはないものが[見|み]える（[幻視|げんし|h]）"
+  },
+  {
+    "id": "q-ninchisho-ftd",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[前頭|ぜんとう|h][側頭|そくとう|h][型|がた][認知症|にんちしょう|h]に[特徴|とくちょう][的|てき]な[症状|しょうじょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "いない[人|ひと]が[部屋|へや]の[中|なか]に[見|み]える。",
+      "[手足|てあし]がふるえて[動|うご]きが[遅|おそ]くなる。",
+      "[初|はじ]めから[場所|ばしょ]が[分|わ]からなくなる。",
+      "[同|おな]じ[行動|こうどう]を[何|なん][度|ど]も[繰|く]り[返|かえ]す。",
+      "[感情|かんじょう]がおだやかで[変化|へんか]がない。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "स्वभाव फेरिने, सामाजिक नियम बिर्सने र उही काम दोहोर्‍याउने लक्षण हुन्छ। जबरजस्ती नरोक्नुहोस्।",
+      "en": "Personality changes, social rules are lost and actions repeat. Do not stop the person by force."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो レビー小体型 को लक्षण हो।",
+        "en": "This is a feature of the Lewy body type."
+      },
+      {
+        "ne": "यो レビー小体型 मा देखिन सक्छ।",
+        "en": "This can be seen in the Lewy body type."
+      },
+      {
+        "ne": "यो アルツハイマー型 मा बढी देखिन्छ।",
+        "en": "This is more typical of the Alzheimer's type."
+      },
+      {
+        "ne": "सही। यसलाई 常同行動 भनिन्छ।",
+        "en": "Correct. This is stereotyped behaviour."
+      },
+      {
+        "ne": "व्यक्तित्व र व्यवहार फेरिन्छ।",
+        "en": "Personality and behaviour change."
+      }
+    ],
+    "keyPhrase": "[同|おな]じ[行動|こうどう]を[繰|く]り[返|かえ]す（[常同|じょうどう|h][行動|こうどう]）"
+  },
+  {
+    "id": "q-ninchisho-kekkan",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[血管性|けっかんせい|h][認知症|にんちしょう|h]の[特徴|とくちょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "20[歳|さい][代|だい]に[最|もっと]も[多|おお]く[発症|はっしょう]する。",
+      "[手足|てあし]の[麻痺|まひ|h]が[起|お]こることはない。",
+      "[段階|だんかい|h][的|てき]に[症状|しょうじょう]が[進|すす]むことが[多|おお]い。",
+      "[生活|せいかつ][習慣|しゅうかん][病|びょう]との[関係|かんけい]はない。",
+      "[原因|げんいん]は[脳|のう]の[細胞|さいぼう]の[自然|しぜん]な[老化|ろうか|h]である。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "脳梗塞 वा 脳出血 ले हुन्छ। सक्ने र नसक्ने कुरा मिसिएको (まだら) अवस्था देखिन्छ।",
+      "en": "It is caused by stroke or bleeding. Some abilities stay while others are lost."
+    },
+    "optionNotes": [
+      {
+        "ne": "मुख्यतः बुढ्यौलीमा हुन्छ।",
+        "en": "It mainly occurs in older age."
+      },
+      {
+        "ne": "लकवा पनि हुन सक्छ।",
+        "en": "Paralysis can occur."
+      },
+      {
+        "ne": "सही। स्ट्रोक हुँदा खुट्किलो जस्तै बिग्रिन्छ।",
+        "en": "Correct. It worsens in steps with each stroke."
+      },
+      {
+        "ne": "उच्च रक्तचाप आदिसँग सम्बन्ध छ।",
+        "en": "It is linked to conditions such as high blood pressure."
+      },
+      {
+        "ne": "कारण 脳梗塞 वा 脳出血 हो।",
+        "en": "The cause is stroke or bleeding."
+      }
+    ],
+    "keyPhrase": "[段階|だんかい|h][的|てき]に[進|すす]む"
+  },
+  {
+    "id": "q-ninchisho-chukaku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[認知症|にんちしょう|h]の[中核|ちゅうかく|h][症状|しょうじょう]に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[気分|きぶん]が[落|お]ち[込|こ]んで[泣|な]く。",
+      "[今|いま]いる[場所|ばしょ]が[分|わ]からない。",
+      "[夜|よる]になっても[眠|ねむ]れない。",
+      "[介護|かいご]をする[人|ひと]に[怒鳴|どな]る。",
+      "[物|もの]を[盗|と]られたと[訴|うった|h]える。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "मुख्य लक्षण दिमागको परिवर्तनबाट हुन्छ: स्मरण, समय–ठाउँ, निर्णय, योजना। BPSD मा वातावरण र मनको असर हुन्छ।",
+      "en": "Core symptoms come from changes in the brain: memory, orientation, judgement, planning. BPSD is influenced by surroundings and feelings."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो BPSD हो।",
+        "en": "This is BPSD."
+      },
+      {
+        "ne": "सही। यो 見当識障害 हो।",
+        "en": "Correct. This is disorientation."
+      },
+      {
+        "ne": "यो BPSD हो।",
+        "en": "This is BPSD."
+      },
+      {
+        "ne": "यो BPSD हो।",
+        "en": "This is BPSD."
+      },
+      {
+        "ne": "यो BPSD (物盗られ妄想) हो।",
+        "en": "This is BPSD (delusion of theft)."
+      }
+    ],
+    "keyPhrase": "[見当識|けんとうしき|h][障害|しょうがい|h]は[中核|ちゅうかく|h][症状|しょうじょう]"
+  },
+  {
+    "id": "q-ninchisho-mci",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[軽度|けいど|h][認知|にんち][障害|しょうがい|h]（MCI）の[説明|せつめい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[物忘|ものわす]れはあるが、[日常|にちじょう][生活|せいかつ]はほぼ[自立|じりつ]している。",
+      "[生|う]まれたときから、[知的|ちてき|h]な[障害|しょうがい|h]がある。",
+      "[必|かなら]ず[一|いち][年|ねん][以内|いない]に、[認知症|にんちしょう|h]になる[状態|じょうたい]である。",
+      "[一時|いちじ][的|てき]に、[意識|いしき]がはっきりしない[状態|じょうたい]である。",
+      "[物忘|ものわす]れがひどく、[常|つね]に[介護|かいご]が[必要|ひつよう]である。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "MCI मा बिर्सने समस्या हुन्छ तर दैनिक जीवन लगभग आफैँ चल्छ। चाँडो थाहा पाउनु राम्रो।",
+      "en": "With MCI there is forgetfulness, but daily life is mostly independent. Early notice is helpful."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। डिमेन्सिया हुनुअघिको बीचको अवस्था।",
+        "en": "Correct. It is a stage between normal ageing and dementia."
+      },
+      {
+        "ne": "यो 知的障害 हो।",
+        "en": "This is intellectual disability."
+      },
+      {
+        "ne": "सबैलाई डिमेन्सिया हुँदैन, फर्कन पनि सक्छ।",
+        "en": "Not everyone develops dementia, and some improve."
+      },
+      {
+        "ne": "यो せん妄 हो।",
+        "en": "This is delirium."
+      },
+      {
+        "ne": "यो डिमेन्सिया बढेको अवस्था हो।",
+        "en": "This is advanced dementia."
+      }
+    ],
+    "keyPhrase": "[日常|にちじょう][生活|せいかつ]はほぼ[自立|じりつ]"
+  },
+  {
+    "id": "q-ninchisho-kihonho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "認知症基本法の概要 (MHLW)",
+      "url": "https://www.mhlw.go.jp/content/12300000/001119099.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[認知症|にんちしょう|h][基本|きほん][法|ほう]（[共生|きょうせい|h][社会|しゃかい]の[実現|じつげん]を[推進|すいしん]するための[認知症|にんちしょう|h][基本|きほん][法|ほう]）の[内容|ないよう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[認知症|にんちしょう|h]の[人|ひと]が[地域|ちいき]から[離|はな]れ、[専門|せんもん]の[施設|しせつ|h]で[暮|く]らすようにする。",
+      "[認知症|にんちしょう|h]の[人|ひと]の[意見|いけん]を[聞|き]かずに、[国|くに]だけで[計画|けいかく]を[決|き]める。",
+      "[認知症|にんちしょう|h]の[人|ひと]の[家族|かぞく]に、[介護|かいご]をする[法律|ほうりつ][上|じょう]の[罰則|ばっそく|h]を[定|さだ]める。",
+      "[認知症|にんちしょう|h]の[人|ひと]が[尊厳|そんげん|h]を[保|たも]ち、[希望|きぼう]を[持|も]って[暮|く]らせるようにする。",
+      "[認知症|にんちしょう|h]の[人|ひと]が[仕事|しごと]や[社会|しゃかい][活動|かつどう]をやめるように、[計画|けいかく]を[立|た]てる。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "यो ऐन 2024 जनवरी 1 देखि लागू भयो। डिमेन्सिया भएको व्यक्ति मर्यादा र आशासहित बाँच्ने समाज बनाउने उद्देश्य हो।",
+      "en": "The law took effect on 1 January 2024. It aims for a society where people with dementia live with dignity and hope."
+    },
+    "optionNotes": [
+      {
+        "ne": "सँगै बस्ने समाज (共生社会) बनाउने ऐन हो।",
+        "en": "The law is for living together in society."
+      },
+      {
+        "ne": "व्यक्ति र परिवारको विचार सुनेर योजना बनाइन्छ।",
+        "en": "Plans are made after hearing people with dementia and their families."
+      },
+      {
+        "ne": "परिवारलाई सजाय दिने ऐन होइन।",
+        "en": "It does not punish families."
+      },
+      {
+        "ne": "सही। यो ऐनको मूल उद्देश्य हो।",
+        "en": "Correct. This is the core aim of the law."
+      },
+      {
+        "ne": "समाजमा भाग लिन पाउने अवसर दिने हो।",
+        "en": "It supports taking part in society."
+      }
+    ],
+    "keyPhrase": "[尊厳|そんげん|h]を[保|たも]ち、[希望|きぼう]を[持|も]って[暮|く]らす"
+  },
+  {
+    "id": "q-ninchisho-nyuyoku",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[認知症|にんちしょう|h]の[利用者|りようしゃ]が「お[風呂|ふろ]には[入|はい]らない」と[言|い]ったときの[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[入|はい]らないと[病気|びょうき]になると[言|い]って、[怖|こわ]がらせる。",
+      "[理由|りゆう]を[聞|き]き、[時間|じかん]をおいてもう[一度|いちど][誘|さそ]う。",
+      "[本人|ほんにん]の[希望|きぼう]なので、[今後|こんご]は[入浴|にゅうよく]に[誘|さそ]わない。",
+      "[何|なに]も[言|い]わないで、[急|きゅう]に[服|ふく]を[脱|ぬ]がせる。",
+      "[決|き]められた[日|ひ]なので、すぐに[浴室|よくしつ|h]へ[連|つ]れて[行|い]く。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "चिसो, लाज, थकाइ, नबुझेको आदि कारण हुन सक्छ। खुट्टा मात्र धुने जस्ता विकल्प पनि दिनुहोस्।",
+      "en": "Cold, embarrassment, tiredness or not understanding may be the reason. Offer options such as a foot bath."
+    },
+    "optionNotes": [
+      {
+        "ne": "डर देखाउनु हुँदैन।",
+        "en": "Do not use fear."
+      },
+      {
+        "ne": "सही। कारण बुझ्ने र समय दिने।",
+        "en": "Correct. Find the reason and give time."
+      },
+      {
+        "ne": "सधैँका लागि छोड्नु पनि राम्रो होइन।",
+        "en": "Giving up for good is not suitable."
+      },
+      {
+        "ne": "धेरै डर र अपमान हुन्छ।",
+        "en": "This causes great fear and shame."
+      },
+      {
+        "ne": "जबरजस्ती गर्दा डर र अविश्वास बढ्छ।",
+        "en": "Forcing increases fear and mistrust."
+      }
+    ],
+    "keyPhrase": "[理由|りゆう]を[聞|き]き、[時間|じかん]をおく"
+  },
+  {
+    "id": "q-ninchisho-relocation",
+    "type": "question",
+    "origin": "practice",
+    "subject": "ninchisho",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[認知症|にんちしょう|h]の[人|ひと]が[施設|しせつ|h]に[入所|にゅうしょ]したときに、[環境|かんきょう]の[変化|へんか]による[混乱|こんらん]を[少|すく]なくする[対応|たいおう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[自宅|じたく]での[習慣|しゅうかん]をやめてもらう。",
+      "[家族|かぞく]の[話|はなし]をしないようにする。",
+      "[職員|しょくいん]を[毎日|まいにち][違|ちが]う[人|ひと]に[変|か]える。",
+      "[部屋|へや]の[場所|ばしょ]を[毎週|まいしゅう][変|か]えてみる。",
+      "[自宅|じたく]で[使|つか]い[慣|な]れた[物|もの]を[部屋|へや]に[置|お]く。"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "ठाउँ फेरिँदा अलमल र तनाव बढ्नुलाई リロケーションダメージ भनिन्छ। चिनेको सामान र बानीले सघाउँछ।",
+      "en": "Stress and confusion from moving is called relocation damage. Familiar things and habits help."
+    },
+    "optionNotes": [
+      {
+        "ne": "पुरानो बानी जारी राख्न दिनुपर्छ।",
+        "en": "Old habits should continue."
+      },
+      {
+        "ne": "परिवारको कुराले सान्त्वना दिन सक्छ।",
+        "en": "Talking about family can be comforting."
+      },
+      {
+        "ne": "चिनेको कर्मचारी राम्रो हुन्छ।",
+        "en": "Familiar staff are better."
+      },
+      {
+        "ne": "बारम्बार फेर्दा अलमल बढ्छ।",
+        "en": "Frequent changes increase confusion."
+      },
+      {
+        "ne": "सही। चिनेजानेको सामानले ढुक्क हुन्छ।",
+        "en": "Correct. Familiar things give a sense of safety."
+      }
+    ],
+    "keyPhrase": "[使|つか]い[慣|な]れた[物|もの]を[置|お]く"
+  },
+  {
+    "id": "q-shogai-naibu",
+    "type": "question",
+    "origin": "practice",
+    "subject": "shogai",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[内部|ないぶ][障害|しょうがい|h]に[当|あ]たるものとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[肢体|したい|h][不|ふ][自由|じゆう]",
+      "[聴覚|ちょうかく|h][障害|しょうがい|h]",
+      "[心臓|しんぞう][機能|きのう][障害|しょうがい|h]",
+      "[視覚|しかく|h][障害|しょうがい|h]",
+      "[知的|ちてき|h][障害|しょうがい|h]"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "मुटु, मिर्गौला, श्वासप्रश्वास, मूत्राशय–मलाशय आदिको समस्या 内部障害 हो। बाहिरबाट देखिँदैन।",
+      "en": "Heart, kidney, breathing, bladder and bowel problems are internal disabilities. They are not visible from outside."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो हात–खुट्टाको अपाङ्गता हो।",
+        "en": "This is a limb disability."
+      },
+      {
+        "ne": "यो सुन्ने अपाङ्गता हो।",
+        "en": "This is a hearing disability."
+      },
+      {
+        "ne": "सही। शरीरभित्रको अङ्गको अपाङ्गता हो।",
+        "en": "Correct. It is a disability of an internal organ."
+      },
+      {
+        "ne": "यो देख्ने अपाङ्गता हो।",
+        "en": "This is a visual disability."
+      },
+      {
+        "ne": "यो बौद्धिक अपाङ्गता हो।",
+        "en": "This is an intellectual disability."
+      }
+    ],
+    "keyPhrase": "[外|そと]から[見|み]えにくい[障害|しょうがい|h]"
+  }
+]

@@ -1,0 +1,497 @@
+[
+  {
+    "id": "q-kokoro-cyanosis",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "チアノーゼの[状態|じょうたい]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[唇|くちびる|h]や[爪|つめ|h]が[青紫|あおむらさき][色|いろ]になる。",
+      "[皮膚|ひふ|h]に[赤|あか]い[点|てん]が[多|おお]く[出|で]る。",
+      "[顔|かお]が[赤|あか]くなり、[汗|あせ]が[出|で]る。",
+      "[足|あし]がむくんで[太|ふと]くなる。",
+      "[皮膚|ひふ|h]や[白目|しろめ]が[黄|き][色|いろ]になる。"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "ओठ वा नङ नीलो–बैजनी देखिए तुरुन्त नर्सलाई खबर गर्नुहोस्।",
+      "en": "If the lips or nails look bluish purple, tell a nurse at once."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। रगतमा अक्सिजन कम भएको सङ्केत हो।",
+        "en": "Correct. It is a sign of low oxygen in the blood."
+      },
+      {
+        "ne": "यो 発疹 वा रगत बग्ने समस्या हुन सक्छ।",
+        "en": "This may be a rash or bleeding."
+      },
+      {
+        "ne": "यो ज्वरो वा गर्मी हुँदा देखिन्छ।",
+        "en": "This is seen with fever or heat."
+      },
+      {
+        "ne": "यो 浮腫 (सुन्निनु) हो।",
+        "en": "This is oedema."
+      },
+      {
+        "ne": "यो 黄疸 (जन्डिस) हो।",
+        "en": "This is jaundice."
+      }
+    ],
+    "keyPhrase": "[唇|くちびる|h]や[爪|つめ|h]が[青紫|あおむらさき][色|いろ]になる"
+  },
+  {
+    "id": "q-kokoro-senko",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[摂食|せっしょく|h]・[嚥下|えんげ|h]の5つの[過程|かてい|h]のうち、[先行|せんこう][期|き]（[認知|にんち][期|き]）として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[食|た]べ[物|もの]をかんで、[飲|の]み[込|こ]みやすくする。",
+      "[食|た]べ[物|もの]を[見|み]て、[食|た]べる[物|もの]だと[分|わ]かる。",
+      "のどから[食道|しょくどう|h]へ、[食|た]べ[物|もの]を[送|おく]る。",
+      "[食道|しょくどう|h]から[胃|い]へ、[食|た]べ[物|もの]を[送|おく]る。",
+      "[舌|した|h]を[使|つか]って、[食|た]べ[物|もの]をのどへ[送|おく]る。"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "क्रम: 先行期 → 準備期 → 口腔期 → 咽頭期 → 食道期। खानाको नाम भन्दा 先行期 मा सहयोग हुन्छ।",
+      "en": "Order: anticipatory, preparatory, oral, pharyngeal, oesophageal. Naming the food helps the first stage."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 準備期 हो।",
+        "en": "This is the preparatory stage."
+      },
+      {
+        "ne": "सही। हेरेर, गन्ध लिएर खाना हो भनी बुझ्ने चरण।",
+        "en": "Correct. The person recognises food by sight and smell."
+      },
+      {
+        "ne": "यो 咽頭期 हो।",
+        "en": "This is the pharyngeal stage."
+      },
+      {
+        "ne": "यो 食道期 हो।",
+        "en": "This is the oesophageal stage."
+      },
+      {
+        "ne": "यो 口腔期 हो।",
+        "en": "This is the oral stage."
+      }
+    ],
+    "keyPhrase": "[先行|せんこう][期|き]・[準備|じゅんび][期|き]・[口腔|こうくう|h][期|き]・[咽頭|いんとう|h][期|き]・[食道|しょくどう|h][期|き]"
+  },
+  {
+    "id": "q-kokoro-rem",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "レム[睡眠|すいみん|h]の[特徴|とくちょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[筋肉|きんにく]が[強|つよ]く[緊張|きんちょう]している。",
+      "[眼球|がんきゅう|h]が[全|まった]く[動|うご]かない。",
+      "[夢|ゆめ]を[見|み]ることが[多|おお]い。",
+      "[脳|のう]の[活動|かつどう]が[止|と]まっている。",
+      "[一|いち][晩|ばん]に[一|いち][回|かい]だけ[現|あらわ]れる。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "レム睡眠 मा शरीर आराम गर्छ तर दिमाग सक्रिय हुन्छ। करिब 90 मिनेटको चक्रमा दोहोरिन्छ।",
+      "en": "In REM sleep the body rests but the brain is active. It repeats in cycles of about 90 minutes."
+    },
+    "optionNotes": [
+      {
+        "ne": "मांसपेशी खुकुलो हुन्छ।",
+        "en": "The muscles are relaxed."
+      },
+      {
+        "ne": "आँखा छिटो चल्नु नै 'REM' को अर्थ हो।",
+        "en": "REM means rapid eye movement."
+      },
+      {
+        "ne": "सही। आँखा चलिरहन्छ र सपना धेरै देखिन्छ।",
+        "en": "Correct. The eyes move and dreams are common."
+      },
+      {
+        "ne": "दिमाग सक्रिय रहन्छ।",
+        "en": "The brain is active."
+      },
+      {
+        "ne": "एक रातमा धेरै पटक दोहोरिन्छ।",
+        "en": "It repeats several times a night."
+      }
+    ],
+    "keyPhrase": "レム[睡眠|すいみん|h]と[夢|ゆめ]"
+  },
+  {
+    "id": "q-kokoro-daicho",
+    "type": "question",
+    "origin": "practice",
+    "subject": "kokoro",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[大腸|だいちょう]の[主|おも]な[働|はたら]きとして、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[胃液|いえき|h]を[出|だ]して、[食|た]べ[物|もの]を[溶|と]かす。",
+      "[栄養素|えいようそ|h]の[多|おお]くを[吸収|きゅうしゅう|h]する。",
+      "[胆汁|たんじゅう|h]を[作|つく]り、[脂肪|しぼう|h]の[消化|しょうか|h]を[助|たす]ける。",
+      "[水分|すいぶん]を[吸収|きゅうしゅう|h]して、[便|びん]を[作|つく]る。",
+      "[血液|けつえき]から、[余分|よぶん]な[水分|すいぶん]をこし[取|と]る。"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "दिसा ठूलो आन्द्रामा धेरै बेर बस्दा पानी धेरै सोसिएर साह्रो हुन्छ, अनि कब्जियत हुन्छ।",
+      "en": "If stool stays long in the large intestine, more water is absorbed and it becomes hard."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो 胃 को काम हो।",
+        "en": "This is the stomach's work."
+      },
+      {
+        "ne": "यो मुख्यतः 小腸 को काम हो।",
+        "en": "This is mainly the small intestine's work."
+      },
+      {
+        "ne": "यो 肝臓 को काम हो।",
+        "en": "This is the liver's work."
+      },
+      {
+        "ne": "सही।",
+        "en": "Correct."
+      },
+      {
+        "ne": "यो 腎臓 को काम हो।",
+        "en": "This is the kidneys' work."
+      }
+    ],
+    "keyPhrase": "[大腸|だいちょう]は[水分|すいぶん]を[吸収|きゅうしゅう|h]する"
+  },
+  {
+    "id": "q-hattatsu-erikson",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "エリクソンの[発達|はったつ|h][段階|だんかい|h][説|せつ]で、[老年|ろうねん][期|き]の[発達|はったつ|h][課題|かだい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[勤勉|きんべん|h][性|せい]の[獲得|かくとく|h]",
+      "[親密|しんみつ|h][性|せい]の[獲得|かくとく|h]",
+      "[同一|どういつ][性|せい]の[確立|かくりつ|h]",
+      "[基本|きほん][的|てき][信頼|しんらい|h]の[獲得|かくとく|h]",
+      "[自我|じが|h]の[統合|とうごう|h]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "बुढ्यौलीमा जीवन फर्केर हेर्दै \"राम्रै रह्यो\" भनी स्वीकार्नु काम हो। पुराना कुरा सुन्दा सहयोग हुन्छ।",
+      "en": "In old age the task is to look back and accept one's life. Listening to memories helps."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो विद्यालय उमेर (学童期) को हो।",
+        "en": "This belongs to school age."
+      },
+      {
+        "ne": "यो युवा वयस्क (成人初期) को हो।",
+        "en": "This belongs to early adulthood."
+      },
+      {
+        "ne": "यो किशोरावस्था (青年期) को हो।",
+        "en": "This belongs to adolescence."
+      },
+      {
+        "ne": "यो शिशु अवस्था (乳児期) को हो।",
+        "en": "This belongs to infancy."
+      },
+      {
+        "ne": "सही। आफ्नो जीवनलाई समग्रमा स्वीकार्नु।",
+        "en": "Correct. Accepting one's life as a whole."
+      }
+    ],
+    "keyPhrase": "[老年|ろうねん][期|き]は[自我|じが|h]の[統合|とうごう|h]"
+  },
+  {
+    "id": "q-hattatsu-dassui",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[高齢|こうれい][者|しゃ]が[脱水|だっすい|h]になりやすい[理由|りゆう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[腎臓|じんぞう|h]で[尿|にょう]を[濃|こ]くする[力|ちから]が[強|つよ]くなるため",
+      "[食事|しょくじ]からとる[水分|すいぶん]が[増|ふ]えるため",
+      "[体|からだ]の[中|なか]の[水分|すいぶん]の[割合|わりあい|h]が[増|ふ]えるため",
+      "のどの[渇|かわ|h]きを[感|かん]じにくくなるため",
+      "[汗|あせ]を[全|まった]くかかなくなるため"
+    ],
+    "answer": 3,
+    "explanation": {
+      "ne": "तिर्खा नलागे पनि समय तोकेर थोरै–थोरै पानी दिनुहोस्।",
+      "en": "Offer small drinks at set times, even without thirst."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो शक्ति घट्छ, धेरै पिसाब निस्कन्छ।",
+        "en": "This ability weakens, so more water is lost."
+      },
+      {
+        "ne": "खाना घट्दा पानी पनि घट्छ।",
+        "en": "Eating less also means less water."
+      },
+      {
+        "ne": "उमेरसँगै शरीरमा पानीको भाग घट्छ।",
+        "en": "The share of body water falls with age."
+      },
+      {
+        "ne": "सही। तिर्खा नलाग्दा पानी कम पिइन्छ।",
+        "en": "Correct. Without thirst, they drink less."
+      },
+      {
+        "ne": "पसिना घट्छ तर बन्द हुँदैन, र यो पानी गुम्ने कारण होइन।",
+        "en": "Sweating decreases but does not stop, and it is not a cause of losing water."
+      }
+    ],
+    "keyPhrase": "のどの[渇|かわ|h]きを[感|かん]じにくい"
+  },
+  {
+    "id": "q-hattatsu-shikkan",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "factSource": {
+      "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+      "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+      "checked": "2026-12-26"
+    },
+    "status": "draft",
+    "needsCheck": [
+      "Fact looked up on the linked page; confirm the wording and all five options.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[高齢|こうれい][者|しゃ]の[疾患|しっかん|h]の[特徴|とくちょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[薬|くすり]の[副|ふく][作用|さよう]が[出|で]にくい。",
+      "[症状|しょうじょう]や[経過|けいか]に、[個人|こじん][差|さ]が[少|すく]ない。",
+      "[典型|てんけい|h][的|てき]な[症状|しょうじょう]が[現|あらわ]れにくい。",
+      "[一|ひと]つの[病気|びょうき]だけにかかることが[多|おお]い。",
+      "[病気|びょうき]になっても、[早|はや]く[治|なお]りやすい。"
+    ],
+    "answer": 2,
+    "explanation": {
+      "ne": "\"सधैँ जस्तो छैन\" (खाना कम, सुस्त) भन्ने सानो परिवर्तन महत्त्वपूर्ण सङ्केत हो। नर्सलाई भन्नुहोस्।",
+      "en": "A small change such as eating less or being less lively is an important sign. Tell the nurse."
+    },
+    "optionNotes": [
+      {
+        "ne": "औषधिको असर बढी देखिन्छ।",
+        "en": "Side effects are more likely."
+      },
+      {
+        "ne": "व्यक्तिअनुसार धेरै फरक हुन्छ।",
+        "en": "There are large individual differences."
+      },
+      {
+        "ne": "सही। जस्तै निमोनिया भए पनि ज्वरो नआउन सक्छ।",
+        "en": "Correct. For example, pneumonia may come without a high fever."
+      },
+      {
+        "ne": "एकैपटक धेरै रोग हुन्छन्।",
+        "en": "Several illnesses at once are common."
+      },
+      {
+        "ne": "निको हुन समय लाग्छ।",
+        "en": "Recovery takes longer."
+      }
+    ],
+    "keyPhrase": "[症状|しょうじょう]が[典型|てんけい|h][的|てき]でない"
+  },
+  {
+    "id": "q-hattatsu-kubler",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "キューブラー・ロスが[示|しめ]した、[死|し]を[受|う]け[入|い]れる[過程|かてい|h]の[第|だい]1[段階|だんかい|h]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[取引|とりひき]",
+      "[抑|よく|h]うつ",
+      "[受容|じゅよう|h]",
+      "[怒|いか]り",
+      "[否認|ひにん|h]"
+    ],
+    "answer": 4,
+    "explanation": {
+      "ne": "否認 → 怒り → 取引 → 抑うつ → 受容। सबैमा यही क्रमले हुन्छ भन्ने छैन।",
+      "en": "Denial, anger, bargaining, depression, acceptance. Not everyone follows this order."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो तेस्रो चरण हो।",
+        "en": "This is the third stage."
+      },
+      {
+        "ne": "यो चौथो चरण हो।",
+        "en": "This is the fourth stage."
+      },
+      {
+        "ne": "यो पाँचौँ चरण हो।",
+        "en": "This is the fifth stage."
+      },
+      {
+        "ne": "यो दोस्रो चरण हो।",
+        "en": "This is the second stage."
+      },
+      {
+        "ne": "सही। \"यो सत्य होइन\" भन्ने अवस्था।",
+        "en": "Correct. \"This cannot be true.\""
+      }
+    ],
+    "keyPhrase": "[否認|ひにん|h]・[怒|いか]り・[取引|とりひき]・[抑|よく|h]うつ・[受容|じゅよう|h]"
+  },
+  {
+    "id": "q-hattatsu-haiyo",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "[廃用|はいよう|h][症候|しょうこう|h][群|ぐん]の[主|おも]な[原因|げんいん]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[夜|よる]に、[続|つづ]けて7[時間|じかん][眠|ねむ]ること",
+      "[長|なが]い[間|あいだ]、[体|からだ]を[動|うご]かさないこと",
+      "[肉|にく]や[魚|さかな]を、よく[食|た]べること",
+      "[人|ひと]と[会|あ]って、よく[話|はな]すこと",
+      "[毎日|まいにち]、[軽|かる]い[体操|たいそう]を[続|つづ]けること"
+    ],
+    "answer": 1,
+    "explanation": {
+      "ne": "मांसपेशी घट्ने, जोर्नी साह्रो हुने, बेडसोर, मन दब्ने आदि हुन्छ। सकेसम्म ओछ्यानबाट उठाउनु राम्रो।",
+      "en": "It leads to muscle loss, stiff joints, pressure ulcers and low mood. Getting out of bed helps prevent it."
+    },
+    "optionNotes": [
+      {
+        "ne": "यो स्वस्थ निद्रा हो।",
+        "en": "This is healthy sleep."
+      },
+      {
+        "ne": "सही। धेरै समय नचल्दा शरीर र मन कमजोर हुन्छ।",
+        "en": "Correct. Long inactivity weakens body and mind."
+      },
+      {
+        "ne": "प्रोटिनले मांसपेशी जोगाउँछ।",
+        "en": "Protein protects muscle."
+      },
+      {
+        "ne": "यसले मन र दिमाग सक्रिय राख्छ।",
+        "en": "This keeps the mind active."
+      },
+      {
+        "ne": "यसले रोक्छ।",
+        "en": "This prevents it."
+      }
+    ],
+    "keyPhrase": "[体|からだ]を[動|うご]かさないことが[原因|げんいん]"
+  },
+  {
+    "id": "q-hattatsu-parkinson",
+    "type": "question",
+    "origin": "practice",
+    "subject": "hattatsu",
+    "level": "N3",
+    "source": "Our own practice question (not from the exam centre).",
+    "status": "draft",
+    "needsCheck": [
+      "Written from general care knowledge, no source page linked: NEEDS CHECK against your textbook.",
+      "Nepali is our draft: NEEDS CHECK."
+    ],
+    "stem": "パーキンソン[病|びょう]の[主|おも]な[症状|しょうじょう]として、[最|もっと]も[適切|てきせつ|h]なものを1つ[選|えら]びなさい。",
+    "options": [
+      "[安静|あんせい][時|じ]の[手|て]のふるえ",
+      "[朝|あさ]の[手|て]の[関節|かんせつ|h]のこわばり",
+      "[片方|かたほう]の[手足|てあし]の[急|きゅう]な[麻痺|まひ|h]",
+      "[歩|ある]くと[足|あし]が[痛|いた]み、[休|やす]むと[治|なお]ること",
+      "[視野|しや]の[中心|ちゅうしん]が[見|み]えにくいこと"
+    ],
+    "answer": 0,
+    "explanation": {
+      "ne": "चार मुख्य लक्षण: काँप्नु, मांसपेशी साह्रो हुनु, चाल सुस्त हुनु, सन्तुलन बिग्रनु। लड्ने खतरा हुन्छ।",
+      "en": "Four main signs: tremor, stiffness, slow movement and poor balance. There is a risk of falling."
+    },
+    "optionNotes": [
+      {
+        "ne": "सही। आराम गर्दा हात काँप्छ।",
+        "en": "Correct. The hands tremble at rest."
+      },
+      {
+        "ne": "यो 関節リウマチ को लक्षण हो।",
+        "en": "This is a sign of rheumatoid arthritis."
+      },
+      {
+        "ne": "यो 脳卒中 को लक्षण हो।",
+        "en": "This is a sign of stroke."
+      },
+      {
+        "ne": "यो 脊柱管狭窄症 आदिको लक्षण हो।",
+        "en": "This is seen in spinal canal stenosis and similar conditions."
+      },
+      {
+        "ne": "यो 加齢黄斑変性 को लक्षण हो।",
+        "en": "This is a sign of macular degeneration."
+      }
+    ],
+    "keyPhrase": "[安静|あんせい][時|じ]のふるえ"
+  }
+]
