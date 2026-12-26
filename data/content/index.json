@@ -3,7 +3,10 @@
   "words": [
     "words/body-care.json",
     "words/dementia.json",
-    "words/care-insurance.json"
+    "words/care-insurance.json",
+    "words/words-batch-2-a.json",
+    "words/words-batch-2-b.json",
+    "words/words-batch-2-c.json"
   ],
   "lessons": [
     "lessons/sample-morning-greeting.json"
@@ -44,7 +47,10 @@
   "scenes": [
     "scenes/scene-monotorare.json",
     "scenes/scene-goen.json",
-    "scenes/scene-caremanager.json"
+    "scenes/scene-caremanager.json",
+    "scenes/scenes-batch-2-a.json",
+    "scenes/scenes-batch-2-b.json",
+    "scenes/scenes-batch-2-c.json"
   ],
   "work": [
     "work/work-handover.json",

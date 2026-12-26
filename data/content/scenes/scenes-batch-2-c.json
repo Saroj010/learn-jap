@@ -1,0 +1,362 @@
+[
+  {
+    "id": "scene-assessment",
+    "type": "scene",
+    "track": "exam",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "介護の特定技能評価試験 学習用テキスト (© 日本介護福祉士会)",
+        "url": "https://www.mhlw.go.jp/content/12000000/001253097.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-assessment",
+      "w-shukan",
+      "w-kyakkan"
+    ],
+    "title": {
+      "ne": "\"खुट्टा दुख्छ\" र \"5 मिटर हिँड्नुभयो\"",
+      "en": "\"My leg hurts\" and \"walked 5 metres\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "leader": {
+        "ne": "लिडर",
+        "en": "Team leader",
+        "ja": "リーダー"
+      }
+    },
+    "lines": [
+      {
+        "who": "leader",
+        "ja": "スニタさん、[鈴木|すずき]さんの[情報|じょうほう]を[集|あつ]めましょう。",
+        "ne": "सुनिता, सुजुकी-सानको जानकारी जम्मा गरौँ।",
+        "en": "Sunita, let's collect information about Mr Suzuki."
+      },
+      {
+        "who": "suni",
+        "ja": "はい。「[足|あし]が[痛|いた]くて[歩|ある]きたくない」と[言|い]っていました。",
+        "ne": "हजुर। \"खुट्टा दुखेर हिँड्न मन छैन\" भन्नुहुन्थ्यो।",
+        "en": "Yes. He said, \"My leg hurts and I don't want to walk.\""
+      },
+      {
+        "who": "leader",
+        "ja": "それは[本人|ほんにん]の[言葉|ことば]ですね。ほかに[見|み]たことはありますか。",
+        "ne": "त्यो उहाँकै शब्द हो। अरू देखेको कुरा छ?",
+        "en": "Those are his own words. Is there anything you saw yourself?"
+      },
+      {
+        "who": "suni",
+        "ja": "[今朝|けさ]、[手|て]すりを[持|も]って5メートル[歩|ある]きました。",
+        "ne": "आज बिहान ह्यान्डरेल समातेर 5 मिटर हिँड्नुभयो।",
+        "en": "This morning he walked 5 metres holding the handrail."
+      },
+      {
+        "who": "leader",
+        "ja": "いいですね。[両方|りょうほう]、[分|わ]けて[書|か]きましょう。",
+        "ne": "राम्रो। दुवै छुट्टाछुट्टै लेखौँ।",
+        "en": "Good. Let's write both, separately."
+      },
+      {
+        "who": "suni",
+        "ja": "「[歩|ある]く[気|き]がない」と[書|か]くのは、よくないですか。",
+        "ne": "\"हिँड्ने मन छैन\" भनेर लेख्नु राम्रो होइन?",
+        "en": "Is it wrong to write \"he has no will to walk\"?"
+      },
+      {
+        "who": "leader",
+        "ja": "それはスニタさんの[考|かんが]えなので、[事実|じじつ]と[分|わ]けましょうね。",
+        "ne": "त्यो तपाईंको सोचाइ हो, त्यसैले तथ्यसँग छुट्याऔँ है।",
+        "en": "That is your own opinion, so let's keep it apart from the facts."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: व्यक्तिको शब्द र देखेको तथ्य छुट्याउने",
+        "en": "Today's exam idea: Separate the person's words from observed facts"
+      },
+      "ne": "हेरचाह प्रक्रिया アセスメント → 計画 → 実施 → 評価 क्रममा चल्छ। アセスメント मा 主観的情報 (व्यक्तिले भनेको वा महसुस गरेको) र 客観的情報 (देखेको वा नापेको) दुवै जम्मा गरिन्छ। आफ्नो अनुमानलाई तथ्यजस्तो गरी नलेख्नुहोस्।",
+      "en": "The care process runs アセスメント → 計画 → 実施 → 評価. In アセスメント, collect both 主観的情報 (what the person says or feels) and 客観的情報 (what is seen or measured). Don't write your own guess as if it were a fact.",
+      "keyPhrase": "[本人|ほんにん]の[言葉|ことば]と[事実|じじつ]を[分|わ]ける"
+    }
+  },
+  {
+    "id": "scene-mokuhyo",
+    "type": "scene",
+    "track": "exam",
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "status": "draft",
+    "needsCheck": [
+      "Care response is from general care knowledge, no source page linked: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-chokimokuhyo",
+      "w-tankimokuhyo",
+      "w-kaigokeikaku"
+    ],
+    "title": {
+      "ne": "\"फेरि पसल जान चाहन्छु\"",
+      "en": "\"I want to go shopping again\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "kobayashi": {
+        "ne": "कोबायासी-सान (बासिन्दा)",
+        "en": "Mrs Kobayashi (resident)",
+        "ja": "[小林|こばやし]さん"
+      },
+      "leader": {
+        "ne": "लिडर",
+        "en": "Team leader",
+        "ja": "リーダー"
+      }
+    },
+    "lines": [
+      {
+        "who": "leader",
+        "ja": "[小林|こばやし]さん、これからしてみたいことはありますか。",
+        "ne": "कोबायासी-सान, अब के गर्न मन छ?",
+        "en": "Mrs Kobayashi, is there anything you'd like to do?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "また、[近|ちか]くのスーパーで[買|か]い[物|もの]がしたいわ。",
+        "ne": "फेरि नजिकको सुपरमार्केटमा किनमेल गर्न मन छ।",
+        "en": "I want to shop at the nearby supermarket again."
+      },
+      {
+        "who": "suni",
+        "ja": "いいですね。それを[長|なが]い[期間|きかん]の[目標|もくひょう|h]にしませんか。",
+        "ne": "कति राम्रो। त्यसैलाई लामो अवधिको लक्ष्य बनाऔँ न?",
+        "en": "That's lovely. Shall we make that the long-term goal?"
+      },
+      {
+        "who": "leader",
+        "ja": "では、[最初|さいしょ]の[一|いっ]か[月|げつ]は、「[玄関|げんかん]まで[歩|ある]く」でどうでしょう。",
+        "ne": "त्यसो भए पहिलो एक महिना \"मुख्य ढोकासम्म हिँड्ने\" कस्तो होला?",
+        "en": "Then for the first month, how about \"walk to the front door\"?"
+      },
+      {
+        "who": "kobayashi",
+        "ja": "それなら、がんばれそうね。",
+        "ne": "त्यति त सक्छु होला।",
+        "en": "I think I can manage that."
+      },
+      {
+        "who": "suni",
+        "ja": "[一|いっ]か[月|げつ][後|ご]に、[一緒|いっしょ]にふり[返|かえ]りましょう。",
+        "ne": "एक महिनापछि सँगै फर्केर हेरौँ।",
+        "en": "Let's look back on it together in a month."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: राम्रो छोटो अवधिको लक्ष्य",
+        "en": "Today's exam idea: A good short-term goal"
+      },
+      "ne": "लक्ष्य व्यक्तिको आफ्नै चाहनाबाट सुरु हुन्छ। 長期目標 (किनमेल जाने) मा पुग्न 短期目標 (ढोकासम्म हिँड्ने) राखिन्छ। छोटो अवधिको लक्ष्य पुग्यो कि पुगेन जाँच्न सकिने गरी, अवधि राखेर लेख्नुहोस्। \"राम्रो हुने\" जस्तो अस्पष्ट लक्ष्य, वा कर्मचारीको लक्ष्य गलत उत्तर हुन्।",
+      "en": "Goals begin with what the person wants. To reach the 長期目標 (going shopping), set a 短期目標 (walking to the door). Write it with a time period, in a way you can check. Vague goals such as \"get better\", or goals for the staff, are wrong answers.",
+      "keyPhrase": "[本人|ほんにん]の[希望|きぼう]から[目標|もくひょう|h]を[立|た]てる"
+    }
+  },
+  {
+    "id": "scene-teiketto",
+    "type": "scene",
+    "track": "exam",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "低血糖の対応と対処法 (健康長寿ネット)",
+        "url": "https://www.tyojyu.or.jp/net/byouki/tounyoubyou/tei-kettou.html",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-teiketto",
+      "w-tonyobyo"
+    ],
+    "title": {
+      "ne": "खानाअघि चिसो पसिना",
+      "en": "A cold sweat before lunch"
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "ota": {
+        "ne": "ओता-सान (मधुमेह, इन्सुलिन लिने)",
+        "en": "Mr Ota (diabetes, uses insulin)",
+        "ja": "[太田|おおた]さん（[糖尿病|とうにょうびょう|h]）"
+      },
+      "kango": {
+        "ne": "नर्स",
+        "en": "Nurse",
+        "ja": "[看護師|かんごし]"
+      }
+    },
+    "lines": [
+      {
+        "who": "suni",
+        "ja": "[太田|おおた]さん、[汗|あせ]がたくさん[出|で]ていますね。",
+        "ne": "ओता-सान, धेरै पसिना आइरहेको छ है।",
+        "en": "Mr Ota, you're sweating a lot."
+      },
+      {
+        "who": "ota",
+        "ja": "なんだか…[手|て]がふるえるんだ。",
+        "ne": "कस्तो कस्तो… हात काम्दै छ।",
+        "en": "Somehow… my hands are shaking."
+      },
+      {
+        "who": "suni",
+        "ja": "[看護師|かんごし]さん、[太田|おおた]さんが[冷|ひ]や[汗|あせ]をかいて、[手|て]がふるえています。",
+        "ne": "नर्स, ओता-सानलाई चिसो पसिना आएर हात काम्दै छ।",
+        "en": "Nurse, Mr Ota has a cold sweat and his hands are shaking."
+      },
+      {
+        "who": "kango",
+        "ja": "お[昼|ひる]ご[飯|はん]は[食|た]べましたか。",
+        "ne": "दिउँसोको खाना खानुभयो?",
+        "en": "Has he had lunch?"
+      },
+      {
+        "who": "suni",
+        "ja": "まだです。[朝|あさ]も[少|すこ]ししか[食|た]べていません。",
+        "ne": "अझै छैन। बिहान पनि थोरै मात्र खानुभयो।",
+        "en": "Not yet. He only ate a little this morning too."
+      },
+      {
+        "who": "kango",
+        "ja": "[血糖値|けっとうち|h]を[測|はか]ります。ブドウ[糖|とう]を[持|も]ってきてください。",
+        "ne": "रगतको चिनी नाप्छु। ग्लुकोज ल्याउनुहोस्।",
+        "en": "I'll check his blood sugar. Please bring the glucose."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: रगतमा चिनी कम भएको सङ्केत (低血糖)",
+        "en": "Today's exam idea: Signs of low blood sugar (低血糖)"
+      },
+      "ne": "मधुमेहको औषधि वा इन्सुलिन लिने व्यक्तिले कम खाएमा रगतमा चिनी घट्न सक्छ। सङ्केत: चिसो पसिना, हात काम्ने, अनुहार फुस्रो, अलमलिने। वृद्ध व्यक्तिमा थाहा नपाउन सक्छ। तुरुन्तै नर्सलाई भन्नुहोस्। होस ठीक छ र निल्न सक्नुहुन्छ भने निर्देशनअनुसार ग्लुकोज दिइन्छ। \"सुतेर आराम गरोस्\" मात्र भन्ने उत्तर गलत हो।",
+      "en": "When a person on diabetes medicine or insulin eats little, blood sugar can drop. Signs: cold sweat, shaking hands, pale face, confusion. Older people may not notice it. Tell the nurse at once. If the person is alert and can swallow, glucose is given as instructed. \"Just let them lie down and rest\" is a wrong answer.",
+      "keyPhrase": "[冷|ひ]や[汗|あせ]・[手|て]のふるえ・[顔面|がんめん][蒼白|そうはく|h]"
+    }
+  },
+  {
+    "id": "scene-iedesugosu",
+    "type": "scene",
+    "track": "exam",
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own scene and explanation (not from the exam centre). Characters are fictional.",
+    "factSources": [
+      {
+        "title": "人生の最終段階における医療の決定プロセス ガイドライン (MHLW)",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000078981.pdf",
+        "checked": "2026-12-26"
+      }
+    ],
+    "status": "draft",
+    "needsCheck": [
+      "Care response: confirm with a qualified 介護福祉士",
+      "Nepali wording"
+    ],
+    "words": [
+      "w-iko",
+      "w-mitori",
+      "w-zaitaku"
+    ],
+    "title": {
+      "ne": "\"घरमै बिताउन चाहन्छु\"",
+      "en": "\"I want to be at home\""
+    },
+    "cast": {
+      "suni": {
+        "ne": "सुनिता (केयरवर्कर)",
+        "en": "Sunita (care worker)",
+        "ja": "スニタ"
+      },
+      "mori": {
+        "ne": "मोरी-सान (अन्तिम चरणको क्यान्सर)",
+        "en": "Mr Mori (late-stage cancer)",
+        "ja": "[森|もり]さん（[末期|まっき|h]がん）"
+      }
+    },
+    "lines": [
+      {
+        "who": "mori",
+        "ja": "スニタさん、[実|じつ]はね、[最期|さいご|h]は[家|いえ]で[過|す]ごしたいんだ。",
+        "ne": "सुनिता, साँच्चै भन्दा अन्तिम समय घरमै बिताउन मन छ।",
+        "en": "Sunita, the truth is, I want to spend my last days at home."
+      },
+      {
+        "who": "suni",
+        "ja": "そうだったんですね。[話|はな]してくださって、ありがとうございます。",
+        "ne": "त्यस्तो रहेछ। भनिदिनुभएकोमा धन्यवाद।",
+        "en": "I see. Thank you for telling me."
+      },
+      {
+        "who": "mori",
+        "ja": "でも、[家族|かぞく]に[悪|わる]くて、[言|い]えないんだ。",
+        "ne": "तर परिवारलाई अप्ठ्यारो पर्छ भनेर भन्न सकेको छैन।",
+        "en": "But I feel bad for my family, so I can't tell them."
+      },
+      {
+        "who": "suni",
+        "ja": "ご[家族|かぞく]のことを[考|かんが]えていらっしゃるんですね。",
+        "ne": "परिवारको कुरा सोच्नुभएको रहेछ।",
+        "en": "You are thinking of your family."
+      },
+      {
+        "who": "suni",
+        "ja": "このお[気持|きも]ちを、チームの[人|ひと]に[伝|つた]えてもいいですか。",
+        "ne": "यो भावना टोलीलाई भन्न मिल्छ?",
+        "en": "May I share this feeling with the team?"
+      },
+      {
+        "who": "mori",
+        "ja": "ああ、[頼|たの]むよ。[一緒|いっしょ]に[考|かんが]えてくれると[助|たす]かる。",
+        "ne": "हुन्छ, भनिदिनुहोस्। सँगै सोचिदिनुभए ढुक्क हुन्छ।",
+        "en": "Yes, please. It would help if we could think about it together."
+      }
+    ],
+    "idea": {
+      "title": {
+        "ne": "आजको परीक्षा कुरा: व्यक्तिको चाहना बारम्बार कुरा गर्ने (人生会議)",
+        "en": "Today's exam idea: Talking again and again about the person's wishes (人生会議)"
+      },
+      "ne": "अन्तिम समयको हेरचाहमा व्यक्ति आफैँको चाहना सबैभन्दा महत्त्वपूर्ण हुन्छ। चाहना फेरिन सक्छ, त्यसैले व्यक्ति, परिवार र टोलीले बारम्बार कुरा गर्छन् (ACP・人生会議)। केयरवर्करले सुनेको कुरा, उहाँको अनुमति लिएर टोलीलाई भन्छन्। \"परिवारले निर्णय गर्छन्\" वा \"म आफैँ घर पठाइदिन्छु\" भन्ने उत्तर गलत हुन्।",
+      "en": "In end-of-life care, the person's own wishes matter most. Wishes can change, so the person, family and team talk again and again (ACP, 人生会議). The care worker shares what they heard with the team, with the person's permission. \"The family decides\" or \"I'll arrange to send them home myself\" are wrong answers.",
+      "keyPhrase": "[本人|ほんにん]の[意思|いし|h]を[尊重|そんちょう|h]する"
+    }
+  }
+]
