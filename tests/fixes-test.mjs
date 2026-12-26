@@ -101,6 +101,28 @@ ok(await p.locator('#feedback').count() === 0 && (await p.textContent('#app')).i
 await fresh('#/today');
 ok((await state()).progress.log['2026-12-16'].s === 1, 'a session is counted once, even if the result is opened again');
 
+// Mistake reports: one per question and kind a day, at most 10 a day
+await fresh('#/practice/run/kihon'); await p.waitForSelector('.question');
+await p.locator('.option').first().click(); await wait();
+await tap('[data-act=report]'); await tap('[data-act=sendReport]');
+ok((await p.textContent('#app')).includes('धन्यवाद'), 'first report saved');
+await fresh('#/practice/run/kihon'); await p.waitForSelector('.question');
+const rq = await p.getAttribute('.question', 'data-qid');
+await p.evaluate((qid) => { const k = 'learnjap.state.v1'; const s = JSON.parse(localStorage.getItem(k)); s.progress.items[qid] = undefined; localStorage.setItem(k, JSON.stringify(s)); }, rq);
+await p.evaluate(() => { const k = 'learnjap.state.v1'; const s = JSON.parse(localStorage.getItem(k)); const at = new Date().toISOString(); s.reports = [...(s.reports || []), ...Array.from({ length: 9 }, (_, i) => ({ qid: 'x' + i, kind: 'other', at }))]; localStorage.setItem(k, JSON.stringify(s)); });
+await fresh('#/practice/run/hattatsu'); await p.waitForSelector('.question');
+await p.locator('.option').first().click(); await wait();
+await tap('[data-act=report]'); await tap('[data-act=sendReport]');
+ok((await p.textContent('#app')).includes('१० वटा'), 'the 11th report in a day is kindly refused');
+ok((await state()).reports.length === 10, 'no more than 10 reports kept for one day');
+
+// Part-only mock uses the official one-Part time (B alone: 75 min standard)
+await p.evaluate(() => { const k = 'learnjap.state.v1'; const s = JSON.parse(localStorage.getItem(k)); s.mock = null; s.mockTiming = 'standard'; s.settings.partsPassed = []; localStorage.setItem(k, JSON.stringify(s)); });
+await fresh('#/mock'); await tap('[data-mode=B]');
+s = await state();
+const sB = s.mock.sessions[0];
+ok(Math.abs(sB.limitSec / sB.planned - 75 * 60 / 45) < 1, 'Part B alone: 75 minutes for 45 questions');
+
 // Not-found has a heading; progress table header is not empty
 await fresh('#/work/nothing');
 ok(await p.locator('#app h1').count() >= 1, 'not-found screen has a heading');

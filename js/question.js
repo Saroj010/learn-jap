@@ -88,7 +88,7 @@ export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nex
 }
 
 function reportHtml(q, ui, ctx) {
-  if (ui.reported) return `<p class="muted small">✓ ${t('report.thanks')}</p>`;
+  if (ui.reported) return `<p class="muted small">✓ ${t(ui.reported === 'limit' ? 'report.limit' : ui.reported === 'dup' ? 'report.dup' : 'report.thanks')}</p>`;
   if (!ui.report) return `<button class="linkbtn" data-act="report" data-ctx="${ctx}" data-qid="${esc(q.id)}">⚑ ${t('report.button')}</button>`;
   return `<form class="report card" data-qid="${esc(q.id)}">
     <p><b>${t('report.title')}</b></p>
@@ -138,9 +138,17 @@ export function recordTap(q, base) {
   if (g) addWordToReviews(g.id);
 }
 
+// Up to 10 reports a day from one phone, and one per question and kind a day:
+// enough for real mistakes, and it keeps the owner's list free of repeats.
+export const REPORTS_PER_DAY = 10;
 export function saveReport(qid, kind, text) {
+  const day = new Date().toISOString().slice(0, 10);
+  const todays = (store.getState().reports || []).filter((r) => String(r.at || '').slice(0, 10) === day);
+  if (todays.length >= REPORTS_PER_DAY) return 'limit';
+  if (todays.some((r) => r.qid === qid && r.kind === kind)) return 'dup';
   const reports = [...(store.getState().reports || []), { qid, kind, text: String(text || '').slice(0, 500), at: new Date().toISOString(), app: window.APP_VERSION }];
   store.setPart('reports', reports);
   // Also send it to the owner when online (no account needed). It stays on the phone either way.
   import('./cloud.js').then((c) => c.sendReport({ qid, kind, text, lang: store.getState().settings.lang })).catch(() => {});
+  return 'ok';
 }

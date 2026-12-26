@@ -60,7 +60,14 @@ async function create(mode, timing) {
     const sSubs = subs.filter((s) => partIds.includes(s.part));
     const qids = pickQuestions(questions, sSubs, alloc);
     const full = sSubs.reduce((n, s) => n + (alloc[s.id] || 0), 0);
-    const base = name === 'am' ? tm.morning / fullAm : tm.afternoon / fullPm; // minutes per question
+    // Minutes per question. Taking one Part alone has its own official time (exam-settings timeMinutes.partOnly).
+    const key = partIds.join('');
+    const only = mode !== 'full' && mode !== 'short' && X.exam.timeMinutes.partOnly?.[key];
+    const mult = timing === 'extended' ? (X.exam.timeMinutes.foreignOnRequest.multiplier || 1) : 1;
+    const partQs = X.exam.parts.filter((p) => partIds.includes(p.id)).reduce((n, p) => n + p.questions, 0);
+    // Extended A and B+C use the official clock times; B or C alone: the guide only says 1.5x.
+    const ext = timing === 'extended' && { A: tm.morning, BC: tm.afternoon }[key];
+    const base = only ? (ext || only * mult) / partQs : name === 'am' ? tm.morning / fullAm : tm.afternoon / fullPm;
     sessions.push({ name, parts: partIds, qids, planned: full, limitSec: Math.round(base * full * 60), elapsed: 0, done: false });
   };
   if (mode === 'full' || mode === 'short') {

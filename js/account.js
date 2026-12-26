@@ -298,7 +298,11 @@ export async function adminScreen() {
     <section class="card"><h2 class="h-small">${t('admin.reports', { n: A.reports.length })}</h2>
       ${A.reports.length ? `<ul class="list">${A.reports.map((r) => `<li class="report-item"><b>${esc(r.qid)}</b> · ${esc(r.kind)} · <span class="small muted">${when(r.createdAt)}</span>
         <p>${esc(r.text)}</p><button class="btn ghost" data-act="adminDelReport" data-id="${esc(r.id)}">${t('admin.done')}</button></li>`).join('')}</ul>
-        <button class="btn secondary" data-act="adminReportsDl">⬇ ${t('report.download')}</button>` : `<p class="muted small">${t('admin.noReports')}</p>`}
+        <button class="btn secondary" data-act="adminReportsDl">⬇ ${t('report.download')}</button>
+        ${ui.delAllConfirm ? `<div class="card confirm"><p>${t('admin.delAllSure', { n: A.reports.length })}</p>
+          <button class="btn danger" data-act="adminDelAllYes">${t('admin.delAllYes')}</button>
+          <button class="btn secondary" data-act="adminDelAllNo">${t('mock.keep')}</button></div>`
+        : `<button class="btn ghost" data-act="adminDelAll">${t('admin.delAll', { n: A.reports.length })}</button>`}` : `<p class="muted small">${t('admin.noReports')}</p>`}
     </section>
     <section class="card" id="backup"><h2 class="h-small">${t('admin.backup')}</h2>
       <p class="small muted">${t('admin.backupSub')}</p>
@@ -343,6 +347,15 @@ export async function onAdminAct(b) {
       await saveStatus(A); ui.adminMsg = 'admin.bulkSaved'; ui.adminN = n;
     } else if (act === 'adminBulkNo') {
       ui.bulkConfirm = null;
+    } else if (act === 'adminDelAll') {
+      ui.delAllConfirm = true;
+    } else if (act === 'adminDelAllNo') {
+      ui.delAllConfirm = false;
+    } else if (act === 'adminDelAllYes') {
+      // Download first, so nothing is lost by mistake; then clear the list (e.g. after spam).
+      download(`learn-jap-reports-${store.today()}.json`, JSON.stringify(A.reports, null, 2));
+      for (const r of [...A.reports]) { await cloud.adminDeleteReport(r.id); A.reports = A.reports.filter((x) => x.id !== r.id); }
+      ui.delAllConfirm = false; ui.adminMsg = 'admin.saved';
     } else if (act === 'adminDelReport') {
       await cloud.adminDeleteReport(b.dataset.id); A.reports = A.reports.filter((r) => r.id !== b.dataset.id); ui.adminMsg = 'admin.saved';
     } else if (act === 'adminBackup') {

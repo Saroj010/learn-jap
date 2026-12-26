@@ -169,6 +169,6 @@ export async function onReason(qid, r) {
 export function onReport(qid) { UI[qid] = { ...(UI[qid] || {}), report: true }; }
 export function onSendReport(form) {
   const qid = form.dataset.qid;
-  saveReport(qid, form.querySelector('input[name=kind]:checked')?.value || 'other', form.querySelector('textarea').value);
-  UI[qid] = { ...(UI[qid] || {}), report: false, reported: true };
+  const r = saveReport(qid, form.querySelector('input[name=kind]:checked')?.value || 'other', form.querySelector('textarea').value);
+  UI[qid] = { ...(UI[qid] || {}), report: false, reported: r === 'ok' ? true : r };
 }

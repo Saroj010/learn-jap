@@ -21,12 +21,20 @@ Please double-check that `saroj010.github.io` is in **Authorized domains** (step
 
 Nobody can make themselves admin from the website: the rules refuse every write to `admins`.
 
-**Update for v0.11.0 (launch measures and feedback):** paste the rules below again (same way as step 6).
+**Update for v0.12.2 (one file covers everything):** paste the rules below again (same way as step 6).
+This one paste includes the v0.11.0 change, so it is all you need even if you skipped that one.
+It adds the spam guard for mistake reports and feedback (only known report types, plain question ids, real send times).
+
+**Free extra spam guard (2 minutes):** Google Cloud console → APIs & Services → Credentials → the "Browser key"
+(auto created by Firebase) → Application restrictions: **Websites** → add `https://saroj010.github.io/*` and
+`https://learn-jap-15ba2.firebaseapp.com/*` → Save. Then other websites cannot use the key.
+
+Earlier update, v0.11.0 (launch measures and feedback):
 They add two collections: `measures` (counts and dates only, one per signed-in learner) and `feedback`
 (the 3 questions after the 5th session). Until you paste them, the app works as before and the admin page
 says the rules need updating.
 
-## Rules to paste (step 6, updated for v0.11.0)
+## Rules to paste (step 6, updated for v0.12.2)
 
 ```
 rules_version = '2';
@@ -40,6 +48,9 @@ service cloud.firestore {
     function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
     function isAdmin() { return signedIn() && exists(/databases/$(db)/documents/admins/$(request.auth.uid)); }
     function only(keys) { return request.resource.data.keys().hasOnly(keys); }
+    // A time sent by the app must be close to the real time (stops back-dated or far-future spam).
+    function nearNow(ms) { return ms is int && ms > request.time.toMillis() - 600000 && ms < request.time.toMillis() + 600000; }
+    function shortStr(v, n) { return v is string && v.size() <= n; }
 
     // One saved copy of each learner's progress.
     match /users/{uid} {
@@ -58,9 +69,10 @@ service cloud.firestore {
     // "Report a mistake" notes. Anyone can send one (no account needed); only the admin can read them.
     match /reports/{id} {
       allow create: if only(['qid', 'kind', 'text', 'lang', 'createdAt', 'appVersion'])
-        && request.resource.data.qid is string && request.resource.data.qid.size() <= 100
-        && request.resource.data.kind is string && request.resource.data.kind.size() <= 20
-        && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+        && request.resource.data.qid is string && request.resource.data.qid.matches('^[A-Za-z0-9:_-]{1,100}$')
+        && request.resource.data.kind in ['answer', 'japanese', 'nepali', 'other']
+        && shortStr(request.resource.data.text, 1000) && shortStr(request.resource.data.lang, 5)
+        && shortStr(request.resource.data.appVersion, 20) && nearNow(request.resource.data.createdAt);
       allow read, delete: if isAdmin();
     }
 
@@ -76,8 +88,10 @@ service cloud.firestore {
     match /feedback/{id} {
       allow create: if only(['ease', 'helped', 'better', 'sessions', 'lang', 'createdAt', 'appVersion'])
         && request.resource.data.ease is int && request.resource.data.ease >= 0 && request.resource.data.ease <= 5
-        && request.resource.data.helped is string && request.resource.data.helped.size() <= 20
-        && request.resource.data.better is string && request.resource.data.better.size() <= 500;
+        && request.resource.data.helped in ['', 'words', 'questions', 'mock', 'work', 'nepali']
+        && shortStr(request.resource.data.better, 500) && request.resource.data.sessions is int
+        && shortStr(request.resource.data.lang, 5) && shortStr(request.resource.data.appVersion, 20)
+        && nearNow(request.resource.data.createdAt);
       allow read, delete: if isAdmin();
     }
 

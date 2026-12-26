@@ -605,5 +605,10 @@
   "admin.bulkYes": "Yes, mark them reviewed",
   "admin.noneShown": "Nothing left to review here.",
   "admin.tickFirst": "Tick at least one item first.",
-  "admin.bulkSaved": "Saved. The items are now reviewed."
+  "admin.bulkSaved": "Saved. The items are now reviewed.",
+  "report.limit": "Thank you! You have sent 10 reports today, which is the most for one day. Please send more tomorrow.",
+  "report.dup": "You already reported this question today. Thank you!",
+  "admin.delAll": "Delete all {n} reports",
+  "admin.delAllSure": "Delete all {n} reports? A copy is downloaded first.",
+  "admin.delAllYes": "Download and delete all"
 }

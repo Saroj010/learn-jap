@@ -156,12 +156,13 @@ export async function cloudCopy() {
 }
 
 // ---------- Mistake reports (no account needed) ----------
+const REPORT_KINDS = ['answer', 'japanese', 'nepali', 'other'];
 export async function sendReport(r) {
   if (!CONFIG || !navigator.onLine) return false;
   try {
     await init();
     await fb.addDoc(fb.collection(db, 'reports'), {
-      qid: String(r.qid).slice(0, 100), kind: String(r.kind || 'other').slice(0, 20), text: String(r.text || '').slice(0, 1000),
+      qid: String(r.qid).replace(/[^A-Za-z0-9:_-]/g, '_').slice(0, 100), kind: REPORT_KINDS.includes(r.kind) ? r.kind : 'other', text: String(r.text || '').slice(0, 1000),
       lang: String(r.lang || '').slice(0, 5), createdAt: Date.now(), appVersion: String(window.APP_VERSION || '')
     });
     return true;

@@ -63,12 +63,27 @@
       "confirms": [
         "part pass validity: following year and the year after"
       ]
+    },
+    {
+      "title": "社会福祉振興・試験センター 第39回 受験の手引（一部抜粋版） p.6–9",
+      "url": "https://www.sssc.or.jp/kaigo/pdf/pdf_tebiki_39.pdf",
+      "checked": "2026-12-26",
+      "confirms": [
+        "minutes (standard, one Part only, 1.5x for foreign candidates who apply)",
+        "furigana on all kanji"
+      ]
+    },
+    {
+      "title": "第38回 official question paper (社会福祉振興・試験センター), question numbers",
+      "url": "https://www.sssc.or.jp/kaigo/",
+      "checked": "2026-12-26",
+      "confirms": [
+        "人間関係とコミュニケーション = 問題25–28 (4 questions)",
+        "コミュニケーション技術 = 問題29–34 (6 questions)"
+      ]
     }
   ],
-  "needsCheck": [
-    "Subject group totals match the 38th official answer list; the split 人間関係とコミュニケーション 4 / コミュニケーション技術 6 is not yet confirmed from an official PDF.",
-    "Exam minutes come from the owner's brief; not yet matched to the official 試験センター page."
-  ],
+  "needsCheck": [],
   "format": {
     "totalQuestions": 125,
     "optionsPerQuestion": 5,
@@ -197,8 +212,17 @@
     "foreignOnRequest": {
       "morning": 160,
       "afternoon": 175,
-      "furiganaOnAllKanji": true
-    }
+      "furiganaOnAllKanji": true,
+      "multiplier": 1.5
+    },
+    "partOnly": {
+      "A": 105,
+      "B": 75,
+      "C": 40,
+      "BC": 115
+    },
+    "source": "第39回介護福祉士国家試験 受験の手引（一部抜粋版） p.6–9, https://www.sssc.or.jp/kaigo/pdf/pdf_tebiki_39.pdf : A 10:00–11:45, B・C 13:40–15:35; B only 13:40–14:55, C only 13:40–14:20; EPA候補者 and foreign candidates who apply: 1.5倍 with furigana on all kanji (A 10:00–12:40, B・C 13:40–16:35).",
+    "checked": "2026-12-26"
   },
   "pastResults": [
     {

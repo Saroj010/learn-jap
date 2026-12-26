@@ -9,6 +9,9 @@ service cloud.firestore {
     function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
     function isAdmin() { return signedIn() && exists(/databases/$(db)/documents/admins/$(request.auth.uid)); }
     function only(keys) { return request.resource.data.keys().hasOnly(keys); }
+    // A time sent by the app must be close to the real time (stops back-dated or far-future spam).
+    function nearNow(ms) { return ms is int && ms > request.time.toMillis() - 600000 && ms < request.time.toMillis() + 600000; }
+    function shortStr(v, n) { return v is string && v.size() <= n; }
 
     // One saved copy of each learner's progress.
     match /users/{uid} {
@@ -27,9 +30,10 @@ service cloud.firestore {
     // "Report a mistake" notes. Anyone can send one (no account needed); only the admin can read them.
     match /reports/{id} {
       allow create: if only(['qid', 'kind', 'text', 'lang', 'createdAt', 'appVersion'])
-        && request.resource.data.qid is string && request.resource.data.qid.size() <= 100
-        && request.resource.data.kind is string && request.resource.data.kind.size() <= 20
-        && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+        && request.resource.data.qid is string && request.resource.data.qid.matches('^[A-Za-z0-9:_-]{1,100}$')
+        && request.resource.data.kind in ['answer', 'japanese', 'nepali', 'other']
+        && shortStr(request.resource.data.text, 1000) && shortStr(request.resource.data.lang, 5)
+        && shortStr(request.resource.data.appVersion, 20) && nearNow(request.resource.data.createdAt);
       allow read, delete: if isAdmin();
     }
 
@@ -45,8 +49,10 @@ service cloud.firestore {
     match /feedback/{id} {
       allow create: if only(['ease', 'helped', 'better', 'sessions', 'lang', 'createdAt', 'appVersion'])
         && request.resource.data.ease is int && request.resource.data.ease >= 0 && request.resource.data.ease <= 5
-        && request.resource.data.helped is string && request.resource.data.helped.size() <= 20
-        && request.resource.data.better is string && request.resource.data.better.size() <= 500;
+        && request.resource.data.helped in ['', 'words', 'questions', 'mock', 'work', 'nepali']
+        && shortStr(request.resource.data.better, 500) && request.resource.data.sessions is int
+        && shortStr(request.resource.data.lang, 5) && shortStr(request.resource.data.appVersion, 20)
+        && nearNow(request.resource.data.createdAt);
       allow read, delete: if isAdmin();
     }
 

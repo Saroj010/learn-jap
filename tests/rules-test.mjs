@@ -53,7 +53,7 @@ await ok(assertFails(getDocs(collection(alice, 'measures'))), 'A learner cannot 
 await ok(assertFails(setDoc(doc(alice, 'measures/alice'), { ...M, email: 'a@b.c' })), 'Measures cannot carry extra personal fields');
 await ok(assertFails(setDoc(doc(anon, 'measures/x'), M)), 'Someone not signed in cannot write measures');
 await ok(assertSucceeds(getDocs(collection(owner, 'measures'))), 'Owner reads measures');
-const F = { ease: 4, helped: 'words', better: 'More questions', sessions: 5, lang: 'ne', createdAt: 1, appVersion: '0.11.0' };
+const F = { ease: 4, helped: 'words', better: 'More questions', sessions: 5, lang: 'ne', createdAt: Date.now(), appVersion: '0.11.0' };
 await ok(assertSucceeds(addDoc(collection(anon, 'feedback'), F)), 'Anyone can send feedback (no account needed)');
 await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, ease: 9 })), 'Feedback score must be 0 to 5');
 await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, better: 'x'.repeat(501) })), 'Very long feedback is refused');
@@ -62,9 +62,16 @@ await ok(assertFails(getDocs(collection(alice, 'feedback'))), 'A learner cannot 
 await ok(assertSucceeds(getDocs(collection(owner, 'feedback'))), 'Owner reads feedback');
 
 console.log('— Mistake reports');
-await ok(assertSucceeds(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'Wrong option', lang: 'ne', createdAt: 1, appVersion: '0.9.0' })), 'Anyone can send a report (no account needed)');
-await ok(assertFails(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'x'.repeat(1001), lang: 'ne', createdAt: 1, appVersion: '0' })), 'Very long reports are refused');
-await ok(assertFails(addDoc(collection(anon, 'reports'), { qid: 'q1', kind: 'fact', text: 'x', lang: 'ne', createdAt: 1, appVersion: '0', email: 'a@b.c' })), 'Reports cannot carry extra personal fields');
+const R = { qid: 'q-38-001', kind: 'answer', text: 'Wrong option', lang: 'ne', createdAt: Date.now(), appVersion: '0.12.2' };
+await ok(assertSucceeds(addDoc(collection(anon, 'reports'), R)), 'Anyone can send a report (no account needed)');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, createdAt: 1 })), 'Spam guard: a back-dated report is refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, createdAt: Date.now() + 3600000 })), 'Spam guard: a future-dated report is refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, kind: 'buy-now' })), 'Spam guard: unknown report kinds are refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, qid: '<a href=x>win</a>' })), 'Spam guard: links or HTML as question id are refused');
+await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, helped: 'casino' })), 'Spam guard: unknown feedback choice is refused');
+await ok(assertFails(addDoc(collection(anon, 'feedback'), { ...F, createdAt: 5 })), 'Spam guard: back-dated feedback is refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, text: 'x'.repeat(1001) })), 'Very long reports are refused');
+await ok(assertFails(addDoc(collection(anon, 'reports'), { ...R, email: 'a@b.c' })), 'Reports cannot carry extra personal fields');
 
 await env.cleanup();
 console.log(fails ? `${fails} FAILED` : 'ALL PASSED'); process.exit(fails ? 1 : 0);
