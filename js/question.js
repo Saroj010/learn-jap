@@ -1,5 +1,6 @@
 // One exam-style question card (five options, Japanese), used by Exam practice,
 // the placement check and today's session.
+import { icon, doneMark } from './icons.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -88,8 +89,8 @@ export function questionHtml(q, { answered, ctx = 'practice', toNe = Q.toNe, nex
 }
 
 function reportHtml(q, ui, ctx) {
-  if (ui.reported) return `<p class="muted small">✓ ${t(ui.reported === 'limit' ? 'report.limit' : ui.reported === 'dup' ? 'report.dup' : 'report.thanks')}</p>`;
-  if (!ui.report) return `<button class="linkbtn" data-act="report" data-ctx="${ctx}" data-qid="${esc(q.id)}">⚑ ${t('report.button')}</button>`;
+  if (ui.reported) return `<p class="muted small">${doneMark()} ${t(ui.reported === 'limit' ? 'report.limit' : ui.reported === 'dup' ? 'report.dup' : 'report.thanks')}</p>`;
+  if (!ui.report) return `<button class="linkbtn" data-act="report" data-ctx="${ctx}" data-qid="${esc(q.id)}">${icon('flag')} ${t('report.button')}</button>`;
   return `<form class="report card" data-qid="${esc(q.id)}">
     <p><b>${t('report.title')}</b></p>
     ${['answer', 'japanese', 'nepali', 'other'].map((k, i) => `<label class="radio"><input type="radio" name="kind" value="${k}" ${i === 0 ? 'checked' : ''}> ${t('report.k.' + k)}</label>`).join('')}

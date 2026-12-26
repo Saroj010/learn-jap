@@ -1,5 +1,6 @@
 // Three short questions, asked once after the 5th finished session.
 // "Later" asks again after 5 more sessions; a second "Later" stops asking.
+import { icon } from './icons.js';
 import { t } from './i18n.js';
 import * as store from './storage.js';
 import { escapeHtml as esc } from './furigana.js';
@@ -17,7 +18,7 @@ export function shouldAsk() {
 
 export function feedbackCard() {
   if (!shouldAsk()) return '';
-  const faces = ['😟', '🙁', '😐', '🙂', '😄'];
+  const faces = [1, 2, 3, 4, 5].map((n) => icon('face' + n));
   return `<section class="card feedback-card" id="feedback">
     <h2>${t('fb.title')}</h2>
     <p class="muted small">${t('fb.sub')}</p>

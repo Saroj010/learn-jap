@@ -1,5 +1,6 @@
 // Mock exam following the rules in data/exam-settings.json.
 // Saved after every tap; the timer only runs while the page is open.
+import { icon, doneMark } from './icons.js';
 import { renderJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -92,7 +93,7 @@ export async function mockHome() {
   const resume = m && !m.finished;
   const choice = (mode, title, sub) => `<button class="choice big-choice mockmode" data-act="mockMode" data-mode="${mode}">${title}<span class="small">${sub}</span></button>`;
   const tm = X.exam.timeMinutes;
-  return `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
+  return `<a class="back" href="#/practice">${icon('back')}${t('lesson.back')}</a>
     <h1>${t('mock.title')}</h1>
     <p class="muted">${t('mock.sub')}</p>
     ${resume ? `<a class="start small-start" href="#/mock/run">${t('mock.resume')}<small>${t('mock.resumeSub', { n: X.toNe(Object.keys(m.answers).length) })}</small></a>` : ''}
@@ -107,7 +108,7 @@ export async function mockHome() {
     <div class="choices col">
       ${choice('full', t('mock.full'), t('mock.fullSub'))}
       ${choice('short', t('mock.short'), t('mock.shortSub'))}
-      ${passedParts().length ? `<p class="small ok">✓ ${t('mock.passedLeftOut', { p: passedParts().join('・') })}</p>` : ''}
+      ${passedParts().length ? `<p class="small ok">${doneMark()} ${t('mock.passedLeftOut', { p: passedParts().join('・') })}</p>` : ''}
       ${choice('BC', t('mock.mode.BC'), t('exam.qs', { n: X.toNe(X.exam.parts.filter((x) => x.id !== 'A').reduce((n, x) => n + x.questions, 0)) }))}
       ${['A', 'B', 'C'].map((p) => choice(p, t('mock.partOnly', { p }), t('exam.qs', { n: X.toNe(X.exam.parts.find((x) => x.id === p).questions) }) + (passedParts().includes(p) ? ' · ' + t('parts.passedTag') : ''))).join('')}
     </div>`}
@@ -158,14 +159,14 @@ export async function runScreen() {
       <ol class="options">${q.options.map((o, i) => `<li><button class="option${m.answers[qid] === i ? ' chosen' : ''}" data-act="mockAnswer" data-i="${i}" aria-pressed="${m.answers[qid] === i}">
         <span class="num">${X.toNe(i + 1)}</span><span class="ja">${jaFg(o, force)}</span></button></li>`).join('')}</ol>
     </article>
-    <button class="btn ghost flag${m.flags[qid] ? ' on' : ''}" data-act="mockFlag" aria-pressed="${!!m.flags[qid]}">${m.flags[qid] ? '⚑ ' + t('mock.flagged') : '⚐ ' + t('mock.flag')}</button>
+    <button class="btn ghost flag${m.flags[qid] ? ' on' : ''}" data-act="mockFlag" aria-pressed="${!!m.flags[qid]}">${m.flags[qid] ? icon('flag') + ' ' + t('mock.flagged') : icon('flag') + ' ' + t('mock.flag')}</button>
     <div class="mocknav">
-      <button class="btn secondary" data-act="mockGo" data-d="-1" ${m.idx === 0 ? 'disabled' : ''}>‹ ${t('mock.prev')}</button>
-      <button class="btn" data-act="mockGo" data-d="1" ${m.idx === s.qids.length - 1 ? 'disabled' : ''}>${t('mock.next')} ›</button>
+      <button class="btn secondary" data-act="mockGo" data-d="-1" ${m.idx === 0 ? 'disabled' : ''}>${icon('back')}${t('mock.prev')}</button>
+      <button class="btn" data-act="mockGo" data-d="1" ${m.idx === s.qids.length - 1 ? 'disabled' : ''}>${t('mock.next')} ${icon('next')}</button>
     </div>
     <details class="card grid-wrap"><summary>${t('mock.all')}</summary>
-      <div class="qgrid">${s.qids.map((id, i) => `<button class="qcell${m.answers[id] !== undefined ? ' a' : ''}${m.flags[id] ? ' f' : ''}${i === m.idx ? ' cur' : ''}" data-act="mockJump" data-i="${i}">${X.toNe(offset + i + 1)}${m.flags[id] ? '⚑' : ''}</button>`).join('')}</div>
-      <p class="muted small">${t('mock.legend')}</p>
+      <div class="qgrid">${s.qids.map((id, i) => `<button class="qcell${m.answers[id] !== undefined ? ' a' : ''}${m.flags[id] ? ' f' : ''}${i === m.idx ? ' cur' : ''}" data-act="mockJump" data-i="${i}">${X.toNe(offset + i + 1)}${m.flags[id] ? ' ' + icon('flag') : ''}</button>`).join('')}</div>
+      <p class="muted small">${t('mock.legend').replace('⚑', icon('flag'))}</p>
     </details>
     ${confirming === 'end' ? `<div class="card confirm"><p>${(() => { const blank = s.qids.filter((id) => m.answers[id] === undefined).length; return blank ? t('mock.confirmBlank', { n: X.toNe(blank) }) : t('mock.confirmEnd'); })()}</p>
       <button class="btn" data-act="mockEnd" data-sure="1">${t('mock.yesEnd')}</button>
@@ -175,7 +176,7 @@ export async function runScreen() {
 
 function breakScreen(m) {
   const next = m.sessions[m.cur + 1];
-  return `<section class="card center finish"><p class="big-emoji">🍵</p>
+  return `<section class="card center finish"><p class="big-emoji">${icon('tea')}</p>
     <h1>${t('mock.breakTitle')}</h1><p>${t('mock.breakText')}</p>
     <button class="btn" data-act="mockNextSession">${t('mock.startAfternoon', { n: X.toNe(Math.round(next.limitSec / 60)) })}</button>
     <button class="btn ghost" data-act="mockStopHere">${t('mock.stopHere')}</button></section>`;
@@ -265,7 +266,7 @@ export async function resultScreen() {
   const gName = (g) => g.g.map((id) => jaFg(X.term(id).ja)).join(' ＋ ');
   const timeUps = m.sessions.filter((s) => s.timeUp).length;
   const pctTxt = (x) => X.toNe(Math.round(x * 100)) + '%';
-  return `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>
+  return `<a class="back" href="#/practice">${icon('back')}${t('lesson.back')}</a>
     <h1>${t('mock.resultTitle')}</h1>
     <p class="muted small">${t('mock.mode.' + m.mode)} · ${t(m.timing === 'extended' ? 'mock.extended' : 'mock.standard')}${timeUps ? ' · ' + t('mock.timeUp') : ''}</p>
     <section class="card score">
@@ -292,11 +293,11 @@ export async function resultScreen() {
     <ol class="map">${groups.map((g) => {
       const cls = !g.n ? '' : g.c === 0 ? 'zero' : g.c / g.n < 0.3 || (g.c === 1 && g.n >= 4) ? 'near' : 'okg';
       return `<li class="group ${cls}"><span class="gnum">${X.toNe(g.i + 1)}</span><span class="gname">${gName(g)}
-        ${cls === 'zero' ? `<br><b class="warn">⚠ ${t('mock.zeroWarn')}</b>` : cls === 'near' ? `<br><span class="warn2">${t('mock.nearWarn')}</span>` : ''}</span>
+        ${cls === 'zero' ? `<br><b class="warn">${icon('warn')} ${t('mock.zeroWarn')}</b>` : cls === 'near' ? `<br><span class="warn2">${t('mock.nearWarn')}</span>` : ''}</span>
         <span class="gstate">${g.n ? `${X.toNe(g.c)}/${X.toNe(g.n)}` : t('mock.notAsked')}</span></li>`;
     }).join('')}</ol>
     <h2>${t('mock.next3')}</h2>
-    ${next.map((g, k) => `<a class="row" href="#/practice/run/${g.g[0]}" data-act="startpractice"><span class="row-main">${X.toNe(k + 1)}. ${gName(g)}<br><span class="muted small">${X.toNe(g.c)}/${X.toNe(g.n)}</span></span><span class="row-side">${t('mock.study')} ›</span></a>`).join('')}
+    ${next.map((g, k) => `<a class="row" href="#/practice/run/${g.g[0]}" data-act="startpractice"><span class="row-main">${X.toNe(k + 1)}. ${gName(g)}<br><span class="muted small">${X.toNe(g.c)}/${X.toNe(g.n)}</span></span><span class="row-side">${t('mock.study')} ${icon('next')}</span></a>`).join('')}
     <details class="card"><summary><b>${t('mock.review')}</b></summary>
       ${taken.map((id) => questionHtml(byId[id], { answered: m.answers[id] ?? -1, ctx: 'mockreview', noReason: true })).join('')}
     </details>

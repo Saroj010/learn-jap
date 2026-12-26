@@ -1,6 +1,7 @@
 // My progress: weekly summary, subject-group map, numbers now vs 4 weeks ago,
 // milestones tied to real ability, study group (no ranking), reminders, exam dates.
 // No "chance of passing" number and no streaks: rest days never count as missed.
+import { icon } from './icons.js';
 import { renderJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -119,8 +120,8 @@ function weeklySummary(ab) {
   }
   return `<section class="card summary">
       <h2 class="h-small">${t('sum.title')}</h2>
-      <p>🌱 <b>${t('sum.improved')}</b> ${good}</p>
-      <p>👉 <b>${t('sum.todo')}</b> ${todo}</p>
+      <p>${icon('sprout')} <b>${t('sum.improved')}</b> ${good}</p>
+      <p>${icon('todo')} <b>${t('sum.todo')}</b> ${todo}</p>
       <a class="btn secondary" href="${href}" data-act="startpractice">${t('sum.go')}</a>
     </section>`;
 }
@@ -151,7 +152,7 @@ function milestonesHtml(ab, got) {
   const next = MILESTONES.filter((m) => !got[m.id]).sort((a, b) => ratio(b) - ratio(a)).slice(0, 2);
   return `<section class="card">
       <h2 class="h-small">${t('ms.title')}</h2>
-      ${earned.length ? `<p class="kind">${t('ms.gotPrefix')}</p><ul class="ms">${earned.map((m) => `<li class="got">🌸 ${label(m)} ✓</li>`).join('')}</ul>` : `<p class="muted small">${t('ms.none')}</p>`}
+      ${earned.length ? `<p class="kind">${t('ms.gotPrefix')}</p><ul class="ms">${earned.map((m) => `<li class="got">${icon('flower')} ${label(m)} ✓</li>`).join('')}</ul>` : `<p class="muted small">${t('ms.none')}</p>`}
       ${next.length ? `<p class="kind">${t('ms.next')}</p><ul class="ms">${next.map((m) => {
         const v = Math.min(ab[m.kind], m.n);
         return `<li>${label(m)}<div class="bar"><i style="width:${Math.round(100 * v / m.n)}%"></i></div>
@@ -178,9 +179,9 @@ function datesHtml() {
       ${x.applicationOpened || x.applicationClosed ? `<p>${t('progress.appPeriod')}: ${x.applicationOpened ? X.formatDate(x.applicationOpened) + ' – ' : ''}${X.formatDate(x.applicationClosed)}</p>` : ''}
       <p>${t('exam.date')}: ${X.formatDate(x.examDate)}</p>
       <p>${t('exam.results')}: ${X.formatDate(x.resultsDate)}</p>
-      ${x.officialUrl ? `<p><a class="tap" href="${esc(x.officialUrl)}" target="_blank" rel="noopener">${t('progress.official')} ↗</a></p>` : ''}
+      ${x.officialUrl ? `<p><a class="tap" href="${esc(x.officialUrl)}" target="_blank" rel="noopener">${t('progress.official')} ${icon('out')}</a></p>` : ''}
     </section>`).join('')}
-    ${e.examCentreUrl ? `<p><a class="row" href="${esc(e.examCentreUrl)}" target="_blank" rel="noopener"><span class="row-main">${t('progress.centre')}</span><span class="row-side">↗</span></a></p>` : ''}`;
+    ${e.examCentreUrl ? `<p><a class="row" href="${esc(e.examCentreUrl)}" target="_blank" rel="noopener"><span class="row-main">${t('progress.centre')}</span><span class="row-side">${icon('out')}</span></a></p>` : ''}`;
 }
 
 // ---------- Screen ----------
@@ -201,12 +202,12 @@ export async function progressScreen() {
     ${welcome}
     ${started ? weeklySummary(ab) : `<section class="card"><p>${t('progress.none')}</p><a class="btn" href="#/home">${t('home.startFirst')}</a></section>`}
     ${X.weekCard()}
-    ${st().plan ? `<a class="row" href="#/plan"><span class="row-main">${t('plan.title')}</span><span class="row-side">›</span></a>` : ''}
+    ${st().plan ? `<a class="row" href="#/plan"><span class="row-main">${t('plan.title')}</span><span class="row-side">${icon('next')}</span></a>` : ''}
     ${mapHtml(ab)}
     ${numbers(ab)}
     ${milestonesHtml(ab, got)}
-    <a class="row" href="#/group"><span class="row-main">👥 ${t('group.title')}<br><span class="small muted">${st().group ? esc(st().group.name) : t('group.rowSub')}</span></span><span class="row-side">›</span></a>
-    <a class="row" href="#/settings/reminders"><span class="row-main">⏰ ${t('rem.title')}<br><span class="small muted">${st().settings.reminder ? t('rem.at', { t: esc(st().settings.reminder.time) }) : t('rem.rowSub')}</span></span><span class="row-side">›</span></a>
+    <div class="list"><a class="row" href="#/group"><span class="row-main">${icon('group')} ${t('group.title')}<br><span class="small muted">${st().group ? esc(st().group.name) : t('group.rowSub')}</span></span><span class="row-side">${icon('next')}</span></a>
+    <a class="row" href="#/settings/reminders"><span class="row-main">${icon('alarm')} ${t('rem.title')}<br><span class="small muted">${st().settings.reminder ? t('rem.at', { t: esc(st().settings.reminder.time) }) : t('rem.rowSub')}</span></span><span class="row-side">${icon('next')}</span></a></div>
     ${datesHtml()}`;
 }
 
@@ -226,7 +227,7 @@ export function groupScreen(arg, arg2) {
   if (arg === 'join' && arg2) {
     let inv = null; try { inv = JSON.parse(arg2); } catch { /* bad link */ }
     if (!inv?.n) return `<p class="card">${t('group.badLink')}</p><a class="btn" href="#/group">${t('lesson.back')}</a>`;
-    return `<a class="back" href="#/progress">‹ ${t('lesson.back')}</a><h1>${t('group.title')}</h1>
+    return `<a class="back" href="#/progress">${icon('back')}${t('lesson.back')}</a><h1>${t('group.title')}</h1>
       <section class="card"><p>${t('group.invited', { n: esc(inv.n), g: N(inv.g) })}</p>
       <form class="groupform" onsubmit="return false">
         <label for="gnick">${t('group.nick')}</label><input id="gnick" name="nick" maxlength="20" autocomplete="off">
@@ -236,7 +237,7 @@ export function groupScreen(arg, arg2) {
   }
   const g = st().group;
   if (!g) {
-    return `<a class="back" href="#/progress">‹ ${t('lesson.back')}</a><h1>${t('group.title')}</h1>
+    return `<a class="back" href="#/progress">${icon('back')}${t('lesson.back')}</a><h1>${t('group.title')}</h1>
       <p class="muted">${t('group.sub')}</p>
       <section class="card"><form class="groupform" onsubmit="return false">
         <label for="gname">${t('group.name')}</label><input id="gname" name="name" maxlength="30" autocomplete="off">
@@ -249,12 +250,12 @@ export function groupScreen(arg, arg2) {
       <p class="small muted">${t('group.noRank')}</p>`;
   }
   const mine = myWeekDays();
-  return `<a class="back" href="#/progress">‹ ${t('lesson.back')}</a><h1>👥 ${esc(g.name)}</h1>
+  return `<a class="back" href="#/progress">${icon('back')}${t('lesson.back')}</a><h1>${icon('group')} ${esc(g.name)}</h1>
     <section class="card">
       <p>${t('group.goalLine', { g: N(g.goal) })}</p>
       <p>${t('group.myWeek', { n: N(mine) })}</p>
       <p class="small muted">${t('group.together')}</p>
-      <button class="btn" data-act="groupShare">📤 ${t('group.share')}</button>
+      <button class="btn" data-act="groupShare">${icon('share')} ${t('group.share')}</button>
       ${g.copied ? `<p class="small ok">${t('group.copied')}</p>` : ''}
     </section>
     <section class="card">
@@ -263,7 +264,7 @@ export function groupScreen(arg, arg2) {
       ${g.members.length < MAX ? `<form class="groupform" onsubmit="return false">
         <label for="gfriend">${t('group.addFriend')}</label><input id="gfriend" name="friend" maxlength="20" autocomplete="off">
         <button class="btn secondary" data-act="groupAdd">${t('group.add')}</button></form>
-        <button class="btn ghost" data-act="groupInvite">🔗 ${t('group.invite')}</button>` : `<p class="small muted">${t('group.full')}</p>`}
+        <button class="btn ghost" data-act="groupInvite">${icon('link')} ${t('group.invite')}</button>` : `<p class="small muted">${t('group.full')}</p>`}
     </section>
     <p class="small muted">${t('group.later')}</p>
     <p class="small muted">${t('group.noRank')}</p>
@@ -337,14 +338,14 @@ export function reminderCard() {
   const r = st().settings.reminder || { time: '20:00', days: [0, 1, 2, 3, 4, 5, 6] };
   const on = !!st().settings.reminder;
   return `<section class="card" id="reminders">
-      <h2>⏰ ${t('rem.title')}</h2>
+      <h2>${icon('alarm')} ${t('rem.title')}</h2>
       <p class="small muted">${t('rem.sub')}</p>
       <form class="remform" onsubmit="return false">
         <label for="remtime">${t('rem.time')}</label>
         <input type="time" id="remtime" name="time" value="${esc(r.time)}">
         <p>${t('rem.days')}</p>
         <div class="week remdays">${[0, 1, 2, 3, 4, 5, 6].map((d) => `<label class="day"><input type="checkbox" name="d" value="${d}" ${r.days.includes(d) ? 'checked' : ''}><span>${t('day.' + d)}</span></label>`).join('')}</div>
-        <button class="btn" data-act="remSave">📅 ${t('rem.add')}</button>
+        <button class="btn" data-act="remSave">${icon('calendar')} ${t('rem.add')}</button>
         ${on ? `<p class="small ok">${t('rem.saved', { t: esc(r.time) })}</p><button class="btn ghost" data-act="remOff">${t('rem.off')}</button>` : ''}
       </form>
       <p class="small muted">${t('rem.how')}</p>

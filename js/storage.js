@@ -8,7 +8,7 @@ const SCHEMA = 1;
 const DEFAULT_STATE = () => ({
   schema: SCHEMA,
   deviceId: (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random(),
-  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, partsPassed: [], sessionMinutes: 10, level: null, updatedAt: 0 },
+  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', motion: 'on', examNumber: null, weeklyGoal: 4, newPerDay: 8, partsPassed: [], sessionMinutes: 10, level: null, updatedAt: 0 },
   // progress.items[itemId] = { status: 'done'|'seen', correct, wrong, updatedAt }
   progress: { items: {}, studyDays: [], restDays: [], log: {} },
   // progress.log[day] = { sec: active study seconds, c: right answers, n: answers, words: words remembered (snapshot) }

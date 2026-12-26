@@ -1,4 +1,5 @@
 // Exam practice: by subject, by Part, or "my weak areas".
+import { icon } from './icons.js';
 import { renderJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -65,7 +66,7 @@ export async function practiceHome() {
     <p class="muted">${t('practice.sub')}</p>
     ${questions.length ? `<a class="start small-start" href="#/practice/run/weak" data-act="startpractice">${t('practice.weak')}
       <small>${mistakes ? t('practice.mistakesBack', { n: X.toNe(mistakes) }) : t('practice.weakSub')}</small></a>
-    <a class="row mockrow" href="#/mock"><span class="row-main"><b>📝 ${t('mock.title')}</b><br><span class="muted small">${t('mock.rowSub')}</span></span><span class="row-side">›</span></a>
+    <a class="row mockrow" href="#/mock"><span class="row-main"><b>${icon('mock')} ${t('mock.title')}</b><br><span class="muted small">${t('mock.rowSub')}</span></span><span class="row-side">${icon('next')}</span></a>
     <div class="choices parts">${X.exam.parts.map((p) => {
       const n = count(p.subjects.map((s) => s.id));
       const done = passedParts().includes(p.id);
@@ -79,7 +80,7 @@ export async function practiceHome() {
           <span class="row-main">${ja(X.term(s.id).ja)}<br><span class="muted small">${esc(pick(X.term(s.id)))}</span></span>
           <span class="row-side small">${n ? t('practice.count', { n: X.toNe(n) }) : t('practice.soon')}</span></a></li>`;
       }).join('')}</ul>`).join('')}
-    <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">›</span></a>`;
+    <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">${icon('next')}</span></a>`;
 }
 
 // The run is saved, so closing the app mid-way picks up at the same question.
@@ -100,7 +101,7 @@ export async function runScreen(mode) {
   loadRun();
   if (!run || run.mode !== mode) { run = { mode, list: await buildList(mode), idx: 0, answers: {}, day: store.today() }; saveRun(); }
   const title = mode === 'sample' ? t('sample.title') : mode === 'weak' ? t('practice.weak') : mode.startsWith('part-') ? t('exam.part', { id: mode.slice(5) }) : ja(X.term(mode)?.ja || mode);
-  const back = `<a class="back" href="#/practice">‹ ${t('lesson.back')}</a>`;
+  const back = `<a class="back" href="#/practice">${icon('back')}${t('lesson.back')}</a>`;
   const { questions } = await loadContent();
   run.qs = Object.fromEntries(questions.map((q) => [q.id, q]));
   // A question taken back by the reviewer since this run started is skipped.
@@ -108,7 +109,7 @@ export async function runScreen(mode) {
   if (!run.list.length) return `${back}<h1>${title}</h1><p class="card muted">${t('practice.none')}</p>`;
   if (run.idx >= run.list.length) {
     const right = Object.entries(run.answers).filter(([id, i]) => { const q = run.qs?.[id]; return q && q.answer === i; }).length;
-    return `${back}<section class="card finish center"><p class="big-emoji">🌿</p>
+    return `${back}<section class="card finish center"><p class="big-emoji">${icon('sprout')}</p>
       <h1>${t('practice.doneTitle')}</h1>
       <p>${t('today.questionsRight', { n: X.toNe(right), of: X.toNe(Object.keys(run.answers).length) })}</p>
       <p class="muted">${t('practice.doneSub')}</p>

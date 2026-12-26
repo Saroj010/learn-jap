@@ -1,5 +1,6 @@
 // "Start today": first-visit setup, 15-question check, study plan, and the daily session.
 // Everything is saved after every tap, so closing the page loses nothing.
+import { icon, doneMark } from './icons.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
@@ -210,7 +211,7 @@ export async function planScreen() {
       <p class="big">${p.weeks ? t('plan.weeks', { n: X.toNe(p.weeks), e: X.toNe(e.number) }) : t('plan.noDate', { e: X.toNe(e.number) })}</p>
       <p>${t('plan.rhythm', { d: X.toNe(S.weeklyGoal), m: X.toNe(S.sessionMinutes || 10) })}</p>
       <p class="muted small">${t('plan.quiet')}</p>
-      ${passedParts().length ? `<p class="ok small">✓ ${t('plan.passed', { p: passedParts().join('・') })}</p>` : ''}
+      ${passedParts().length ? `<p class="ok small">${doneMark()} ${t('plan.passed', { p: passedParts().join('・') })}</p>` : ''}
     </section>
     ${tested ? `<h2>${t('plan.check')}</h2>
     <ol class="map">${p.score.map((g, i) => g.n ? `<li class="group ${g.c === g.n ? 'strong' : 'learning'}">
@@ -289,7 +290,7 @@ async function newSession(minutes) {
 const STEPS = ['reviews', 'lesson', 'questions', 'result'];
 function stepper(s) {
   return `<ol class="stepper">${STEPS.map((k, i) => `<li class="${k === s.step ? 'on' : STEPS.indexOf(s.step) > i ? 'done' : ''}">
-    <span>${STEPS.indexOf(s.step) > i ? '✓' : X.toNe(i + 1)}</span>${t('today.step.' + k)}</li>`).join('')}</ol>`;
+    <span>${STEPS.indexOf(s.step) > i ? doneMark() : X.toNe(i + 1)}</span>${t('today.step.' + k)}</li>`).join('')}</ol>`;
 }
 
 function advance(s) {
@@ -307,7 +308,7 @@ export async function todayScreen() {
   if (!s) {
     const def = st().settings.sessionMinutes || 10;
     const gap = lastStudyGap();
-    return `<a class="back" href="#/home">‹ ${t('lesson.back')}</a>
+    return `<a class="back" href="#/home">${icon('back')}${t('lesson.back')}</a>
       ${gap !== null && gap >= 3 ? `<p class="card welcome">${t('today.welcomeBack')}</p>` : ''}
       <h1>${t('today.howLong')}</h1>
       <div class="choices col">${[def, ...[5, 10, 20].filter((n) => n !== def)].map((n) => `<button class="choice big-choice${n === def ? ' on' : ''}" data-act="startSession" data-min="${n}">
@@ -339,7 +340,7 @@ async function lessonPart(s) {
   const draft = sc.status === 'draft' ? `<p class="banner draft">${t('draft.banner')}</p>` : '';
   if (s.lessonPart === 'scene') {
     return `${draft}<p class="kind">${t('today.scene')}</p><h1>${esc(pick(sc.title))}</h1>
-      ${canSpeak() ? `<button class="btn ghost" data-act="speakScene">🔊 ${t('today.playScene')}</button>` : ''}
+      ${canSpeak() ? `<button class="btn ghost" data-act="speakScene">${icon('sound')} ${t('today.playScene')}</button>` : ''}
       <ol class="scene">${sc.lines.map((l) => {
         const who = sc.cast[l.who] || {};
         return `<li class="line ${l.who === 'suni' ? 'me' : ''}">
@@ -380,7 +381,7 @@ async function resultScreen(s) {
   const sc = scenes.find((x) => x.id === s.lessonId);
   const mins = Math.max(1, Math.round((Date.now() - s.startedAt) / 60000));
   return `${stepper(s)}<section class="card finish center">
-    <p class="big-emoji">🌿</p><h1>${t('today.doneTitle')}</h1>
+    <p class="big-emoji">${icon('sprout')}</p><h1>${t('today.doneTitle')}</h1>
     <p class="muted">${t('today.minutes', { n: X.toNe(mins) })}</p></section>
     <section class="card"><h2>${t('today.improved')}</h2><ul class="bullets">
       ${s.reviews.length ? `<li>${t('today.wordsRemembered', { n: X.toNe(remembered), of: X.toNe(s.reviewsDone) })}</li>` : ''}
