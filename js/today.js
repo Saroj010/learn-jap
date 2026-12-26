@@ -3,6 +3,7 @@
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { t, pick } from './i18n.js';
 import * as store from './storage.js';
+import { passedParts, togglePart, isPassedSubject, isPassedGroup } from './parts.js';
 import { loadContent } from './content.js';
 import { buildQueue } from './srs.js';
 import * as trainer from './trainer.js';
@@ -15,7 +16,7 @@ export function initToday(ctx) { X = ctx; }
 const st = () => store.getState();
 const ja = (x) => renderJa(x, st().settings.furigana);
 const LENGTHS = {
-  5: { reviews: 8, fresh: 0, questions: 3 },
+  5: { reviews: 8, fresh: 2, questions: 3 },
   10: { reviews: 15, fresh: 3, questions: 4 },
   20: { reviews: 30, fresh: 8, questions: 5 }
 };
@@ -70,7 +71,7 @@ async function buildCheck() {
   const groups = X.exam.passRules.groups;
   const ids = [];
   // One real question per group first, then word questions per group, until 15.
-  const byGroup = groups.map((_, gi) => ({
+  const byGroup = groups.map((_, gi) => isPassedGroup(gi) ? { q: [], w: [] } : ({
     q: seededShuffle(questions.filter((q) => groupOf(q.subject) === gi), gi + 1).map((q) => q.id),
     w: seededShuffle(wordsets.filter((ws) => groupOf(ws.subject) === gi).flatMap((ws) => ws.words.map((w) => 'wq:' + w.id)), gi + 7)
   }));
@@ -89,27 +90,33 @@ export async function setupScreen() {
   const S = st().settings;
   const choice = (key, value, label, on) =>
     `<button class="choice big-choice${on ? ' on' : ''}" data-act="setup" data-key="${key}" data-value="${value}">${label}</button>`;
-  const head = (n, title, sub = '') => `<p class="muted small">${t('setup.step', { n: X.toNe(n), of: X.toNe(5) })}</p>
+  const head = (n, title, sub = '') => `<p class="muted small">${t('setup.step', { n: X.toNe(n), of: X.toNe(6) })}</p>
     <h1>${title}</h1>${sub ? `<p class="muted">${sub}</p>` : ''}`;
   if (s.step === 'exam') {
     const cur = S.examNumber ?? X.exam.defaultExam;
     return head(1, t('setup.exam'), t('setup.examSub')) + `<div class="choices col">${X.exam.exams.map((e) =>
       choice('examNumber', e.number, `${t('settings.examN', { n: X.toNe(e.number) })} · ${e.examDate ? e.examDate.slice(0, 4) + ' ' + t('setup.jan') : t('progress.notAnnounced')}`, e.number === cur)).join('')}</div>`;
   }
+  if (s.step === 'parts') {
+    const pp = passedParts();
+    return head(2, t('setup.parts'), t('setup.partsSub')) + `<div class="choices">${X.exam.parts.map((pt) =>
+      `<button class="choice big-choice${pp.includes(pt.id) ? ' on' : ''}" data-act="setup" data-key="partToggle" data-value="${pt.id}" aria-pressed="${pp.includes(pt.id)}">${t('exam.part', { id: pt.id })}${pp.includes(pt.id) ? ' ✓' : ''}</button>`).join('')}</div>
+      <button class="btn" data-act="setup" data-key="partsNext">${pp.length ? t('setup.partsNext') : t('setup.partsNone')}</button>`;
+  }
   if (s.step === 'level') {
-    return head(2, t('setup.level'), t('setup.levelSub')) + `<div class="choices">${LEVELS.map((l) =>
+    return head(3, t('setup.level'), t('setup.levelSub')) + `<div class="choices">${LEVELS.map((l) =>
       choice('level', l, l === '?' ? t('setup.levelUnknown') : l, S.level === l)).join('')}</div>`;
   }
   if (s.step === 'days') {
-    return head(3, t('setup.days'), t('setup.daysSub')) + `<div class="choices">${[2, 3, 4, 5, 6, 7].map((n) =>
+    return head(4, t('setup.days'), t('setup.daysSub')) + `<div class="choices">${[2, 3, 4, 5, 6, 7].map((n) =>
       choice('weeklyGoal', n, t('settings.goalN', { n: X.toNe(n) }), S.weeklyGoal === n)).join('')}</div>`;
   }
   if (s.step === 'minutes') {
-    return head(4, t('setup.minutes'), t('setup.minutesSub')) + `<div class="choices col">${[5, 10, 20].map((n) =>
+    return head(5, t('setup.minutes'), t('setup.minutesSub')) + `<div class="choices col">${[5, 10, 20].map((n) =>
       choice('sessionMinutes', n, t('setup.minN', { n: X.toNe(n) }), (S.sessionMinutes || 10) === n)).join('')}</div>`;
   }
   if (s.step === 'checkIntro') {
-    return head(5, t('setup.check'), t('setup.checkSub')) + `
+    return head(6, t('setup.check'), t('setup.checkSub')) + `
       <button class="btn" data-act="setup" data-key="startCheck">${t('setup.checkStart')}</button>
       <button class="btn secondary" data-act="setup" data-key="skipCheck">${t('setup.checkSkip')}</button>`;
   }
@@ -131,10 +138,11 @@ export async function setupScreen() {
 export async function onSetup(b) {
   const s = setup();
   const k = b.dataset.key;
-  const order = ['exam', 'level', 'days', 'minutes', 'checkIntro'];
+  const order = ['exam', 'parts', 'level', 'days', 'minutes', 'checkIntro'];
+  if (k === 'partToggle') { togglePart(b.dataset.value); return; }
   if (['examNumber', 'weeklyGoal', 'sessionMinutes'].includes(k)) store.setSetting(k, Number(b.dataset.value));
   if (k === 'level') store.setSetting('level', b.dataset.value);
-  if (order.includes(s.step) && s.step !== 'checkIntro') s.step = order[order.indexOf(s.step) + 1];
+  if (order.includes(s.step) && s.step !== 'checkIntro' && (s.step !== 'parts' || k === 'partsNext')) s.step = order[order.indexOf(s.step) + 1];
   if (k === 'sessionMinutes') store.setSetting('newPerDay', { 5: 5, 10: 8, 20: 12 }[Number(b.dataset.value)]);
   if (k === 'startCheck') { s.check = { ids: await buildCheck(), answers: {} }; s.step = 'check'; }
   if (k === 'skipCheck') { s.check = { ids: [], answers: {} }; saveSetup(s); await finishCheck(); return; }
@@ -164,6 +172,7 @@ async function finishCheck() {
   const weight = groups.map((g) => g.reduce((n, id) => n + (X.exam.parts.flatMap((p) => p.subjects).find((x) => x.id === id)?.questions || 0), 0));
   // Weakest first; untested groups count as "to learn"; bigger groups first when equal.
   const focus = groups.map((_, i) => i).sort((a, b) => {
+    if (isPassedGroup(a) !== isPassedGroup(b)) return isPassedGroup(a) ? 1 : -1;
     const ra = score[a].n ? score[a].c / score[a].n : 0.4, rb = score[b].n ? score[b].c / score[b].n : 0.4;
     return ra - rb || weight[b] - weight[a];
   });
@@ -174,6 +183,8 @@ async function finishCheck() {
     weeks: left !== null && left > 0 ? Math.ceil(left / 7) : null
   });
   s.step = 'done'; saveSetup(s);
+  // The check is real study: it counts for this week's goal and the progress page.
+  if (s.check.ids.length) store.markStudiedToday();
 }
 
 export function planScreen() {
@@ -187,6 +198,7 @@ export function planScreen() {
       <p class="big">${p.weeks ? t('plan.weeks', { n: X.toNe(p.weeks), e: X.toNe(e.number) }) : t('plan.noDate', { e: X.toNe(e.number) })}</p>
       <p>${t('plan.rhythm', { d: X.toNe(S.weeklyGoal), m: X.toNe(S.sessionMinutes || 10) })}</p>
       <p class="muted small">${t('plan.quiet')}</p>
+      ${passedParts().length ? `<p class="ok small">✓ ${t('plan.passed', { p: passedParts().join('・') })}</p>` : ''}
     </section>
     ${tested ? `<h2>${t('plan.check')}</h2>
     <ol class="map">${p.score.map((g, i) => g.n ? `<li class="group ${g.c === g.n ? 'strong' : 'learning'}">
@@ -194,7 +206,7 @@ export function planScreen() {
       <span class="gstate">${X.toNe(g.c)}/${X.toNe(g.n)}</span></li>` : '').join('')}</ol>
     <p class="muted small">${t('plan.checkNote')}</p>` : ''}
     <h2>${t('plan.focus')}</h2>
-    <ol class="focus">${p.focus.slice(0, 3).map((i) => `<li>${groupName(i)}</li>`).join('')}</ol>
+    <ol class="focus">${p.focus.filter((i) => !isPassedGroup(i)).slice(0, 3).map((i) => `<li>${groupName(i)}</li>`).join('')}</ol>
     <a class="btn" href="#/today">${t('plan.go')}</a>
     <button class="btn ghost" data-act="redoSetup">${t('plan.redo')}</button>`;
 }
@@ -236,15 +248,16 @@ async function newSession(minutes) {
   // Lesson: next unfinished scene, in the order of the plan's focus groups.
   const focus = st().plan?.focus || [];
   const rank = (sc) => { const i = focus.indexOf(groupOf(sc.subject)); return i < 0 ? 99 : i; };
-  const notDone = scenes.filter((sc) => store.getItemProgress(sc.id)?.status !== 'done').sort((a, b) => rank(a) - rank(b));
+  const notDone = scenes.filter((sc) => store.getItemProgress(sc.id)?.status !== 'done' && !isPassedSubject(sc.subject)).sort((a, b) => rank(a) - rank(b));
   const lesson = notDone[0] || null;
   // Questions: today's idea first, then older mistakes, then others by focus.
   const answered = (id) => store.getItemProgress(id);
   const qs = [];
   const add = (id) => { if (id && !qs.includes(id) && qs.length < L.questions) qs.push(id); };
   if (lesson) questions.filter((x) => x.lesson === lesson.id).slice(0, 2).forEach((x) => add(x.id));
-  questions.filter((x) => isDueMistake(x.id)).forEach((x) => add(x.id));
-  questions.filter((x) => !answered(x.id)).sort((a, b) => rank(a) - rank(b)).forEach((x) => add(x.id));
+  const needed = questions.filter((x) => !isPassedSubject(x.subject));
+  needed.filter((x) => isDueMistake(x.id)).forEach((x) => add(x.id));
+  needed.filter((x) => !answered(x.id)).sort((a, b) => rank(a) - rank(b)).forEach((x) => add(x.id));
   const known = words.filter((w) => cards[w.id]).map((w) => 'wq:' + w.id);
   seededShuffle(known, hash(store.today())).forEach(add);
   const reviewList = [];
@@ -284,7 +297,7 @@ export async function todayScreen() {
     return `<a class="back" href="#/home">‹ ${t('lesson.back')}</a>
       ${gap !== null && gap >= 3 ? `<p class="card welcome">${t('today.welcomeBack')}</p>` : ''}
       <h1>${t('today.howLong')}</h1>
-      <div class="choices col">${[5, 10, 20].map((n) => `<button class="choice big-choice${n === def ? ' on' : ''}" data-act="startSession" data-min="${n}">
+      <div class="choices col">${[def, ...[5, 10, 20].filter((n) => n !== def)].map((n) => `<button class="choice big-choice${n === def ? ' on' : ''}" data-act="startSession" data-min="${n}">
         ${t('setup.minN', { n: X.toNe(n) })}<span class="small">${t('today.len.' + n)}</span></button>`).join('')}</div>`;
   }
   if (s.step === 'reviews') {

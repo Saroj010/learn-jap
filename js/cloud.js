@@ -42,7 +42,11 @@ export function init() {
       });
     });
     return true;
-  })();
+  })().catch(() => {
+    // Usually: offline before the sign-in code was ever downloaded. Try again next time.
+    ready = null;
+    return false;
+  });
   return ready;
 }
 

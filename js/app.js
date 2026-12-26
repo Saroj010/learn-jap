@@ -1,3 +1,4 @@
+import { initParts, passedParts, togglePart } from './parts.js';
 import { renderJa, plainJa, escapeHtml as esc } from './furigana.js';
 import { loadLang, t, pick, currentLang } from './i18n.js';
 import * as store from './storage.js';
@@ -179,7 +180,7 @@ async function lesson(id) {
   const { lessons } = await loadContent();
   const l = lessons.find((x) => x.id === id);
   const back = l?.track === 'work' ? '#/work' : '#/home';
-  if (!l) return `<p class="card">${t('lesson.notFound')}</p><a class="btn" href="#/home">${t('lesson.back')}</a>`;
+  if (!l) return `<h1 class="h-small">${t('lesson.notFound')}</h1><a class="btn" href="#/home">${t('lesson.back')}</a>`;
   const isDone = store.getItemProgress(l.id)?.status === 'done';
   if (!store.getItemProgress(l.id)) store.setItemProgress(l.id, { status: 'seen' });
   return `
@@ -235,6 +236,15 @@ function settings() {
         const on = e.number === currentExam;
         return `<button class="choice${on ? ' on' : ''}" data-set="examNumber" data-value="${e.number}" data-num="1" aria-pressed="${on}">${t('settings.examN', { n: toNe(e.number) })}<br><span class="small">${e.examDate ? e.examDate.slice(0, 4) : '?'}</span></button>`;
       }).join('')}</div>
+    </section>
+    <section class="card">
+      <h2>${t('settings.parts')}</h2>
+      <p class="muted small">${t('settings.partsSub')}</p>
+      <div class="choices">${exam.parts.map((p) => {
+        const on = passedParts().includes(p.id);
+        return `<button class="choice${on ? ' on' : ''}" data-act="partToggle" data-part="${p.id}" aria-pressed="${on}">${t('exam.part', { id: p.id })}${on ? ' ✓' : ''}</button>`;
+      }).join('')}</div>
+      ${passedParts().length >= exam.parts.length - 1 ? `<p class="muted small">${t('settings.partsAllNote')}</p>` : ''}
     </section>
     <section class="card">
       <h2>${t('settings.goal')}</h2>
@@ -321,7 +331,8 @@ document.body.addEventListener('keydown', (e) => {
 
 document.body.addEventListener('click', async (e) => {
   if (e.target.closest('[data-act=startreview]')) trainer.resetSession();
-  if (e.target.closest('[data-act=startpractice]')) practice.resetRun();
+  const sp = e.target.closest('[data-act=startpractice]');
+  if (sp) practice.resetRun(!!sp.dataset.fresh, (sp.getAttribute('href') || '').split('/')[3] || null);
   const w = e.target.closest('[data-act=tapword]');
   if (w && $app.contains(w)) { await practice.onTapWord(w); render(); return; }
   const b = e.target.closest('button');
@@ -340,6 +351,8 @@ document.body.addEventListener('click', async (e) => {
   } else if (act === 'rate') {
     if (b.closest('[data-ctx=today]')) today.onRate(b.dataset.r); else trainer.rate(b.dataset.r);
     render(); window.scrollTo(0, 0);
+  } else if (act === 'partToggle') {
+    togglePart(b.dataset.part); render();
   } else if (act === 'setup') {
     await today.onSetup(b); render(); window.scrollTo(0, 0);
   } else if (act === 'startSession') {
@@ -448,6 +461,7 @@ if (navigator.serviceWorker) {
   applySettings();
   [exam, glossary] = await Promise.all([loadJSON('data/exam-settings.json'), loadJSON('data/glossary.json')]);
   trainer.initTrainer({ glossary, toNe });
+  initParts(exam);
   today.initToday({ exam, glossary, toNe, myExam, daysUntil, term });
   practice.initPractice({ exam, term, toNe });
   mock.initMock({ exam, term, toNe });

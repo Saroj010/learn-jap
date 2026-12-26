@@ -192,7 +192,7 @@ export async function learnHome() {
 export async function wordsetScreen(id) {
   const { wordsets } = await loadContent();
   const ws = wordsets.find((x) => x.id === id);
-  if (!ws) return `<p class="card">${t('lesson.notFound')}</p>`;
+  if (!ws) return `<h1 class="h-small">${t('lesson.notFound')}</h1>`;
   const words = (await allWords()).filter((w) => w.set.id === id);
   return `<a class="back" href="#/learn">‹ ${t('lesson.back')}</a>
     <h1>${esc(pick(ws.title))}</h1>

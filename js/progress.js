@@ -135,7 +135,7 @@ function numbers(ab) {
   const hasThen = then.n || then.sec || w4 != null;
   return `<section class="card">
       <h2 class="h-small">${t('prog.numbers')}</h2>
-      <table class="cmp"><thead><tr><th></th><th>${t('prog.now')}</th><th>${t('prog.then')}</th></tr></thead><tbody>
+      <table class="cmp"><thead><tr><th><span class="vh">${t('prog.measure')}</span></th><th>${t('prog.now')}</th><th>${t('prog.then')}</th></tr></thead><tbody>
         ${row(t('prog.minutes'), min(now.sec), hasThen ? min(then.sec) : '—')}
         ${row(t('prog.words'), N(ab.remembered), w4 != null ? N(w4) : '—')}
         ${row(t('prog.acc'), acc(now), acc(then))}
@@ -178,7 +178,7 @@ function datesHtml() {
       ${x.applicationOpened || x.applicationClosed ? `<p>${t('progress.appPeriod')}: ${x.applicationOpened ? X.formatDate(x.applicationOpened) + ' – ' : ''}${X.formatDate(x.applicationClosed)}</p>` : ''}
       <p>${t('exam.date')}: ${X.formatDate(x.examDate)}</p>
       <p>${t('exam.results')}: ${X.formatDate(x.resultsDate)}</p>
-      ${x.officialUrl ? `<p><a href="${esc(x.officialUrl)}" target="_blank" rel="noopener">${t('progress.official')} ↗</a></p>` : ''}
+      ${x.officialUrl ? `<p><a class="tap" href="${esc(x.officialUrl)}" target="_blank" rel="noopener">${t('progress.official')} ↗</a></p>` : ''}
     </section>`).join('')}
     ${e.examCentreUrl ? `<p><a class="row" href="${esc(e.examCentreUrl)}" target="_blank" rel="noopener"><span class="row-main">${t('progress.centre')}</span><span class="row-side">↗</span></a></p>` : ''}`;
 }

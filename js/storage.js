@@ -8,7 +8,7 @@ const SCHEMA = 1;
 const DEFAULT_STATE = () => ({
   schema: SCHEMA,
   deviceId: (crypto.randomUUID && crypto.randomUUID()) || String(Date.now()) + Math.random(),
-  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, sessionMinutes: 10, level: null, updatedAt: 0 },
+  settings: { lang: 'ne', furigana: 'all', textSize: 'normal', theme: 'auto', examNumber: null, weeklyGoal: 4, newPerDay: 8, partsPassed: [], sessionMinutes: 10, level: null, updatedAt: 0 },
   // progress.items[itemId] = { status: 'done'|'seen', correct, wrong, updatedAt }
   progress: { items: {}, studyDays: [], restDays: [], log: {} },
   // progress.log[day] = { sec: active study seconds, c: right answers, n: answers, words: words remembered (snapshot) }
@@ -67,7 +67,13 @@ export function setSetting(key, value) {
   persist();
 }
 
-export function today() { return dayKey(new Date()); }
+// A study day starts at 4 am, the same as word reviews (srs.js): a night-shift
+// session at 2 am still counts for the day before.
+export function today() {
+  const d = new Date();
+  if (d.getHours() < 4) d.setDate(d.getDate() - 1);
+  return dayKey(d);
+}
 
 export function markStudiedToday() {
   const t = today();

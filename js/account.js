@@ -26,7 +26,11 @@ export async function accountScreen() {
       <button class="btn secondary" data-act="backup">${t('settings.backup')}</button></section>
       <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
   }
-  await cloud.init();
+  if (!(await cloud.init())) {
+    return `${back}<section class="card"><p>${t('acct.needNet')}</p><p class="muted small">${t('acct.needNetSub')}</p>
+      <button class="btn secondary" data-act="acctRetry">${t('acct.retry')}</button></section>
+      <a class="row" href="#/privacy"><span class="row-main">${t('priv.title')}</span><span class="row-side">›</span></a>`;
+  }
   const s = cloud.status();
   if (!s.user) {
     const up = ui.mode === 'signup';
@@ -118,7 +122,10 @@ export async function onPrivacyAct(b) {
   }
   if (act === 'privDeleteLocal') {
     if (b.dataset.sure !== '1') { ui.confirm = 'local'; return; }
-    ui.confirm = null; store.clearAll(); say('priv.deletedLocal');
+    ui.confirm = null;
+    // Sign out first, or the next sync would bring the data straight back from the account.
+    await cloud.signOutNow().catch(() => {});
+    store.clearAll(); say('priv.deletedLocal');
   }
   if (act === 'privDeleteAll') {
     if (b.dataset.sure !== '1') { ui.confirm = 'all'; return; }
