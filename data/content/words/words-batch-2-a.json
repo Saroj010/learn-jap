@@ -1,0 +1,686 @@
+[
+  {
+    "id": "words-kihon",
+    "type": "wordset",
+    "title": {
+      "ne": "हेरचाहका आधारभूत कुरा",
+      "en": "Basics of care work"
+    },
+    "subject": "kihon",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-kenriyogo",
+        "term": "kenriyogo",
+        "example": {
+          "ja": "[利用者|りようしゃ]の[権利|けんり|h][擁護|ようご|h]は、[介護職|かいごしょく]の[大切|たいせつ]な[役割|やくわり]です。",
+          "ne": "बासिन्दाको अधिकार जोगाउनु केयरवर्करको महत्त्वपूर्ण भूमिका हो।",
+          "en": "Protecting residents' rights is an important role of care workers."
+        }
+      },
+      {
+        "id": "w-himitsuhoji",
+        "term": "himitsuhoji",
+        "example": {
+          "ja": "[秘密|ひみつ|h][保持|ほじ]のため、[利用者|りようしゃ]のことを[外|そと]で[話|はな]しません。",
+          "ne": "गोपनीयता राख्न बासिन्दाको कुरा बाहिर गर्दिनँ।",
+          "en": "To keep confidentiality, I don't talk about residents outside work."
+        }
+      },
+      {
+        "id": "w-shintaikosoku",
+        "term": "shintaikosoku",
+        "example": {
+          "ja": "[身体|しんたい][拘束|こうそく|h]は、[原則|げんそく|h]として[禁止|きんし]されています。",
+          "ne": "शरीर बाँधेर वा थुनेर चल्न नदिनु सिद्धान्ततः निषेध छ।",
+          "en": "Physical restraint is prohibited in principle."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-hyojunyobo",
+        "term": "hyojunyobo",
+        "example": {
+          "ja": "[標準|ひょうじゅん|h][予防|よぼう|h][策|さく]は、すべての[利用者|りようしゃ]のケアで[行|おこな]います。",
+          "ne": "आधारभूत सङ्क्रमण रोकथाम सबै बासिन्दाको हेरचाहमा गरिन्छ।",
+          "en": "Standard precautions are used in the care of every resident."
+        }
+      },
+      {
+        "id": "w-kansen",
+        "term": "kansen",
+        "example": {
+          "ja": "[感染|かんせん|h]を[防|ふせ]ぐために、[手|て]を[洗|あら]います。",
+          "ne": "सङ्क्रमण रोक्न हात धुन्छु।",
+          "en": "I wash my hands to prevent infection."
+        }
+      },
+      {
+        "id": "w-jikokettei",
+        "term": "jikokettei",
+        "example": {
+          "ja": "[服|ふく]を[自分|じぶん]で[選|えら]ぶことも、[自己|じこ][決定|けってい]の[一|ひと]つです。",
+          "ne": "आफ्नो लुगा आफैँ छान्नु पनि आफैँले निर्णय गर्नुको एउटा उदाहरण हो।",
+          "en": "Choosing your own clothes is one form of self-determination."
+        }
+      },
+      {
+        "id": "w-jiritsushien",
+        "term": "jiritsushien",
+        "example": {
+          "ja": "[自立|じりつ][支援|しえん|h]では、できることを[自分|じぶん]でしてもらいます。",
+          "ne": "आत्मनिर्भर हुन सहयोग गर्दा, सकिने काम उहाँ आफैँलाई गर्न दिन्छौँ।",
+          "en": "In support for independence, we let people do what they can themselves."
+        }
+      },
+      {
+        "id": "w-normalization",
+        "term": "normalization",
+        "example": {
+          "ja": "ノーマライゼーションは、[障害|しょうがい|h]があっても[地域|ちいき]で[普通|ふつう]に[暮|く]らせる[社会|しゃかい]を[目指|めざ]す[考|かんが]え[方|かた]です。",
+          "ne": "ノーマライゼーション भनेको अपाङ्गता भए पनि समुदायमा सामान्य रूपमा बाँच्न सकिने समाज बनाउने सोच हो।",
+          "en": "Normalization is the idea of a society where people with disabilities can live ordinary lives in the community."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-hiyarihatto",
+        "term": "hiyarihatto",
+        "example": {
+          "ja": "ヒヤリ・ハットがあったら、すぐに[報告|ほうこく]します。",
+          "ne": "दुर्घटना हुन लागेको घटना भए तुरुन्तै जानकारी दिन्छु।",
+          "en": "If there is a near miss, I report it right away."
+        }
+      },
+      {
+        "id": "w-tashokushu",
+        "term": "tashokushu",
+        "example": {
+          "ja": "[多職種|たしょくしゅ|h][連携|れんけい|h]では、[看護師|かんごし]や[栄養士|えいようし]とも[協力|きょうりょく]します。",
+          "ne": "विभिन्न पेसाका मान्छे मिलेर काम गर्दा नर्स र पोषणविद्सँग पनि सहकार्य हुन्छ।",
+          "en": "In teamwork between professions, we also work with nurses and dietitians."
+        }
+      },
+      {
+        "id": "w-qol",
+        "term": "qol",
+        "example": {
+          "ja": "[好|す]きなことを[続|つづ]けることは、[生活|せいかつ]の[質|しつ]につながります。",
+          "ne": "मन पर्ने काम गरिरहनुले जीवनको गुणस्तर राम्रो बनाउँछ।",
+          "en": "Continuing to do what you like adds to quality of life."
+        }
+      },
+      {
+        "id": "w-icf",
+        "term": "icf",
+        "example": {
+          "ja": "[国際|こくさい][生活|せいかつ][機能|きのう][分類|ぶんるい|h]では、「[参加|さんか]」や「[環境|かんきょう]」も[見|み]ます。",
+          "ne": "ICF मा \"सहभागिता\" र \"वातावरण\" पनि हेरिन्छ।",
+          "en": "The ICF also looks at \"participation\" and \"environment\"."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "words-shakai",
+    "type": "wordset",
+    "title": {
+      "ne": "समाज र सेवाहरू",
+      "en": "Society and services"
+    },
+    "subject": "shakai",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-tokuteishippei",
+        "term": "tokuteishippei",
+        "example": {
+          "ja": "[特定|とくてい][疾病|しっぺい|h]があると、40[歳|さい]から[介護|かいご][保険|ほけん]を[使|つか]えることがあります。",
+          "ne": "तोकिएको रोग भएमा 40 वर्षदेखि नै हेरचाह बीमा प्रयोग गर्न सकिन सक्छ।",
+          "en": "With a specified disease, people may be able to use care insurance from age 40."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-gyakutai",
+        "term": "gyakutai",
+        "example": {
+          "ja": "[虐待|ぎゃくたい|h]かもしれないと[思|おも]ったら、[一人|ひとり]で[悩|なや]まず[報告|ほうこく]します。",
+          "ne": "दुर्व्यवहार हो कि जस्तो लागे एक्लै नबसी जानकारी दिन्छु।",
+          "en": "If I think it may be abuse, I report it instead of worrying alone."
+        }
+      },
+      {
+        "id": "w-tsuho",
+        "term": "tsuho",
+        "example": {
+          "ja": "[虐待|ぎゃくたい|h]の[疑|うたが]いがあるときは、[市町村|しちょうそん]に[通報|つうほう|h]します。",
+          "ne": "दुर्व्यवहारको शङ्का भएमा नगरपालिकालाई खबर गरिन्छ।",
+          "en": "When abuse is suspected, it is reported to the municipality."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-goritekihairyo",
+        "term": "goritekihairyo",
+        "example": {
+          "ja": "[筆談|ひつだん|h]で[説明|せつめい]することは、[合理|ごうり|h][的|てき][配慮|はいりょ|h]の[例|れい]です。",
+          "ne": "लेखेर बुझाउनु उचित सहयोगको एउटा उदाहरण हो।",
+          "en": "Explaining in writing is an example of reasonable accommodation."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-dokoengo",
+        "term": "dokoengo",
+        "example": {
+          "ja": "[同行|どうこう][援護|えんご|h]では、[目|め]の[不自由|ふじゆう]な[人|ひと]の[外出|がいしゅつ]を[手伝|てつだ]います。",
+          "ne": "同行援護 मा आँखा नदेख्ने व्यक्तिलाई बाहिर जाँदा सहयोग गरिन्छ।",
+          "en": "In accompanying support, we help people with visual impairment go out."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-seikatsuhogo",
+        "term": "seikatsuhogo",
+        "example": {
+          "ja": "[生活|せいかつ][保護|ほご]の[相談|そうだん]は、[福祉|ふくし][事務所|じむしょ]でできます。",
+          "ne": "सरकारी सहायताको सल्लाह कल्याण कार्यालयमा गर्न सकिन्छ।",
+          "en": "You can ask about public assistance at the welfare office."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-seinenkoken",
+        "term": "seinenkoken",
+        "example": {
+          "ja": "[成年|せいねん][後見|こうけん|h][制度|せいど]は、[判断|はんだん]が[難|むずか]しい[人|ひと]を[法律|ほうりつ]で[支|ささ]えます。",
+          "ne": "यो व्यवस्थाले निर्णय गर्न गाह्रो हुने व्यक्तिलाई कानुनबाट सहयोग गर्छ।",
+          "en": "The adult guardianship system supports by law people who find decisions difficult."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-shakyo",
+        "term": "shakyo",
+        "example": {
+          "ja": "お[金|かね]の[管理|かんり]について、[社会|しゃかい][福祉|ふくし][協議会|きょうぎかい|h]に[相談|そうだん]しました。",
+          "ne": "पैसाको व्यवस्थापनबारे समाज कल्याण परिषद्मा सल्लाह गरेँ।",
+          "en": "I asked the council of social welfare about managing money."
+        }
+      },
+      {
+        "id": "w-homonkaigo",
+        "term": "homonkaigo",
+        "example": {
+          "ja": "[訪問|ほうもん|h][介護|かいご]では、[利用者|りようしゃ]の[家|いえ]へ[行|い]ってケアをします。",
+          "ne": "यस सेवामा सेवाग्राहीको घरमा गएर हेरचाह गरिन्छ।",
+          "en": "In home-visit care, we go to the person's home to give care."
+        }
+      },
+      {
+        "id": "w-tsushokaigo",
+        "term": "tsushokaigo",
+        "example": {
+          "ja": "[母|はは]は[週|しゅう]に2[回|かい]、[通所|つうしょ|h][介護|かいご]に[行|い]きます。",
+          "ne": "आमा हप्तामा 2 पटक डे सर्भिसमा जानुहुन्छ।",
+          "en": "My mother goes to day care twice a week."
+        }
+      },
+      {
+        "id": "w-tankinyusho",
+        "term": "tankinyusho",
+        "example": {
+          "ja": "[家族|かぞく]が[休|やす]めるように、[短期|たんき][入所|にゅうしょ|h]を[使|つか]います。",
+          "ne": "परिवारले आराम गर्न पाओस् भनेर सर्ट स्टे प्रयोग गरिन्छ।",
+          "en": "Short stay is used so that the family can rest."
+        }
+      },
+      {
+        "id": "w-fukushiyogu",
+        "term": "fukushiyogu",
+        "example": {
+          "ja": "[体|からだ]に[合|あ]った[福祉|ふくし][用具|ようぐ|h]を[選|えら]びます。",
+          "ne": "शरीरलाई मिल्ने सहायक सामान छान्छौँ।",
+          "en": "We choose assistive equipment that suits the body."
+        }
+      },
+      {
+        "id": "w-jutakukaishu",
+        "term": "jutakukaishu",
+        "example": {
+          "ja": "[手|て]すりをつけるために、[住宅|じゅうたく][改修|かいしゅう|h]をします。",
+          "ne": "ह्यान्डरेल राख्न घरको सुधार गरिन्छ।",
+          "en": "The home is modified to put in handrails."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-seikatsu-move",
+    "type": "wordset",
+    "title": {
+      "ne": "चल्ने, सर्ने र लुगा लगाउने",
+      "en": "Moving and dressing"
+    },
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-katamahi",
+        "term": "katamahi",
+        "example": {
+          "ja": "[脳梗塞|のうこうそく|h]の[後|あと]、[右|みぎ][片麻痺|かたまひ|h]になりました。",
+          "ne": "मस्तिष्कको रक्तनली थुनिएपछि दायाँ पट्टि लकवा भयो।",
+          "en": "After a stroke, the right side of the body was paralysed."
+        }
+      },
+      {
+        "id": "w-kensoku",
+        "term": "kensoku",
+        "example": {
+          "ja": "[健側|けんそく]の[手|て]で、[手|て]すりを[持|も]ってもらいます。",
+          "ne": "राम्रो पट्टिको हातले ह्यान्डरेल समात्न लगाउँछु।",
+          "en": "I ask the person to hold the handrail with the unaffected hand."
+        }
+      },
+      {
+        "id": "w-kansoku",
+        "term": "kansoku",
+        "example": {
+          "ja": "[服|ふく]を[着|き]るときは、[患側|かんそく]から[袖|そで]を[通|とお]します。",
+          "ne": "लुगा लगाउँदा लकवा भएको पट्टिबाट बाहुला छिराउँछौँ।",
+          "en": "When putting on clothes, the affected side goes into the sleeve first."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-koi",
+        "term": "koi",
+        "example": {
+          "ja": "[更衣|こうい|h]のときは、カーテンを[閉|し]めます。",
+          "ne": "लुगा फेर्दा पर्दा लगाउँछु।",
+          "en": "When changing clothes, I close the curtain."
+        }
+      },
+      {
+        "id": "w-tsuehoko",
+        "term": "tsuehoko",
+        "example": {
+          "ja": "[杖|つえ|h][歩行|ほこう]の[方|かた]を、そばで[見守|みまも]ります。",
+          "ne": "लौरो टेकेर हिँड्ने व्यक्तिलाई छेउमा बसेर हेर्छु।",
+          "en": "I stay close and watch over a person walking with a cane."
+        }
+      },
+      {
+        "id": "w-hokoki",
+        "term": "hokoki",
+        "example": {
+          "ja": "[歩行器|ほこうき|h]を[使|つか]って、トイレまで[歩|ある]きます。",
+          "ne": "वाकर प्रयोग गरेर शौचालयसम्म हिँड्नुहुन्छ।",
+          "en": "The person walks to the toilet using a walker."
+        }
+      },
+      {
+        "id": "w-tesuri",
+        "term": "tesuri",
+        "example": {
+          "ja": "[手|て]すりにつかまって、ゆっくり[立|た]ちましょう。",
+          "ne": "ह्यान्डरेल समातेर बिस्तारै उठौँ।",
+          "en": "Hold the handrail and let's stand up slowly."
+        }
+      },
+      {
+        "id": "w-dansa",
+        "term": "dansa",
+        "example": {
+          "ja": "[段差|だんさ|h]がありますから、[足元|あしもと]に[気|き]をつけてください。",
+          "ne": "भुइँ तल–माथि छ, खुट्टा राख्ने ठाउँमा ध्यान दिनुहोस्।",
+          "en": "There is a step, so please watch your feet."
+        }
+      },
+      {
+        "id": "w-tento",
+        "term": "tento",
+        "example": {
+          "ja": "[床|ゆか]がぬれていると、[転倒|てんとう|h]の[危険|きけん]があります。",
+          "ne": "भुइँ भिजेको छ भने लड्ने खतरा हुन्छ।",
+          "en": "If the floor is wet, there is a risk of a fall."
+        }
+      },
+      {
+        "id": "w-furatsuki",
+        "term": "furatsuki",
+        "example": {
+          "ja": "[立|た]ったときにふらつきがありました。",
+          "ne": "उठ्दा लरखराउनुभयो।",
+          "en": "The person was unsteady on standing up."
+        }
+      },
+      {
+        "id": "w-gyogai",
+        "term": "gyogai",
+        "example": {
+          "ja": "[仰臥|ぎょうが|h][位|い]で[休|やす]んでいます。",
+          "ne": "उत्तानो सुतेर आराम गर्दै हुनुहुन्छ।",
+          "en": "The person is resting on their back."
+        }
+      },
+      {
+        "id": "w-sokugai",
+        "term": "sokugai",
+        "example": {
+          "ja": "おむつを[替|か]えるために、[側臥|そくが|h][位|い]になってもらいます。",
+          "ne": "डाइपर फेर्न कोल्टो सुत्न अनुरोध गर्छु।",
+          "en": "I ask the person to lie on their side to change the pad."
+        }
+      },
+      {
+        "id": "w-tanzai",
+        "term": "tanzai",
+        "example": {
+          "ja": "[立|た]つ[前|まえ]に、[端座|たんざ|h][位|い]で[気分|きぶん]を[確|たし]かめます。",
+          "ne": "उठ्नुअघि ओछ्यानको छेउमा बसेर कस्तो छ सोध्छु।",
+          "en": "Before standing, I check how the person feels while sitting on the edge of the bed."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-seikatsu-daily",
+    "type": "wordset",
+    "title": {
+      "ne": "खाना, सरसफाइ र दैनिक जीवन",
+      "en": "Meals, washing and daily life"
+    },
+    "subject": "seikatsu",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-shokujikaijo",
+        "term": "shokujikaijo",
+        "example": {
+          "ja": "[食事|しょくじ][介助|かいじょ|h]のときは、[横|よこ]に[座|すわ]ります。",
+          "ne": "खाना खान सहयोग गर्दा छेउमा बस्छु।",
+          "en": "When helping with a meal, I sit beside the person."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-toromi",
+        "term": "toromi",
+        "example": {
+          "ja": "お[茶|ちゃ]にとろみをつけます。",
+          "ne": "चियालाई बाक्लो बनाउँछु।",
+          "en": "I thicken the tea."
+        }
+      },
+      {
+        "id": "w-gishi",
+        "term": "gishi",
+        "example": {
+          "ja": "[寝|ね]る[前|まえ]に、[義歯|ぎし|h]を[外|はず]して[洗|あら]います。",
+          "ne": "सुत्नुअघि कृत्रिम दाँत निकालेर धुन्छु।",
+          "en": "I take out and wash the dentures before bed."
+        }
+      },
+      {
+        "id": "w-seiyo",
+        "term": "seiyo",
+        "example": {
+          "ja": "[朝|あさ]の[整容|せいよう|h]で、[髪|かみ]をとかします。",
+          "ne": "बिहान कपाल कोरेर मिलाउँछौँ।",
+          "en": "In the morning grooming, we comb the hair."
+        }
+      },
+      {
+        "id": "w-senpatsu",
+        "term": "senpatsu",
+        "example": {
+          "ja": "[洗髪|せんぱつ|h]の[前|まえ]に、お[湯|ゆ]の[温度|おんど]を[確|たし]かめます。",
+          "ne": "कपाल धुनुअघि पानीको तापक्रम जाँच्छु।",
+          "en": "Before washing hair, I check the water temperature."
+        }
+      },
+      {
+        "id": "w-sokuyoku",
+        "term": "sokuyoku",
+        "example": {
+          "ja": "[足浴|そくよく|h]をすると、[足|あし]が[温|あたた]まります。",
+          "ne": "खुट्टा तातो पानीमा डुबाउँदा न्यानो हुन्छ।",
+          "en": "A foot bath warms the feet."
+        }
+      },
+      {
+        "id": "w-nyoshikkin",
+        "term": "nyoshikkin",
+        "example": {
+          "ja": "[尿|にょう][失禁|しっきん|h]があっても、[責|せ]める[言葉|ことば]は[使|つか]いません。",
+          "ne": "पिसाब चुहिए पनि दोष दिने शब्द बोल्दिनँ।",
+          "en": "Even if there is incontinence, I don't use blaming words."
+        }
+      },
+      {
+        "id": "w-benpi",
+        "term": "benpi",
+        "example": {
+          "ja": "[便秘|べんぴ|h]が[続|つづ]いているので、[看護師|かんごし]に[伝|つた]えます。",
+          "ne": "कब्जियत भइरहेकाले नर्सलाई भन्छु।",
+          "en": "The constipation is continuing, so I tell the nurse."
+        }
+      },
+      {
+        "id": "w-shokuchudoku",
+        "term": "shokuchudoku",
+        "example": {
+          "ja": "[食中毒|しょくちゅうどく|h]を[防|ふせ]ぐために、[中|なか]までよく[焼|や]きます。",
+          "ne": "खानाबाट बिमार नहोस् भनेर भित्रसम्म राम्ररी पकाउँछु।",
+          "en": "I cook food through to the middle to prevent food poisoning."
+        }
+      },
+      {
+        "id": "w-fukuyaku",
+        "term": "fukuyaku",
+        "example": {
+          "ja": "[服薬|ふくやく|h]の[時間|じかん]を[確認|かくにん]します。",
+          "ne": "औषधि खाने समय जाँच्छु।",
+          "en": "I check the time for taking medicine."
+        }
+      },
+      {
+        "id": "w-mimamori",
+        "term": "mimamori",
+        "example": {
+          "ja": "お[一人|ひとり]で[食|た]べられますが、[見守|みまも]りが[必要|ひつよう]です。",
+          "ne": "एक्लै खान सक्नुहुन्छ, तर नजिकबाट हेर्नु आवश्यक छ।",
+          "en": "The person can eat alone but needs someone to watch over them."
+        }
+      },
+      {
+        "id": "w-mitori",
+        "term": "mitori",
+        "example": {
+          "ja": "[看取|みと|h]りのケアでは、[家族|かぞく]の[気持|きも]ちも[大切|たいせつ]にします。",
+          "ne": "अन्तिम समयको हेरचाहमा परिवारको भावनालाई पनि महत्त्व दिन्छौँ।",
+          "en": "In end-of-life care, we also value the family's feelings."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-commu",
+    "type": "wordset",
+    "title": {
+      "ne": "कुराकानी र विश्वास",
+      "en": "Talking and trust"
+    },
+    "subject": "commu",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-keicho",
+        "term": "keicho",
+        "example": {
+          "ja": "[傾聴|けいちょう|h]では、[相手|あいて]の[話|はなし]を[途中|とちゅう]で[止|と]めません。",
+          "ne": "ध्यान दिएर सुन्दा अरूको कुरा बीचमा रोकिँदैन।",
+          "en": "In active listening, we don't interrupt the other person."
+        }
+      },
+      {
+        "id": "w-kyokan",
+        "term": "kyokan",
+        "example": {
+          "ja": "「つらかったですね」と、[共感|きょうかん|h]の[言葉|ことば]を[伝|つた]えます。",
+          "ne": "\"गाह्रो भयो होला\" भनेर भावना बुझेको शब्द भन्छु।",
+          "en": "I say words of empathy: \"That must have been hard.\""
+        }
+      },
+      {
+        "id": "w-juyo",
+        "term": "juyo",
+        "example": {
+          "ja": "[受容|じゅよう|h]とは、[相手|あいて]をそのまま[受|う]け[止|と]めることです。",
+          "ne": "受容 भनेको अरूलाई जस्तो छ त्यस्तै स्वीकार गर्नु हो।",
+          "en": "Acceptance means receiving the other person as they are."
+        }
+      },
+      {
+        "id": "w-shinrai",
+        "term": "shinrai",
+        "example": {
+          "ja": "[毎日|まいにち]のあいさつが、[信頼|しんらい|h][関係|かんけい]を[作|つく]ります。",
+          "ne": "हरेक दिनको अभिवादनले विश्वासको सम्बन्ध बनाउँछ।",
+          "en": "Daily greetings build a relationship of trust."
+        }
+      },
+      {
+        "id": "w-jikokakuchi",
+        "term": "jikokakuchi",
+        "example": {
+          "ja": "[自己|じこ][覚知|かくち|h]のために、[自分|じぶん]の[気持|きも]ちをふり[返|かえ]ります。",
+          "ne": "आफूलाई चिन्न आफ्नो भावना फर्केर हेर्छु।",
+          "en": "For self-awareness, I look back at my own feelings."
+        }
+      },
+      {
+        "id": "w-hiraitashitsumon",
+        "term": "hiraitashitsumon",
+        "example": {
+          "ja": "「どんな[気分|きぶん]ですか」は、[開|ひら]かれた[質問|しつもん]です。",
+          "ne": "\"कस्तो लाग्दै छ?\" खुला प्रश्न हो।",
+          "en": "\"How do you feel?\" is an open question."
+        }
+      },
+      {
+        "id": "w-tojitashitsumon",
+        "term": "tojitashitsumon",
+        "example": {
+          "ja": "「[寒|さむ]いですか」は、[閉|と]じられた[質問|しつもん]です。",
+          "ne": "\"जाडो छ?\" \"हो/होइन\" जवाफ आउने प्रश्न हो।",
+          "en": "\"Are you cold?\" is a closed question."
+        }
+      },
+      {
+        "id": "w-higengo",
+        "term": "higengo",
+        "example": {
+          "ja": "[笑顔|えがお]は、[非言語的|ひげんごてき|h]コミュニケーションの[一|ひと]つです。",
+          "ne": "मुस्कान शब्दबिनाको सञ्चारमध्ये एक हो।",
+          "en": "A smile is a form of non-verbal communication."
+        }
+      },
+      {
+        "id": "w-shitsugo",
+        "term": "shitsugo",
+        "example": {
+          "ja": "[失語|しつご|h]の[方|かた]に、[絵|え]を[見|み]せて[聞|き]きます。",
+          "ne": "बोल्न वा बुझ्न गाह्रो भएका व्यक्तिलाई चित्र देखाएर सोध्छु।",
+          "en": "I show pictures when asking a person with aphasia."
+        }
+      },
+      {
+        "id": "w-koon",
+        "term": "koon",
+        "example": {
+          "ja": "[構音|こうおん|h][障害|しょうがい|h]の[方|かた]には、[短|みじか]く[区切|くぎ]って[話|はな]してもらいます。",
+          "ne": "उच्चारण गर्न गाह्रो हुने व्यक्तिलाई छोटो–छोटो गरी बोल्न अनुरोध गर्छु।",
+          "en": "I ask a person with dysarthria to speak in short pieces."
+        },
+        "needsCheck": [
+          "Care or system fact"
+        ]
+      },
+      {
+        "id": "w-nancho",
+        "term": "nancho",
+        "example": {
+          "ja": "[難聴|なんちょう|h]の[方|かた]には、[正面|しょうめん]から[話|はな]します。",
+          "ne": "कान कम सुन्ने व्यक्तिसँग अगाडिबाट बोल्छु।",
+          "en": "I speak from the front to a person with hearing loss."
+        }
+      },
+      {
+        "id": "w-hitsudan",
+        "term": "hitsudan",
+        "example": {
+          "ja": "[聞|き]こえにくいときは、[筆談|ひつだん|h]もできます。",
+          "ne": "राम्ररी नसुनिए लेखेर पनि कुरा गर्न सकिन्छ।",
+          "en": "When it is hard to hear, we can also write."
+        }
+      }
+    ]
+  }
+]

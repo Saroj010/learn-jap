@@ -265,7 +265,7 @@ async function newSession(minutes) {
   // Questions: today's idea first, then a mix of mistakes and new questions (see picker.js).
   const qs = [];
   const add = (id) => { if (id && !qs.includes(id) && qs.length < L.questions) qs.push(id); };
-  if (lesson) questions.filter((x) => x.lesson === lesson.id).slice(0, 2).forEach((x) => add(x.id));
+  if (lesson) questions.filter((x) => x.lesson === lesson.id && !isPassedSubject(x.subject)).slice(0, 2).forEach((x) => add(x.id));
   const needed = questions.filter((x) => !isPassedSubject(x.subject));
   const rec = store.getItemProgress;
   const others = needed.filter((x) => !qs.includes(x.id));

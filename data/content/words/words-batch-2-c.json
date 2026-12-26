@@ -1,0 +1,254 @@
+[
+  {
+    "id": "words-katei",
+    "type": "wordset",
+    "title": {
+      "ne": "हेरचाह प्रक्रिया",
+      "en": "The care process"
+    },
+    "subject": "katei",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-assessment",
+        "term": "assessment",
+        "example": {
+          "ja": "アセスメントでは、[本人|ほんにん]の[希望|きぼう]も[聞|き]きます。",
+          "ne": "यस चरणमा व्यक्तिको आफ्नै चाहना पनि सोधिन्छ।",
+          "en": "In assessment, we also ask what the person wants."
+        }
+      },
+      {
+        "id": "w-joho",
+        "term": "joho",
+        "example": {
+          "ja": "[情報|じょうほう][収集|しゅうしゅう|h]では、[記録|きろく]も[読|よ]みます。",
+          "ne": "जानकारी जम्मा गर्दा रेकर्ड पनि पढ्छु।",
+          "en": "When collecting information, I also read the records."
+        }
+      },
+      {
+        "id": "w-shukan",
+        "term": "shukan",
+        "example": {
+          "ja": "「[足|あし]が[痛|いた]い」という[本人|ほんにん]の[言葉|ことば]は、[主観|しゅかん|h][的|てき][情報|じょうほう]です。",
+          "ne": "\"खुट्टा दुख्छ\" भन्ने व्यक्तिको आफ्नै शब्द व्यक्तिले महसुस गरेको जानकारी हो।",
+          "en": "The person's own words, \"my leg hurts\", are subjective information."
+        }
+      },
+      {
+        "id": "w-kyakkan",
+        "term": "kyakkan",
+        "example": {
+          "ja": "[体温|たいおん]や[血圧|けつあつ]は、[客観|きゃっかん|h][的|てき][情報|じょうほう]です。",
+          "ne": "शरीरको तापक्रम र रक्तचाप नापेर थाहा हुने जानकारी हुन्।",
+          "en": "Temperature and blood pressure are objective information."
+        }
+      },
+      {
+        "id": "w-kadai",
+        "term": "kadai",
+        "example": {
+          "ja": "[本人|ほんにん]と[話|はな]して、[生活|せいかつ][課題|かだい|h]を[見|み]つけます。",
+          "ne": "व्यक्तिसँग कुरा गरेर चाहेको जीवनका लागि के मिलाउनुपर्ने हो पत्ता लगाउँछौँ।",
+          "en": "We talk with the person to find the life needs to be solved."
+        }
+      },
+      {
+        "id": "w-kaigokeikaku",
+        "term": "kaigokeikaku",
+        "example": {
+          "ja": "[介護|かいご][計画|けいかく]を[本人|ほんにん]と[家族|かぞく]に[説明|せつめい]します。",
+          "ne": "हेरचाह योजना व्यक्ति र परिवारलाई बुझाउँछौँ।",
+          "en": "We explain the care plan to the person and the family."
+        }
+      },
+      {
+        "id": "w-chokimokuhyo",
+        "term": "chokimokuhyo",
+        "example": {
+          "ja": "[長期|ちょうき][目標|もくひょう|h]は、「[家|いえ]に[帰|かえ]って[暮|く]らす」ことです。",
+          "ne": "लामो अवधिको लक्ष्य \"घर फर्केर बस्ने\" हो।",
+          "en": "The long-term goal is \"to go home and live there\"."
+        }
+      },
+      {
+        "id": "w-tankimokuhyo",
+        "term": "tankimokuhyo",
+        "example": {
+          "ja": "[短期|たんき][目標|もくひょう|h]は、「トイレまで[歩|ある]く」ことです。",
+          "ne": "छोटो अवधिको लक्ष्य \"शौचालयसम्म हिँड्ने\" हो।",
+          "en": "The short-term goal is \"to walk to the toilet\"."
+        }
+      },
+      {
+        "id": "w-doi",
+        "term": "doi",
+        "example": {
+          "ja": "[計画|けいかく]を[始|はじ]める[前|まえ]に、[同意|どうい|h]をもらいます。",
+          "ne": "योजना सुरु गर्नुअघि सहमति लिन्छौँ।",
+          "en": "We get consent before starting the plan."
+        }
+      },
+      {
+        "id": "w-jisshi",
+        "term": "jisshi",
+        "example": {
+          "ja": "[計画|けいかく]にそって、ケアを[実施|じっし]します。",
+          "ne": "योजनाअनुसार हेरचाह गर्छौँ।",
+          "en": "We carry out care according to the plan."
+        }
+      },
+      {
+        "id": "w-hyoka",
+        "term": "hyoka",
+        "example": {
+          "ja": "[評価|ひょうか|h]では、[目標|もくひょう|h]と[結果|けっか]を[比|くら]べます。",
+          "ne": "यस चरणमा लक्ष्य र नतिजा दाँजिन्छ।",
+          "en": "In evaluation, we compare the goal with the result."
+        }
+      },
+      {
+        "id": "w-conference",
+        "term": "conference",
+        "example": {
+          "ja": "カンファレンスで、[気|き]づいたことを[話|はな]します。",
+          "ne": "टोलीको बैठकमा आफूले याद गरेका कुरा भन्छु।",
+          "en": "I share what I have noticed at the care conference."
+        }
+      }
+    ]
+  },
+  {
+    "id": "words-sogo",
+    "type": "wordset",
+    "title": {
+      "ne": "घटनामा आधारित प्रश्नका शब्द",
+      "en": "Words in case questions"
+    },
+    "subject": "sogo",
+    "level": "N3",
+    "source": "Our own example sentences (not from the exam centre). Meanings follow data/glossary.json.",
+    "status": "draft",
+    "needsCheck": [
+      "Nepali wording",
+      "Example sentences are our own; care facts marked per word"
+    ],
+    "words": [
+      {
+        "id": "w-jirei",
+        "term": "jirei",
+        "example": {
+          "ja": "[次|つぎ]の[事例|じれい|h]を[読|よ]んで、[問題|もんだい]に[答|こた]えてください。",
+          "ne": "तलको घटना पढेर प्रश्नको जवाफ दिनुहोस्।",
+          "en": "Read the following case and answer the questions."
+        }
+      },
+      {
+        "id": "w-shindan",
+        "term": "shindan",
+        "example": {
+          "ja": "[病院|びょういん]で[認知症|にんちしょう|h]と[診断|しんだん|h]されました。",
+          "ne": "अस्पतालमा डिमेन्सिया भएको पत्ता लाग्यो।",
+          "en": "The person was diagnosed with dementia at the hospital."
+        }
+      },
+      {
+        "id": "w-taiin",
+        "term": "taiin",
+        "example": {
+          "ja": "[退院|たいいん]した[後|あと]、[家|いえ]で[暮|く]らしています。",
+          "ne": "अस्पतालबाट फर्केपछि घरमा बस्दै हुनुहुन्छ।",
+          "en": "After leaving hospital, the person lives at home."
+        }
+      },
+      {
+        "id": "w-nyusho",
+        "term": "nyusho",
+        "example": {
+          "ja": "[先月|せんげつ]、[施設|しせつ|h]に[入所|にゅうしょ|h]しました。",
+          "ne": "गएको महिना हेरचाह केन्द्रमा बस्न सुरु गर्नुभयो।",
+          "en": "The person moved into the facility last month."
+        }
+      },
+      {
+        "id": "w-yokaigodo",
+        "term": "yokaigodo",
+        "example": {
+          "ja": "[要|よう][介護|かいご][度|ど]が、2から3に[変|か]わりました。",
+          "ne": "हेरचाह चाहिने तह 2 बाट 3 भयो।",
+          "en": "The level of care need changed from 2 to 3."
+        }
+      },
+      {
+        "id": "w-hitorigurashi",
+        "term": "hitorigurashi",
+        "example": {
+          "ja": "Aさんは80[歳|さい]で、[一人|ひとり][暮|ぐ]らしです。",
+          "ne": "A-सान 80 वर्षका हुनुहुन्छ र एक्लै बस्नुहुन्छ।",
+          "en": "A is 80 years old and lives alone."
+        }
+      },
+      {
+        "id": "w-zaitaku",
+        "term": "zaitaku",
+        "example": {
+          "ja": "[在宅|ざいたく|h]で[介護|かいご]を[受|う]けたいと[話|はな]しています。",
+          "ne": "घरमै बसेर हेरचाह पाउन चाहन्छु भन्नुहुन्छ।",
+          "en": "The person says they want to receive care at home."
+        }
+      },
+      {
+        "id": "w-iko",
+        "term": "iko",
+        "example": {
+          "ja": "[家族|かぞく]の[前|まえ]に、まず[本人|ほんにん]の[意向|いこう|h]を[聞|き]きます。",
+          "ne": "परिवारभन्दा पहिले व्यक्ति आफैँको चाहना सोध्छु।",
+          "en": "I ask what the person wants before asking the family."
+        }
+      },
+      {
+        "id": "w-homehelper",
+        "term": "homehelper",
+        "example": {
+          "ja": "[訪問|ほうもん|h][介護員|かいごいん|h]が、[週|しゅう]に3[回|かい][来|き]ます。",
+          "ne": "होम हेल्पर हप्तामा 3 पटक आउनुहुन्छ।",
+          "en": "A home helper comes three times a week."
+        }
+      },
+      {
+        "id": "w-keika",
+        "term": "keika",
+        "example": {
+          "ja": "[入院|にゅういん]してからの[経過|けいか|h]を[説明|せつめい]します。",
+          "ne": "अस्पताल भर्ना भएदेखि अवस्था कसरी फेरियो बताउँछु।",
+          "en": "I explain how things have gone since admission."
+        }
+      },
+      {
+        "id": "w-futan",
+        "term": "futan",
+        "example": {
+          "ja": "[家族|かぞく]の[負担|ふたん|h]を[軽|かる]くする[方法|ほうほう]を[考|かんが]えます。",
+          "ne": "परिवारको बोझ हल्का गर्ने उपाय सोच्छौँ।",
+          "en": "We think of ways to lighten the family's burden."
+        }
+      },
+      {
+        "id": "w-iyoku",
+        "term": "iyoku",
+        "example": {
+          "ja": "[最近|さいきん]、[意欲|いよく|h]が[下|さ]がっているようです。",
+          "ne": "हिजोआज जाँगर घटेजस्तो छ।",
+          "en": "The person's motivation seems to have dropped lately."
+        }
+      }
+    ]
+  }
+]

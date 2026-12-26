@@ -51,7 +51,8 @@
         "en": "Both arms at once is hard and may hurt."
       }
     ],
-    "keyPhrase": "[脱健着患|だっけんちゃっかん]"
+    "keyPhrase": "[脱健着患|だっけんちゃっかん]",
+    "lesson": "scene-chakui"
   },
   {
     "id": "q-seikatsu-kaidan",
@@ -105,7 +106,8 @@
         "en": "Moving the cane last risks a fall."
       }
     ],
-    "keyPhrase": "[上|のぼ]るときは[健側|けんそく]の[足|あし]から"
+    "keyPhrase": "[上|のぼ]るときは[健側|けんそく]の[足|あし]から",
+    "lesson": "scene-kaidan"
   },
   {
     "id": "q-seikatsu-kaidankaijo",
@@ -159,7 +161,8 @@
         "en": "This is too far away."
       }
     ],
-    "keyPhrase": "[患側|かんそく]の[一段|いちだん][下|した]に[立|た]つ"
+    "keyPhrase": "[患側|かんそく]の[一段|いちだん][下|した]に[立|た]つ",
+    "lesson": "scene-kaidan"
   },
   {
     "id": "q-seikatsu-kudari",
@@ -267,7 +270,8 @@
         "en": "Correct. On the good side, the person can use their own strength."
       }
     ],
-    "keyPhrase": "[車|くるま]いすは[健側|けんそく]に[置|お]く"
+    "keyPhrase": "[車|くるま]いすは[健側|けんそく]に[置|お]く",
+    "lesson": "scene-ijo"
   },
   {
     "id": "q-seikatsu-dansa",
@@ -375,7 +379,8 @@
         "en": "About 10 minutes at most is recommended."
       }
     ],
-    "keyPhrase": "[脱衣|だつい|h][所|じょ]と[浴室|よくしつ|h]を[暖|あたた]める"
+    "keyPhrase": "[脱衣|だつい|h][所|じょ]と[浴室|よくしつ|h]を[暖|あたた]める",
+    "lesson": "scene-nyuyoku"
   },
   {
     "id": "q-seikatsu-kakeyu",
@@ -424,7 +429,8 @@
         "en": "Correct. Starting far from the heart puts less strain on the body."
       }
     ],
-    "keyPhrase": "[心臓|しんぞう]から[遠|とお]い[所|ところ]からお[湯|ゆ]をかける"
+    "keyPhrase": "[心臓|しんぞう]から[遠|とお]い[所|ところ]からお[湯|ゆ]をかける",
+    "lesson": "scene-nyuyoku"
   },
   {
     "id": "q-seikatsu-me",

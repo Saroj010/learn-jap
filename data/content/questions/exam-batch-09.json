@@ -46,7 +46,8 @@
         "en": "This is jaundice."
       }
     ],
-    "keyPhrase": "[唇|くちびる|h]や[爪|つめ|h]が[青紫|あおむらさき][色|いろ]になる"
+    "keyPhrase": "[唇|くちびる|h]や[爪|つめ|h]が[青紫|あおむらさき][色|いろ]になる",
+    "lesson": "scene-baitaru"
   },
   {
     "id": "q-kokoro-senko",
@@ -95,7 +96,8 @@
         "en": "This is the oral stage."
       }
     ],
-    "keyPhrase": "[先行|せんこう][期|き]・[準備|じゅんび][期|き]・[口腔|こうくう|h][期|き]・[咽頭|いんとう|h][期|き]・[食道|しょくどう|h][期|き]"
+    "keyPhrase": "[先行|せんこう][期|き]・[準備|じゅんび][期|き]・[口腔|こうくう|h][期|き]・[咽頭|いんとう|h][期|き]・[食道|しょくどう|h][期|き]",
+    "lesson": "scene-senkoki"
   },
   {
     "id": "q-kokoro-rem",
@@ -291,7 +293,8 @@
         "en": "Sweating decreases but does not stop, and it is not a cause of losing water."
       }
     ],
-    "keyPhrase": "のどの[渇|かわ|h]きを[感|かん]じにくい"
+    "keyPhrase": "のどの[渇|かわ|h]きを[感|かん]じにくい",
+    "lesson": "scene-dassui"
   },
   {
     "id": "q-hattatsu-shikkan",
@@ -345,7 +348,8 @@
         "en": "Recovery takes longer."
       }
     ],
-    "keyPhrase": "[症状|しょうじょう]が[典型|てんけい|h][的|てき]でない"
+    "keyPhrase": "[症状|しょうじょう]が[典型|てんけい|h][的|てき]でない",
+    "lesson": "scene-haien"
   },
   {
     "id": "q-hattatsu-kubler",
@@ -443,7 +447,8 @@
         "en": "This prevents it."
       }
     ],
-    "keyPhrase": "[体|からだ]を[動|うご]かさないことが[原因|げんいん]"
+    "keyPhrase": "[体|からだ]を[動|うご]かさないことが[原因|げんいん]",
+    "lesson": "scene-haiyo"
   },
   {
     "id": "q-hattatsu-parkinson",

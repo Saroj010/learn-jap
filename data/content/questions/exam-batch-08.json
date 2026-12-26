@@ -149,7 +149,8 @@
         "en": "\"There\" does not tell where."
       }
     ],
-    "keyPhrase": "[時計|とけい]の[文字|もじ][盤|ばん|h]にたとえる"
+    "keyPhrase": "[時計|とけい]の[文字|もじ][盤|ばん|h]にたとえる",
+    "lesson": "scene-clock"
   },
   {
     "id": "q-seikatsu-rinju",
@@ -198,7 +199,8 @@
         "en": "The family should have time together."
       }
     ],
-    "keyPhrase": "[声|こえ]をかけ[続|つづ]ける"
+    "keyPhrase": "[声|こえ]をかけ[続|つづ]ける",
+    "lesson": "scene-mitori"
   },
   {
     "id": "q-kokoro-maslow",
@@ -345,7 +347,8 @@
         "en": "This part is pressed when lying face down."
       }
     ],
-    "keyPhrase": "[仰臥|ぎょうが|h][位|い]は[仙骨|せんこつ|h][部|ぶ]に[注意|ちゅうい]"
+    "keyPhrase": "[仰臥|ぎょうが|h][位|い]は[仙骨|せんこつ|h][部|ぶ]に[注意|ちゅうい]",
+    "lesson": "scene-jokuso"
   },
   {
     "id": "q-kokoro-daeki",

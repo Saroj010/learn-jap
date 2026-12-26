@@ -891,6 +891,1076 @@
       "status": "draft",
       "needsCheck": true,
       "source": "Our draft, from exam question batches 3-13."
+    },
+    {
+      "id": "jikokettei",
+      "ja": "[自己|じこ][決定|けってい]",
+      "ne": "आफ्नो कुरा आफैँले निर्णय गर्नु",
+      "en": "Self-determination",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jiritsushien",
+      "ja": "[自立|じりつ][支援|しえん|h]",
+      "ne": "आत्मनिर्भर हुन सहयोग",
+      "en": "Support for independence",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "normalization",
+      "ja": "ノーマライゼーション",
+      "ne": "अपाङ्गता भए पनि समाजमा सामान्य जीवन बिताउन पाउनुपर्ने विचार",
+      "en": "Normalization (an ordinary life in the community for everyone)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hiyarihatto",
+      "ja": "ヒヤリ・ハット",
+      "ne": "दुर्घटना हुन लागेको तर नभएको घटना",
+      "en": "Near miss",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tashokushu",
+      "ja": "[多職種|たしょくしゅ|h][連携|れんけい|h]",
+      "ne": "विभिन्न पेसाका मान्छे मिलेर काम गर्नु",
+      "en": "Teamwork between different professions",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "qol",
+      "ja": "[生活|せいかつ]の[質|しつ]（QOL）",
+      "ne": "जीवनको गुणस्तर (QOL)",
+      "en": "Quality of life (QOL)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "icf",
+      "ja": "[国際|こくさい][生活|せいかつ][機能|きのう][分類|ぶんるい|h]（ICF）",
+      "ne": "स्वास्थ्य र जीवनलाई समग्र रूपमा हेर्ने अन्तर्राष्ट्रिय वर्गीकरण (ICF)",
+      "en": "International Classification of Functioning (ICF)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tsuho",
+      "ja": "[通報|つうほう|h]",
+      "ne": "सम्बन्धित निकायलाई खबर गर्नु",
+      "en": "Reporting to the authorities",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "seinenkoken",
+      "ja": "[成年|せいねん][後見|こうけん|h][制度|せいど]",
+      "ne": "निर्णय गर्न गाह्रो हुने वयस्कलाई कानुनी सहयोग गर्ने व्यवस्था",
+      "en": "Adult guardianship system",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shakyo",
+      "ja": "[社会|しゃかい][福祉|ふくし][協議会|きょうぎかい|h]",
+      "ne": "समाज कल्याण परिषद्",
+      "en": "Council of social welfare",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "homonkaigo",
+      "ja": "[訪問|ほうもん|h][介護|かいご]",
+      "ne": "घरमै गएर दिइने हेरचाह",
+      "en": "Home-visit care",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tsushokaigo",
+      "ja": "[通所|つうしょ|h][介護|かいご]（デイサービス）",
+      "ne": "दिउँसो केन्द्रमा गएर लिने हेरचाह (डे सर्भिस)",
+      "en": "Day care service",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tankinyusho",
+      "ja": "[短期|たんき][入所|にゅうしょ|h]（ショートステイ）",
+      "ne": "केही दिनका लागि केन्द्रमा बस्ने सेवा (सर्ट स्टे)",
+      "en": "Short stay",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "fukushiyogu",
+      "ja": "[福祉|ふくし][用具|ようぐ|h]",
+      "ne": "हेरचाहमा सघाउने सामान (ह्वीलचेयर, लौरो आदि)",
+      "en": "Assistive equipment",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "koi",
+      "ja": "[更衣|こうい|h]",
+      "ne": "लुगा फेर्ने काम",
+      "en": "Changing clothes",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tsuehoko",
+      "ja": "[杖|つえ|h][歩行|ほこう]",
+      "ne": "लौरो टेकेर हिँड्नु",
+      "en": "Walking with a cane",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hokoki",
+      "ja": "[歩行器|ほこうき|h]",
+      "ne": "हिँड्न सघाउने फ्रेम (वाकर)",
+      "en": "Walker (walking frame)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tesuri",
+      "ja": "[手|て]すり",
+      "ne": "समात्ने डन्डी (ह्यान्डरेल)",
+      "en": "Handrail",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "dansa",
+      "ja": "[段差|だんさ|h]",
+      "ne": "भुइँको उचाइ फरक भएको ठाउँ",
+      "en": "A step or change in floor level",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "sokugai",
+      "ja": "[側臥|そくが|h][位|い]",
+      "ne": "कोल्टो सुतेको आसन",
+      "en": "Lying on the side",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tanzai",
+      "ja": "[端座|たんざ|h][位|い]",
+      "ne": "ओछ्यानको छेउमा खुट्टा झारेर बसेको आसन",
+      "en": "Sitting on the edge of the bed",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shokujikaijo",
+      "ja": "[食事|しょくじ][介助|かいじょ|h]",
+      "ne": "खाना खान सहयोग",
+      "en": "Help with eating",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "toromi",
+      "ja": "とろみ",
+      "ne": "झोललाई बाक्लो बनाउनु",
+      "en": "Thickening (of drinks)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "seiyo",
+      "ja": "[整容|せいよう|h]",
+      "ne": "कपाल कोर्ने, मुख धुने आदि सजिने काम",
+      "en": "Personal grooming",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "senpatsu",
+      "ja": "[洗髪|せんぱつ|h]",
+      "ne": "कपाल धुने काम",
+      "en": "Hair washing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "sokuyoku",
+      "ja": "[足浴|そくよく|h]",
+      "ne": "तातो पानीमा खुट्टा डुबाएर धुने",
+      "en": "Foot bath",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "nyoshikkin",
+      "ja": "[尿|にょう][失禁|しっきん|h]",
+      "ne": "पिसाब चुहिनु",
+      "en": "Urinary incontinence",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shokuchudoku",
+      "ja": "[食中毒|しょくちゅうどく|h]",
+      "ne": "खानाबाट हुने बिमारी (फुड पोइजनिङ)",
+      "en": "Food poisoning",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "fukuyaku",
+      "ja": "[服薬|ふくやく|h]",
+      "ne": "औषधि खानु",
+      "en": "Taking medicine",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "mimamori",
+      "ja": "[見守|みまも]り",
+      "ne": "सुरक्षित छ कि भनेर नजिकबाट हेर्नु",
+      "en": "Watching over someone",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "mitori",
+      "ja": "[看取|みと|h]り",
+      "ne": "जीवनको अन्तिम समयको हेरचाह",
+      "en": "End-of-life care",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "ketsuatsu",
+      "ja": "[血圧|けつあつ]",
+      "ne": "रक्तचाप",
+      "en": "Blood pressure",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "myakuhaku",
+      "ja": "[脈拍|みゃくはく|h]",
+      "ne": "नाडीको चाल",
+      "en": "Pulse",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kokyu",
+      "ja": "[呼吸|こきゅう]",
+      "ne": "सास फेर्नु",
+      "en": "Breathing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "taion",
+      "ja": "[体温|たいおん]",
+      "ne": "शरीरको तापक्रम",
+      "en": "Body temperature",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kansetsu",
+      "ja": "[関節|かんせつ|h]",
+      "ne": "जोर्नी",
+      "en": "Joint",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kinryoku",
+      "ja": "[筋力|きんりょく|h]",
+      "ne": "मांसपेशीको बल",
+      "en": "Muscle strength",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "soshaku",
+      "ja": "[咀嚼|そしゃく|h]",
+      "ne": "चपाउनु",
+      "en": "Chewing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "daeki",
+      "ja": "[唾液|だえき|h]",
+      "ne": "र्‍याल",
+      "en": "Saliva",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hosseki",
+      "ja": "[発赤|ほっせき|h]",
+      "ne": "छाला रातो हुनु",
+      "en": "Redness of the skin",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "fushu",
+      "ja": "[浮腫|ふしゅ|h]（むくみ）",
+      "ne": "सुन्निनु",
+      "en": "Swelling (oedema)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "ronenki",
+      "ja": "[老年期|ろうねんき|h]",
+      "ne": "बुढ्यौलीको समय",
+      "en": "Old age (life stage)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "karei",
+      "ja": "[加齢|かれい|h]",
+      "ne": "उमेर बढ्दै जानु",
+      "en": "Ageing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "furairu",
+      "ja": "フレイル",
+      "ne": "उमेरले शरीर र मन कमजोर हुँदै गएको अवस्था",
+      "en": "Frailty",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kotsusosho",
+      "ja": "[骨粗鬆症|こつそしょうしょう|h]",
+      "ne": "हड्डी कमजोर र भाँचिन सजिलो हुने रोग",
+      "en": "Osteoporosis",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kossetsu",
+      "ja": "[骨折|こっせつ|h]",
+      "ne": "हड्डी भाँचिनु",
+      "en": "Bone fracture",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "koketsuatsu",
+      "ja": "[高血圧|こうけつあつ|h]",
+      "ne": "उच्च रक्तचाप",
+      "en": "High blood pressure",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tonyobyo",
+      "ja": "[糖尿病|とうにょうびょう|h]",
+      "ne": "मधुमेह",
+      "en": "Diabetes",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "nokosoku",
+      "ja": "[脳梗塞|のうこうそく|h]",
+      "ne": "मस्तिष्कको रक्तनली थुनिने रोग",
+      "en": "Cerebral infarction (a type of stroke)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "haien",
+      "ja": "[肺炎|はいえん|h]",
+      "ne": "निमोनिया",
+      "en": "Pneumonia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hakunaisho",
+      "ja": "[白内障|はくないしょう|h]",
+      "ne": "मोतीबिन्दु",
+      "en": "Cataract",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "moso",
+      "ja": "[妄想|もうそう|h]",
+      "ne": "साँचो नभएको कुरा साँचो हो भनेर दृढ विश्वास गर्नु (भ्रम)",
+      "en": "Delusion",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "ftd",
+      "ja": "[前頭|ぜんとう|h][側頭|そくとう|h][型|がた][認知症|にんちしょう|h]",
+      "ne": "मस्तिष्कको अगाडि र छेउको भाग खुम्चिने डिमेन्सिया",
+      "en": "Frontotemporal dementia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jakunen",
+      "ja": "[若年性|じゃくねんせい|h][認知症|にんちしょう|h]",
+      "ne": "65 वर्षअघि सुरु हुने डिमेन्सिया",
+      "en": "Early-onset dementia (before 65)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "senmo",
+      "ja": "せん[妄|もう|h]",
+      "ne": "एक्कासि होस र सोचाइ अलमलिने अवस्था (डेलिरियम)",
+      "en": "Delirium",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shikko",
+      "ja": "[失行|しっこう|h]",
+      "ne": "शरीर चल्छ तर काम गर्ने तरिका नआउने अवस्था",
+      "en": "Apraxia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shitsunin",
+      "ja": "[失認|しつにん|h]",
+      "ne": "आँखाले देखे पनि के हो चिन्न नसक्ने अवस्था",
+      "en": "Agnosia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kaisoho",
+      "ja": "[回想法|かいそうほう|h]",
+      "ne": "पुराना सम्झनाबारे कुरा गर्ने विधि",
+      "en": "Reminiscence therapy",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "grouphome",
+      "ja": "グループホーム",
+      "ne": "थोरै जना सँगै बस्ने हेरचाह घर",
+      "en": "Group home",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kojino",
+      "ja": "[高次脳|こうじのう|h][機能|きのう][障害|しょうがい|h]",
+      "ne": "मस्तिष्कमा चोट वा रोगपछि सम्झने, सोच्ने काम गाह्रो हुने अवस्था",
+      "en": "Higher brain dysfunction",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "sekizui",
+      "ja": "[脊髄|せきずい|h][損傷|そんしょう|h]",
+      "ne": "मेरुदण्डभित्रको नसामा चोट",
+      "en": "Spinal cord injury",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shikakushogai",
+      "ja": "[視覚|しかく|h][障害|しょうがい|h]",
+      "ne": "दृष्टि अपाङ्गता",
+      "en": "Visual impairment",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "chokakushogai",
+      "ja": "[聴覚|ちょうかく|h][障害|しょうがい|h]",
+      "ne": "सुनाइसम्बन्धी अपाङ्गता",
+      "en": "Hearing impairment",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "chitekishogai",
+      "ja": "[知的|ちてき|h][障害|しょうがい|h]",
+      "ne": "बौद्धिक अपाङ्गता",
+      "en": "Intellectual disability",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "seishinshogai",
+      "ja": "[精神|せいしん|h][障害|しょうがい|h]",
+      "ne": "मानसिक स्वास्थ्यसम्बन्धी अपाङ्गता",
+      "en": "Mental disability",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hattatsushogai",
+      "ja": "[発達|はったつ|h][障害|しょうがい|h]",
+      "ne": "विकाससम्बन्धी अपाङ्गता (अटिजम आदि)",
+      "en": "Developmental disability (autism etc.)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "togo",
+      "ja": "[統合|とうごう|h][失調症|しっちょうしょう|h]",
+      "ne": "स्किजोफ्रेनिया",
+      "en": "Schizophrenia",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hakujo",
+      "ja": "[白杖|はくじょう|h]",
+      "ne": "दृष्टि अपाङ्गता भएका व्यक्तिले प्रयोग गर्ने सेतो छडी",
+      "en": "White cane",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kyokan",
+      "ja": "[共感|きょうかん|h]",
+      "ne": "अरूको भावना बुझेर साथ दिनु",
+      "en": "Empathy",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "juyo",
+      "ja": "[受容|じゅよう|h]",
+      "ne": "अरूलाई जस्तो छ त्यस्तै स्वीकार गर्नु",
+      "en": "Acceptance",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shinrai",
+      "ja": "[信頼|しんらい|h][関係|かんけい]（ラポール）",
+      "ne": "एक–अर्कामा विश्वासको सम्बन्ध",
+      "en": "Relationship of trust (rapport)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jikokakuchi",
+      "ja": "[自己|じこ][覚知|かくち|h]",
+      "ne": "आफ्नो सोच र भावनाको बानी आफैँले थाहा पाउनु",
+      "en": "Self-awareness",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hiraitashitsumon",
+      "ja": "[開|ひら]かれた[質問|しつもん]",
+      "ne": "खुला प्रश्न (आफ्नै शब्दमा जवाफ दिने)",
+      "en": "Open question",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "tojitashitsumon",
+      "ja": "[閉|と]じられた[質問|しつもん]",
+      "ne": "\"हो/होइन\" वा छोटो जवाफ आउने प्रश्न",
+      "en": "Closed question",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "higengo",
+      "ja": "[非言語的|ひげんごてき|h]コミュニケーション",
+      "ne": "शब्दबिनाको सञ्चार (अनुहार, इसारा, आवाजको ढङ्ग)",
+      "en": "Non-verbal communication",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "koon",
+      "ja": "[構音|こうおん|h][障害|しょうがい|h]",
+      "ne": "शब्द स्पष्ट उच्चारण गर्न गाह्रो हुनु",
+      "en": "Dysarthria (unclear speech)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "nancho",
+      "ja": "[難聴|なんちょう|h]",
+      "ne": "कान कम सुन्नु",
+      "en": "Hearing loss",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hitsudan",
+      "ja": "[筆談|ひつだん|h]",
+      "ne": "लेखेर कुरा गर्नु",
+      "en": "Communicating by writing",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "keibi",
+      "ja": "[経鼻|けいび|h][経管|けいかん|h][栄養|えいよう|h]",
+      "ne": "नाकबाट नली हालेर पोषण दिनु",
+      "en": "Nasogastric tube feeding",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "eiyozai",
+      "ja": "[栄養剤|えいようざい|h]",
+      "ne": "नलीबाट दिने पोषण झोल",
+      "en": "Liquid nutrition",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kikansekkai",
+      "ja": "[気管|きかん|h][切開|せっかい|h]",
+      "ne": "सास फेर्न घाँटीमा प्वाल बनाउनु",
+      "en": "Tracheostomy",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jinkokokyuki",
+      "ja": "[人工|じんこう][呼吸器|こきゅうき|h]",
+      "ne": "सास फेर्न सघाउने मेसिन (भेन्टिलेटर)",
+      "en": "Ventilator",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shodoku",
+      "ja": "[消毒|しょうどく|h]",
+      "ne": "किटाणु घटाउने सफाइ",
+      "en": "Disinfection",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "mekkin",
+      "ja": "[滅菌|めっきん|h]",
+      "ne": "सबै किटाणु मार्नु",
+      "en": "Sterilization",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "ishinoshiji",
+      "ja": "[医師|いし]の[指示|しじ]",
+      "ne": "डाक्टरको निर्देशन",
+      "en": "Doctor's instructions",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kyuhen",
+      "ja": "[急変|きゅうへん|h]",
+      "ne": "एक्कासि अवस्था बिग्रनु",
+      "en": "Sudden change in condition",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "assessment",
+      "ja": "アセスメント",
+      "ne": "जानकारी जम्मा गरी अवस्था र आवश्यकता बुझ्नु",
+      "en": "Assessment",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "joho",
+      "ja": "[情報|じょうほう][収集|しゅうしゅう|h]",
+      "ne": "जानकारी जम्मा गर्नु",
+      "en": "Collecting information",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kyakkan",
+      "ja": "[客観|きゃっかん|h][的|てき][情報|じょうほう]",
+      "ne": "देखेर वा नापेर थाहा भएको जानकारी",
+      "en": "Objective information",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "kaigokeikaku",
+      "ja": "[介護|かいご][計画|けいかく]",
+      "ne": "हेरचाह योजना",
+      "en": "Care plan (made by care staff)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "chokimokuhyo",
+      "ja": "[長期|ちょうき][目標|もくひょう|h]",
+      "ne": "लामो अवधिको लक्ष्य",
+      "en": "Long-term goal",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "doi",
+      "ja": "[同意|どうい|h]",
+      "ne": "बुझेर दिएको सहमति",
+      "en": "Consent",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jisshi",
+      "ja": "[実施|じっし]",
+      "ne": "योजनाअनुसार काम गर्नु",
+      "en": "Carrying out (the plan)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hyoka",
+      "ja": "[評価|ひょうか|h]",
+      "ne": "लक्ष्य कति पुग्यो जाँच्नु",
+      "en": "Evaluation",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "conference",
+      "ja": "カンファレンス",
+      "ne": "हेरचाहबारे टोलीको बैठक",
+      "en": "Care conference",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "jirei",
+      "ja": "[事例|じれい|h]",
+      "ne": "वास्तविकजस्तै उदाहरणको घटना",
+      "en": "Case (example situation)",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "shindan",
+      "ja": "[診断|しんだん|h]",
+      "ne": "डाक्टरले रोग पत्ता लगाउनु",
+      "en": "Diagnosis",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "taiin",
+      "ja": "[退院|たいいん]",
+      "ne": "अस्पतालबाट घर फर्कनु",
+      "en": "Leaving hospital",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "nyusho",
+      "ja": "[入所|にゅうしょ|h]",
+      "ne": "हेरचाह केन्द्रमा बस्न सुरु गर्नु",
+      "en": "Moving into a care facility",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "yokaigodo",
+      "ja": "[要|よう][介護|かいご][度|ど]",
+      "ne": "हेरचाह कति चाहिन्छ भन्ने तह",
+      "en": "Level of care need",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "hitorigurashi",
+      "ja": "[一人|ひとり][暮|ぐ]らし",
+      "ne": "एक्लै बस्नु",
+      "en": "Living alone",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "zaitaku",
+      "ja": "[在宅|ざいたく|h]",
+      "ne": "आफ्नै घरमा बसेर (सेवा लिने)",
+      "en": "At home",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "iko",
+      "ja": "[意向|いこう|h]",
+      "ne": "व्यक्तिको चाहना वा विचार",
+      "en": "The person's wishes",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "homehelper",
+      "ja": "[訪問|ほうもん|h][介護員|かいごいん|h]（ホームヘルパー）",
+      "ne": "घरमै गएर हेरचाह गर्ने कामदार (होम हेल्पर)",
+      "en": "Home helper",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "keika",
+      "ja": "[経過|けいか|h]",
+      "ne": "समयसँगै अवस्था कसरी फेरियो भन्ने",
+      "en": "Progress over time",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "futan",
+      "ja": "[負担|ふたん|h]",
+      "ne": "बोझ (शरीर, मन वा पैसाको)",
+      "en": "Burden",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
+    },
+    {
+      "id": "iyoku",
+      "ja": "[意欲|いよく|h]",
+      "ne": "गर्न मन लाग्नु (जाँगर)",
+      "en": "Motivation",
+      "kind": "care",
+      "status": "draft",
+      "needsCheck": true,
+      "source": "Our draft, from word batch 2."
     }
   ]
 }

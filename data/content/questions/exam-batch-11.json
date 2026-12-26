@@ -95,7 +95,8 @@
         "en": "This is face blindness."
       }
     ],
-    "keyPhrase": "[左側|ひだりがわ]に[気|き]がつかない"
+    "keyPhrase": "[左側|ひだりがわ]に[気|き]がつかない",
+    "lesson": "scene-hansoku"
   },
   {
     "id": "q-shogai-suiko",
@@ -193,7 +194,8 @@
         "en": "Constant change adds stress."
       }
     ],
-    "keyPhrase": "[絵|え]や[文字|もじ]で[前|まえ]もって[伝|つた]える"
+    "keyPhrase": "[絵|え]や[文字|もじ]で[前|まえ]もって[伝|つた]える",
+    "lesson": "scene-asd"
   },
   {
     "id": "q-shogai-als",
@@ -502,6 +504,7 @@
         "en": "The risk of backflow becomes much higher."
       }
     ],
-    "keyPhrase": "[上体|じょうたい]を30[度|ど]から60[度|ど]に[起|お]こす"
+    "keyPhrase": "[上体|じょうたい]を30[度|ど]から60[度|ど]に[起|お]こす",
+    "lesson": "scene-keikan"
   }
 ]
