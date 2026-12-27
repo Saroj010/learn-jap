@@ -118,7 +118,7 @@ const beside = async (name, opts, set = {}) => {
     await go(p, h); await p.waitForTimeout(900);
     const texts = await p.evaluate(() => {
       const range = document.createRange();
-      const solid = (e) => { for (; e && e.id !== 'app'; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (c !== 'transparent' && !/, 0(\.\d+)?\)$/.test(c)) return true; } return false; };
+      const solid = (e) => { for (; e && e.id !== 'app'; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (c !== 'transparent' && !/, 0(\.[0-4]\d*)?\)$/.test(c)) return true; } return false; };
       return [...document.querySelectorAll('.brand, #app *')].filter((e) => [...e.childNodes].some((c) => c.nodeType === 3 && c.data.trim()) && !solid(e)).map((e) => {
         range.selectNodeContents(e); const q = range.getBoundingClientRect(), c = getComputedStyle(e), size = parseFloat(c.fontSize);
         return { box: [q.left, q.top, q.right, q.bottom], colour: c.color.match(/[\d.]+/g).slice(0, 3).map(Number), need: size >= 24 || (size >= 18.7 && +c.fontWeight >= 700) ? 3 : 4.5, name: e.textContent.trim().slice(0, 20) };

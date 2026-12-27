@@ -5,7 +5,7 @@
   --accent: #a12f5b; --accent-deep: #7f2246; --accent-ink: #ffffff; --soft: #fbe1e9; --line: #f1d3dc;
   --rest: #d8e2c4; --warn-bg: #fff1d6; --warn-ink: #7a4b00;
   --ok: #3d6a35; --ok-soft: #e8f1de; --bad-bg: #fdeadd; --bad-ink: #8a3b12;
-  --focus: #5a3fa3; --mark: #e0a34a; --radius: 18px; --tap: 56px; --base: 19px; --nav-h: 68px;
+  --focus: #5a3fa3; --mark: #e0a34a; --radius: 18px; --tap: 56px; --base: 19px; --nav-h: 80px;
   /* Phone fonts that show Devanagari and Japanese clearly together:
      Android: Noto Sans Devanagari + Noto Sans CJK; iPhone: Kohinoor Devanagari + Hiragino. */
   --font: system-ui, -apple-system, "Segoe UI", "Noto Sans Devanagari", "Kohinoor Devanagari",
@@ -14,6 +14,11 @@
   --paper-ink: 176, 72, 110;
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23b0486e'%3E%3Cpath stroke-opacity='.06' d='M.5 48V.5H48'/%3E%3C/svg%3E");
   --lift: 0 1px 2px rgba(110, 40, 66, .05), 0 8px 24px -14px rgba(110, 40, 66, .3);
+  --float: 0 2px 4px rgba(110, 40, 66, .06), 0 14px 32px -14px rgba(110, 40, 66, .42);
+  /* Liquid glass */
+  --glass: rgba(255, 248, 251, .58); --glass-menu: rgba(255, 246, 249, .78); --glass-tint: rgba(161, 47, 91, .84); --glass-soft: rgba(255, 255, 255, .62); --glass-light: rgba(255, 255, 255, .6);
+  --glass-blur: blur(3px) saturate(1.4) brightness(1.06);
+  --rim: 0 0 0 .5px rgba(161, 47, 91, .2), inset 0 0 0 1px rgba(255, 255, 255, .5), inset 1.5px 1.5px 1px -.5px #fff, inset -1.5px -1.5px 1px -.5px rgba(255, 255, 255, .85), inset 0 0 14px rgba(255, 255, 255, .6), inset 0 -10px 18px -12px rgba(161, 47, 91, .2);
   color-scheme: light;
 }
 html[data-theme="dark"] {
@@ -23,7 +28,10 @@ html[data-theme="dark"] {
   --ok: #a5cf92; --ok-soft: #2c3a27; --bad-bg: #402a22; --bad-ink: #f0b49a;
   --paper-ink: 242, 163, 187;
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23f2a3bb'%3E%3Cpath stroke-opacity='.05' d='M.5 48V.5H48'/%3E%3C/svg%3E");
-  --lift: none;
+  --lift: none; --float: 0 14px 32px -12px rgba(0, 0, 0, .7);
+  --glass: rgba(46, 32, 40, .52); --glass-menu: rgba(46, 32, 40, .72); --glass-tint: rgba(242, 163, 187, .88); --glass-soft: rgba(255, 205, 222, .16); --glass-light: rgba(255, 200, 218, .13);
+  --glass-blur: blur(3px) saturate(1.3) brightness(.75);
+  --rim: inset 0 0 0 1px rgba(255, 220, 232, .08), inset 1.5px 1.5px 1px -.5px rgba(255, 225, 235, .42), inset -1.5px -1.5px 1px -.5px rgba(255, 225, 235, .2), inset 0 0 16px rgba(255, 200, 220, .06);
   color-scheme: dark;
 }
 /* Study days and the logo are cherry blossoms */
@@ -224,29 +232,28 @@ ruby rt { font-size: .55em; color: var(--muted); letter-spacing: 0; }
 
 /* Bottom menu on phones */
 .tabbar {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-  display: grid; grid-template-columns: repeat(5, 1fr);
-  background: var(--card); border-top: 1px solid var(--line);
-  padding-bottom: env(safe-area-inset-bottom);
+  position: fixed; left: 10px; right: 10px; bottom: calc(8px + env(safe-area-inset-bottom)); z-index: 10;
+  display: grid; grid-template-columns: repeat(5, 1fr); max-width: 620px; margin: 0 auto;
+  background: var(--card); border: 1px solid var(--line); border-radius: 30px; box-shadow: var(--float);
 }
+/* The drop behind the chosen part (js/glass.js moves it) */
+.drop { position: absolute; z-index: -1; border-radius: 22px; background: var(--soft); opacity: 0; }
 .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center;
-  min-height: var(--nav-h); color: var(--muted); text-decoration: none; font-size: 14px; gap: 2px; line-height: 1.2; text-align: center; white-space: nowrap; }
+  min-height: 66px; min-width: 0; color: var(--muted); text-decoration: none; font-size: 14px; gap: 2px; line-height: 1.2; text-align: center; white-space: nowrap; }
 /* Menu keeps a fixed size so it never grows over the page at the largest text */
 .tabbar .ico { font-size: 21px; line-height: 1; padding: 4px 16px; border-radius: 999px; }
 .tabbar .ico .i { display: block; }
 .tabbar a.on { color: var(--accent); font-weight: 700; }
-.tabbar a.on .ico { background: var(--soft); }
 .tabbar .side-only { display: none; }
 
 /* Side menu on computers */
 @media (min-width: 900px) {
-  body { padding-bottom: 0; padding-left: 240px; }
-  .tabbar { top: 0; right: auto; width: 240px; grid-template-columns: 1fr; align-content: start;
-    border-top: 0; border-right: 1px solid var(--line); padding: 1.4rem .8rem 1rem; gap: .3rem; }
+  body { padding-bottom: 0; padding-left: 264px; }
+  .tabbar { top: 12px; bottom: 12px; left: 12px; right: auto; width: 240px; margin: 0; grid-template-columns: 1fr; align-content: start;
+    border-radius: 28px; padding: 1rem .8rem; gap: .3rem; }
+  .drop { border-radius: 18px; }
   .tabbar a { flex-direction: row; justify-content: flex-start; gap: .8rem; padding: 0 1rem; font-size: .95rem; border-radius: 14px; min-height: 56px; font-size: 16px; }
-  .tabbar a.on { background: var(--soft); }
   .tabbar .ico { padding: 0; }
-  .tabbar a.on .ico { background: none; }
   html { scroll-padding-bottom: 1rem; }
   .start { bottom: 1rem; }
   .tabbar .side-only { display: flex; }
@@ -525,3 +532,25 @@ html[data-size="xl"] .welcome-page > .start { order: -1; }
 .petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; border-radius: inherit; }
 .petals i { position: absolute; top: -18px; width: 16px; height: 16px; background: url(../img/petals.webp) 0 0 / 800% 100%; }
 .petals i:nth-child(3n) { background-position-x: 42.86%; } .petals i:nth-child(4n) { background-position-x: 85.71%; }
+
+/* Liquid glass (js/glass.js sets data-glass). Clear in the middle, bent at the rim, with a bright edge.
+   Questions and word cards (data-reading) and mock exams keep solid cards. tests/glass-test.mjs measures the text on it. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="off"]) .drop { transition: left .42s cubic-bezier(.3, .9, .3, 1), top .42s cubic-bezier(.3, .9, .3, 1), right .24s cubic-bezier(.3, .9, .3, 1), bottom .24s cubic-bezier(.3, .9, .3, 1), opacity .2s; }
+  html:not([data-motion="off"]) .drop:not(.ahead) { transition-duration: .24s, .24s, .42s, .42s, .2s; }
+}
+html[data-glass] :is(.tabbar, .gear, .start:not(.done)),
+html[data-glass]:not([data-reading]) :is(#app > .card, #app > * > .card, #app > .list, #app > * > .list):not(.note, .confirm) {
+  background: var(--light, none), var(--glass); border-color: transparent; box-shadow: var(--rim), var(--float);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur) var(--lens,);
+}
+/* On phones the whole page scrolls behind the menu, buttons too, so its glass is thicker there */
+html[data-glass] .tabbar { --glass: var(--glass-menu); --glass-blur: blur(9px) saturate(1.5) brightness(1.1); }
+html[data-glass][data-theme="dark"] .tabbar { --glass-blur: blur(9px) saturate(1.4) brightness(.55); }
+@media (min-width: 900px) { html[data-glass] .tabbar { --glass-menu: rgba(255, 246, 249, .5); } html[data-glass][data-theme="dark"] .tabbar { --glass-menu: rgba(46, 32, 40, .5); } }
+html[data-glass] .start:not(.done), html[data-glass]:not([data-reading]) #app .card.today {
+  background: var(--light, none), linear-gradient(rgba(255, 255, 255, .16), transparent 46%), var(--glass-tint);
+  box-shadow: inset 1.5px 1.5px 1px -.5px rgba(255, 255, 255, .65), inset -1.5px -1.5px 1px -.5px rgba(255, 255, 255, .3), inset 0 0 14px rgba(255, 255, 255, .14), var(--float);
+}
+html[data-glass][data-theme="dark"] .drop { --rim: inset 0 1.5px 1px -.5px rgba(255, 225, 235, .4), inset 0 0 0 1px rgba(255, 220, 232, .1); }
+html[data-glass] .drop { background: var(--glass-soft); box-shadow: var(--rim), 0 4px 12px -6px rgba(110, 40, 66, .4); }

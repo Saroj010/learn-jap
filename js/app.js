@@ -21,6 +21,7 @@ const $app = document.getElementById('app');
 let exam = null;
 let glossary = null;
 let scene = null;  // js/sakura.js, the trees and the falling petals
+let glass = null;  // js/glass.js, the liquid glass look
 let paper = null;  // js/paper.js, the background that answers touch and scrolling
 let motion = null; // js/motion.js once it has loaded; the site works the same without it
 
@@ -371,11 +372,12 @@ function stopMotion() { motion?.stop(); paper?.stop(); scene?.stop(); }
 
 // The trees are a still picture for everyone; only its movement needs GSAP. It is drawn when the
 // lessons are ready, so it never slows the start.
-function showScene() { scene?.show($app, inExam()); }
+function showScene() { glass?.show($app); scene?.show($app, inExam()); }
 async function startScene() {
   await contentReady;
   await new Promise((r) => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 2000 }) : setTimeout(r, 300)));
-  try { const m = await import('./sakura.js'); m.draw(); scene = m; showScene(); } catch (e) { console.warn('[sakura]', e); }
+  try { const g = await import('./glass.js'); g.draw(); glass = g; } catch (e) { console.warn('[glass]', e); }
+  try { const m = await import('./sakura.js'); m.draw(glass?.plain); scene = m; showScene(); } catch (e) { console.warn('[sakura]', e); }
 }
 
 // Fetched last, when the page and the lessons are ready, so it never slows the start.

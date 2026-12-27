@@ -12,7 +12,9 @@ const n = (v) => Math.round(v * 10) / 10;
 let sky = null, layer = null; // the branches, the falling petals
 let app = null;
 
-export function draw() {
+let tooSlow = null; // told when the phone cannot keep up, so the glass becomes plain first
+export function draw(onSlow) {
+  tooSlow = onSlow;
   app = document.getElementById('app');
   sky = document.createElement('div'); sky.className = 'sky'; sky.setAttribute('aria-hidden', 'true');
   document.querySelector('.paper').after(sky);
@@ -76,7 +78,7 @@ let boxes = []; // these texts as rectangles on the page: left, top, right, bott
 function solid(el) {
   for (; el && el !== app; el = el.parentElement) {
     const c = getComputedStyle(el).backgroundColor;
-    if (c !== 'transparent' && !/, 0(\.\d+)?\)$/.test(c)) return true;
+    if (c !== 'transparent' && !/, 0(\.[0-4]\d*)?\)$/.test(c)) return true; // glass counts as a card
   }
   return false;
 }
@@ -174,7 +176,8 @@ function step(now) {
   frame = requestAnimationFrame(step);
   const passed = now - last; last = now;
   slow = passed > 90 ? slow + 1 : Math.max(0, slow - 0.2);
-  // A phone that cannot keep up gets half the petals, then a quarter, and at last the still branches.
+  // A phone that cannot keep up gets plain cards instead of glass, then half the petals, then a quarter, and at last the still branches.
+  if (slow > 20 && tooSlow) { slow = 0; tooSlow(); tooSlow = null; }
   if (slow > 20) { slow = 0; share /= 2; if (share < 0.2) { stop(); return; } bits.length = Math.min(bits.length, Math.round(most())); }
   const dt = Math.min(passed, 50) / 1000;
   time += dt;
