@@ -140,9 +140,22 @@ export async function onPrivacyAct(b) {
 
 // ---------- Offline: install + download for the next 7 days ----------
 let installEvt = null;
-window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; });
+let installable = () => {};
+export function onInstallable(fn) { installable = fn; }
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; installable(); });
+window.addEventListener('appinstalled', () => { installEvt = null; installable(); });
 const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent);
+
+// Home, after the first day of study: how to keep the site as an app. "Later" hides it for good; Settings still has it.
+export function installCard() {
+  if (standalone() || localStorage.getItem('learnjap.installLater') || !(installEvt || isIos())) return '';
+  const label = `<span class="row-main">${icon('phone')} ${t('off.homeTitle')}</span>`;
+  return `<div class="install">
+      ${installEvt ? `<button class="row" data-act="offInstall">${label}</button>` : `<a class="row" href="#/settings/offline">${label}</a>`}
+      <button class="later" data-act="offLater" aria-label="${t('off.homeLater')}">${icon('cross')}</button>
+    </div>`;
+}
 
 export function offlineCard() {
   const saved = localStorage.getItem('learnjap.offlineAt');
@@ -159,6 +172,7 @@ export function offlineCard() {
 
 export async function onOfflineAct(b, render) {
   if (b.dataset.act === 'offInstall' && installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; return; }
+  if (b.dataset.act === 'offLater') { localStorage.setItem('learnjap.installLater', '1'); return; }
   if (b.dataset.act !== 'offDownload') return;
   ui.offline = 'busy'; render();
   try { await downloadAll(); localStorage.setItem('learnjap.offlineAt', String(Date.now())); ui.offline = null; } catch { ui.offline = 'fail'; }

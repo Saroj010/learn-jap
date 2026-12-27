@@ -616,5 +616,9 @@
   "report.dup": "You already reported this question today. Thank you!",
   "admin.delAll": "Delete all {n} reports",
   "admin.delAllSure": "Delete all {n} reports? A copy is downloaded first.",
-  "admin.delAllYes": "Download and delete all"
+  "admin.delAllYes": "Download and delete all",
+  "off.homeTitle": "Keep it as an app",
+  "off.homeLater": "Not now",
+  "keys.answer": "Keyboard: 1–5 to answer, Enter to go on",
+  "keys.mock": "Keyboard: 1–5 to answer, ← → to change question"
 }

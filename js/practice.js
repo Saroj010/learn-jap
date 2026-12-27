@@ -72,14 +72,14 @@ export async function practiceHome() {
       const done = passedParts().includes(p.id);
       return `<a class="choice${done ? ' passed' : ''}" href="#/practice/run/part-${p.id}" data-act="startpractice">${t('exam.part', { id: p.id })}<span class="small">${done ? t('parts.passedTag') : n ? t('practice.count', { n: X.toNe(n) }) : '—'}</span></a>`;
     }).join('')}</div>` : `<p class="card muted">${t('practice.none')}</p>`}
-    ${X.exam.parts.map((p) => `
+    ${X.exam.parts.map((p) => `<section class="part">
       <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: X.toNe(p.questions) })}${passedParts().includes(p.id) ? ` <span class="tag ok">${t('parts.passedTag')}</span>` : ''}</h2>
       <ul class="list">${p.subjects.map((s) => {
         const n = count([s.id]);
         return `<li><a class="row" href="#/practice/run/${s.id}" data-act="startpractice">
           <span class="row-main">${ja(X.term(s.id).ja)}<br><span class="muted small">${esc(pick(X.term(s.id)))}</span></span>
           <span class="row-side small">${n ? t('practice.count', { n: X.toNe(n) }) : t('practice.soon')}</span></a></li>`;
-      }).join('')}</ul>`).join('')}
+      }).join('')}</ul></section>`).join('')}
     <a class="row" href="#/exam"><span class="row-main">${t('practice.aboutExam')}</span><span class="row-side">${icon('next')}</span></a>`;
 }
 

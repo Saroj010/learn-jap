@@ -106,8 +106,9 @@ const started = { schema: 1, plan: { focus: [], score: [] }, setup: { step: 'don
   await p.mouse.click(1100, 500); await p.waitForTimeout(80);
   ok(await lit(p) === 0, 'mock exam: the paper stays still');
   // Keyboard: skip link first, then a visible ring
-  await p.evaluate(() => { location.hash = '#/home'; }); await p.waitForSelector('.home'); await p.waitForTimeout(500);
-  await p.evaluate(() => document.activeElement?.blur()); await p.keyboard.press('Tab');
+  // (on a page just opened: after a click, Tab goes on from the place of the click)
+  await p.evaluate(() => { location.hash = '#/home'; }); await p.reload(); await p.waitForSelector('.home'); await p.waitForTimeout(500);
+  await p.keyboard.press('Tab');
   ok(await p.evaluate(() => document.activeElement.className) === 'skip', 'first Tab reaches the skip link');
   await p.keyboard.press('Enter');
   ok(await p.evaluate(() => document.activeElement.id === 'app' && location.hash === '#/home'), 'skip link goes to the main part');
