@@ -1,5 +1,5 @@
 // The blossom branches in the corner of every page, and the petals and leaves that drift from them.
-// The branches (img/sakura.webp, and sakura-night.webp for the dark theme) are cut from the owner's cherry tree video by tools/sakura/cut.py.
+// The branches (img/sakura.webp, and sakura-night.webp for the dark theme) are painted by tools/sakura/tree.mjs.
 //   draw()       still picture, for everyone, also with motion off
 //   start(gsap)  petals and leaves that move away from the cursor or finger; swaying branches
 //   show(...)    called after each screen: how large the branches are, and whether all must keep still
@@ -33,8 +33,8 @@ export function draw() {
 // for each size the branches are pushed to the right until they are clear of every text without a card.
 // The size that shows the most blossom wins.
 const SHAPE = 880 / 1184; // height of the picture for each px of width
-// Where the blossom begins on each of 40 lines from top to bottom, in thousandths of the width (from cut.py)
-const OUTLINE = [47, 48, 9, 11, 29, 92, 141, 190, 149, 77, 78, 81, 46, 46, 194, 169, 157, 146, 125, 78, 59, 61, 252, 337, 320, 320, 320, 309, 298, 303, 304, 391, 399, 394, 368, 334, 367, 312, 298, 309];
+// Where the blossom begins on each of 40 lines from top to bottom, in thousandths of the width (printed by tree.mjs)
+const OUTLINE = [380, 152, 119, 112, 85, 83, 80, 66, 70, 74, 219, 228, 231, 405, 358, 275, 187, 164, 162, 168, 173, 176, 157, 159, 192, 366, 361, 357, 371, 375, 380, 380, 418, 338, 319, 323, 348, 368, 398, 410];
 const GAP = 12;           // room for the wind
 
 function hang() {
@@ -132,7 +132,7 @@ function wake() {
 }
 
 // A new petal leaves the branches or the top edge. One in six is a leaf. A few petals are close to
-// the eye: large, soft and quick, as in the video.
+// the eye: large, soft and quick.
 function drop(x, y, push = 0) {
   if (x === undefined) {
     const c = sky.firstChild.getBoundingClientRect();
