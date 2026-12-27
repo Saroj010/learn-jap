@@ -1,5 +1,5 @@
 // Paints img/petals.webp, the falling petals and leaves: node tools/sakura/make.mjs
-// The blossom branches come from a video still instead: see cut.py.
+// The blossom branches are rendered in 3D by tree.py.
 import { chromium } from 'playwright';
 import { writeFileSync } from 'fs';
 // Eight squares of S px: six petals, then a green and a brown leaf
