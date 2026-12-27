@@ -14,6 +14,7 @@ import * as mock from './mock.js';
 import * as work from './work.js';
 import * as prog from './progress.js';
 import * as account from './account.js';
+import * as keys from './keys.js';
 import * as cloud from './cloud.js';
 import { initWelcome, welcomeHtml, nextWord } from './welcome.js';
 
@@ -136,6 +137,7 @@ function home() {
       <p class="muted">${(today.lastStudyGap() ?? 0) >= 3 ? t('home.welcomeBack') : t('home.sub')}</p>
       <p class="chip${chip.includes('<b>') ? ' count' : ''}">${chip}</p>
       ${weekCard()}
+      ${S0.progress.studyDays.length ? account.installCard() : ''}
       <div class="spacer"></div>
       ${startButton()}
     </section>`;
@@ -169,9 +171,9 @@ function examInfo() {
       <p>${t('exam.results')}: ${formatDate(e.resultsDate)}</p>
       <p>${t('exam.format', { q: toNe(f.totalQuestions), o: toNe(f.optionsPerQuestion), p: toNe(f.pointsPerQuestion) })}</p>
     </section>
-    ${exam.parts.map((p) => `
+    ${exam.parts.map((p) => `<section class="part">
       <h2>${t('exam.part', { id: p.id })} · ${t('exam.qs', { n: toNe(p.questions) })}</h2>
-      <ul class="list">${p.subjects.map(subj).join('')}</ul>`).join('')}
+      <ul class="list">${p.subjects.map(subj).join('')}</ul></section>`).join('')}
     <section class="card">
       <h2>${t('exam.pass')}</h2>
       <ul class="bullets">
@@ -334,6 +336,9 @@ const loadingCard = () => `<section class="card center" role="status"><p>${t('lo
 const failedCard = () => `<section class="card center" role="alert"><p><b>${t('load.failed')}</b></p>
   <p class="muted">${t('load.failedSub')}</p><button class="btn" data-act="retryContent">${t('load.retry')}</button></section>`;
 
+// Pages to choose from or look things up in: two columns on a computer. Pages to read and answer stay one column.
+const WIDE = ['learn', 'words', 'wordset', 'practice', 'exam', 'mock', 'work', 'progress', 'settings'];
+
 let renderNo = 0;
 async function render() {
   let [, screen = 'home', arg, arg2] = location.hash.replace(/^#\/?/, '#/').split('/');
@@ -352,6 +357,8 @@ async function render() {
   const was = motion?.before($app);
   $app.innerHTML = html;
   markTab(screen);
+  $app.toggleAttribute('data-wide', WIDE.includes(screen) && (!arg || screen === 'wordset' || screen === 'settings'));
+  keys.hint($app);
   motion?.after($app, was, screen, inExam());
   paper?.rest(inExam());
   showScene();
@@ -359,7 +366,7 @@ async function render() {
   if (ver) ver.textContent = window.APP_VERSION || '';
   if (screen === 'review') trainer.autoplay();
   startMockTimer(screen === 'mock' && arg === 'run');
-  if (screen === 'settings' && arg === 'reminders') document.getElementById('reminders')?.scrollIntoView();
+  if (screen === 'settings' && ['reminders', 'offline'].includes(arg)) document.getElementById(arg)?.scrollIntoView();
 }
 
 // ---------- Motion (GSAP) ----------
@@ -437,6 +444,9 @@ function startMockTimer(on) {
     if (r.timeUp) render();
   }, 1000);
 }
+
+keys.listen($app);
+account.onInstallable(() => { if ($app.dataset.screen === 'home') render(); });
 
 document.body.addEventListener('keydown', (e) => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-act=tapword]')) { e.preventDefault(); e.target.click(); }
